@@ -1,0 +1,2628 @@
+[
+  {
+    "id": "wbaas-2020-prelims-q001",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 1,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "They went_ hunting.",
+    "options": {
+      "A": "about",
+      "B": "after",
+      "C": "with",
+      "D": "a"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q002",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 2,
+    "subject": "English Composition",
+    "topic": "One-Word Substitution & Vocabulary",
+    "question_text": "Living in water-",
+    "options": {
+      "A": "amphibious",
+      "B": "aquatic",
+      "C": "alien",
+      "D": "sylph"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q003",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 3,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "The plane is the descent.",
+    "options": {
+      "A": "over",
+      "B": "on",
+      "C": "after",
+      "D": "below"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q004",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 4,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Which one is correct?",
+    "options": {
+      "A": "The USA is a rich country.",
+      "B": "USA is a rich country.",
+      "C": "The USA are a rich country.",
+      "D": "USA are a rich country."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q005",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 5,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "There is a lunch party _- the club.",
+    "options": {
+      "A": "in",
+      "B": "at",
+      "C": "with",
+      "D": "inside"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q006",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 6,
+    "subject": "English Composition",
+    "topic": "One-Word Substitution & Vocabulary",
+    "question_text": "Great lover of books-",
+    "options": {
+      "A": "anglophile",
+      "B": "bibliophile",
+      "C": "bilingual",
+      "D": "bibliography"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q007",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 7,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Distribute mangoes______ the two brothers.",
+    "options": {
+      "A": "among",
+      "B": "within",
+      "C": "between",
+      "D": "in"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q008",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 8,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "Which one is a complex sentence?",
+    "options": {
+      "A": "She is rich but honest.",
+      "B": "Though she is rich yet she is honest.",
+      "C": "Inspite of her wealth she is honest.",
+      "D": "She is rich and honest."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q009",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 9,
+    "subject": "English Composition",
+    "topic": "Synonyms & Antonyms",
+    "question_text": "Which pair is opposite?",
+    "options": {
+      "A": "optimist-pompous",
+      "B": "obligatory-voluntary",
+      "C": "producer-pleasure",
+      "D": "prominent-undulated"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q010",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 10,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "He will be back -- a week.",
+    "options": {
+      "A": "for",
+      "B": "abour",
+      "C": "in",
+      "D": "by a"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q011",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 11,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "The situation an urgent action.",
+    "options": {
+      "A": "called by",
+      "B": "called at",
+      "C": "called for",
+      "D": "called forth"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q012",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 12,
+    "subject": "English Composition",
+    "topic": "Synonyms & Antonyms",
+    "question_text": "Give the opposite word for 'domestic,",
+    "options": {
+      "A": "forest",
+      "B": "exported",
+      "C": "wild",
+      "D": "unknown"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q013",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 13,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "She my proposal.",
+    "options": {
+      "A": "sets aside",
+      "B": "sets down",
+      "C": "sets off",
+      "D": "sets on"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q014",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 14,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Othello wanted to _ the light.",
+    "options": {
+      "A": "put through",
+      "B": "put up",
+      "C": "put down",
+      "D": "put out"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q015",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 15,
+    "subject": "English Composition",
+    "topic": "One-Word Substitution & Vocabulary",
+    "question_text": "'Genocide'means",
+    "options": {
+      "A": "killing one self",
+      "B": "homicide",
+      "C": "murdering maximum",
+      "D": "killing terrorists B-3 ACP/20"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q016",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 16,
+    "subject": "English Composition",
+    "topic": "One-Word Substitution & Vocabulary",
+    "question_text": "Sound of 'crow'-",
+    "options": {
+      "A": "bellow",
+      "B": "scream",
+      "C": "caw",
+      "D": "chirp"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q017",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 17,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "He said 'Do the work'.-Make it indirect.",
+    "options": {
+      "A": "He told to do the work.",
+      "B": "He told for the work.",
+      "C": "He ordered for the work.",
+      "D": "He wanted to do the work."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q018",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 18,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "He is _ M.A.",
+    "options": {
+      "A": "an",
+      "B": "a",
+      "C": "the",
+      "D": "no article"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q019",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 19,
+    "subject": "English Composition",
+    "topic": "Synonyms & Antonyms",
+    "question_text": "Give a synonym for 'Cannible'",
+    "options": {
+      "A": "vegetables eater",
+      "B": "chicken-eater",
+      "C": "man-eater",
+      "D": "beef-eater"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q020",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 20,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "The carpenter is an _.",
+    "options": {
+      "A": "artist",
+      "B": "artisan",
+      "C": "craftsman",
+      "D": "labourer"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q021",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 21,
+    "subject": "English Composition",
+    "topic": "One-Word Substitution & Vocabulary",
+    "question_text": "Choose the 'word' meaning a speech made without previous PreParation :",
+    "options": {
+      "A": "Epicure",
+      "B": "ExtemPore",
+      "C": "Exonerate",
+      "D": "Epidemic"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q022",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 22,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Honest men always speak - truth.",
+    "options": {
+      "A": "a",
+      "B": "the",
+      "C": "out",
+      "D": "off"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q023",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 23,
+    "subject": "English Composition",
+    "topic": "Synonyms & Antonyms",
+    "question_text": "Antonym for 'beneficisnf'-",
+    "options": {
+      "A": "mischief-maker",
+      "B": "trouble shooter",
+      "C": "peacemaker",
+      "D": "rioteer"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q024",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 24,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "Passive of 'Please give me a book.'-",
+    "options": {
+      "A": "You are requested to give me a book.",
+      "B": "You are asked to give me a book.",
+      "C": "You are told to give a book.",
+      "D": "You are told to give me a book."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q025",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 25,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "He said to me 'grass is green.' Make it indirect.",
+    "options": {
+      "A": "He told that grass was green.",
+      "B": "He told that grass has been green.",
+      "C": "He told that gtass had been green.",
+      "D": "He told that grass is green."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q026",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 26,
+    "subject": "English Composition",
+    "topic": "Phrasal Verbs",
+    "question_text": "The principal worked out a plan.",
+    "options": {
+      "A": "devised",
+      "B": "solved",
+      "C": "influenced",
+      "D": "approached"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q027",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 27,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Choose the correct one:",
+    "options": {
+      "A": "He resembles his father.",
+      "B": "He resembles to his father.",
+      "C": "He resembles with his father",
+      "D": "He resembles in his father."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q028",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 28,
+    "subject": "English Composition",
+    "topic": "One-Word Substitution & Vocabulary",
+    "question_text": "Sound of'Seas'-",
+    "options": {
+      "A": "clatter",
+      "B": "swash",
+      "C": "splash",
+      "D": "crash"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q029",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 29,
+    "subject": "English Composition",
+    "topic": "One-Word Substitution & Vocabulary",
+    "question_text": "Find out the word meaning one who is expert in different subjects:",
+    "options": {
+      "A": "Veteran",
+      "B": "Carbuncle",
+      "C": "Versatile",
+      "D": "Virile"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q030",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 30,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Correct the sentence with correct option: He admitted his fault.",
+    "options": {
+      "A": "Told",
+      "B": "Confessed",
+      "C": "Expressed",
+      "D": "Stated"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q031",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 31,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "A number of boys present there.",
+    "options": {
+      "A": "were",
+      "B": "was",
+      "C": "are",
+      "D": "have been"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q032",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 32,
+    "subject": "English Composition",
+    "topic": "One-Word Substitution & Vocabulary",
+    "question_text": "Give a word meaning 'which cannot be heard'.",
+    "options": {
+      "A": "Inaudible",
+      "B": "Invisible",
+      "C": "Incorrigible",
+      "D": "Irritable"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q033",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 33,
+    "subject": "English Composition",
+    "topic": "One-Word Substitution & Vocabulary",
+    "question_text": "of horses",
+    "options": {
+      "A": "Bunch",
+      "B": "Flock",
+      "C": "Clump",
+      "D": "Troop"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q034",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 34,
+    "subject": "English Composition",
+    "topic": "One-Word Substitution & Vocabulary",
+    "question_text": "One who is fond of refined enjoyment-",
+    "options": {
+      "A": "Epicure",
+      "B": "Sophisticated",
+      "C": "Civilised",
+      "D": "Illicit"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q035",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 35,
+    "subject": "English Composition",
+    "topic": "Phrasal Verbs",
+    "question_text": "I cannot tolerate his conduct' Give phrasal verb from below for the underlined word.",
+    "options": {
+      "A": "tell upon",
+      "B": "take awaY",
+      "C": "do with",
+      "D": "keeP with"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q036",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 36,
+    "subject": "English Composition",
+    "topic": "One-Word Substitution & Vocabulary",
+    "question_text": "'Polygamy'means",
+    "options": {
+      "A": "practice of killing one's own wife.",
+      "B": "practice of dying with dead husband.",
+      "C": "practice of marrying many men.",
+      "D": "practice of having more than one wife at a time."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q037",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 37,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "'Arabian Nights' a good book.",
+    "options": {
+      "A": "were",
+      "B": "are",
+      "C": "is",
+      "D": "have been"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q038",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 38,
+    "subject": "English Composition",
+    "topic": "Phrasal Verbs",
+    "question_text": "Transform the following into exclamatory He is a great fool.",
+    "options": {
+      "A": "Oh he is a great fool!",
+      "B": "What a fool he is!",
+      "C": "Hi he is a great fool!",
+      "D": "He is surprisingly a great fool!"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q039",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 39,
+    "subject": "English Composition",
+    "topic": "One-Word Substitution & Vocabulary",
+    "question_text": "One who does not believe in god-",
+    "options": {
+      "A": "pessimist",
+      "B": "optimist",
+      "C": "atheist",
+      "D": "theist"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q040",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 40,
+    "subject": "English Composition",
+    "topic": "One-Word Substitution & Vocabulary",
+    "question_text": "A group of ladies-which one is correct?",
+    "options": {
+      "A": "A herd of ladies",
+      "B": "A flock of ladies '",
+      "C": "A swzum of ladies",
+      "D": "A bevY of ladies Please T[rn Over"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q041",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 41,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Rama is _ to seeing you again.",
+    "options": {
+      "A": "looking about",
+      "B": "looking forward",
+      "C": "looking at",
+      "D": "looking down"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q042",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 42,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "A man who lives in the same age-",
+    "options": {
+      "A": "contemporary",
+      "B": "modern",
+      "C": "colleague",
+      "D": "companion"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q043",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 43,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Mobile robs me narural iovs.",
+    "options": {
+      "A": "from",
+      "B": "about",
+      "C": "with",
+      "D": "of"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q044",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 44,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "' Birds of same feather' means",
+    "options": {
+      "A": "of a family",
+      "B": "of a country",
+      "C": "of same type",
+      "D": "of same localiry"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q045",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 45,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "As light as",
+    "options": {
+      "A": "thunder",
+      "B": "mule",
+      "C": "feather",
+      "D": "fire"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q046",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 46,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "I shall go home metro.",
+    "options": {
+      "A": "by",
+      "B": "with",
+      "C": "for",
+      "D": "within"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q047",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 47,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Sound 6f'514ftg5'-",
+    "options": {
+      "A": "howl",
+      "B": "low",
+      "C": "chatter",
+      "D": "hiss"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q048",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 48,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "It since last week.",
+    "options": {
+      "A": "is raining",
+      "B": "has been raining",
+      "C": "raining",
+      "D": "was raining"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q049",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 49,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Infiltration _ since the snowfall.",
+    "options": {
+      "A": "dropped our",
+      "B": "dropped in",
+      "C": "dropped away",
+      "D": "dropped off"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q050",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 50,
+    "subject": "English Composition",
+    "topic": "Phrasal Verbs",
+    "question_text": "The police ran _ the thief.",
+    "options": {
+      "A": "after",
+      "B": "for",
+      "C": "behind",
+      "D": "with"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q002",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 2,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "Change the following sentence into an Affirmative one: It is not always easy in company to speak freely.",
+    "options": {
+      "A": "Is it always easy in company to speak freely.",
+      "B": "It is often difficult in company to speak freely.",
+      "C": "It is always difficult in company to speak freely.",
+      "D": "Seldom it is difficult in company to speak freely."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q003",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 3,
+    "subject": "English Composition",
+    "topic": "Synonyms & Antonyms",
+    "question_text": "Choose the correct pair of antonyms from the pairs given below.",
+    "options": {
+      "A": "evince - convince",
+      "B": "vicissitude - violate",
+      "C": "binding - binary",
+      "D": "dissuade - persuade"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q005",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 5,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "Change the following statement into a question: We bleed when we are pricked.",
+    "options": {
+      "A": "Don't we bleed when we are pricked?",
+      "B": "Do we bleed when we are pricked?",
+      "C": "Have we bled when we are pricked?",
+      "D": "Haven't we bled when we are pricked?"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q010",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 10,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Fill in the blank with the appropriate preposition from those given below: Birds and animals live in the lap ___ nature.",
+    "options": {
+      "A": "in",
+      "B": "of",
+      "C": "on",
+      "D": "for"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q013",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 13,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "Change the following statement into a question: Everybody knows the name of Rabindranath Tagore.",
+    "options": {
+      "A": "Don't you know the name of Rabindranath Tagore?",
+      "B": "Doesn't everybody know the name of Rabindranath Tagore?",
+      "C": "Is there anybody that doesn't know the name of Rabindranath Tagore?",
+      "D": "Who does not know the name of Rabindranath Tagore?"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q014",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 14,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "Change the voice: Rome was not built in a day.",
+    "options": {
+      "A": "They have not built Rome in a day.",
+      "B": "They did not build Rome in a day.",
+      "C": "They could not build Rome in a day.",
+      "D": "They were not building Rome in a day."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q019",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 19,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "Arrange these group of words in their correct order to form a logical sentence: P. with discovering  Q. is credited  R. Isaac Newton  S. the law of gravity",
+    "options": {
+      "A": "QRPS",
+      "B": "RQPS",
+      "C": "SQRP",
+      "D": "PSQR"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q020",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 20,
+    "subject": "English Composition",
+    "topic": "Synonyms & Antonyms",
+    "question_text": "Select the word which is similar in meaning to 'Exude':",
+    "options": {
+      "A": "Overflow",
+      "B": "Outflow",
+      "C": "Ooze",
+      "D": "Occlude"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q022",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 22,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Choose the correct option to complete sentence: Many a flower ___ unseen.",
+    "options": {
+      "A": "blush",
+      "B": "blushes",
+      "C": "do blush",
+      "D": "have been blushing"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q025",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 25,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "Change the voice: Shall we help her?",
+    "options": {
+      "A": "Will she be helped by us?",
+      "B": "Shall she be helped by us?",
+      "C": "Would her be helped by us?",
+      "D": "Should her be helped by us?"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q029",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 29,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Choose the correct option to complete sentence: The father with his sons ___",
+    "options": {
+      "A": "was sleeping",
+      "B": "have slept",
+      "C": "are sleeping",
+      "D": "sleep"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q030",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 30,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Fill in the blanks in the following sentence with the appropriate phrases: I wish it ___ Sunday today ___ we ___ do ___ things together.",
+    "options": {
+      "A": "was; that; can; few",
+      "B": "is; then; shall; few",
+      "C": "were a; so that; could; a few",
+      "D": "is a; that; will; some few"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q040",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 40,
+    "subject": "English Composition",
+    "topic": "Idioms & Phrases",
+    "question_text": "Replace the underlined word with the appropriate idioms from those given below: He knows the details of the matter.",
+    "options": {
+      "A": "ins and outs",
+      "B": "outs and ins",
+      "C": "odds and ins",
+      "D": "far ends"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q050",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 50,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "Change the following sentence into an Affirmative one: None but the brave deserves the fair.",
+    "options": {
+      "A": "If one is brave, he deserves the fair.",
+      "B": "Only the brave deserves the fair.",
+      "C": "Bravery deserves the fair.",
+      "D": "A brave soul deserves the fair."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q053",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 53,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "Change the following sentence into an Affirmative one: He never neglects his lessons.",
+    "options": {
+      "A": "He is never unmindful about his lessons.",
+      "B": "Does he ever care for his lessons.",
+      "C": "He is always negligent about his lessons.",
+      "D": "He always minds his lessons."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q057",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 57,
+    "subject": "English Composition",
+    "topic": "Phrasal Verbs",
+    "question_text": "Replace the underlined verb with the appropriate phrasal verb from those given below: They postponed the meeting because of the chairman's illness.",
+    "options": {
+      "A": "put down",
+      "B": "put off",
+      "C": "put up",
+      "D": "put by"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q060",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 60,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "Change the following sentence into a Negative one: Every rose has a thorn.",
+    "options": {
+      "A": "There is no rose without a thorn.",
+      "B": "If there is a rose, it is not without a thorn.",
+      "C": "Roses and thorns are synonymous.",
+      "D": "No rose, no thorn."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q062",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 62,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "Change the degree of the following sentence: Gold is one of the most precious metals.",
+    "options": {
+      "A": "Very few metals are as precious as gold.",
+      "B": "Gold is more precious than most other metals.",
+      "C": "Both (A) and (B)",
+      "D": "None of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q070",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 70,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "Change the following question into a statement: Isn't Mt. Everest the highest mountain peak in the universe?",
+    "options": {
+      "A": "Mt. Everest has been the highest mountain peak in the universe.",
+      "B": "Mt. Everest was the highest mountain peak in the universe.",
+      "C": "Mt. Everest had been the highest mountain peak in the universe.",
+      "D": "Mt. Everest is the highest mountain peak in the universe."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q087",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 87,
+    "subject": "English Composition",
+    "topic": "Phrasal Verbs",
+    "question_text": "Replace the underlined verb with the appropriate phrasal verb from those given below: I hope your mother will recover soon.",
+    "options": {
+      "A": "go round",
+      "B": "bring round",
+      "C": "see round",
+      "D": "come round"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q089",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 89,
+    "subject": "English Composition",
+    "topic": "Phrasal Verbs",
+    "question_text": "Replace the underlined verb with the appropriate phrasal verb from those given below: None can tolerate insult.",
+    "options": {
+      "A": "put with",
+      "B": "turn with",
+      "C": "put up with",
+      "D": "come with"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q090",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 90,
+    "subject": "English Composition",
+    "topic": "Synonyms & Antonyms",
+    "question_text": "Select the word which is similar in meaning to 'Condone':",
+    "options": {
+      "A": "Appoint",
+      "B": "Pardon",
+      "C": "Refuse",
+      "D": "Glorify"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q092",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 92,
+    "subject": "English Composition",
+    "topic": "Phrasal Verbs",
+    "question_text": "Replace the underlined verb with the appropriate phrasal verb from those given below: Have you read the book?",
+    "options": {
+      "A": "go through",
+      "B": "went through",
+      "C": "come through",
+      "D": "gone through"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q096",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 96,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "Rewrite the following sentence in the comparative degree: This is one of the easiest subjects.",
+    "options": {
+      "A": "Very few subjects are as easy as this.",
+      "B": "This is easier than any other subjects.",
+      "C": "This is easier than all other subjects.",
+      "D": "This is easier than most other subjects."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q098",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 98,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "Turn the following sentence into a question: He asked me whether I was going to my aunt's house.",
+    "options": {
+      "A": "He asked me, \"You are going to your aunt's house?\"",
+      "B": "He asked to me, \"You are going to your aunt's house?\"",
+      "C": "He asked me, \"Are you going to your aunt's house?\"",
+      "D": "He asked me, \"Whether are you going to your aunt's house?\""
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q100",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 100,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "Change the voice: I know that he did the work.",
+    "options": {
+      "A": "It is known to me that the work was done by him.",
+      "B": "That the work was done by him is known to me.",
+      "C": "Both (A) and (B)",
+      "D": "None of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q101",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 101,
+    "subject": "English Composition",
+    "topic": "Phrasal Verbs",
+    "question_text": "Replace the underlined verb with the appropriate phrasal verb from those given below: Many delegates have already arrived at the venue.",
+    "options": {
+      "A": "turned up",
+      "B": "turn up",
+      "C": "turn to",
+      "D": "turned to"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q104",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 104,
+    "subject": "English Composition",
+    "topic": "Phrasal Verbs",
+    "question_text": "Replace the underlined verb with the appropriate phrasal verb from those given below: The brave never surrenders to evil.",
+    "options": {
+      "A": "gives up",
+      "B": "gives to",
+      "C": "gives with",
+      "D": "gives in"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q108",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 108,
+    "subject": "English Composition",
+    "topic": "Idioms & Phrases",
+    "question_text": "Replace the underlined words with the appropriate idioms from those given below: The patient will feel better soon.",
+    "options": {
+      "A": "by and large",
+      "B": "by and by",
+      "C": "by dint of",
+      "D": "by far"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q109",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 109,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Choose the correct option to complete sentence: The French ___ noted for food and fashion.",
+    "options": {
+      "A": "are",
+      "B": "is",
+      "C": "was",
+      "D": "has"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q114",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 114,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Fill in the blank in the series looking at both the letter pattern and the number pattern: $B_2CD, \\text{ ___ }, BCD_4, B_5CD, BC_6D$",
+    "options": {
+      "A": "$B_2C_2D$",
+      "B": "$BC_3D$",
+      "C": "$B_2C_3D$",
+      "D": "$BCD_7$"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q115",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 115,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "What kind of a sentence is the following: Although there is a heatwave, I will still go to school.",
+    "options": {
+      "A": "Simple sentence",
+      "B": "Compound sentence",
+      "C": "Complex sentence",
+      "D": "Exclamatory sentence"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q116",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 116,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Choose the correct option to complete sentence: The man with the roses ___ like your brother.",
+    "options": {
+      "A": "look",
+      "B": "looks",
+      "C": "looking",
+      "D": "have been looking"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q120",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 120,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Fill in the blank with the correct modal verb: Make haste lest you ___ late.",
+    "options": {
+      "A": "may not get",
+      "B": "might not get",
+      "C": "should get",
+      "D": "should not"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q122",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 122,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "Change the degree of the following sentence: He is as ferocious as a tiger.",
+    "options": {
+      "A": "A tiger is not as ferocious as him.",
+      "B": "A tiger is not more ferocious than he.",
+      "C": "A tiger is not more ferocious than him.",
+      "D": "He is more ferocious than a tiger."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q123",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 123,
+    "subject": "English Composition",
+    "topic": "Phrasal Verbs",
+    "question_text": "Replace the underlined verb with the appropriate phrasal verb from those given below: He has rejected the offer from the foreign company.",
+    "options": {
+      "A": "turned down",
+      "B": "brought down",
+      "C": "gone down",
+      "D": "made down"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q125",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 125,
+    "subject": "English Composition",
+    "topic": "Idioms & Phrases",
+    "question_text": "Replace the underlined word with the appropriate idioms from those given below: He was perplexed at the news of his failure.",
+    "options": {
+      "A": "at length",
+      "B": "at fault",
+      "C": "at home",
+      "D": "at his wit's end"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q131",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 131,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "Rewrite the following sentence in the positive degree: He is one of the most competent men.",
+    "options": {
+      "A": "He is at least as competent as any other man.",
+      "B": "He is no less competent than any other man.",
+      "C": "He is a very much competent man.",
+      "D": "His competency does not lack."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q143",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 143,
+    "subject": "English Composition",
+    "topic": "Phrasal Verbs",
+    "question_text": "Replace the underlined verb with the appropriate phrasal verb from those given below: Winter has started early this year.",
+    "options": {
+      "A": "set up",
+      "B": "set to",
+      "C": "set for",
+      "D": "set in"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q149",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 149,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Identify the figure of speech in the following sentence: She sells sea shells on the sea shore.",
+    "options": {
+      "A": "Alliteration",
+      "B": "Assonance",
+      "C": "Pathetic fallacy",
+      "D": "Paradox"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q151",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 151,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Fill in the blank with the correct modal verb: There ___ something wrong with the cooker today.",
+    "options": {
+      "A": "must be",
+      "B": "should have been",
+      "C": "must have been",
+      "D": "could have been"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q157",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 157,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Study the following sentence: He came last in the race. What parts of speech is 'last'?",
+    "options": {
+      "A": "Adverb",
+      "B": "Adjective",
+      "C": "Preposition",
+      "D": "Modal verb"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q158",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 158,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "Change the voice: What cannot be cured must be endured.",
+    "options": {
+      "A": "We must endure what cannot be cured.",
+      "B": "We must endure what we cannot cure.",
+      "C": "It must be endured if we cannot cure.",
+      "D": "If we cannot cure it, we must endure it."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q160",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 160,
+    "subject": "English Composition",
+    "topic": "Idioms & Phrases",
+    "question_text": "Replace the underlined word with the appropriate idioms from those given below: He finished the work quickly.",
+    "options": {
+      "A": "in time",
+      "B": "in the time",
+      "C": "in every time",
+      "D": "in no time"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q161",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 161,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Choose the correct option to complete sentence: The news ___ by him.",
+    "options": {
+      "A": "were brought",
+      "B": "have brought",
+      "C": "has brought",
+      "D": "was brought"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q172",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 172,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Fill in the blank with the appropriate word: The furnishings in this room beautifully ___ the colour of the walls.",
+    "options": {
+      "A": "complicate",
+      "B": "complicit",
+      "C": "compliment",
+      "D": "complement"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q188",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 188,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Fill in the blank with the correct modal verb: We eat so that we ___ live.",
+    "options": {
+      "A": "may",
+      "B": "might",
+      "C": "can",
+      "D": "could"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q191",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 191,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "Rewrite the following sentence in the positive degree: Misery is the greatest of all mysteries.",
+    "options": {
+      "A": "Misery is one of the greatest mysteries.",
+      "B": "Misery outshines all mysteries.",
+      "C": "Misery is one of the few mysteries.",
+      "D": "There is no mystery so great as misery."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q192",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 192,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Fill in the blank with the appropriate preposition from those given below: Swallows usually fly high ___ the sky.",
+    "options": {
+      "A": "in",
+      "B": "of",
+      "C": "on",
+      "D": "to"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q197",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 197,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "Change the following sentence into an Affirmative one: It never rains but pours.",
+    "options": {
+      "A": "It always pours when it rains.",
+      "B": "It always rains when it pours.",
+      "C": "It never pours when it pours.",
+      "D": "Raining and pouring happen simultaneously."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q199",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 199,
+    "subject": "English Composition",
+    "topic": "Phrasal Verbs",
+    "question_text": "Replace the underlined verb with the appropriate phrasal verb from those given below: The athletic meet will be held next Sunday.",
+    "options": {
+      "A": "come off",
+      "B": "bring up",
+      "C": "turn up",
+      "D": "show up"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "english_composition"
+    ]
+  }
+]

@@ -1,0 +1,87 @@
+{
+  "exam": "West Bengal Audit & Accounts Service (WBAAS) Prelims",
+  "total_questions": 400,
+  "tests": [
+    {
+      "id": "wbaas-2020-prelims",
+      "year": 2020,
+      "series": "B",
+      "questions": 200,
+      "duration_minutes": 150,
+      "full_marks": 200,
+      "negative_marking": 0.333,
+      "file": "full_tests/wbaas_2020_prelims.json"
+    },
+    {
+      "id": "wbaas-2022-prelims",
+      "year": 2022,
+      "series": "C",
+      "questions": 200,
+      "duration_minutes": 150,
+      "full_marks": 200,
+      "negative_marking": 0.333,
+      "file": "full_tests/wbaas_2022_prelims.json"
+    }
+  ],
+  "subjects": {
+    "English Composition": {
+      "total": 101,
+      "file": "topic_wise/english_composition.json",
+      "topics": {
+        "Grammar, Prepositions & Usage": 40,
+        "Voice, Narration & Transformation": 24,
+        "One-Word Substitution & Vocabulary": 13,
+        "Phrasal Verbs": 13,
+        "Synonyms & Antonyms": 7,
+        "Idioms & Phrases": 4
+      }
+    },
+    "General Studies & Current Affairs": {
+      "total": 82,
+      "file": "topic_wise/general_studies_current_affairs.json",
+      "topics": {
+        "Static GK & Miscellaneous": 29,
+        "Geography & Environment": 21,
+        "Indian History": 21,
+        "Current Affairs": 11
+      }
+    },
+    "Accounting & Financial Management": {
+      "total": 73,
+      "file": "topic_wise/accounting_financial_management.json",
+      "topics": {
+        "Ratio Analysis & Financial Management": 25,
+        "Financial Accounting": 19,
+        "Cost & Management Accounting": 17,
+        "Corporate Accounting": 12
+      }
+    },
+    "Business Mathematics & Statistics": {
+      "total": 67,
+      "file": "topic_wise/business_mathematics_statistics.json",
+      "topics": {
+        "Statistics & Probability": 32,
+        "Algebra, Matrices & Calculus": 17,
+        "Combinatorics, Binomial & Sets": 12,
+        "Commercial Math & Annuities": 6
+      }
+    },
+    "Auditing & Public Finance": {
+      "total": 67,
+      "file": "topic_wise/auditing_public_finance.json",
+      "topics": {
+        "C&AG & DPC Act 1971": 26,
+        "Finance Commission": 19,
+        "NITI Aayog": 15,
+        "Union Budget & Public Finance": 7
+      }
+    },
+    "Logical Reasoning": {
+      "total": 10,
+      "file": "topic_wise/logical_reasoning.json",
+      "topics": {
+        "Series, Puzzles & Reasoning": 10
+      }
+    }
+  }
+}

@@ -1,0 +1,1900 @@
+[
+  {
+    "id": "wbaas-2020-prelims-q072",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 72,
+    "subject": "Accounting & Financial Management",
+    "topic": "Ratio Analysis & Financial Management",
+    "question_text": "Who among the Navaratna (nine jewels) of Akbar's Court was in the charge of land revenue administration?",
+    "options": {
+      "A": "Birbal",
+      "B": "Tansen",
+      "C": "Man Singh",
+      "D": "Todar Mal"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q127",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 127,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "In Process I, 10,000 units were introduced at a total cost of ₹40,000 including the cost of material, labour and overheads. Normal loss 500 units, Scrap value per unit ₹4. Abnormal loss 100 units. Remaining 9400 units is transferred to Process II. The cost per unit of the transferred product is",
+    "options": {
+      "A": "₹4",
+      "B": "<s .",
+      "C": "< s.s",
+      "D": "₹3"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q130",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 130,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "The Goodwill of a firm was decided to be valued at two years' purchase of the average annual profits of the last 3 years, such profits being ₹1,700, ₹2,300 and ₹2,900. The value of Goodwill is",
+    "options": {
+      "A": "₹4,400",
+      "B": "₹2,300",
+      "C": "₹4,600",
+      "D": "₹5,000"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q135",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 135,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "₹1000 was recovered from a customer, whose dues was already treated as bad debt. But it was wrongly recorded as cash sales with the same figure. The rectified entry is",
+    "options": {
+      "A": "Cash A/c Dr. To Debtors",
+      "B": "Cash A/c Dr. To Bad debt Recovery",
+      "C": "Sales A/c Dr. To Bad debt Recovery",
+      "D": "No entry"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q138",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 138,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "Which one of the following is not a component of Financial Statement?",
+    "options": {
+      "A": "A Balance sheet",
+      "B": "A statement of profit and loss",
+      "C": "Fund flow statement",
+      "D": "An Auditor's Report"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q139",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 139,
+    "subject": "Accounting & Financial Management",
+    "topic": "Ratio Analysis & Financial Management",
+    "question_text": "Current ratio is 3, quick ratio is 2, working capital is ( 54,000, bank overdraft is ₹9,000. The value of stock is",
+    "options": {
+      "A": "₹30,000",
+      "B": "₹36,000",
+      "C": "₹33,000",
+      "D": "₹45,000"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q140",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 140,
+    "subject": "Accounting & Financial Management",
+    "topic": "Corporate Accounting",
+    "question_text": "A company makes a bonus issue of shares. What is the effect on net assets and the reserve of the company? Net Assets Reserve",
+    "options": {
+      "A": "increase decrease",
+      "B": "increase unchanged",
+      "C": "unchanged decrease",
+      "D": "unchanged increase"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q141",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 141,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "Margin of safety means",
+    "options": {
+      "A": "Total Sales - Break Even Sales",
+      "B": "Total Sales - Fixed Cost",
+      "C": "Total Sales - Variable Cost",
+      "D": "Fixed Cost - Contribution"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q143",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 143,
+    "subject": "Accounting & Financial Management",
+    "topic": "Corporate Accounting",
+    "question_text": "A company's share capital consists of 1,50,000 equity shares of ₹5 each. It makes a right issue of I equity share for every 3 already held at ( 12 per share. It then makes a bonus issue of 1 equity share for every 5 shares held (with right issue). Which amount will be shown in the Balance Sheet of the company for equity share capital?",
+    "options": {
+      "A": "₹12,00,000",
+      "B": "₹14,s0,000",
+      "C": "₹15,50,000",
+      "D": "₹16,50,000"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q144",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 144,
+    "subject": "Accounting & Financial Management",
+    "topic": "Ratio Analysis & Financial Management",
+    "question_text": "Which one of the following is an example of sources of fund?",
+    "options": {
+      "A": "Decrease in Share Capital",
+      "B": "Increase in long-term liabilities",
+      "C": "Decrease in long-term liabilities",
+      "D": "Increase in Fixed Assets"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q148",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 148,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "Sales ₹1,00,000, variable cost ₹80,000, fixed cost ₹12,000. The Break Even Sale is",
+    "options": {
+      "A": "₹20,000",
+      "B": "₹12,000",
+      "C": "₹15,000",
+      "D": "₹60,000"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q149",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 149,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "Opening balance of stock as on 1.4.2020 was 100kgs. @₹10perkg. Purchase on5.4.2020 was 30kgs. @₹11 per kg. Issue on 8.4.2020 was 60kgs. Balance of stock on FIFO basis o n 9 .4.ZO2O was",
+    "options": {
+      "A": "₹400",
+      "B": "₹440",
+      "C": "₹730",
+      "D": "₹700"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q150",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 150,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "Bank overdraft balance is ( 60,000. The bank has allowed an overdraft limit against hypothecation of stock keeping a margin of 2OVo. The value of stock hypothecated taking maximum permitted limit is",
+    "options": {
+      "A": "₹75,000",
+      "B": "₹60,000",
+      "C": "₹72,000",
+      "D": "₹50,000"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q151",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 151,
+    "subject": "Accounting & Financial Management",
+    "topic": "Ratio Analysis & Financial Management",
+    "question_text": "Stock turnover ratio (in terms of cost of goods sold) is 8 times, average stock is ₹40,000. Goods are sold atA0%o profit on sales. Find profit.",
+    "options": {
+      "A": "₹80,000",
+      "B": "₹70,000",
+      "C": "₹60,000",
+      "D": "₹50,000"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q153",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 153,
+    "subject": "Accounting & Financial Management",
+    "topic": "Ratio Analysis & Financial Management",
+    "question_text": "If Price Earning Ratio is 20Vo and Market Price per share is ₹10. What will be the Earning per share?",
+    "options": {
+      "A": "< s0",
+      "B": "₹20",
+      "C": "₹30",
+      "D": "₹40"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q157",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 157,
+    "subject": "Accounting & Financial Management",
+    "topic": "Ratio Analysis & Financial Management",
+    "question_text": "Opening balance of P&L A/c is ( 1,60,000, closing balance of P&L A/c is ₹2,00,000. Depreciation written off ( 10,000 and Loss on sale of fixed assets charged to P&L A/c is ( 20,000. Fund from operation is",
+    "options": {
+      "A": "₹40,000",
+      "B": "₹70,000",
+      "C": "₹80,000",
+      "D": "₹10,000"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q158",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 158,
+    "subject": "Accounting & Financial Management",
+    "topic": "Ratio Analysis & Financial Management",
+    "question_text": "The impact of change in EBIT on EPS is shown by",
+    "options": {
+      "A": "Operating leverage",
+      "B": "Financial leverage",
+      "C": "Combined leverage",
+      "D": "Pay back period"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q163",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 163,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "For consignment business delcredere commission is given by the Consignor to the Consignee to protect himself from",
+    "options": {
+      "A": "the risk of loss arising out of bad debt.",
+      "B": "the risk of abnormal loss.",
+      "C": "the risk due to fall in the market price of goods sent.",
+      "D": "All of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q164",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 164,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "For over-recovery of factory overhead, the journal entry in Cost Book will be",
+    "options": {
+      "A": "No entry",
+      "B": "Factory Overhead Control A/c Dr. To Overhead Adjustment A/c (or Costing PtL Alc)",
+      "C": "Overhead Adjustment A/c (or Costing P[.- Nc) To Factory Overhead Control A/c",
+      "D": "Factory Overhead Control A/c Dr. To Cost Ledger Control A/c"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q167",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 167,
+    "subject": "Accounting & Financial Management",
+    "topic": "Corporate Accounting",
+    "question_text": "Which one of the following is not used to create Secret Reserve?",
+    "options": {
+      "A": "Charging capital expendirure as revenue expenditure.",
+      "B": "Making excessive provision for Doubtful Debts.",
+      "C": "Providing excess Depreciation on fixed assets.",
+      "D": "Issue of bonus share."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q168",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 168,
+    "subject": "Accounting & Financial Management",
+    "topic": "Corporate Accounting",
+    "question_text": "Which of the following can not be utilised for the purpose ofredemption ofpreference shares (relating to transfer to Capital Redemption Reserve)?",
+    "options": {
+      "A": "Proceeds from issue of Equity shares issued at par",
+      "B": "Proceeds from issue of preference shares issued at par",
+      "C": "Proceeds from issue of Debentures at par",
+      "D": "Proceeds from issue of Right shares at par"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q169",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 169,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "Standard time allowed for a job is 100 hours. Time taken is 80 hours. Normal rate of wage per hour is ₹2. The wages under Rowan Plan is",
+    "options": {
+      "A": "₹192",
+      "B": "₹200",
+      "C": "₹160",
+      "D": "₹180"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q170",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 170,
+    "subject": "Accounting & Financial Management",
+    "topic": "Ratio Analysis & Financial Management",
+    "question_text": "Profit before tax is ₹6,00,000. Tax rate is 507o. Eq]uity share capital is ( 8,00,000 (₹20 per share), l5Vo prefercnce share capital ₹4,00,000. What is Earning per share?",
+    "options": {
+      "A": "< ls",
+      "B": "₹12",
+      "C": "<e",
+      "D": "₹6"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q171",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 171,
+    "subject": "Accounting & Financial Management",
+    "topic": "Ratio Analysis & Financial Management",
+    "question_text": "An example of Cash Flow from investing activities as per AS-3 is",
+    "options": {
+      "A": "payment of cash to creditors.",
+      "B": "payment of salary to employees.",
+      "C": "issue of shares for cash.",
+      "D": "sale of fixed assets for cash."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q172",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 172,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "Increase in variable cost without any change in selling price and fixed cost will result in",
+    "options": {
+      "A": "no change in P/V ratio",
+      "B": "higher BEP",
+      "C": "increase in Profit",
+      "D": "increase in P/V ratio (in %)"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q173",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 173,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "The reasons for the disagreement between the profits shown by cost accounts and financial accounts is",
+    "options": {
+      "A": "Difference in stock valuation",
+      "B": "Difference in depreciation charge",
+      "C": "Over or under absorption ofoverheads",
+      "D": "All of the above r(ana)=f tn\"n the value of174. rf r(acuac)i'"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q175",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 175,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "A company has fixed expenses ₹90,000 with sales at ₹3,00,000 and a profit of ( 60,000. The Profit/Volume ratio is",
+    "options": {
+      "A": "50%",
+      "B": "30%",
+      "C": "60%",
+      "D": "20%"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q176",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 176,
+    "subject": "Accounting & Financial Management",
+    "topic": "Corporate Accounting",
+    "question_text": "'Reserve Capital' is called up",
+    "options": {
+      "A": "in an emergencY onlY.",
+      "B": "any time by passing an ordinarily resolution.",
+      "C": "in the event and for the purpose of the company being wound-uP.",
+      "D": "if all directors agree. 3"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q178",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 178,
+    "subject": "Accounting & Financial Management",
+    "topic": "Ratio Analysis & Financial Management",
+    "question_text": "The name of the ratio which indicates \"The efficiency with which funds represented by inventories are being utilized and managed\" is",
+    "options": {
+      "A": "Quick ratio",
+      "B": "Gross profit ratio",
+      "C": "Inventory turnover ratio",
+      "D": "Average debt collection period"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q179",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 179,
+    "subject": "Accounting & Financial Management",
+    "topic": "Corporate Accounting",
+    "question_text": "At the time of forfeiture of shares",
+    "options": {
+      "A": "Share Capital account is credited with the called-up value ofshares forfeited.",
+      "B": "Share capital account is debited with the face value of shares forfeited.",
+      "C": "Share capital account is debited with the called-up value ofshares forfeited.",
+      "D": "Share capital account is neither debited nor credited."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q180",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 180,
+    "subject": "Accounting & Financial Management",
+    "topic": "Ratio Analysis & Financial Management",
+    "question_text": "Post buy-back (of equity share) ratio between debts and equity fund of the company should not exceed",
+    "options": {
+      "A": "1: 1",
+      "B": "1 :2",
+      "C": "2: 1",
+      "D": "3: 1"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q182",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 182,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "The following figures relates to a manufacturing concern Units produced 4,000 14,000 Total Cost (t) 20,000 60,000 Variable cost per unit will be",
+    "options": {
+      "A": "<s",
+      "B": "₹4'28",
+      "C": "₹4",
+      "D": "₹6"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q183",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 183,
+    "subject": "Accounting & Financial Management",
+    "topic": "Ratio Analysis & Financial Management",
+    "question_text": "X, Y and Z are partners sharing profits and losses as 7:5:3. They decide to change the ratio to 4:3:3. Sacrifice/Gain to X will be",
+    "options": {
+      "A": "$\\frac{2}{30}$ (gain)",
+      "B": "$\\frac{2}{30}$ (sacrifice)",
+      "C": "$\\frac{4}{10}$ (gain)",
+      "D": "$\\frac{1}{15}$ (gain)"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q184",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 184,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "Purchase of goods from Mr. X for ( I 8,000 was wrongly recorded in Sales Day Book as ₹8 1,000, though X's account was rightly credited. What will be the impact of this error on profit?",
+    "options": {
+      "A": "Profit reduced by ₹81,000",
+      "B": "Profit increased by t 18,000",
+      "C": "Profit reduced by ( 63,000",
+      "D": "Profit increased by t 99,000"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q185",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 185,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "Material use variance can be further divided into additional variances if",
+    "options": {
+      "A": "where two or more materials are used in combination",
+      "B": "when Standard euantity and Actual Quantity are same",
+      "C": "when Standard euantity is more than Actual Quantity",
+      "D": "when Standard euanrity is less than Actual euantity"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q194",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 194,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "Factory overhead ₹20,000, Total machine hours 2040, which includes 40 hours due to normal idle time and 80 hours lost due to break down of machinery. Machine hour rate will be",
+    "options": {
+      "A": "₹9.80",
+      "B": "₹10.41",
+      "C": "₹10",
+      "D": "₹9"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q196",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 196,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "Cost of sale implies",
+    "options": {
+      "A": "Cost of goods sold + Profit",
+      "B": "Cost of goods sold + Selling & Distribution overhead",
+      "C": "Cost of production + Selling & Distribution overhead",
+      "D": "Factory overheads + Administration overhead"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q197",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 197,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "Partnership business arises from",
+    "options": {
+      "A": "inheritance",
+      "B": "agreement",
+      "C": "operation of law",
+      "D": "status"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q006",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 6,
+    "subject": "Accounting & Financial Management",
+    "topic": "Corporate Accounting",
+    "question_text": "Bonus shares can be issued by a company",
+    "options": {
+      "A": "out of the reserves created by revaluation of fixed assets.",
+      "B": "out of share premium not collected in cash.",
+      "C": "without any provision for it in the Articles of Association of the company.",
+      "D": "out of free reserves built out of genuine profit."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q008",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 8,
+    "subject": "Accounting & Financial Management",
+    "topic": "Ratio Analysis & Financial Management",
+    "question_text": "Identify the transaction that has no effect on Current Ratio:",
+    "options": {
+      "A": "Preference shares redeemed",
+      "B": "Bills receivables collected",
+      "C": "Motor Car sold for cash",
+      "D": "Machinery bought for cash"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q017",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 17,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "The advantage of double entry system is",
+    "options": {
+      "A": "arithmetical accuracy of records.",
+      "B": "lesser possibility of fraud.",
+      "C": "helping users of accounting information.",
+      "D": "All of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q032",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 32,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "The Profit-Volume-Ratio in Marginal Costing can be improved by",
+    "options": {
+      "A": "Increasing Selling Price",
+      "B": "Increasing Variable Cost",
+      "C": "Lowering Fixed Cost",
+      "D": "Decreasing Selling Price"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q033",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 33,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "Which of the following statements are true about marginal costing?",
+    "options": {
+      "A": "In marginal costing fixed costs are treated as product costs.",
+      "B": "Marginal costing is an independent system of costing.",
+      "C": "The elements of cost in marginal costing are divided into fixed and variable components.",
+      "D": "All of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q035",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 35,
+    "subject": "Accounting & Financial Management",
+    "topic": "Ratio Analysis & Financial Management",
+    "question_text": "In the calculation of return on shareholders investment, the referred investment deals with",
+    "options": {
+      "A": "all reserves",
+      "B": "preference and equity capital only",
+      "C": "all appropriations",
+      "D": "All of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q037",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 37,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "Contribution Margin in marginal costing is also known as",
+    "options": {
+      "A": "Net Income",
+      "B": "Gross Profit",
+      "C": "Marginal Income",
+      "D": "None of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q039",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 39,
+    "subject": "Accounting & Financial Management",
+    "topic": "Ratio Analysis & Financial Management",
+    "question_text": "In the debt-equity ratio, external equity refers to",
+    "options": {
+      "A": "only debentures",
+      "B": "only current liabilities",
+      "C": "debentures & current liability",
+      "D": "reserves"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q043",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 43,
+    "subject": "Accounting & Financial Management",
+    "topic": "Ratio Analysis & Financial Management",
+    "question_text": "Given that Fixed assets are at Rs. 6,00,000; Current assets are Rs. 4,00,000; share capital is Rs. 5,00,000; Fixed liabilities are Rs. 2,50,000; Current liabilities are Rs. 2,50,000; - the solvency ratio will be",
+    "options": {
+      "A": "20%",
+      "B": "30%",
+      "C": "40%",
+      "D": "50%"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q045",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 45,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "The main objective of providing depreciation is",
+    "options": {
+      "A": "to calculate profit.",
+      "B": "to show the true financial position in the balance sheet.",
+      "C": "to reduce tax burden.",
+      "D": "to provide funds for replacement of fixed assets."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q056",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 56,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "Which of the following items is shown in the profit and loss appropriation account?",
+    "options": {
+      "A": "Dividends declared",
+      "B": "Discount on issue of shares",
+      "C": "Non-operating expenses",
+      "D": "Current assets"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q058",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 58,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "In cash system of accounting, entries are recorded",
+    "options": {
+      "A": "when income is earned by a business.",
+      "B": "on the basis of actual receipt and payment of cash.",
+      "C": "when the order for goods to be purchased is placed.",
+      "D": "when the order for goods to be sold is received."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q063",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 63,
+    "subject": "Accounting & Financial Management",
+    "topic": "Corporate Accounting",
+    "question_text": "Dividing the net profit by the paid up amount of equity share capital yields is-",
+    "options": {
+      "A": "temporary investment",
+      "B": "earning per share",
+      "C": "rate of return on equity share capital",
+      "D": "None of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q066",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 66,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "Accounting rules, practices and conventions should not change from one year to another as per",
+    "options": {
+      "A": "convention of full disclosure",
+      "B": "convention of materiality",
+      "C": "convention of conservation",
+      "D": "convention of consistency"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q075",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 75,
+    "subject": "Accounting & Financial Management",
+    "topic": "Ratio Analysis & Financial Management",
+    "question_text": "Return on total assets ratio is equal to ___ divided by total assets.",
+    "options": {
+      "A": "current liabilities",
+      "B": "current assets",
+      "C": "earning per share",
+      "D": "net income before preference dividend and interest paid"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q084",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 84,
+    "subject": "Accounting & Financial Management",
+    "topic": "Ratio Analysis & Financial Management",
+    "question_text": "Which one of the following is an example of source of funds?",
+    "options": {
+      "A": "Decrease in share capital",
+      "B": "Increase in long-term liabilities",
+      "C": "Decrease in long-term liabilities",
+      "D": "Increase in fixed assets"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q086",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 86,
+    "subject": "Accounting & Financial Management",
+    "topic": "Corporate Accounting",
+    "question_text": "Unpaid calls are shown in the balance sheet of a company",
+    "options": {
+      "A": "by adding it to the share capital.",
+      "B": "by deducting it from the called-up share capital.",
+      "C": "under the head 'current assets'.",
+      "D": "under the head 'current liabilities'."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q088",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 88,
+    "subject": "Accounting & Financial Management",
+    "topic": "Ratio Analysis & Financial Management",
+    "question_text": "The return on investment may be calculated as",
+    "options": {
+      "A": "Net Profit before interest, tax & dividend / Capital Employed",
+      "B": "Net Profit after interest, tax & dividend / shareholders fund",
+      "C": "(Net Profit - preference dividend) / No. of equity shares",
+      "D": "Return on Investment / Net Profit Ratio"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q103",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 103,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "Inventory is valued at cost or market price whichever is lower. This principle of valuation is based on the accounting convention of",
+    "options": {
+      "A": "Consistency",
+      "B": "Full disclosure",
+      "C": "Conservatism",
+      "D": "Materiality"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q105",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 105,
+    "subject": "Accounting & Financial Management",
+    "topic": "Ratio Analysis & Financial Management",
+    "question_text": "The issue of equity capital in exchange of plant and machinery will cause the return on equity capital to",
+    "options": {
+      "A": "fluctuate till it reaches zero",
+      "B": "decrease",
+      "C": "increase",
+      "D": "remain unchanged"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q107",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 107,
+    "subject": "Accounting & Financial Management",
+    "topic": "Ratio Analysis & Financial Management",
+    "question_text": "What does ROI take into account?",
+    "options": {
+      "A": "Net fixed assets",
+      "B": "Shareholder's investment",
+      "C": "Net Worth",
+      "D": "Operating Expenses"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q119",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 119,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "If bad debts appear outside the trial balance as an adjustment, then it is adjusted as",
+    "options": {
+      "A": "by debiting bad debts account and crediting sundry debtors account.",
+      "B": "by debiting to bad debts account only.",
+      "C": "by debiting to sundry debtors account only.",
+      "D": "by debiting to sundry debtors account and crediting to bad debts account."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q128",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 128,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "In accrual basis of accounting, the financial effect of the transaction is recorded in the books",
+    "options": {
+      "A": "as and when they occur.",
+      "B": "on the basis of actual receipt and payment of cash.",
+      "C": "on confirmation of orders but before the receipt of goods.",
+      "D": "All of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q138",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 138,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "Bills of exchange are shown under the head-",
+    "options": {
+      "A": "Current Assets",
+      "B": "Loans & Advances",
+      "C": "Fixed Assets",
+      "D": "Miscellaneous Expenditure"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q142",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 142,
+    "subject": "Accounting & Financial Management",
+    "topic": "Corporate Accounting",
+    "question_text": "The ___ reserve refers to the amount which are not free for distribution by way of dividend.",
+    "options": {
+      "A": "revaluation",
+      "B": "revenue",
+      "C": "depreciation",
+      "D": "capital"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q146",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 146,
+    "subject": "Accounting & Financial Management",
+    "topic": "Ratio Analysis & Financial Management",
+    "question_text": "Which of the following principles is not related to the preparation of profit and loss account?",
+    "options": {
+      "A": "Accounting Period Concept",
+      "B": "Accrual Concept",
+      "C": "Matching Concept",
+      "D": "Dual Aspect Concept"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q147",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 147,
+    "subject": "Accounting & Financial Management",
+    "topic": "Ratio Analysis & Financial Management",
+    "question_text": "The price earning ratio is equal to market price per equity share divided by",
+    "options": {
+      "A": "earning per share",
+      "B": "current assets",
+      "C": "current liabilities",
+      "D": "liquid assets"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q150",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 150,
+    "subject": "Accounting & Financial Management",
+    "topic": "Corporate Accounting",
+    "question_text": "Capital Redemption Reserve can be utilized by the company only for",
+    "options": {
+      "A": "redemption of debentures.",
+      "B": "distribution of dividend.",
+      "C": "issue of fully paid bonus shares.",
+      "D": "All of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q159",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 159,
+    "subject": "Accounting & Financial Management",
+    "topic": "Corporate Accounting",
+    "question_text": "The profit on the reissue of forfeited share is transferred to",
+    "options": {
+      "A": "Capital Account",
+      "B": "Capital Reserve",
+      "C": "Profit & Loss Account",
+      "D": "General Reserve"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q165",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 165,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "The accounting equation (i.e. Assets = Liabilities + Capital) is an expression of",
+    "options": {
+      "A": "Cost Concept",
+      "B": "Money Measurement Concept",
+      "C": "Business Entity Concept",
+      "D": "Matching Concept"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q166",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 166,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "The costing method where fixed factory overheads are added to inventory is",
+    "options": {
+      "A": "Activity Based Costing",
+      "B": "Marginal Costing",
+      "C": "Absorption Costing",
+      "D": "All of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q167",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 167,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "Margin of safety is the difference between",
+    "options": {
+      "A": "Actual Sales - Break Even Sales",
+      "B": "Credit Sales - Break Even Sales",
+      "C": "Break Even Sales - Credit Sales",
+      "D": "Credit Sales - Cash Sales"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q183",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 183,
+    "subject": "Accounting & Financial Management",
+    "topic": "Ratio Analysis & Financial Management",
+    "question_text": "If the current ratio stands at 2:1, an equal increase in current assets and current liabilities would ___ the current ratio.",
+    "options": {
+      "A": "decrease",
+      "B": "increase",
+      "C": "not change",
+      "D": "turn to zero"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q185",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 185,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "Which of the following cannot be treated as revenue expenditure?",
+    "options": {
+      "A": "Cost of goods purchased for resale",
+      "B": "Obsolescence cost",
+      "C": "Wages paid for the erection of plant and machinery",
+      "D": "Asset repairing expenses which do not add to their earning capacity"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2022-prelims-q193",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2022,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 193,
+    "subject": "Accounting & Financial Management",
+    "topic": "Ratio Analysis & Financial Management",
+    "question_text": "The sale of inventory on account will cause the quick ratio to",
+    "options": {
+      "A": "decrease",
+      "B": "increase",
+      "C": "not change",
+      "D": "become zero"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2022",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  }
+]
