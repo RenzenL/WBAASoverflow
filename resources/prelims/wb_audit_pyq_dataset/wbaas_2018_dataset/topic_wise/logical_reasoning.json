@@ -1,0 +1,210 @@
+[
+  {
+    "id": "wbaas-2018-prelims-q083",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 83,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "B : 16 :: D : ?",
+    "options": {
+      "A": "120",
+      "B": "150",
+      "C": "200",
+      "D": "256"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q084",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 84,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "In a certain code, INACTIVE is written as VITCANIE. How is COMPUTER written in the same code?",
+    "options": {
+      "A": "PMOCRETU",
+      "B": "ETUPMOCR",
+      "C": "UTEPMOCR",
+      "D": "MOCPETUR"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q085",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 85,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "A, B, C, D, E and F are sitting around a round table. A is between E and F, E is opposite to D and C is not in either of the neighbouring seats of E. Who is opposite to B?",
+    "options": {
+      "A": "C",
+      "B": "D",
+      "C": "F",
+      "D": "None of these"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q086",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 86,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "A woman says, \"If you reverse my own age, the figures represent my husband's age. He is, of course, senior to me and the difference between our ages is one-eleventh of their sum\". The woman's age is",
+    "options": {
+      "A": "23 years",
+      "B": "34 years",
+      "C": "45 years",
+      "D": "60 years"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q087",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 87,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "Find the missing number in the figure [Diagram with numbers 101, 43, 48, 34, 38, 35, 15, 56, 184, ?]:",
+    "options": {
+      "A": "127",
+      "B": "142",
+      "C": "158",
+      "D": "198"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": true,
+    "tags": [
+      "2018",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q088",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 88,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "The six faces of a dice have been marked with alphabets A, B, C, D, E and F respectively. This dice is rolled down three times [Three dice positions shown: (i) A, B, C; (ii) D, C, E; (iii) F, E, B]. Find the alphabet opposite to A.",
+    "options": {
+      "A": "C",
+      "B": "D",
+      "C": "E",
+      "D": "F"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": true,
+    "tags": [
+      "2018",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q089",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 89,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "Find the number of triangles in the figure [Geometric triangle counting diagram]:",
+    "options": {
+      "A": "22",
+      "B": "24",
+      "C": "26",
+      "D": "28"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": true,
+    "tags": [
+      "2018",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q090",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 90,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "If Tuesday falls on the fourth of the month, then which day will fall three days after the 24th?",
+    "options": {
+      "A": "Monday",
+      "B": "Tuesday",
+      "C": "Thursday",
+      "D": "Friday"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "logical_reasoning"
+    ]
+  }
+]

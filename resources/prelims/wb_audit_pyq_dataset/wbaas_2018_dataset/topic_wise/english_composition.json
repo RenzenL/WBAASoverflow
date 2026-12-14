@@ -1,0 +1,1302 @@
+[
+  {
+    "id": "wbaas-2018-prelims-q001",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 1,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Insert the correct preposition: I am sitting ___ a public examination.",
+    "options": {
+      "A": "in",
+      "B": "for",
+      "C": "on",
+      "D": "upon"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q002",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 2,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Insert the correct preposition: You can call me ___ 8 pm.",
+    "options": {
+      "A": "at",
+      "B": "from",
+      "C": "during",
+      "D": "for"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q003",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 3,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Insert the correct preposition: The painting hangs ___ my bed at home.",
+    "options": {
+      "A": "above",
+      "B": "underneath",
+      "C": "among",
+      "D": "on"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q004",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 4,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Insert the correct preposition: The shop is ___ the police station and the bus stop.",
+    "options": {
+      "A": "on",
+      "B": "inside",
+      "C": "between",
+      "D": "among"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q005",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 5,
+    "subject": "English Composition",
+    "topic": "One-Word Substitution & Vocabulary",
+    "question_text": "Choose the correct alternative from the options provided to fill in the blank: A person who does a thing for pleasure and not as a professional is an ___.",
+    "options": {
+      "A": "amateur",
+      "B": "anarchist",
+      "C": "ambassador",
+      "D": "upstart"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q006",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 6,
+    "subject": "English Composition",
+    "topic": "One-Word Substitution & Vocabulary",
+    "question_text": "Choose the correct alternative from the options provided to fill in the blank: A person who leaves his own country and goes to live in another is an ___.",
+    "options": {
+      "A": "autocrat",
+      "B": "emigrant",
+      "C": "immigrant",
+      "D": "tourist"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q007",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 7,
+    "subject": "English Composition",
+    "topic": "One-Word Substitution & Vocabulary",
+    "question_text": "Choose the correct alternative from the options provided to fill in the blank: Things which contain elements of opposite nature are ___.",
+    "options": {
+      "A": "contradictory",
+      "B": "belligerent",
+      "C": "illegal",
+      "D": "heterogeneous"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q008",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 8,
+    "subject": "English Composition",
+    "topic": "One-Word Substitution & Vocabulary",
+    "question_text": "Choose the correct alternative from the options provided to fill in the blank: A person who borrows words and ideas from other writers and passes these as his own is a ___.",
+    "options": {
+      "A": "parasite",
+      "B": "plagiarist",
+      "C": "philanderer",
+      "D": "pedantic"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q009",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 9,
+    "subject": "English Composition",
+    "topic": "Synonyms & Antonyms",
+    "question_text": "The word hallucination can be substituted by",
+    "options": {
+      "A": "mirth",
+      "B": "delusion",
+      "C": "dissonance",
+      "D": "glamour"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q010",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 10,
+    "subject": "English Composition",
+    "topic": "Synonyms & Antonyms",
+    "question_text": "The antonym of extravagant is",
+    "options": {
+      "A": "economical",
+      "B": "repulsive",
+      "C": "courageous",
+      "D": "None of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q011",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 11,
+    "subject": "English Composition",
+    "topic": "Synonyms & Antonyms",
+    "question_text": "A person or place that is secluded is",
+    "options": {
+      "A": "noisy",
+      "B": "large",
+      "C": "private",
+      "D": "unrestricted"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q012",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 12,
+    "subject": "English Composition",
+    "topic": "Synonyms & Antonyms",
+    "question_text": "Something that is inimical is",
+    "options": {
+      "A": "unfriendly",
+      "B": "significant",
+      "C": "festive",
+      "D": "untouched"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q013",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 13,
+    "subject": "English Composition",
+    "topic": "Synonyms & Antonyms",
+    "question_text": "A synonym for illegal is",
+    "options": {
+      "A": "liberal",
+      "B": "restricted",
+      "C": "inevitable",
+      "D": "illicit"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q014",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 14,
+    "subject": "English Composition",
+    "topic": "One-Word Substitution & Vocabulary",
+    "question_text": "A person who hates mankind is a",
+    "options": {
+      "A": "misogynist",
+      "B": "misanthropist",
+      "C": "misogamist",
+      "D": "misologist"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q015",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 15,
+    "subject": "English Composition",
+    "topic": "Idioms & Phrases",
+    "question_text": "Mark the option that is closest to explaining the idiom/phrase used in the sentence: I could see through the motives of his action.",
+    "options": {
+      "A": "ignore",
+      "B": "detect the true nature",
+      "C": "persist with",
+      "D": "comply with"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q016",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 16,
+    "subject": "English Composition",
+    "topic": "Idioms & Phrases",
+    "question_text": "Mark the option that is closest to explaining the idiom/phrase used in the sentence: Ever since he joined the company, he gives himself airs.",
+    "options": {
+      "A": "boasts",
+      "B": "inhales",
+      "C": "exhales",
+      "D": "humiliates"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q017",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 17,
+    "subject": "English Composition",
+    "topic": "Idioms & Phrases",
+    "question_text": "Mark the option that is closest to explaining the idiom/phrase used in the sentence: The attempt to catch the criminal was only a wild goose chase.",
+    "options": {
+      "A": "timely action",
+      "B": "wise decision",
+      "C": "delayed action",
+      "D": "useless search"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q018",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 18,
+    "subject": "English Composition",
+    "topic": "Idioms & Phrases",
+    "question_text": "Mark the option that is closest to explaining the idiom/phrase used in the sentence: Rules and laws need to be in black and white.",
+    "options": {
+      "A": "written down",
+      "B": "comprehensive",
+      "C": "contradictory",
+      "D": "applicable"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q019",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 19,
+    "subject": "English Composition",
+    "topic": "Idioms & Phrases",
+    "question_text": "Mark the option that is closest to explaining the idiom/phrase used in the sentence: If the problem has to be solved, you must take the bull by the horns.",
+    "options": {
+      "A": "pull the bull's horns",
+      "B": "avoid the danger",
+      "C": "face the problem/danger directly",
+      "D": "arrange to trap the bull"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q020",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 20,
+    "subject": "English Composition",
+    "topic": "Idioms & Phrases",
+    "question_text": "Mark the option that is closest to explaining the idiom/phrase used in the sentence: Students were told to buckle down this semester.",
+    "options": {
+      "A": "work seriously",
+      "B": "take it easy",
+      "C": "drop a subject",
+      "D": "sit in their places"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q021",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 21,
+    "subject": "English Composition",
+    "topic": "Idioms & Phrases",
+    "question_text": "Mark the option that is closest to explaining the idiom/phrase used in the sentence: He felt like a fish out of water among all those businessmen.",
+    "options": {
+      "A": "troubled",
+      "B": "stupid",
+      "C": "uncomfortable",
+      "D": "inferior"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q022",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 22,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "Change the voice by choosing the best option: Everyone understands English. English ___ by everyone.",
+    "options": {
+      "A": "has been understood",
+      "B": "is being understood",
+      "C": "is understood",
+      "D": "was understood"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q023",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 23,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "Change the voice by choosing the best option: The professor told him not to talk in class. He ___ by the professor not to talk in class.",
+    "options": {
+      "A": "has been told",
+      "B": "was told",
+      "C": "was being told",
+      "D": "is being told"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q024",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 24,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "Change the voice by choosing the best option: This surprises me. I ___ by this.",
+    "options": {
+      "A": "am surprised",
+      "B": "will be surprised",
+      "C": "was surprised",
+      "D": "have been surprised"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q025",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 25,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "Change the voice by choosing the best option: I ___ to leave the room.",
+    "options": {
+      "A": "told",
+      "B": "have told",
+      "C": "was told",
+      "D": "am telling"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q026",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 26,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "Change the voice by choosing the best option: People have to take care of their environment.",
+    "options": {
+      "A": "The environment needs to be taken care of.",
+      "B": "The environment needs people to take care of it.",
+      "C": "The environment need care.",
+      "D": "None of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q027",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 27,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Correct the sentence if necessary by replacing the underlined words: The little boy immediately imitates whatever his father was done.",
+    "options": {
+      "A": "did",
+      "B": "does",
+      "C": "had done",
+      "D": "will do"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q028",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 28,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Correct the sentence if necessary by replacing the underlined words: The man to who I sold the car was a friend.",
+    "options": {
+      "A": "whom I sold",
+      "B": "who I sell",
+      "C": "whom was sold",
+      "D": "whose is sell"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q029",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 29,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Fill in the blank with an appropriate part of speech: The hotel was ___ comfortable.",
+    "options": {
+      "A": "enough",
+      "B": "such",
+      "C": "quiet",
+      "D": "quite"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q030",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 30,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Fill in the blank with an appropriate part of speech: It is ___ to watch a spider as it spins its web.",
+    "options": {
+      "A": "fascinate",
+      "B": "fascinated",
+      "C": "fascinating",
+      "D": "fascination"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q031",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 31,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Fill in the blank with an appropriate part of speech: Rina didn't arrive until after I ___.",
+    "options": {
+      "A": "had left",
+      "B": "am leaving",
+      "C": "am to leave",
+      "D": "have left"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q032",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 32,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Fill in the blank with an appropriate part of speech: Everyone must try this soup, ___ you like vegetables or not!",
+    "options": {
+      "A": "if",
+      "B": "but",
+      "C": "whether",
+      "D": "yet"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q033",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 33,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "If this sentence is rewritten, select which would be the best option: The car belonging to Grandma and Grandpa is getting rusty.",
+    "options": {
+      "A": "The car of Grandma and Grandpa is getting rusty.",
+      "B": "Grandma's and Grandpa's car is getting rusty.",
+      "C": "Grandma and Grandpa's car is getting rusty.",
+      "D": "Grandma's car and Grandpa's car are getting rusty."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q034",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 34,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "If this sentence is rewritten, select which would be the best option: I think this pair of shoes is owned by Arun.",
+    "options": {
+      "A": "I think this pair of shoes is of Arun.",
+      "B": "I think this pair of shoes is Arun's.",
+      "C": "I think this pair of shoes is possessed by Arun.",
+      "D": "I think Arun's this pair of shoes."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q035",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 35,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Choose the correct word to fill in the blank: A person is presumed innocent ___ he is proved guilty.",
+    "options": {
+      "A": "because",
+      "B": "after",
+      "C": "unless",
+      "D": "or"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q036",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 36,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Choose the correct word to fill in the blank: The winter is ___ this year than the last.",
+    "options": {
+      "A": "cold",
+      "B": "colder",
+      "C": "as cold",
+      "D": "coldest"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q037",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 37,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Choose the correct word to fill in the blank: My friend has been living in Kolkata ___ the beginning of June.",
+    "options": {
+      "A": "since",
+      "B": "through",
+      "C": "during",
+      "D": "in"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q038",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 38,
+    "subject": "English Composition",
+    "topic": "Phrasal Verbs",
+    "question_text": "Choose the meaning nearest in this use of the phrasal verb: My sister's get-up was so fashionable!",
+    "options": {
+      "A": "waking up",
+      "B": "climbing up",
+      "C": "clothing",
+      "D": "ascent"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q039",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 39,
+    "subject": "English Composition",
+    "topic": "Phrasal Verbs",
+    "question_text": "Choose the meaning nearest in this use of the phrasal verb: The painting was put up for sale.",
+    "options": {
+      "A": "offered",
+      "B": "hung above",
+      "C": "taken down",
+      "D": "given away"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q040",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 40,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Identify the part of speech of the underlined word: The army marched steadily across the fields.",
+    "options": {
+      "A": "adjective",
+      "B": "adverb of place",
+      "C": "adverb of manner",
+      "D": "verb"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q041",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 41,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Identify the part of speech of the underlined word: In front of the house, there is a large lawn.",
+    "options": {
+      "A": "adverb of place",
+      "B": "preposition",
+      "C": "adjective",
+      "D": "conjunction"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q042",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 42,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Choose the correct sentence from the options given:",
+    "options": {
+      "A": "Our headmaster was invited appearing in a TV show about education.",
+      "B": "Our headmaster was invited to appear on a TV show about education.",
+      "C": "Our headmaster is invited after appearing on a TV show about education.",
+      "D": "Our headmaster in an invitation appeared on a TV show on education."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q043",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 43,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Choose the correct sentence from the options given:",
+    "options": {
+      "A": "He had insisted at changing his mind.",
+      "B": "He insisted by having changed his mind.",
+      "C": "He insisted on changing his mind.",
+      "D": "As he insisted his mind was changed."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q044",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 44,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Choose the correct sentence from the options given:",
+    "options": {
+      "A": "None of the guests was carrying a mobile.",
+      "B": "None of the guest's were carry the mobile.",
+      "C": "None of the guest's is carry mobile.",
+      "D": "None of the guest are carrying mobile."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q045",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 45,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Choose the correct sentence from the options given:",
+    "options": {
+      "A": "We are planning a trip to abroad.",
+      "B": "We are planning a trip to foreign.",
+      "C": "We are plan to be abroad.",
+      "D": "We are planning a trip abroad."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q046",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 46,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Choose the correct sentence from the options given:",
+    "options": {
+      "A": "Who is there? It is I.",
+      "B": "Who is there? It is me.",
+      "C": "Whose there? It is myself.",
+      "D": "Whom is there? It is I."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q047",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 47,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Choose the correct sentence from the options given:",
+    "options": {
+      "A": "The information what you gave me was incorrect.",
+      "B": "The informations given by you are incorrect.",
+      "C": "The information that you gave me was incorrect.",
+      "D": "The information you gave myself was incorrect."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q048",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 48,
+    "subject": "English Composition",
+    "topic": "Synonyms & Antonyms",
+    "question_text": "Pick the odd word out: Synonyms of 'fatigue' are",
+    "options": {
+      "A": "tiredness",
+      "B": "overtaxing",
+      "C": "exhaustion",
+      "D": "exhilaration"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q049",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 49,
+    "subject": "English Composition",
+    "topic": "Synonyms & Antonyms",
+    "question_text": "Pick the odd word out: The antonym of 'zeal' is",
+    "options": {
+      "A": "apathy",
+      "B": "disinterest",
+      "C": "vigour",
+      "D": "coolness"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q050",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 50,
+    "subject": "English Composition",
+    "topic": "One-Word Substitution & Vocabulary",
+    "question_text": "Substitute one word for 'one who does not care for art and literature'.",
+    "options": {
+      "A": "connoisseur",
+      "B": "aesthete",
+      "C": "philistine",
+      "D": "philogynist"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ]
+  }
+]

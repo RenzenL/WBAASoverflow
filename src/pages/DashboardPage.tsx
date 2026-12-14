@@ -32,6 +32,13 @@ export const DashboardPage: React.FC = () => {
   } = useExamData();
 
   const totalQuestions = manifest?.total_questions ?? questions.length;
+  const tests = manifest?.tests ?? [];
+  const yearRangeLabel = useMemo(() => {
+    if (tests.length === 0) return 'PYQ Archive';
+    const years = tests.map((t) => t.year).sort((a, b) => a - b);
+    if (years.length === 1) return `${years[0]}`;
+    return `${years[0]}–${years[years.length - 1]}`;
+  }, [tests]);
 
   const subjectStats = useMemo(() => {
     if (!manifest) return [];
@@ -69,7 +76,7 @@ export const DashboardPage: React.FC = () => {
           <div className="space-y-2 max-w-2xl">
             <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-indigo-50 text-indigo-700 dark:bg-indigo-950/70 dark:text-indigo-300 border border-indigo-100 dark:border-indigo-900">
               <Sparkles className="w-3.5 h-3.5" />
-              WBPSC · WBAAS Prelims PYQ Archive (2020 &amp; 2022)
+              WBPSC · WBAAS Prelims PYQ Archive ({yearRangeLabel} · {tests.length} Papers)
             </div>
             <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white">
               {manifest?.exam ?? 'West Bengal Audit & Accounts Service (WBAAS) Prelims'}
@@ -124,9 +131,11 @@ export const DashboardPage: React.FC = () => {
           </div>
           <div className="mt-2 flex items-baseline gap-2">
             <span className="text-3xl font-bold font-mono tabular-nums text-slate-900 dark:text-white">
-              {manifest?.tests.length ?? 2}
+              {tests.length}
             </span>
-            <span className="text-xs text-slate-500 dark:text-slate-400">papers (2020, 2022)</span>
+            <span className="text-xs text-slate-500 dark:text-slate-400">
+              papers ({yearRangeLabel})
+            </span>
           </div>
           <p className="mt-1.5 text-xs text-slate-500 dark:text-slate-400">
             200 Qs · 150 min · +1 / −0.333 each
@@ -193,8 +202,8 @@ export const DashboardPage: React.FC = () => {
           </Link>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          {(manifest?.tests ?? []).map((test) => {
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+          {tests.map((test) => {
             const active = activeMocks[test.id];
             const paperQs = questions.filter((q) => q.year === test.year);
             const paperKeyed = paperQs.filter((q) => q.correct_option !== null).length;

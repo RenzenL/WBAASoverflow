@@ -1,0 +1,67 @@
+{
+  "exam": "West Bengal Audit & Accounts Service (WBAAS) Prelims 2021",
+  "year": 2021,
+  "series": "A",
+  "total_questions": 200,
+  "duration_minutes": 150,
+  "full_marks": 200,
+  "negative_marking": 0.333,
+  "full_test_file": "full_test/wbaas_2021_prelims.json",
+  "subjects": {
+    "General Studies & Current Affairs": {
+      "total": 63,
+      "file": "topic_wise/general_studies_current_affairs.json",
+      "topics": {
+        "Static GK & Science": 29,
+        "Indian Polity & Constitution": 16,
+        "Indian History": 7,
+        "Geography & Environment": 6,
+        "Current Affairs": 5
+      }
+    },
+    "English Composition": {
+      "total": 50,
+      "file": "topic_wise/english_composition.json",
+      "topics": {
+        "Grammar, Prepositions & Usage": 23,
+        "Synonyms & Antonyms": 7,
+        "Idioms & Phrases": 6,
+        "Voice, Narration & Transformation": 6,
+        "One-Word Substitution & Vocabulary": 5,
+        "Phrasal Verbs": 3
+      }
+    },
+    "Accounting & Financial Management": {
+      "total": 46,
+      "file": "topic_wise/accounting_financial_management.json",
+      "topics": {
+        "Financial Accounting": 20,
+        "Cost & Management Accounting": 15,
+        "Ratio Analysis & Financial Management": 11
+      }
+    },
+    "Business Mathematics & Statistics": {
+      "total": 21,
+      "file": "topic_wise/business_mathematics_statistics.json",
+      "topics": {
+        "Algebra, Matrices & Sets": 8,
+        "Commercial Math & Annuities": 7,
+        "Statistics & Probability": 6
+      }
+    },
+    "Auditing & Public Finance": {
+      "total": 10,
+      "file": "topic_wise/auditing_public_finance.json",
+      "topics": {
+        "C&AG, Budget & Public Finance": 10
+      }
+    },
+    "Logical Reasoning": {
+      "total": 10,
+      "file": "topic_wise/logical_reasoning.json",
+      "topics": {
+        "Series, Puzzles & Reasoning": 10
+      }
+    }
+  }
+}

@@ -1,0 +1,1016 @@
+[
+  {
+    "id": "wbaas-2017-prelims-q051",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 51,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Algebra, Series & Ratios",
+    "question_text": "Which term of G.P. $18, -12, 8, \\dots$ is $\\frac{512}{729}$?",
+    "options": {
+      "A": "12th",
+      "B": "11th",
+      "C": "10th",
+      "D": "9th"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q052",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 52,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Algebra, Series & Ratios",
+    "question_text": "The mean proportion between $\\frac{1}{2}$ and $128$ is",
+    "options": {
+      "A": "64",
+      "B": "32",
+      "C": "16",
+      "D": "8"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q053",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 53,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Combinatorics, Binomial & Sets",
+    "question_text": "Number of trailing zeros in the resulted number of $70!$ are",
+    "options": {
+      "A": "14",
+      "B": "15",
+      "C": "16",
+      "D": "17"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q054",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 54,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Algebra, Series & Ratios",
+    "question_text": "The third proportion of $6\\frac{1}{4}$ and $5$ is",
+    "options": {
+      "A": "4",
+      "B": "$7\\frac{1}{2}$",
+      "C": "3",
+      "D": "None of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q055",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 55,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Algebra, Series & Ratios",
+    "question_text": "$a, b, c, d, e$ are in A.P. Express the value of $(a + b + 5c - 5d + e)$ in terms of $a$.",
+    "options": {
+      "A": "$5a$",
+      "B": "$4a$",
+      "C": "$3a$",
+      "D": "$2a$"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q056",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 56,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Combinatorics, Binomial & Sets",
+    "question_text": "If $A$ and $B$ are two finite sets, then which one of the following is true?",
+    "options": {
+      "A": "$n(A - B) = n(A) - n(A \\cap B)$",
+      "B": "$n(A - B) = n(A) - n(B)$",
+      "C": "$n(A - B) = n(B - A)$",
+      "D": "$n(A - B) = n(B) - n(A \\cap B)$"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q057",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 57,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Combinatorics, Binomial & Sets",
+    "question_text": "If $^{16}C_r = {}^{16}C_{2r+1}$, which one of the following is the value of $r$?",
+    "options": {
+      "A": "6",
+      "B": "5",
+      "C": "4",
+      "D": "3"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q058",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 58,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Combinatorics, Binomial & Sets",
+    "question_text": "If $24 = xyz$, then number of sets of all possible solutions of $x, y$ and $z$ as positive integers is",
+    "options": {
+      "A": "10",
+      "B": "20",
+      "C": "40",
+      "D": "30"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q059",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 59,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Combinatorics, Binomial & Sets",
+    "question_text": "$A_1, A_2$ and $A_3$ are any three sets. If $B_1 = A_1$, $B_2 = A_2 - A_1$ and $B_3 = A_3 - (A_1 \\cup A_2)$, then which one of the following is true?",
+    "options": {
+      "A": "$A_1 \\cup A_2 \\cup A_3 \\supset B_1 \\cup B_2 \\cup B_3$",
+      "B": "$A_1 \\cup A_2 \\cup A_3 = B_1 \\cup B_2 \\cup B_3$",
+      "C": "$A_1 \\cup A_2 \\cup A_3 \\subset B_1 \\cup B_2 \\cup B_3$",
+      "D": "None of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q060",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 60,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Commercial Math & Annuities",
+    "question_text": "A person desires to create an endowment fund to provide for a prize of Rs. 600 every year. If the fund can be invested at 10% p.a. compound interest, find the amount of the endowment.",
+    "options": {
+      "A": "Rs. 600",
+      "B": "Rs. 60,000",
+      "C": "Rs. 6,000",
+      "D": "Rs. 6,600"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q061",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 61,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "The value of standard deviation changes by a change of",
+    "options": {
+      "A": "Origin",
+      "B": "Scale",
+      "C": "Algebraic Sum",
+      "D": "None of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q062",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 62,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "The sum of absolute deviations is minimum if these deviations are taken from the",
+    "options": {
+      "A": "Mean",
+      "B": "Mode",
+      "C": "Median",
+      "D": "Upper quartile"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q063",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 63,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "The sample mean $\\bar{X}$ of first $n$ natural numbers is",
+    "options": {
+      "A": "$n(n+1)/2$",
+      "B": "$(2n+1)/2$",
+      "C": "$\\frac{n}{2}$",
+      "D": "$(n+1)/2$"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q064",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 64,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "For a certain distribution, if $\\sum(X - 20) = 25$, $\\sum(X - 25) = 0$ and $\\sum(X - 35) = -25$, then $\\bar{X}$ is equal to",
+    "options": {
+      "A": "20",
+      "B": "25",
+      "C": "-25",
+      "D": "35"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q065",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 65,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Commercial Math & Annuities",
+    "question_text": "If the number of conversion periods $\\ge 2$, then the compound interest is",
+    "options": {
+      "A": "less than simple interest.",
+      "B": "equal to simple interest.",
+      "C": "greater than or equal to simple interest.",
+      "D": "greater than simple interest."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q066",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 66,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Commercial Math & Annuities",
+    "question_text": "When the annuity payments are made at the end of each period, it is called",
+    "options": {
+      "A": "Immediate Annuity",
+      "B": "Ordinary Annuity",
+      "C": "Simple Annuity",
+      "D": "All of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q067",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 67,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Commercial Math & Annuities",
+    "question_text": "A businessman marks his goods at 25% above their price and allows a discount of $12\\frac{1}{2}\\%$. What profit percentage does he make?",
+    "options": {
+      "A": "$9\\frac{1}{8}\\%$",
+      "B": "$9\\frac{3}{8}\\%$",
+      "C": "$9\\frac{5}{8}\\%$",
+      "D": "$9\\frac{7}{8}\\%$"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q068",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 68,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Commercial Math & Annuities",
+    "question_text": "After a discount of 22.5%, the price of an article was Rs. 207.70. What was the original price of that article?",
+    "options": {
+      "A": "Rs. 266",
+      "B": "Rs. 267",
+      "C": "Rs. 268",
+      "D": "Rs. 269"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q069",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 69,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Commercial Math & Annuities",
+    "question_text": "A dealer offers three successive discounts of 20%, 10% and 5%. Find the single equivalent rate.",
+    "options": {
+      "A": "35%",
+      "B": "36.1%",
+      "C": "31.6%",
+      "D": "30.6%"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q070",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 70,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Commercial Math & Annuities",
+    "question_text": "At what rate of compound interest per annum will a sum of Rs. 1,200 become Rs. 1,348.32 in 2 years?",
+    "options": {
+      "A": "6%",
+      "B": "6.5%",
+      "C": "7%",
+      "D": "7.5%"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q083",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 83,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "Which measure of dispersion can be computed in case of open end classes?",
+    "options": {
+      "A": "Standard deviation",
+      "B": "Range",
+      "C": "Quartile deviation",
+      "D": "Coefficient of variation"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q086",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 86,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "If one regression coefficient is greater than one, then other will be",
+    "options": {
+      "A": "more than one.",
+      "B": "equal to one.",
+      "C": "less than one.",
+      "D": "equal to minus one."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q087",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 87,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "In scatter diagram, if most of the points lie in the first and third quadrants, then coefficient of correlation is",
+    "options": {
+      "A": "Negative",
+      "B": "Positive",
+      "C": "Zero",
+      "D": "All of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q089",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 89,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Algebra, Series & Ratios",
+    "question_text": "$\\text{Var}(X) = 4$ and $\\text{Var}(Y) = 9$. If $X$ and $Y$ are independent random variables then $\\text{Var}(2X + Y)$ is:",
+    "options": {
+      "A": "13",
+      "B": "17",
+      "C": "25",
+      "D": "-1"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q090",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 90,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "If $\\text{Var}(X) = 25$, then $\\text{S.D.}\\left(\\frac{2X + 5}{2}\\right)$ is equal to",
+    "options": {
+      "A": "$\\frac{15}{2}$",
+      "B": "50",
+      "C": "25",
+      "D": "5"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q091",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 91,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "Which of the following formula satisfies the time reversal test?",
+    "options": {
+      "A": "$P_{01} = \\frac{\\sum p_1 q_0}{\\sum p_0 q_0}$",
+      "B": "$P_{01} = \\frac{\\sum p_1 q_1}{\\sum p_0 q_1}$",
+      "C": "$P_{01} = \\sqrt{\\frac{\\sum p_1 q_0}{\\sum p_0 q_0} \\times \\frac{\\sum p_1 q_1}{\\sum p_0 q_1}}$",
+      "D": "None of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q092",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 92,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "Which formula is used in chain indices?",
+    "options": {
+      "A": "$\\frac{\\sum p_n}{\\sum p_0} \\times 100$",
+      "B": "$\\frac{p_n}{p_{n-1}} \\times 100$",
+      "C": "$\\frac{p_n}{p_0} \\times 100$",
+      "D": "$\\frac{\\sum p_n q_n}{\\sum p_0 q_0} \\times 100$"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q093",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 93,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "Most commonly used index number is",
+    "options": {
+      "A": "Volume index number",
+      "B": "Value index number",
+      "C": "Price index number",
+      "D": "Simple index number"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q094",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 94,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "In chain base method, the base period is",
+    "options": {
+      "A": "Fixed",
+      "B": "Not fixed",
+      "C": "Constant",
+      "D": "Zero"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q095",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 95,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Commercial Math & Annuities",
+    "question_text": "What is the present value of Rs. 50,000 to be received after 10 years at 10% compounded annually? [Given: $(1.1)^{-10} = 0.385543$]",
+    "options": {
+      "A": "Rs. 19,277.15",
+      "B": "Rs. 9,277.15",
+      "C": "Rs. 29,277.15",
+      "D": "None of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q096",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 96,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Algebra, Series & Ratios",
+    "question_text": "The value of $9^{1/3} \\times 9^{1/9} \\times 9^{1/27} \\times \\dots \\times \\infty$ is",
+    "options": {
+      "A": "18",
+      "B": "9",
+      "C": "3",
+      "D": "6"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q097",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 97,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Combinatorics, Binomial & Sets",
+    "question_text": "In how many ways can one permute the letters of the word CONSTANT keeping two vowels together?",
+    "options": {
+      "A": "2500",
+      "B": "2520",
+      "C": "1260",
+      "D": "2560"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q098",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 98,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Algebra, Series & Ratios",
+    "question_text": "The value of $2 + \\log_{10}(0.01)$ is",
+    "options": {
+      "A": "4",
+      "B": "3",
+      "C": "0",
+      "D": "1"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q099",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 99,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Combinatorics, Binomial & Sets",
+    "question_text": "A man is having 9 friends. In how many ways can he invite one friend or more than one friends?",
+    "options": {
+      "A": "500",
+      "B": "511",
+      "C": "512",
+      "D": "520"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q100",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 100,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Algebra, Series & Ratios",
+    "question_text": "A.M. of two numbers $a$ and $b$ is $x$. Two G.M.s $y$ and $z$ are inserted in between $a$ and $b$. The value of $\\frac{y^3 + z^3}{xyz}$ is",
+    "options": {
+      "A": "2",
+      "B": "$\\frac{1}{2}$",
+      "C": "3",
+      "D": "$\\frac{1}{3}$"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q171",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 171,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Algebra, Series & Ratios",
+    "question_text": "If $k_x = \\frac{1}{x}$, then $k_{k_{k_x}}$ is",
+    "options": {
+      "A": "$x$",
+      "B": "$\\frac{1}{x}$",
+      "C": "$x^x$",
+      "D": "1"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q172",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 172,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Algebra, Series & Ratios",
+    "question_text": "If $\\alpha$ represents a number mid-way between 9 and 15 and $\\beta$ represents square of 6, then $\\beta / \\alpha$ represents",
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "1",
+      "D": "0"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q176",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 176,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Algebra, Series & Ratios",
+    "question_text": "Five times a certain whole number is equal to three less than twice the square of the number. The number is",
+    "options": {
+      "A": "2",
+      "B": "1",
+      "C": "3",
+      "D": "4"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q184",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 184,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Algebra, Series & Ratios",
+    "question_text": "If $a * b = b - a$, the value of $x$ such that $x * (2 * 5) = 4$ is",
+    "options": {
+      "A": "1",
+      "B": "0",
+      "C": "-1",
+      "D": "2"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  }
+]

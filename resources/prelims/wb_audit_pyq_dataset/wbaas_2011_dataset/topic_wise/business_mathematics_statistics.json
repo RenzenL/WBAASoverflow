@@ -1,0 +1,28 @@
+[
+  {
+    "id": "wbaas-2011-prelims-q149",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 149,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Arithmetic & Quantitative Aptitude",
+    "question_text": "By how much is three-fourth of 116 greater than four-fifth of 45?",
+    "options": {
+      "A": "31",
+      "B": "46",
+      "C": "41",
+      "D": "51"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  }
+]

@@ -1,0 +1,912 @@
+[
+  {
+    "id": "wbaas-2018-prelims-q126",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 126,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Algebra, Series & Logarithms",
+    "question_text": "For real and positive observations:",
+    "options": {
+      "A": "$AM \\le HM \\le GM$",
+      "B": "$AM \\le GM \\le HM$",
+      "C": "$AM \\ge HM \\ge GM$",
+      "D": "$AM \\ge GM \\ge HM$"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q127",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 127,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "For a negatively skewed distribution:",
+    "options": {
+      "A": "$\\text{Median} \\ge \\text{Mode} \\ge \\text{Mean}$",
+      "B": "$\\text{Mean} \\le \\text{Median} \\le \\text{Mode}$",
+      "C": "$\\text{Mean} \\ge \\text{Median} \\ge \\text{Mode}$",
+      "D": "$\\text{Median} \\ge \\text{Mode} \\ge \\text{Mean}$"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q128",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 128,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "For a distribution CV is 10%, Variance = 64 and coefficient of skewness = 1.5, the mode is",
+    "options": {
+      "A": "92",
+      "B": "88",
+      "C": "72",
+      "D": "68"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q129",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 129,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "If $y = 5 - 3x$, then $r_{xy}$ is",
+    "options": {
+      "A": "1",
+      "B": "-1",
+      "C": "$-3/5$",
+      "D": "$-5/3$"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q130",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 130,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Algebra, Series & Logarithms",
+    "question_text": "Which of the following is true?",
+    "options": {
+      "A": "Variance must be positive but co-variance may be negative",
+      "B": "Variance and co-variance both may be negative",
+      "C": "Variance can be negative but co-variance must be positive",
+      "D": "Variance and co-variance both must be positive."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q131",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 131,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "If $r_{xy} = 0.4$, $\\sigma_x = 5$ and $\\sigma_y = 10$, then $\\text{Cov}(x, y)$ is",
+    "options": {
+      "A": "0.2",
+      "B": "0.8",
+      "C": "20",
+      "D": "125"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q132",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 132,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "If two regression coefficients are $-0.3$ and $-2.7$, the correlation coefficient between $x$ and $y$ is",
+    "options": {
+      "A": "0.81",
+      "B": "0.9",
+      "C": "-0.81",
+      "D": "-0.9"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q133",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 133,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "If $r_{xy} = 0.6$, $\\sigma_y = 10$ and $b_{xy} = 3$, then $\\sigma_x$ is",
+    "options": {
+      "A": "50",
+      "B": "18",
+      "C": "0.12",
+      "D": "2"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q134",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 134,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "The price of petrol per litre in 2014 was Rs. 54 and in 2018 it is Rs. 90. The index number for 2018 with 2014 as base year is",
+    "options": {
+      "A": "66.67%",
+      "B": "166.67%",
+      "C": "166.67",
+      "D": "1.67"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q135",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 135,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "If Laspeyres' and Paasche's index numbers are 125 and 180 respectively, then Fisher's Ideal Index number is",
+    "options": {
+      "A": "152.5",
+      "B": "150",
+      "C": "155",
+      "D": "145"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q136",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 136,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "In time series analysis ratio-to-trend method is used to measure",
+    "options": {
+      "A": "Secular Trend",
+      "B": "Cyclical Fluctuations",
+      "C": "Seasonal Index",
+      "D": "Irregular Movements"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q137",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 137,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "Two dice are thrown. The probability of getting a total of 12 is",
+    "options": {
+      "A": "$1/6$",
+      "B": "$1/18$",
+      "C": "$1/36$",
+      "D": "$1/35$"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q138",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 138,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "If a card is drawn from a pack, the probability of getting a Red or a King is",
+    "options": {
+      "A": "$63/221$",
+      "B": "$7/13$",
+      "C": "$15/26$",
+      "D": "$15/52$"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q139",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 139,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "In a leap year the probability of getting a total of 54 Sundays is",
+    "options": {
+      "A": "$2/7$",
+      "B": "$1/7$",
+      "C": "1",
+      "D": "0"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q140",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 140,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "A speaks truth in 70% of cases and B speaks truth in 40% of cases. When they are giving independent statements about the same fact the probability that they contradict is",
+    "options": {
+      "A": "0.4",
+      "B": "0.6",
+      "C": "0.54",
+      "D": "0.46"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q141",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 141,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Commercial Math & Arithmetic",
+    "question_text": "Mr. B buys 9 oranges by a rupee and sells 6 oranges for a rupee. His percentage of profit on cost is",
+    "options": {
+      "A": "50",
+      "B": "33.33",
+      "C": "25",
+      "D": "20"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q142",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 142,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "A boat travels 23 meters a minute upstream in a river where the speed of the stream is 7 meters per minute. On the downstream the boat will travel in 10 minutes-",
+    "options": {
+      "A": "30 meters",
+      "B": "300 meters",
+      "C": "370 meters",
+      "D": "37 meters"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q143",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 143,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "4 boys and 5 girls complete a work in 7 days. 5 boys and 3 girls complete the same work in 7 days. 2 boys and 3 girls can complete the work in",
+    "options": {
+      "A": "91 days",
+      "B": "7 days",
+      "C": "14 days",
+      "D": "13 days"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q144",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 144,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "At 10 per cent rate of simple interest you earn total interest of Rs. 480 in two years. If you get compound interest at the same rate your total interest earnings in two years would be higher by",
+    "options": {
+      "A": "Rs. 48",
+      "B": "Rs. 24",
+      "C": "Rs. 504",
+      "D": "Rs. 4.8"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q145",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 145,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Commercial Math & Arithmetic",
+    "question_text": "A train of 80 meter length crosses a 70 meter long platform in 5 minutes. The train travels in an hour",
+    "options": {
+      "A": "1.8 KM",
+      "B": "9 KM",
+      "C": "150 meters",
+      "D": "750 meters"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q146",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 146,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Combinatorics, Binomial & Sets",
+    "question_text": "In a class of 8 students a committee of 3 students has to be formed. The number of ways the committee can be formed in the class keeping one particular student always selected is",
+    "options": {
+      "A": "55",
+      "B": "35",
+      "C": "28",
+      "D": "21"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q147",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 147,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Combinatorics, Binomial & Sets",
+    "question_text": "A teacher plans to take one or more of his class X students to District Library. In total 7 students are there in class X. The number of ways he can take them is",
+    "options": {
+      "A": "7",
+      "B": "127",
+      "C": "48",
+      "D": "63"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q148",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 148,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "In an examination 65% of the students passed in Bengali, 45% passed in English and 25% failed in both Bengali and English. Percentage of students passed in English but not in Bengali is",
+    "options": {
+      "A": "10",
+      "B": "75",
+      "C": "25",
+      "D": "35"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q149",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 149,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Commercial Math & Arithmetic",
+    "question_text": "The value of a perpetual annuity of Rs. 600 a year at 5% p.a. is",
+    "options": {
+      "A": "Rs. 6000",
+      "B": "Rs. 9000",
+      "C": "Rs. 12000",
+      "D": "Rs. 15000"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q150",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 150,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Algebra, Series & Logarithms",
+    "question_text": "The sum of first 10 odd numbers starting from 13 is",
+    "options": {
+      "A": "220",
+      "B": "210",
+      "C": "230",
+      "D": "440"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q151",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 151,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Algebra, Series & Logarithms",
+    "question_text": "A person's daily earnings is in G.P. series as Re. 1 on the first day, Rs. 3 on the second day, Rs. 9 on the third day and so on. His total earnings in first 6 days is",
+    "options": {
+      "A": "729",
+      "B": "364",
+      "C": "243",
+      "D": "121"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q152",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 152,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "Monthly Wages in 2008 was Rs. 2000 and in 2018 it is Rs. 3,500, while Cost of Living Index in 2008 was 800 and in 2018 it is 1,500. The change in real wages in 2018 from 2008 is",
+    "options": {
+      "A": "Rs. 16.67",
+      "B": "Rs. -333.33",
+      "C": "Rs. 583.33",
+      "D": "Rs. -16.67"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q153",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 153,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "From which diagram median can be calculated?",
+    "options": {
+      "A": "Ogive",
+      "B": "Line diagram",
+      "C": "Histogram",
+      "D": "Bar diagram"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q154",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 154,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "The arithmetic mean of $4, x-3, 10, x+2$ and $14$ is $9$. Then $x = ?$",
+    "options": {
+      "A": "8",
+      "B": "9",
+      "C": "10",
+      "D": "11"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q155",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 155,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "The AM and GM of two numbers are 25 and 15 respectively. The HM of the two numbers is",
+    "options": {
+      "A": "20",
+      "B": "10",
+      "C": "9",
+      "D": "8"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q156",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 156,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Combinatorics, Binomial & Sets",
+    "question_text": "9 persons meet and shake hands. Total number of handshakes in the meeting is",
+    "options": {
+      "A": "18",
+      "B": "27",
+      "C": "36",
+      "D": "45"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q157",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 157,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "How many words, each containing 2 vowels and 3 consonants can be formed with the letters of \"Dynamite\"?",
+    "options": {
+      "A": "30",
+      "B": "150",
+      "C": "360",
+      "D": "3600"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q158",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 158,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Combinatorics, Binomial & Sets",
+    "question_text": "The 6th term in the expansion of $(x + 1/x)^{10}$ is",
+    "options": {
+      "A": "120",
+      "B": "210",
+      "C": "252",
+      "D": "45"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q159",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 159,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Combinatorics, Binomial & Sets",
+    "question_text": "If the coefficient of $x^8$ in the expansion of $(1 + x^2)^n$ is 5, the value of $n$ is",
+    "options": {
+      "A": "5",
+      "B": "6",
+      "C": "7",
+      "D": "8"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q160",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 160,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Algebra, Series & Logarithms",
+    "question_text": "If value of $\\log_2 5 = a$, then $\\log_8 125 =$",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "$a$",
+      "D": "0"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  }
+]

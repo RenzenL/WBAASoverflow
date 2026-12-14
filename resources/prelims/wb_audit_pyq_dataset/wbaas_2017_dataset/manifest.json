@@ -1,0 +1,70 @@
+{
+  "exam": "West Bengal Audit & Accounts Service (WBAAS) Prelims 2017",
+  "year": 2017,
+  "series": "D",
+  "total_questions": 200,
+  "duration_minutes": 150,
+  "full_marks": 200,
+  "negative_marking": 0.333,
+  "full_test_file": "full_test/wbaas_2017_prelims.json",
+  "subjects": {
+    "English Composition": {
+      "total": 50,
+      "file": "topic_wise/english_composition.json",
+      "topics": {
+        "Idioms & Phrases": 10,
+        "Grammar, Prepositions & Usage": 10,
+        "Voice, Narration & Transformation": 6,
+        "One-Word Substitution & Vocabulary": 5,
+        "Synonyms & Meaning in Context": 5,
+        "Sentence Completion": 5,
+        "Synonyms & Antonyms": 5,
+        "Spelling & Vocabulary": 4
+      }
+    },
+    "Accounting & Financial Management": {
+      "total": 40,
+      "file": "topic_wise/accounting_financial_management.json",
+      "topics": {
+        "Cost & Management Accounting": 19,
+        "Financial Accounting": 16,
+        "Ratio Analysis & Financial Management": 5
+      }
+    },
+    "Business Mathematics & Statistics": {
+      "total": 39,
+      "file": "topic_wise/business_mathematics_statistics.json",
+      "topics": {
+        "Algebra, Series & Ratios": 12,
+        "Statistics & Probability": 12,
+        "Commercial Math & Annuities": 8,
+        "Combinatorics, Binomial & Sets": 7
+      }
+    },
+    "General Studies & Current Affairs": {
+      "total": 34,
+      "file": "topic_wise/general_studies_current_affairs.json",
+      "topics": {
+        "Static GK & Science": 11,
+        "Indian History": 10,
+        "Indian Polity & Constitution": 5,
+        "Current Affairs": 5,
+        "Geography & Environment": 3
+      }
+    },
+    "Auditing & Public Finance": {
+      "total": 31,
+      "file": "topic_wise/auditing_public_finance.json",
+      "topics": {
+        "C&AG, Finance Commission & Public Finance": 31
+      }
+    },
+    "Logical Reasoning": {
+      "total": 6,
+      "file": "topic_wise/logical_reasoning.json",
+      "topics": {
+        "Series, Puzzles & Reasoning": 6
+      }
+    }
+  }
+}

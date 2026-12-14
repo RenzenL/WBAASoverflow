@@ -1,0 +1,68 @@
+{
+  "exam": "West Bengal Audit & Accounts Service (WBAAS) Prelims 2019",
+  "year": 2019,
+  "series": "A",
+  "total_questions": 200,
+  "duration_minutes": 150,
+  "full_marks": 200,
+  "negative_marking": 0.333,
+  "full_test_file": "full_test/wbaas_2019_prelims.json",
+  "subjects": {
+    "English Composition": {
+      "total": 50,
+      "file": "topic_wise/english_composition.json",
+      "topics": {
+        "Grammar, Prepositions & Usage": 22,
+        "One-Word Substitution & Vocabulary": 9,
+        "Idioms & Phrases": 7,
+        "Synonyms & Antonyms": 6,
+        "Phrasal Verbs": 3,
+        "Voice, Narration & Transformation": 3
+      }
+    },
+    "General Studies & Current Affairs": {
+      "total": 46,
+      "file": "topic_wise/general_studies_current_affairs.json",
+      "topics": {
+        "Static GK & Miscellaneous": 10,
+        "Current Affairs": 10,
+        "Indian Polity & Constitution": 10,
+        "Indian History": 9,
+        "Geography & Environment": 7
+      }
+    },
+    "Accounting & Financial Management": {
+      "total": 41,
+      "file": "topic_wise/accounting_financial_management.json",
+      "topics": {
+        "Financial Accounting": 24,
+        "Cost & Management Accounting": 13,
+        "Corporate Accounting & Finance": 4
+      }
+    },
+    "Business Mathematics & Statistics": {
+      "total": 39,
+      "file": "topic_wise/business_mathematics_statistics.json",
+      "topics": {
+        "Algebra, Ratios & Arithmetic": 18,
+        "Combinatorics, Binomial & Sets": 11,
+        "Statistics & Probability": 7,
+        "Commercial Math & Annuities": 3
+      }
+    },
+    "Auditing & Public Finance": {
+      "total": 19,
+      "file": "topic_wise/auditing_public_finance.json",
+      "topics": {
+        "C&AG, Finance Commission & Public Finance": 19
+      }
+    },
+    "Logical Reasoning": {
+      "total": 5,
+      "file": "topic_wise/logical_reasoning.json",
+      "topics": {
+        "Series, Puzzles & Reasoning": 5
+      }
+    }
+  }
+}

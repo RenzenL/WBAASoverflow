@@ -395,9 +395,14 @@ export const PracticePage: React.FC = () => {
                 aria-label="Filter by year"
                 className="px-2.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs font-medium text-slate-700 dark:text-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo-500 cursor-pointer"
               >
-                <option value="all">Year: All (2020 &amp; 2022)</option>
-                <option value="2020">Year: 2020 (Series B)</option>
-                <option value="2022">Year: 2022 (Series C)</option>
+                <option value="all">
+                  Year: All ({manifest?.tests.length ?? 0} papers)
+                </option>
+                {(manifest?.tests ?? []).map((t) => (
+                  <option key={t.id} value={String(t.year)}>
+                    Year: {t.year} (Series {t.series})
+                  </option>
+                ))}
               </select>
 
               <select

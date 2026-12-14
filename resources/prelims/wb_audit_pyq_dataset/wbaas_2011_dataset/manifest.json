@@ -1,0 +1,61 @@
+{
+  "exam": "West Bengal Audit & Accounts Service (WBAAS) Prelims 2011",
+  "year": 2011,
+  "series": "C",
+  "total_questions": 200,
+  "duration_minutes": 150,
+  "full_marks": 200,
+  "negative_marking": 0.333,
+  "full_test_file": "full_test/wbaas_2011_prelims.json",
+  "subjects": {
+    "General Studies & Current Affairs": {
+      "total": 122,
+      "file": "topic_wise/general_studies_current_affairs.json",
+      "topics": {
+        "Static GK & Science": 27,
+        "Indian History": 26,
+        "Geography & Environment": 25,
+        "Current Affairs": 22,
+        "Indian Polity & Constitution": 22
+      }
+    },
+    "Auditing, Economy & Public Finance": {
+      "total": 32,
+      "file": "topic_wise/auditing_economy_public_finance.json",
+      "topics": {
+        "Indian Economy & Public Finance": 28,
+        "Auditing & Company Law": 4
+      }
+    },
+    "English Composition": {
+      "total": 25,
+      "file": "topic_wise/english_composition.json",
+      "topics": {
+        "Word Forms & Grammatical Roots": 5,
+        "Synonyms & Meaning in Context": 4,
+        "Idioms & Phrases": 4,
+        "Grammar, Prepositions & Usage": 3,
+        "One-Word Substitution & Vocabulary": 3,
+        "Synonyms & Antonyms": 3,
+        "Sentence Completion & Vocabulary": 3
+      }
+    },
+    "Accounting & Financial Management": {
+      "total": 20,
+      "file": "topic_wise/accounting_financial_management.json",
+      "topics": {
+        "Cost & Management Accounting": 8,
+        "Financial & Corporate Accounting": 6,
+        "Company Law & Management": 3,
+        "Taxation": 3
+      }
+    },
+    "Business Mathematics & Statistics": {
+      "total": 1,
+      "file": "topic_wise/business_mathematics_statistics.json",
+      "topics": {
+        "Arithmetic & Quantitative Aptitude": 1
+      }
+    }
+  }
+}

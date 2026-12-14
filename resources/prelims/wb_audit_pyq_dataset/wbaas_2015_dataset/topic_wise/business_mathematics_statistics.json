@@ -1,0 +1,80 @@
+[
+  {
+    "id": "wbaas-2015-prelims-q078",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 78,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Arithmetic & Quantitative Aptitude",
+    "question_text": "What value should come in place of the question mark? $5\\frac{2}{3} \\times 3\\frac{1}{6} + 2\\frac{1}{3} = ?$",
+    "options": {
+      "A": "$20\\frac{7}{18}$",
+      "B": "$20\\frac{3}{18}$",
+      "C": "$20\\frac{5}{18}$",
+      "D": "$20\\frac{1}{9}$"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q093",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 93,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Arithmetic & Quantitative Aptitude",
+    "question_text": "Which is the greatest four digit number divisible by 7?",
+    "options": {
+      "A": "9996",
+      "B": "9993",
+      "C": "9999",
+      "D": "9989"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q112",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 112,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Arithmetic & Quantitative Aptitude",
+    "question_text": "If $p$ means '$\\div$', $q$ means '$-$', $r$ means '$+$' and $s$ means '$\\times$', then $16 p 4 q 5 s 8 r 2 = ?$",
+    "options": {
+      "A": "-8",
+      "B": "32",
+      "C": "20",
+      "D": "None of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  }
+]

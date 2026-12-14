@@ -1,863 +1,5 @@
 [
   {
-    "id": "wbaas-2020-prelims-q091",
-    "exam": "WB Audit & Accounts Service",
-    "year": 2020,
-    "paper": "Prelims",
-    "series": "B",
-    "question_number": 91,
-    "subject": "Auditing & Public Finance",
-    "topic": "Finance Commission",
-    "question_text": "What is function of Finance Commission?",
-    "options": {
-      "A": "Recommendations for budget",
-      "B": "Financial cooperation between states",
-      "C": "Recommendations on distribution of tax revenues between the Union and the States and amongst the States themselves",
-      "D": "All of the above"
-    },
-    "correct_option": null,
-    "marks": 1,
-    "negative_marks": 0.333,
-    "has_diagram": false,
-    "tags": [
-      "2020",
-      "prelims",
-      "auditing_public_finance"
-    ]
-  },
-  {
-    "id": "wbaas-2020-prelims-q093",
-    "exam": "WB Audit & Accounts Service",
-    "year": 2020,
-    "paper": "Prelims",
-    "series": "B",
-    "question_number": 93,
-    "subject": "Auditing & Public Finance",
-    "topic": "Union Budget & Public Finance",
-    "question_text": "Which of the following statements is/are correct about Money Bill? (i) The Rajya Sabha may amend Money Bills. (ii) The Speaker of the Lok Sabha certifies if a Finance BiIl is a MoneY Bill or not.",
-    "options": {
-      "A": "only (ii)",
-      "B": "only (i)",
-      "C": "Both (i) and (ii)",
-      "D": "None of the above"
-    },
-    "correct_option": null,
-    "marks": 1,
-    "negative_marks": 0.333,
-    "has_diagram": false,
-    "tags": [
-      "2020",
-      "prelims",
-      "auditing_public_finance"
-    ]
-  },
-  {
-    "id": "wbaas-2020-prelims-q094",
-    "exam": "WB Audit & Accounts Service",
-    "year": 2020,
-    "paper": "Prelims",
-    "series": "B",
-    "question_number": 94,
-    "subject": "Auditing & Public Finance",
-    "topic": "Union Budget & Public Finance",
-    "question_text": "Which of the following statements is correct about Budget? (i) It is a statement of financial position for a future period, setting out proposed expenditure and means of financing it. (ii) Article 111 of the Constitutionrequires the government to present to Parliament a statement of estimated receipts and expenditure in respect of every financial year. Select correct one:",
-    "options": {
-      "A": "only (i)",
-      "B": "only (ii)",
-      "C": "Both (i) and (ii)",
-      "D": "Neither (i) nor (ii)"
-    },
-    "correct_option": null,
-    "marks": 1,
-    "negative_marks": 0.333,
-    "has_diagram": false,
-    "tags": [
-      "2020",
-      "prelims",
-      "auditing_public_finance"
-    ]
-  },
-  {
-    "id": "wbaas-2020-prelims-q095",
-    "exam": "WB Audit & Accounts Service",
-    "year": 2020,
-    "paper": "Prelims",
-    "series": "B",
-    "question_number": 95,
-    "subject": "Auditing & Public Finance",
-    "topic": "C&AG & DPC Act 1971",
-    "question_text": "Audit will be conducted (i) in the Audit office. (ii) in the office of the Auditable entity. (iii) at the site where the relevant records for audit are available. (iv) at such place as may be decided by audit. Select correct one:",
-    "options": {
-      "A": "(i) and (ii)",
-      "B": "(i), (ii) and (iii)",
-      "C": "(ii), (iii) and (iv)",
-      "D": "(i) to (iv)"
-    },
-    "correct_option": null,
-    "marks": 1,
-    "negative_marks": 0.333,
-    "has_diagram": false,
-    "tags": [
-      "2020",
-      "prelims",
-      "auditing_public_finance"
-    ]
-  },
-  {
-    "id": "wbaas-2020-prelims-q096",
-    "exam": "WB Audit & Accounts Service",
-    "year": 2020,
-    "paper": "Prelims",
-    "series": "B",
-    "question_number": 96,
-    "subject": "Auditing & Public Finance",
-    "topic": "C&AG & DPC Act 1971",
-    "question_text": "Auditing standards shall, interalia, include the following: (i) Basic Postulates (ii) General Standards (iii) Field Standards (iv) Reporting Standards Select correct one:",
-    "options": {
-      "A": "(i)",
-      "B": "(i) and (ii)",
-      "C": "(i), (ii) and (iii)",
-      "D": "(i), (ii), (iii) and (iv) Please Tlrrn Over"
-    },
-    "correct_option": null,
-    "marks": 1,
-    "negative_marks": 0.333,
-    "has_diagram": false,
-    "tags": [
-      "2020",
-      "prelims",
-      "auditing_public_finance"
-    ]
-  },
-  {
-    "id": "wbaas-2020-prelims-q097",
-    "exam": "WB Audit & Accounts Service",
-    "year": 2020,
-    "paper": "Prelims",
-    "series": "B",
-    "question_number": 97,
-    "subject": "Auditing & Public Finance",
-    "topic": "Finance Commission",
-    "question_text": "What is the constitution of the Finance Commission?",
-    "options": {
-      "A": "Chairman and nine elected (by Lok Sabha) members",
-      "B": "Chairman, Vice-chairman and eight nominated members",
-      "C": "Chairman, and four other members appointed by the President",
-      "D": "Ten elected members of the Lok Sabha"
-    },
-    "correct_option": null,
-    "marks": 1,
-    "negative_marks": 0.333,
-    "has_diagram": false,
-    "tags": [
-      "2020",
-      "prelims",
-      "auditing_public_finance"
-    ]
-  },
-  {
-    "id": "wbaas-2020-prelims-q098",
-    "exam": "WB Audit & Accounts Service",
-    "year": 2020,
-    "paper": "Prelims",
-    "series": "B",
-    "question_number": 98,
-    "subject": "Auditing & Public Finance",
-    "topic": "C&AG & DPC Act 1971",
-    "question_text": "The Regulation on Audit and Accounts was made by C & AG of India under the powers conferred by ofC&AGsDPC Act,l97l",
-    "options": {
-      "A": "Section 20",
-      "B": "Section 21",
-      "C": "Section 23",
-      "D": "Section 24"
-    },
-    "correct_option": null,
-    "marks": 1,
-    "negative_marks": 0.333,
-    "has_diagram": false,
-    "tags": [
-      "2020",
-      "prelims",
-      "auditing_public_finance"
-    ]
-  },
-  {
-    "id": "wbaas-2020-prelims-q100",
-    "exam": "WB Audit & Accounts Service",
-    "year": 2020,
-    "paper": "Prelims",
-    "series": "B",
-    "question_number": 100,
-    "subject": "Auditing & Public Finance",
-    "topic": "Union Budget & Public Finance",
-    "question_text": "The word 'Budget' is mentioned in which of the following Articles of the Constitution of India?",
-    "options": {
-      "A": "Article 266",
-      "B": "Article 112",
-      "C": "Article 265",
-      "D": "None of the above B-t2"
-    },
-    "correct_option": null,
-    "marks": 1,
-    "negative_marks": 0.333,
-    "has_diagram": false,
-    "tags": [
-      "2020",
-      "prelims",
-      "auditing_public_finance"
-    ]
-  },
-  {
-    "id": "wbaas-2020-prelims-q101",
-    "exam": "WB Audit & Accounts Service",
-    "year": 2020,
-    "paper": "Prelims",
-    "series": "B",
-    "question_number": 101,
-    "subject": "Auditing & Public Finance",
-    "topic": "NITI Aayog",
-    "question_text": "Who appoints the Vice-Chairman of NITI Aayog?",
-    "options": {
-      "A": "Prime Minister",
-      "B": "President of India",
-      "C": "Chief Justice of the Supreme Court",
-      "D": "None of the above"
-    },
-    "correct_option": null,
-    "marks": 1,
-    "negative_marks": 0.333,
-    "has_diagram": false,
-    "tags": [
-      "2020",
-      "prelims",
-      "auditing_public_finance"
-    ]
-  },
-  {
-    "id": "wbaas-2020-prelims-q102",
-    "exam": "WB Audit & Accounts Service",
-    "year": 2020,
-    "paper": "Prelims",
-    "series": "B",
-    "question_number": 102,
-    "subject": "Auditing & Public Finance",
-    "topic": "Finance Commission",
-    "question_text": "Which one of the following statements about the Finance Commission is not correct?",
-    "options": {
-      "A": "The Commission comprises a Chairman and four other members.",
-      "B": "The Parliament is authorised to determine by law the qualifications of the members of the Commission.",
-      "C": "All the appointments are made by the hesident of lndia.",
-      "D": "All the members have to be from Indian Economic Service or Indian Statistical Service."
-    },
-    "correct_option": null,
-    "marks": 1,
-    "negative_marks": 0.333,
-    "has_diagram": false,
-    "tags": [
-      "2020",
-      "prelims",
-      "auditing_public_finance"
-    ]
-  },
-  {
-    "id": "wbaas-2020-prelims-q103",
-    "exam": "WB Audit & Accounts Service",
-    "year": 2020,
-    "paper": "Prelims",
-    "series": "B",
-    "question_number": 103,
-    "subject": "Auditing & Public Finance",
-    "topic": "C&AG & DPC Act 1971",
-    "question_text": "C & AGs authority to inspect any office of accounts underthe control ofunion is derived from of C & AGs DPC Act, t97l.",
-    "options": {
-      "A": "Section 19",
-      "B": "Section 18",
-      "C": "Section 13",
-      "D": "Section 14"
-    },
-    "correct_option": null,
-    "marks": 1,
-    "negative_marks": 0.333,
-    "has_diagram": false,
-    "tags": [
-      "2020",
-      "prelims",
-      "auditing_public_finance"
-    ]
-  },
-  {
-    "id": "wbaas-2020-prelims-q104",
-    "exam": "WB Audit & Accounts Service",
-    "year": 2020,
-    "paper": "Prelims",
-    "series": "B",
-    "question_number": 104,
-    "subject": "Auditing & Public Finance",
-    "topic": "NITI Aayog",
-    "question_text": "When was NITI Aayog established?",
-    "options": {
-      "A": "1 January 2015",
-      "B": "25 January 2016",
-      "C": "14 May.2Ol4",
-      "D": "1 July 2015"
-    },
-    "correct_option": null,
-    "marks": 1,
-    "negative_marks": 0.333,
-    "has_diagram": false,
-    "tags": [
-      "2020",
-      "prelims",
-      "auditing_public_finance"
-    ]
-  },
-  {
-    "id": "wbaas-2020-prelims-q105",
-    "exam": "WB Audit & Accounts Service",
-    "year": 2020,
-    "paper": "Prelims",
-    "series": "B",
-    "question_number": 105,
-    "subject": "Auditing & Public Finance",
-    "topic": "Union Budget & Public Finance",
-    "question_text": "The budget was formally introduced in India in",
-    "options": {
-      "A": "1860",
-      "B": "1947",
-      "C": "19s0",
-      "D": "1868 \\"
-    },
-    "correct_option": null,
-    "marks": 1,
-    "negative_marks": 0.333,
-    "has_diagram": false,
-    "tags": [
-      "2020",
-      "prelims",
-      "auditing_public_finance"
-    ]
-  },
-  {
-    "id": "wbaas-2020-prelims-q106",
-    "exam": "WB Audit & Accounts Service",
-    "year": 2020,
-    "paper": "Prelims",
-    "series": "B",
-    "question_number": 106,
-    "subject": "Auditing & Public Finance",
-    "topic": "C&AG & DPC Act 1971",
-    "question_text": "The expression \"Body\" in the DPC Act, 1971 includes",
-    "options": {
-      "A": "a Co-operative Society",
-      "B": "a Society and a Club",
-      "C": "a Non-Government Organisation",
-      "D": "All of the above"
-    },
-    "correct_option": null,
-    "marks": 1,
-    "negative_marks": 0.333,
-    "has_diagram": false,
-    "tags": [
-      "2020",
-      "prelims",
-      "auditing_public_finance"
-    ]
-  },
-  {
-    "id": "wbaas-2020-prelims-q107",
-    "exam": "WB Audit & Accounts Service",
-    "year": 2020,
-    "paper": "Prelims",
-    "series": "B",
-    "question_number": 107,
-    "subject": "Auditing & Public Finance",
-    "topic": "Finance Commission",
-    "question_text": "When was the first Finance Commission constituted?",
-    "options": {
-      "A": "1951",
-      "B": "1955",
-      "C": "1960",
-      "D": "1961"
-    },
-    "correct_option": null,
-    "marks": 1,
-    "negative_marks": 0.333,
-    "has_diagram": false,
-    "tags": [
-      "2020",
-      "prelims",
-      "auditing_public_finance"
-    ]
-  },
-  {
-    "id": "wbaas-2020-prelims-q108",
-    "exam": "WB Audit & Accounts Service",
-    "year": 2020,
-    "paper": "Prelims",
-    "series": "B",
-    "question_number": 108,
-    "subject": "Auditing & Public Finance",
-    "topic": "NITI Aayog",
-    "question_text": "Who of the following is part of Governing Council of NITI Aayog?",
-    "options": {
-      "A": "All Chief Ministers of the States",
-      "B": "Chief Ministers of Delhi and Puducherry",
-      "C": "Lieutenant Governor of Andaman & Nicobar Island",
-      "D": "All of the above"
-    },
-    "correct_option": null,
-    "marks": 1,
-    "negative_marks": 0.333,
-    "has_diagram": false,
-    "tags": [
-      "2020",
-      "prelims",
-      "auditing_public_finance"
-    ]
-  },
-  {
-    "id": "wbaas-2020-prelims-q109",
-    "exam": "WB Audit & Accounts Service",
-    "year": 2020,
-    "paper": "Prelims",
-    "series": "B",
-    "question_number": 109,
-    "subject": "Auditing & Public Finance",
-    "topic": "NITI Aayog",
-    "question_text": "Which of the following is not the function of the NITI Aayog?",
-    "options": {
-      "A": "To evolve a shared vision of national development priorities sectors and strategies",
-      "B": "To foster cooperative federalism",
-      "C": "To give final approval to the Five Year Plans of India",
-      "D": "To create a knowledge, innovation and entrepreneurial support system"
-    },
-    "correct_option": null,
-    "marks": 1,
-    "negative_marks": 0.333,
-    "has_diagram": false,
-    "tags": [
-      "2020",
-      "prelims",
-      "auditing_public_finance"
-    ]
-  },
-  {
-    "id": "wbaas-2020-prelims-q110",
-    "exam": "WB Audit & Accounts Service",
-    "year": 2020,
-    "paper": "Prelims",
-    "series": "B",
-    "question_number": 110,
-    "subject": "Auditing & Public Finance",
-    "topic": "C&AG & DPC Act 1971",
-    "question_text": "Auditing Standards will apply to (i) the Individual Auditor (ii) the Audit Department (iii) the Auditee Organisation (iv) the Head of the Auditee Organisation Select correct one:",
-    "options": {
-      "A": "(i)",
-      "B": "(i) and (ii)",
-      "C": "(i), (ii) and (iii)",
-      "D": "(i), (ii) and (iv) B-13 ACP/20"
-    },
-    "correct_option": null,
-    "marks": 1,
-    "negative_marks": 0.333,
-    "has_diagram": false,
-    "tags": [
-      "2020",
-      "prelims",
-      "auditing_public_finance"
-    ]
-  },
-  {
-    "id": "wbaas-2020-prelims-q111",
-    "exam": "WB Audit & Accounts Service",
-    "year": 2020,
-    "paper": "Prelims",
-    "series": "B",
-    "question_number": 111,
-    "subject": "Auditing & Public Finance",
-    "topic": "Union Budget & Public Finance",
-    "question_text": "What is the difference between \"vote-on- account\" and \"interim budget\"? 1. The provision of a \"vote-on-account\" is used by a regular Government, while an \"interim budget\" is a provision used by a caretaker Government 2. A \"vote-on-account\" only deals with the expenditure in Government's budget, while an \"interim budget\" includes both expenditure and receipts. Which ofthe statements given above is/arecorrect?",
-    "options": {
-      "A": "1 only",
-      "B": "2 only",
-      "C": "Both I and2",
-      "D": "Neither 1 nor 2"
-    },
-    "correct_option": null,
-    "marks": 1,
-    "negative_marks": 0.333,
-    "has_diagram": false,
-    "tags": [
-      "2020",
-      "prelims",
-      "auditing_public_finance"
-    ]
-  },
-  {
-    "id": "wbaas-2020-prelims-q112",
-    "exam": "WB Audit & Accounts Service",
-    "year": 2020,
-    "paper": "Prelims",
-    "series": "B",
-    "question_number": 112,
-    "subject": "Auditing & Public Finance",
-    "topic": "NITI Aayog",
-    "question_text": "What is the full form of SETU in NITI Aayog?",
-    "options": {
-      "A": "Self Empowerment with Technology Utilisation",
-      "B": "Self Employment and Technology Utilisation",
-      "C": "Self Employment and Talent Utilisation",
-      "D": "Self Empowerment and Talent Utilisation"
-    },
-    "correct_option": null,
-    "marks": 1,
-    "negative_marks": 0.333,
-    "has_diagram": false,
-    "tags": [
-      "2020",
-      "prelims",
-      "auditing_public_finance"
-    ]
-  },
-  {
-    "id": "wbaas-2020-prelims-q113",
-    "exam": "WB Audit & Accounts Service",
-    "year": 2020,
-    "paper": "Prelims",
-    "series": "B",
-    "question_number": 113,
-    "subject": "Auditing & Public Finance",
-    "topic": "Finance Commission",
-    "question_text": "Which Article of the Indian Constitution has the provision of Finance Commission in India?",
-    "options": {
-      "A": "Article 282",
-      "B": "Article 380",
-      "C": "Article 280",
-      "D": "Article 284"
-    },
-    "correct_option": null,
-    "marks": 1,
-    "negative_marks": 0.333,
-    "has_diagram": false,
-    "tags": [
-      "2020",
-      "prelims",
-      "auditing_public_finance"
-    ]
-  },
-  {
-    "id": "wbaas-2020-prelims-q114",
-    "exam": "WB Audit & Accounts Service",
-    "year": 2020,
-    "paper": "Prelims",
-    "series": "B",
-    "question_number": 114,
-    "subject": "Auditing & Public Finance",
-    "topic": "Finance Commission",
-    "question_text": "Whatis the 1 5th Finance Commissionreport title?",
-    "options": {
-      "A": "Finance Commission in Health Emergency",
-      "B": "Finance Commission in Nature Calamities",
-      "C": "Finance Commission in COVID Times",
-      "D": "Finance Commission in Pandemic"
-    },
-    "correct_option": null,
-    "marks": 1,
-    "negative_marks": 0.333,
-    "has_diagram": false,
-    "tags": [
-      "2020",
-      "prelims",
-      "auditing_public_finance"
-    ]
-  },
-  {
-    "id": "wbaas-2020-prelims-q115",
-    "exam": "WB Audit & Accounts Service",
-    "year": 2020,
-    "paper": "Prelims",
-    "series": "B",
-    "question_number": 115,
-    "subject": "Auditing & Public Finance",
-    "topic": "Finance Commission",
-    "question_text": "On which of the following matters, does the Finance Commission make recommendations to the President of India? 1. The distribution between Union and States of net proceeds of taxes and allocation between the States of theirrespective shares of such proceeds. 2. The principles which should govern the grants-in-aid of the revenues of the States out of the Consolidated Fund of India.",
-    "options": {
-      "A": "Only I .",
-      "B": "Only 2",
-      "C": "Both I and2",
-      "D": "Neither I nor 2"
-    },
-    "correct_option": null,
-    "marks": 1,
-    "negative_marks": 0.333,
-    "has_diagram": false,
-    "tags": [
-      "2020",
-      "prelims",
-      "auditing_public_finance"
-    ]
-  },
-  {
-    "id": "wbaas-2020-prelims-q116",
-    "exam": "WB Audit & Accounts Service",
-    "year": 2020,
-    "paper": "Prelims",
-    "series": "B",
-    "question_number": 116,
-    "subject": "Auditing & Public Finance",
-    "topic": "Union Budget & Public Finance",
-    "question_text": "Consider the following statement (s) is/are related to the annual financial statement (Budget): (i) The annual financial statement is divided into three parts, consolidated fund, contingency fund and public account. (ii) All revenues raised by the government, money borrowed and receipts from loans given by the government flow into the consolidated fund of India. (iii) Article 112 of the Constitution requires the government to present to Parliament a statement of estimated receipts and expenditure in respect of every financial year. Select the correct statement(s):",
-    "options": {
-      "A": "only (i)",
-      "B": "Only (ii)",
-      "C": "Both (i) and (ii)",
-      "D": "(i), (ii) and (iii)"
-    },
-    "correct_option": null,
-    "marks": 1,
-    "negative_marks": 0.333,
-    "has_diagram": false,
-    "tags": [
-      "2020",
-      "prelims",
-      "auditing_public_finance"
-    ]
-  },
-  {
-    "id": "wbaas-2020-prelims-q117",
-    "exam": "WB Audit & Accounts Service",
-    "year": 2020,
-    "paper": "Prelims",
-    "series": "B",
-    "question_number": 117,
-    "subject": "Auditing & Public Finance",
-    "topic": "NITI Aayog",
-    "question_text": "What is the full form NIDHI under Atal Innovation Mission?",
-    "options": {
-      "A": "National Invite for Developing and Harnessing Innovations",
-      "B": "National Initiative for Development and Harnessing Innovations",
-      "C": "National Initiative for Developing and Harnessing Innovations",
-      "D": "National Invite for Development and Harnessing Innovations"
-    },
-    "correct_option": null,
-    "marks": 1,
-    "negative_marks": 0.333,
-    "has_diagram": false,
-    "tags": [
-      "2020",
-      "prelims",
-      "auditing_public_finance"
-    ]
-  },
-  {
-    "id": "wbaas-2020-prelims-q118",
-    "exam": "WB Audit & Accounts Service",
-    "year": 2020,
-    "paper": "Prelims",
-    "series": "B",
-    "question_number": 118,
-    "subject": "Auditing & Public Finance",
-    "topic": "C&AG & DPC Act 1971",
-    "question_text": "Which Article in the Constitution of India provides for the post of Comptroller and Auditor General of India (CAG)?",
-    "options": {
-      "A": "Article 148",
-      "B": "Article 343",
-      "C": "Article 266",
-      "D": "Article 248"
-    },
-    "correct_option": null,
-    "marks": 1,
-    "negative_marks": 0.333,
-    "has_diagram": false,
-    "tags": [
-      "2020",
-      "prelims",
-      "auditing_public_finance"
-    ]
-  },
-  {
-    "id": "wbaas-2020-prelims-q119",
-    "exam": "WB Audit & Accounts Service",
-    "year": 2020,
-    "paper": "Prelims",
-    "series": "B",
-    "question_number": 119,
-    "subject": "Auditing & Public Finance",
-    "topic": "C&AG & DPC Act 1971",
-    "question_text": "Under the Constitution of India, it is the duty of the C & AG of India to audit and report on the accounts of the",
-    "options": {
-      "A": "Union Government",
-      "B": "Governments of each State",
-      "C": "Government of Union Territory having lrgislative Assembly",
-      "D": "All of the above"
-    },
-    "correct_option": null,
-    "marks": 1,
-    "negative_marks": 0.333,
-    "has_diagram": false,
-    "tags": [
-      "2020",
-      "prelims",
-      "auditing_public_finance"
-    ]
-  },
-  {
-    "id": "wbaas-2020-prelims-q121",
-    "exam": "WB Audit & Accounts Service",
-    "year": 2020,
-    "paper": "Prelims",
-    "series": "B",
-    "question_number": 121,
-    "subject": "Auditing & Public Finance",
-    "topic": "Finance Commission",
-    "question_text": "Consider the following statements about the Finance Commission: 1. The duty of the Finance Commission is to make recommendations as to the distribution of revenue resources between the Union and the States. 2. It is appointed every fifth year by the President of India. 3. It raises revenue for Central Financial Transfers to the States. 4. It borrows money from the market for Central Grants to the States. Which of the statements given above is correct?",
-    "options": {
-      "A": "1 and 2",
-      "B": "1, 2 and 3",
-      "C": "1 only",
-      "D": "2 and 4"
-    },
-    "correct_option": null,
-    "marks": 1,
-    "negative_marks": 0.333,
-    "has_diagram": false,
-    "tags": [
-      "2020",
-      "prelims",
-      "auditing_public_finance"
-    ]
-  },
-  {
-    "id": "wbaas-2020-prelims-q122",
-    "exam": "WB Audit & Accounts Service",
-    "year": 2020,
-    "paper": "Prelims",
-    "series": "B",
-    "question_number": 122,
-    "subject": "Auditing & Public Finance",
-    "topic": "C&AG & DPC Act 1971",
-    "question_text": "Which of the following duties is NOT performed by the Comptroller and Auditor General of India?",
-    "options": {
-      "A": "To audit and report on all expenditure from the consolidated fund of India.",
-      "B": "To control the receipt and issue of Public Money, and to ensure that the public revenue is lodged in the exchequer.",
-      "C": "To audit a report on all Trading Manufacturing, Profit and Loss accounts.",
-      "D": "To audit and report on all expenditure from the Contingency Funds and Public Accounts."
-    },
-    "correct_option": null,
-    "marks": 1,
-    "negative_marks": 0.333,
-    "has_diagram": false,
-    "tags": [
-      "2020",
-      "prelims",
-      "auditing_public_finance"
-    ]
-  },
-  {
-    "id": "wbaas-2020-prelims-q123",
-    "exam": "WB Audit & Accounts Service",
-    "year": 2020,
-    "paper": "Prelims",
-    "series": "B",
-    "question_number": 123,
-    "subject": "Auditing & Public Finance",
-    "topic": "Finance Commission",
-    "question_text": "15th Finance Commissionrecommendations would be applicable for the period from",
-    "options": {
-      "A": "2020to2026",
-      "B": "2020to2025",
-      "C": "2021to2025",
-      "D": "2021to2026"
-    },
-    "correct_option": null,
-    "marks": 1,
-    "negative_marks": 0.333,
-    "has_diagram": false,
-    "tags": [
-      "2020",
-      "prelims",
-      "auditing_public_finance"
-    ]
-  },
-  {
-    "id": "wbaas-2020-prelims-q124",
-    "exam": "WB Audit & Accounts Service",
-    "year": 2020,
-    "paper": "Prelims",
-    "series": "B",
-    "question_number": 124,
-    "subject": "Auditing & Public Finance",
-    "topic": "C&AG & DPC Act 1971",
-    "question_text": "C & AG is authorised to audit all transactions of the Union and of the States relating to Contingency Funds and Public Accounts under -----:-of DPC Act, 197 l.",
-    "options": {
-      "A": "Section 16",
-      "B": "Section 13",
-      "C": "Section 14",
-      "D": "None of the above"
-    },
-    "correct_option": null,
-    "marks": 1,
-    "negative_marks": 0.333,
-    "has_diagram": false,
-    "tags": [
-      "2020",
-      "prelims",
-      "auditing_public_finance"
-    ]
-  },
-  {
-    "id": "wbaas-2020-prelims-q125",
-    "exam": "WB Audit & Accounts Service",
-    "year": 2020,
-    "paper": "Prelims",
-    "series": "B",
-    "question_number": 125,
-    "subject": "Auditing & Public Finance",
-    "topic": "C&AG & DPC Act 1971",
-    "question_text": "The power to dispense with detailed audit of any accounts or transaction is derived by C & AG of India under - of DPC Act, t97t.",
-    "options": {
-      "A": "Section 22 .",
-      "B": "Section 23",
-      "C": "Section 24",
-      "D": "Section 25 B-15 ACP/20"
-    },
-    "correct_option": null,
-    "marks": 1,
-    "negative_marks": 0.333,
-    "has_diagram": false,
-    "tags": [
-      "2020",
-      "prelims",
-      "auditing_public_finance"
-    ]
-  },
-  {
-    "id": "wbaas-2020-prelims-q156",
-    "exam": "WB Audit & Accounts Service",
-    "year": 2020,
-    "paper": "Prelims",
-    "series": "B",
-    "question_number": 156,
-    "subject": "Auditing & Public Finance",
-    "topic": "Union Budget & Public Finance",
-    "question_text": "Zero-Base Budgeting(ZBB) is used on the basis of",
-    "options": {
-      "A": "future budget provision isZero.",
-      "B": "previous year(s)' expenditure is given emphasis.",
-      "C": "formulating a budget without making reference to previous plans and achievements.",
-      "D": "how much is to be added with or deleted from the previous budget figures."
-    },
-    "correct_option": null,
-    "marks": 1,
-    "negative_marks": 0.333,
-    "has_diagram": false,
-    "tags": [
-      "2020",
-      "prelims",
-      "auditing_public_finance"
-    ]
-  },
-  {
     "id": "wbaas-2022-prelims-q004",
     "exam": "WB Audit & Accounts Service",
     "year": 2022,
@@ -1737,6 +879,4530 @@
     "has_diagram": false,
     "tags": [
       "2022",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q051",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 51,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Budget & Public Finance",
+    "question_text": "Which one of the following constitutional functionaries is regarded as guardian of public purse?",
+    "options": {
+      "A": "Speaker of Lok Sabha",
+      "B": "Union Finance Minister",
+      "C": "Attorney-General of India",
+      "D": "Comptroller and Auditor General of India"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q061",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 61,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Budget & Public Finance",
+    "question_text": "Which Article of the Constitution of India deals with Comptroller and Auditor General of India?",
+    "options": {
+      "A": "Article 148",
+      "B": "Article 48",
+      "C": "Article 38",
+      "D": "Article 18"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q084",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 84,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Budget & Public Finance",
+    "question_text": "Which Article of the Constitution of India deals with Money Bills?",
+    "options": {
+      "A": "Article 110",
+      "B": "Article 10",
+      "C": "Article 32",
+      "D": "Article 12"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q096",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 96,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Budget & Public Finance",
+    "question_text": "Which Article of the Constitution of India deals with the power of the President to declare financial emergency if the financial stability of India is endangered?",
+    "options": {
+      "A": "Article 352",
+      "B": "Article 356",
+      "C": "Article 360",
+      "D": "Article 145"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q129",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 129,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Budget & Public Finance",
+    "question_text": "The Comptroller and Auditor General of India is appointed by",
+    "options": {
+      "A": "the Governor",
+      "B": "the Finance Commission",
+      "C": "the Planning Commission",
+      "D": "the President"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q143",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 143,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Budget & Public Finance",
+    "question_text": "The Comptroller and Auditor General of India conducts the audit of accounts and ensures that expenditure is within the provisions of the law made by",
+    "options": {
+      "A": "the States",
+      "B": "the Finance Commission",
+      "C": "the Parliament",
+      "D": "the President"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q182",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 182,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Budget & Public Finance",
+    "question_text": "The States possess exclusive jurisdiction over taxes enumerated in",
+    "options": {
+      "A": "the Union List",
+      "B": "the State List",
+      "C": "Both (A) and (B)",
+      "D": "None of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q192",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 192,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Budget & Public Finance",
+    "question_text": "Who controls the revenue expenditure and appropriation of the Government of India?",
+    "options": {
+      "A": "The States",
+      "B": "The Parliament",
+      "C": "The President",
+      "D": "The Chief Justice of India"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q193",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 193,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Budget & Public Finance",
+    "question_text": "The final authority relating to Money Bills lies solely with",
+    "options": {
+      "A": "the Lok Sabha",
+      "B": "the President",
+      "C": "the Rajya Sabha",
+      "D": "the Supreme Court"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q199",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 199,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Budget & Public Finance",
+    "question_text": "Under the provision of the Indian Constitution the Money Bills deal with the",
+    "options": {
+      "A": "imposition of Taxes only.",
+      "B": "imposition or abolition of Taxes only.",
+      "C": "imposition or abolition of Taxes and borrowing of money by business sectors.",
+      "D": "imposition or abolition of Taxes, matters pertaining to borrowing of money by the Government, custody and maintenance of consolidated funds etc."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q091",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 91,
+    "subject": "Auditing & Public Finance",
+    "topic": "Finance Commission",
+    "question_text": "What is function of Finance Commission?",
+    "options": {
+      "A": "Recommendations for budget",
+      "B": "Financial cooperation between states",
+      "C": "Recommendations on distribution of tax revenues between the Union and the States and amongst the States themselves",
+      "D": "All of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q093",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 93,
+    "subject": "Auditing & Public Finance",
+    "topic": "Union Budget & Public Finance",
+    "question_text": "Which of the following statements is/are correct about Money Bill? (i) The Rajya Sabha may amend Money Bills. (ii) The Speaker of the Lok Sabha certifies if a Finance BiIl is a MoneY Bill or not.",
+    "options": {
+      "A": "only (ii)",
+      "B": "only (i)",
+      "C": "Both (i) and (ii)",
+      "D": "None of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q094",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 94,
+    "subject": "Auditing & Public Finance",
+    "topic": "Union Budget & Public Finance",
+    "question_text": "Which of the following statements is correct about Budget? (i) It is a statement of financial position for a future period, setting out proposed expenditure and means of financing it. (ii) Article 111 of the Constitutionrequires the government to present to Parliament a statement of estimated receipts and expenditure in respect of every financial year. Select correct one:",
+    "options": {
+      "A": "only (i)",
+      "B": "only (ii)",
+      "C": "Both (i) and (ii)",
+      "D": "Neither (i) nor (ii)"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q095",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 95,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG & DPC Act 1971",
+    "question_text": "Audit will be conducted (i) in the Audit office. (ii) in the office of the Auditable entity. (iii) at the site where the relevant records for audit are available. (iv) at such place as may be decided by audit. Select correct one:",
+    "options": {
+      "A": "(i) and (ii)",
+      "B": "(i), (ii) and (iii)",
+      "C": "(ii), (iii) and (iv)",
+      "D": "(i) to (iv)"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q096",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 96,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG & DPC Act 1971",
+    "question_text": "Auditing standards shall, interalia, include the following: (i) Basic Postulates (ii) General Standards (iii) Field Standards (iv) Reporting Standards Select correct one:",
+    "options": {
+      "A": "(i)",
+      "B": "(i) and (ii)",
+      "C": "(i), (ii) and (iii)",
+      "D": "(i), (ii), (iii) and (iv) Please Tlrrn Over"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q097",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 97,
+    "subject": "Auditing & Public Finance",
+    "topic": "Finance Commission",
+    "question_text": "What is the constitution of the Finance Commission?",
+    "options": {
+      "A": "Chairman and nine elected (by Lok Sabha) members",
+      "B": "Chairman, Vice-chairman and eight nominated members",
+      "C": "Chairman, and four other members appointed by the President",
+      "D": "Ten elected members of the Lok Sabha"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q098",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 98,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG & DPC Act 1971",
+    "question_text": "The Regulation on Audit and Accounts was made by C & AG of India under the powers conferred by ofC&AGsDPC Act,l97l",
+    "options": {
+      "A": "Section 20",
+      "B": "Section 21",
+      "C": "Section 23",
+      "D": "Section 24"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q100",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 100,
+    "subject": "Auditing & Public Finance",
+    "topic": "Union Budget & Public Finance",
+    "question_text": "The word 'Budget' is mentioned in which of the following Articles of the Constitution of India?",
+    "options": {
+      "A": "Article 266",
+      "B": "Article 112",
+      "C": "Article 265",
+      "D": "None of the above B-t2"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q101",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 101,
+    "subject": "Auditing & Public Finance",
+    "topic": "NITI Aayog",
+    "question_text": "Who appoints the Vice-Chairman of NITI Aayog?",
+    "options": {
+      "A": "Prime Minister",
+      "B": "President of India",
+      "C": "Chief Justice of the Supreme Court",
+      "D": "None of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q102",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 102,
+    "subject": "Auditing & Public Finance",
+    "topic": "Finance Commission",
+    "question_text": "Which one of the following statements about the Finance Commission is not correct?",
+    "options": {
+      "A": "The Commission comprises a Chairman and four other members.",
+      "B": "The Parliament is authorised to determine by law the qualifications of the members of the Commission.",
+      "C": "All the appointments are made by the hesident of lndia.",
+      "D": "All the members have to be from Indian Economic Service or Indian Statistical Service."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q103",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 103,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG & DPC Act 1971",
+    "question_text": "C & AGs authority to inspect any office of accounts underthe control ofunion is derived from of C & AGs DPC Act, t97l.",
+    "options": {
+      "A": "Section 19",
+      "B": "Section 18",
+      "C": "Section 13",
+      "D": "Section 14"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q104",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 104,
+    "subject": "Auditing & Public Finance",
+    "topic": "NITI Aayog",
+    "question_text": "When was NITI Aayog established?",
+    "options": {
+      "A": "1 January 2015",
+      "B": "25 January 2016",
+      "C": "14 May.2Ol4",
+      "D": "1 July 2015"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q105",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 105,
+    "subject": "Auditing & Public Finance",
+    "topic": "Union Budget & Public Finance",
+    "question_text": "The budget was formally introduced in India in",
+    "options": {
+      "A": "1860",
+      "B": "1947",
+      "C": "19s0",
+      "D": "1868 \\"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q106",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 106,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG & DPC Act 1971",
+    "question_text": "The expression \"Body\" in the DPC Act, 1971 includes",
+    "options": {
+      "A": "a Co-operative Society",
+      "B": "a Society and a Club",
+      "C": "a Non-Government Organisation",
+      "D": "All of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q107",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 107,
+    "subject": "Auditing & Public Finance",
+    "topic": "Finance Commission",
+    "question_text": "When was the first Finance Commission constituted?",
+    "options": {
+      "A": "1951",
+      "B": "1955",
+      "C": "1960",
+      "D": "1961"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q108",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 108,
+    "subject": "Auditing & Public Finance",
+    "topic": "NITI Aayog",
+    "question_text": "Who of the following is part of Governing Council of NITI Aayog?",
+    "options": {
+      "A": "All Chief Ministers of the States",
+      "B": "Chief Ministers of Delhi and Puducherry",
+      "C": "Lieutenant Governor of Andaman & Nicobar Island",
+      "D": "All of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q109",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 109,
+    "subject": "Auditing & Public Finance",
+    "topic": "NITI Aayog",
+    "question_text": "Which of the following is not the function of the NITI Aayog?",
+    "options": {
+      "A": "To evolve a shared vision of national development priorities sectors and strategies",
+      "B": "To foster cooperative federalism",
+      "C": "To give final approval to the Five Year Plans of India",
+      "D": "To create a knowledge, innovation and entrepreneurial support system"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q110",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 110,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG & DPC Act 1971",
+    "question_text": "Auditing Standards will apply to (i) the Individual Auditor (ii) the Audit Department (iii) the Auditee Organisation (iv) the Head of the Auditee Organisation Select correct one:",
+    "options": {
+      "A": "(i)",
+      "B": "(i) and (ii)",
+      "C": "(i), (ii) and (iii)",
+      "D": "(i), (ii) and (iv) B-13 ACP/20"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q111",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 111,
+    "subject": "Auditing & Public Finance",
+    "topic": "Union Budget & Public Finance",
+    "question_text": "What is the difference between \"vote-on- account\" and \"interim budget\"? 1. The provision of a \"vote-on-account\" is used by a regular Government, while an \"interim budget\" is a provision used by a caretaker Government 2. A \"vote-on-account\" only deals with the expenditure in Government's budget, while an \"interim budget\" includes both expenditure and receipts. Which ofthe statements given above is/arecorrect?",
+    "options": {
+      "A": "1 only",
+      "B": "2 only",
+      "C": "Both I and2",
+      "D": "Neither 1 nor 2"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q112",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 112,
+    "subject": "Auditing & Public Finance",
+    "topic": "NITI Aayog",
+    "question_text": "What is the full form of SETU in NITI Aayog?",
+    "options": {
+      "A": "Self Empowerment with Technology Utilisation",
+      "B": "Self Employment and Technology Utilisation",
+      "C": "Self Employment and Talent Utilisation",
+      "D": "Self Empowerment and Talent Utilisation"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q113",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 113,
+    "subject": "Auditing & Public Finance",
+    "topic": "Finance Commission",
+    "question_text": "Which Article of the Indian Constitution has the provision of Finance Commission in India?",
+    "options": {
+      "A": "Article 282",
+      "B": "Article 380",
+      "C": "Article 280",
+      "D": "Article 284"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q114",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 114,
+    "subject": "Auditing & Public Finance",
+    "topic": "Finance Commission",
+    "question_text": "Whatis the 1 5th Finance Commissionreport title?",
+    "options": {
+      "A": "Finance Commission in Health Emergency",
+      "B": "Finance Commission in Nature Calamities",
+      "C": "Finance Commission in COVID Times",
+      "D": "Finance Commission in Pandemic"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q115",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 115,
+    "subject": "Auditing & Public Finance",
+    "topic": "Finance Commission",
+    "question_text": "On which of the following matters, does the Finance Commission make recommendations to the President of India? 1. The distribution between Union and States of net proceeds of taxes and allocation between the States of theirrespective shares of such proceeds. 2. The principles which should govern the grants-in-aid of the revenues of the States out of the Consolidated Fund of India.",
+    "options": {
+      "A": "Only I .",
+      "B": "Only 2",
+      "C": "Both I and2",
+      "D": "Neither I nor 2"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q116",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 116,
+    "subject": "Auditing & Public Finance",
+    "topic": "Union Budget & Public Finance",
+    "question_text": "Consider the following statement (s) is/are related to the annual financial statement (Budget): (i) The annual financial statement is divided into three parts, consolidated fund, contingency fund and public account. (ii) All revenues raised by the government, money borrowed and receipts from loans given by the government flow into the consolidated fund of India. (iii) Article 112 of the Constitution requires the government to present to Parliament a statement of estimated receipts and expenditure in respect of every financial year. Select the correct statement(s):",
+    "options": {
+      "A": "only (i)",
+      "B": "Only (ii)",
+      "C": "Both (i) and (ii)",
+      "D": "(i), (ii) and (iii)"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q117",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 117,
+    "subject": "Auditing & Public Finance",
+    "topic": "NITI Aayog",
+    "question_text": "What is the full form NIDHI under Atal Innovation Mission?",
+    "options": {
+      "A": "National Invite for Developing and Harnessing Innovations",
+      "B": "National Initiative for Development and Harnessing Innovations",
+      "C": "National Initiative for Developing and Harnessing Innovations",
+      "D": "National Invite for Development and Harnessing Innovations"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q118",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 118,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG & DPC Act 1971",
+    "question_text": "Which Article in the Constitution of India provides for the post of Comptroller and Auditor General of India (CAG)?",
+    "options": {
+      "A": "Article 148",
+      "B": "Article 343",
+      "C": "Article 266",
+      "D": "Article 248"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q119",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 119,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG & DPC Act 1971",
+    "question_text": "Under the Constitution of India, it is the duty of the C & AG of India to audit and report on the accounts of the",
+    "options": {
+      "A": "Union Government",
+      "B": "Governments of each State",
+      "C": "Government of Union Territory having lrgislative Assembly",
+      "D": "All of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q121",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 121,
+    "subject": "Auditing & Public Finance",
+    "topic": "Finance Commission",
+    "question_text": "Consider the following statements about the Finance Commission: 1. The duty of the Finance Commission is to make recommendations as to the distribution of revenue resources between the Union and the States. 2. It is appointed every fifth year by the President of India. 3. It raises revenue for Central Financial Transfers to the States. 4. It borrows money from the market for Central Grants to the States. Which of the statements given above is correct?",
+    "options": {
+      "A": "1 and 2",
+      "B": "1, 2 and 3",
+      "C": "1 only",
+      "D": "2 and 4"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q122",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 122,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG & DPC Act 1971",
+    "question_text": "Which of the following duties is NOT performed by the Comptroller and Auditor General of India?",
+    "options": {
+      "A": "To audit and report on all expenditure from the consolidated fund of India.",
+      "B": "To control the receipt and issue of Public Money, and to ensure that the public revenue is lodged in the exchequer.",
+      "C": "To audit a report on all Trading Manufacturing, Profit and Loss accounts.",
+      "D": "To audit and report on all expenditure from the Contingency Funds and Public Accounts."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q123",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 123,
+    "subject": "Auditing & Public Finance",
+    "topic": "Finance Commission",
+    "question_text": "15th Finance Commissionrecommendations would be applicable for the period from",
+    "options": {
+      "A": "2020to2026",
+      "B": "2020to2025",
+      "C": "2021to2025",
+      "D": "2021to2026"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q124",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 124,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG & DPC Act 1971",
+    "question_text": "C & AG is authorised to audit all transactions of the Union and of the States relating to Contingency Funds and Public Accounts under -----:-of DPC Act, 197 l.",
+    "options": {
+      "A": "Section 16",
+      "B": "Section 13",
+      "C": "Section 14",
+      "D": "None of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q125",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 125,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG & DPC Act 1971",
+    "question_text": "The power to dispense with detailed audit of any accounts or transaction is derived by C & AG of India under - of DPC Act, t97t.",
+    "options": {
+      "A": "Section 22 .",
+      "B": "Section 23",
+      "C": "Section 24",
+      "D": "Section 25 B-15 ACP/20"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q156",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 156,
+    "subject": "Auditing & Public Finance",
+    "topic": "Union Budget & Public Finance",
+    "question_text": "Zero-Base Budgeting(ZBB) is used on the basis of",
+    "options": {
+      "A": "future budget provision isZero.",
+      "B": "previous year(s)' expenditure is given emphasis.",
+      "C": "formulating a budget without making reference to previous plans and achievements.",
+      "D": "how much is to be added with or deleted from the previous budget figures."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2019-prelims-q051",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2019,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 51,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "NITI Aayog was formed on 1st ___.",
+    "options": {
+      "A": "January",
+      "B": "April",
+      "C": "July",
+      "D": "September"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2019",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2019-prelims-q053",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2019,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 53,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "The provision for a declaration of Financial Emergency is written in the Constitution of India in Article",
+    "options": {
+      "A": "356",
+      "B": "352",
+      "C": "370",
+      "D": "360"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2019",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2019-prelims-q056",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2019,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 56,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "A Finance Commission is set up every five years by the President of India under Article",
+    "options": {
+      "A": "250 of the Constitution",
+      "B": "280 of the Constitution",
+      "C": "281 of the Constitution",
+      "D": "251 of the Constitution"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2019",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2019-prelims-q058",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2019,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 58,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "On which Commission's recommendation was the Reserve Bank of India established?",
+    "options": {
+      "A": "Chamberlain",
+      "B": "Hilton Young",
+      "C": "Keynes",
+      "D": "Chelmsford"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2019",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2019-prelims-q060",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2019,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 60,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "The premises of India's Finance Ministry are also known as",
+    "options": {
+      "A": "East Block",
+      "B": "West Block",
+      "C": "South Block",
+      "D": "North Block"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2019",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2019-prelims-q061",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2019,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 61,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "The first Finance Commission was formed in the year",
+    "options": {
+      "A": "1951",
+      "B": "1956",
+      "C": "1960",
+      "D": "1965"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2019",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2019-prelims-q066",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2019,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 66,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "In the Budget Session which among the following is known as \"guillotine\"?",
+    "options": {
+      "A": "General Discussion Budget",
+      "B": "The Speaker puts all the outstanding demands to vote.",
+      "C": "The Opposition expresses desire to bring a cut motion.",
+      "D": "The Demand for grants are cut by Rs. 1."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2019",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2019-prelims-q068",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2019,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 68,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "The Finance Commission is a",
+    "options": {
+      "A": "Statutory Body",
+      "B": "Constitutional Body",
+      "C": "Non-Statutory Body",
+      "D": "Regulatory Body"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2019",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2019-prelims-q075",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2019,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 75,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "Who is the CEO of NITI Aayog on April 2019?",
+    "options": {
+      "A": "Rajiv Kumar",
+      "B": "Arvind Subramanian",
+      "C": "Amitabh Kant",
+      "D": "Narendra Modi"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2019",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2019-prelims-q076",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2019,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 76,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "Comptroller and Auditor General of India is appointed by",
+    "options": {
+      "A": "Finance Minister",
+      "B": "President",
+      "C": "Prime Minister",
+      "D": "Speaker"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2019",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2019-prelims-q089",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2019,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 89,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "Direct Tax of India is",
+    "options": {
+      "A": "VAT",
+      "B": "GST",
+      "C": "Wealth Tax",
+      "D": "Excise duty"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2019",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2019-prelims-q095",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2019,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 95,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "The Estimates Committee is formed with",
+    "options": {
+      "A": "30 members",
+      "B": "25 members",
+      "C": "35 members",
+      "D": "38 members"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2019",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2019-prelims-q096",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2019,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 96,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "NBFC stands for",
+    "options": {
+      "A": "Non-Banking Financial Company",
+      "B": "Net Banking Financial Company",
+      "C": "Non-Banking Financial Corporation",
+      "D": "Net Banking Financial Corporation"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2019",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2019-prelims-q109",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2019,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 109,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "The State Budget is placed before the Vidhan Sabha by",
+    "options": {
+      "A": "the Chief Minister",
+      "B": "Speaker",
+      "C": "Governor",
+      "D": "Finance Minister"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2019",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2019-prelims-q112",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2019,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 112,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "Two full time members of the 15th Finance Commission are",
+    "options": {
+      "A": "Ramesh Chand and Ashok Lahiri",
+      "B": "Pinaki Chakraborty and Neelkanth Mishra",
+      "C": "Sajid Chinoy and Anoop Singh",
+      "D": "Shaktikanta Das and Anoop Singh"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2019",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2019-prelims-q118",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2019,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 118,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "Whether a Bill is a Money Bill or not is determined by",
+    "options": {
+      "A": "Prime Minister",
+      "B": "Finance Minister",
+      "C": "Speaker",
+      "D": "President"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2019",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2019-prelims-q120",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2019,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 120,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "Who is responsible for printing currency notes in India?",
+    "options": {
+      "A": "Finance Minister",
+      "B": "Prime Minister's Office",
+      "C": "Reserve Bank of India",
+      "D": "Finance Commission"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2019",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2019-prelims-q121",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2019,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 121,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "GST in India was implemented from",
+    "options": {
+      "A": "July, 2016",
+      "B": "July, 2017",
+      "C": "July, 2018",
+      "D": "July, 2015"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2019",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2019-prelims-q123",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2019,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 123,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "Appropriation Accounts of the Central Government are examined by",
+    "options": {
+      "A": "the Estimates Committee",
+      "B": "the Public Accounts Committee",
+      "C": "the Public Undertakings Committee",
+      "D": "the Joint Committee"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2019",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q094",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 94,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "Money Bills can be",
+    "options": {
+      "A": "invalid by Rajya Sabha.",
+      "B": "invalid by both the Houses.",
+      "C": "Rajya Sabha can reject the Money Bills.",
+      "D": "None of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q095",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 95,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "Provisions to financial bill is provided under",
+    "options": {
+      "A": "Article 110",
+      "B": "Article 115",
+      "C": "Article 117",
+      "D": "Article 119"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q098",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 98,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "Finance Commission consists of",
+    "options": {
+      "A": "five members",
+      "B": "four whole time members",
+      "C": "Chairman and four members",
+      "D": "A Chairman and three other members"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q104",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 104,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "The Comptroller and Auditor General (CAG) is appointed by",
+    "options": {
+      "A": "The President",
+      "B": "The Council of Ministers",
+      "C": "The Prime Minister",
+      "D": "The Speaker of Lok Sabha"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q109",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 109,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "Who was the first Vice-Chairman of NITI Aayog?",
+    "options": {
+      "A": "Dr. Rajiv Kumar",
+      "B": "Arvind Panagariya",
+      "C": "Arundhati Bhattacharya",
+      "D": "Rajnish Kumar"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q110",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 110,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "A Finance Commission is set up every five years by the President under",
+    "options": {
+      "A": "Art 250 of the Constitution.",
+      "B": "Art 280 of the Constitution.",
+      "C": "Art 281 of the Constitution.",
+      "D": "Art 251 of the Constitution."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q111",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 111,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "The Finance Commission is a",
+    "options": {
+      "A": "Constitutional Body",
+      "B": "Regulatory Body",
+      "C": "Statutory Body",
+      "D": "Non Statutory Body"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q112",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 112,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "The two full time members of the fifteenth Finance Commission include",
+    "options": {
+      "A": "Ramesh Chand and Ashok Lahiri",
+      "B": "Pinaki Chakraborty and Neelkanth Mishra",
+      "C": "Sajid Chinoy and Anoop Singh",
+      "D": "Shaktikanta Das and Anoop Singh"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q115",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 115,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "In the Budget Session which among the following is known as 'guillotine'?",
+    "options": {
+      "A": "General discussion on Budget.",
+      "B": "The Speaker puts all the outstanding demands to vote.",
+      "C": "The opposition expresses desire to bring a cut motion.",
+      "D": "The Demand for grants are cut by Re 1."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q116",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 116,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "Which of the following Government gets the stamp duty collected on promissory notes?",
+    "options": {
+      "A": "State Govt. 100%",
+      "B": "Central Govt. 100%",
+      "C": "State Govt. 50% and Central Govt. 50%",
+      "D": "State Govt. 25% and Central Govt. 75%"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q117",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 117,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "Who among the following is called the 'Guardian of the public purse' of India?",
+    "options": {
+      "A": "Comptroller and Auditor General",
+      "B": "Finance Minister",
+      "C": "Chairman of Public Accounts Committee",
+      "D": "Prime Minister"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q118",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 118,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "Who among the following is considered to be the custodian of the Nation's Finance?",
+    "options": {
+      "A": "Prime Minister",
+      "B": "Finance Minister",
+      "C": "Comptroller and Auditor General of India",
+      "D": "Reserve Bank of India"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q123",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 123,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "Which of the following are among the taxes levied exclusively by the Central Govt. and are mentioned in the Union List of the Seventh Schedule of the Constitution of India? (1) Corporation Tax (2) Taxes on advertisement in newspapers (3) Taxes on agricultural income (4) Taxes on consumption/sale of electricity",
+    "options": {
+      "A": "only 2",
+      "B": "only 4",
+      "C": "1 and 2",
+      "D": "3 and 4"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q124",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 124,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "The premises of India's Finance Ministry are also known as",
+    "options": {
+      "A": "East Block",
+      "B": "West Block",
+      "C": "North Block",
+      "D": "South Block"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q141",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 141,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "Under the Indian Constitution there is a restriction on the state to impose tax on Union property:",
+    "options": {
+      "A": "The statement is absolutely correct.",
+      "B": "The statement is correct but excluding movable property.",
+      "C": "The state can impose tax by legislation.",
+      "D": "Tax can be imposed by state subject to the consent of the Governor."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q143",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 143,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "The Union of India can levy tax on all kinds of a State property:",
+    "options": {
+      "A": "is by virtue of Art. 289 of the Constitution of India.",
+      "B": "by virtue of a statute passed in Parliament with consent of the State.",
+      "C": "by virtue of a statute passed in joint sitting of Parliament.",
+      "D": "is subject to the approval of The High Court of the State."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q144",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 144,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "In India the scheme of distribution of sources of revenue between the Centre and the States is based on the scheme laid down by",
+    "options": {
+      "A": "Government of India Act, 1935",
+      "B": "15th Amendment of the Constitution of India",
+      "C": "By resolution of Constitutional Assembly",
+      "D": "42nd Amendment of the Constitution of India"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q146",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 146,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "The Planning Commission of India was abolished on",
+    "options": {
+      "A": "January 1, 2014",
+      "B": "September 14, 2015",
+      "C": "October 2, 2015",
+      "D": "August 13, 2014"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q147",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 147,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "The conception that State cannot impose tax on Union property",
+    "options": {
+      "A": "was first held by American Supreme Court.",
+      "B": "was a recommendation of Planning Commission of India.",
+      "C": "was introduced by Parliament of India.",
+      "D": "is derived from Indian Independence Act."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q151",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 151,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "Licence fee can be regulatory when the activities for which a licence is given are required to be",
+    "options": {
+      "A": "regulated.",
+      "B": "regulated or controlled.",
+      "C": "controlled.",
+      "D": "None of the above."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q152",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 152,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "The violation of Article 265 of The Constitution of India is",
+    "options": {
+      "A": "violation of ordinary constitutional right.",
+      "B": "equal to violation of fundamental right.",
+      "C": "violation of fiscal statute.",
+      "D": "violation of specific tax legislation."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q153",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 153,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "The Maxim Quid Pro Quo applies to",
+    "options": {
+      "A": "tax and fee both",
+      "B": "fee",
+      "C": "tax",
+      "D": "all fees except court fees"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q154",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 154,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "There is nothing in Article 265 which prohibits the legislature to impose a tax twice on a thing",
+    "options": {
+      "A": "the above is a judge made law.",
+      "B": "is a part of statute.",
+      "C": "is not correct in the Indian context.",
+      "D": "is incorrect proposition of law."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q155",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 155,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "Which of the list of the Constitution of India does not include taxes?",
+    "options": {
+      "A": "Union list",
+      "B": "Cabinet list",
+      "C": "Concurrent list",
+      "D": "State list"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q161",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 161,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "A State is prohibited from imposing tax on consumption or sale of electricity supplied to the Govt. of India:",
+    "options": {
+      "A": "by virtue of normal obligation.",
+      "B": "by virtue of Article 32 and 226.",
+      "C": "by virtue of resolution of Inter State Council.",
+      "D": "by virtue of Art. 287 of the Constitution of India."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q163",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 163,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "The Finance Commission consists of",
+    "options": {
+      "A": "The Chairman and three other members",
+      "B": "The Chairman and five other members",
+      "C": "The Chairman and two other members",
+      "D": "The Chairman and four other members"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q168",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 168,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "The Finance (Miscellaneous Provision) Act, was enacted in the year",
+    "options": {
+      "A": "1951",
+      "B": "1952",
+      "C": "1953",
+      "D": "1950"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q174",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 174,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "The scheme of distribution of revenues under the Constitution of India shows",
+    "options": {
+      "A": "a clear tendency towards decentralisation.",
+      "B": "a clear tendency towards equal distribution.",
+      "C": "actually there is no such scheme in the Constitution of India.",
+      "D": "a clear tendency towards centralisation."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q175",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 175,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "The Constitution (Seventy third Amendment) Act, 1992 has vested in the Finance Commission:",
+    "options": {
+      "A": "Power in respect of Panchayats in the State.",
+      "B": "Power in respect of Municipalities in the State.",
+      "C": "Power in respect of the employees of Legislature.",
+      "D": "Power in respect of the expenditure on the Disaster Management."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q178",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 178,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "The Certificate to a Money Bill is signed by",
+    "options": {
+      "A": "The Prime Minister of India",
+      "B": "The Leader of Opposition of the House of the People",
+      "C": "The Finance Minister of India",
+      "D": "The Speaker of the House of the People"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q179",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 179,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "Provision of Abolition of Tax is a valid point to identify it as Money Bill is",
+    "options": {
+      "A": "a correct statement.",
+      "B": "a partially correct statement.",
+      "C": "a prescription of Indian Finance Act, 1961.",
+      "D": "subject to approval of the leader of the opposition."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q180",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 180,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "A Money Bill is initiated in",
+    "options": {
+      "A": "Lok Sabha",
+      "B": "Rajya Sabha",
+      "C": "either House",
+      "D": "Rajya Sabha with prior approval from Lok Sabha"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q181",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 181,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "During financial emergency the salary of the Judges of The Supreme Court",
+    "options": {
+      "A": "cannot be reduced.",
+      "B": "can be reduced.",
+      "C": "may be stopped.",
+      "D": "subject to special legislation."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q182",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 182,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "Financial emergency can be declared by",
+    "options": {
+      "A": "The President of India.",
+      "B": "The Governor of the Reserve Bank of India.",
+      "C": "The Finance Minister of India.",
+      "D": "The Finance Minister of India with consent from State Legislatures."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q183",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 183,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "\"The Contingency Fund of India\" can be established by",
+    "options": {
+      "A": "The Parliament",
+      "B": "The Finance Commission",
+      "C": "The Reserve Bank of India",
+      "D": "The Parliament with approval of the states."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q186",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 186,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "The Appropriation Bill is introduced in the",
+    "options": {
+      "A": "both Houses of the Parliament",
+      "B": "House of the People",
+      "C": "Council of State",
+      "D": "None of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q187",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 187,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "The qualifications of the members of Finance Commission are",
+    "options": {
+      "A": "prescribed by Art. 280 of the Constitution of India.",
+      "B": "determined by the Parliament by law.",
+      "C": "determined by the President of India.",
+      "D": "similar to that of a Supreme Court Judge."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q188",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 188,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "The dominant role in passing a Money Bill is vested in the",
+    "options": {
+      "A": "House of the People.",
+      "B": "Secretary of the Finance Department.",
+      "C": "The Comptroller and Auditor General of India.",
+      "D": "The Finance Minister."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q189",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 189,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "The recommendation on the principle which should govern the grants-in-aid of the revenues of the State out of the Consolidated Fund in India is made by",
+    "options": {
+      "A": "The legislature of the States.",
+      "B": "The Finance Commission.",
+      "C": "The Parliament of India.",
+      "D": "The Comptroller and Auditor General of India."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q192",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 192,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "The \"annual financial statement\" is caused to be laid before both the Houses of the Parliament by",
+    "options": {
+      "A": "The Finance Minister of India",
+      "B": "The Comptroller and Auditor General of India",
+      "C": "The President of India",
+      "D": "The Prime Minister of India"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q194",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 194,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "By virtue of Art. 292 of the Constitution of India the power enjoyed by the Union to borrow money on the security of the Consolidated Fund of India is",
+    "options": {
+      "A": "an unlimited power to borrow money.",
+      "B": "a limited power to borrow money.",
+      "C": "a power enjoyed subject to approval of States.",
+      "D": "a power enjoyed subject to approval of the Reserve Bank of India."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q195",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 195,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "The Comptroller and Auditor General of India submits its report to",
+    "options": {
+      "A": "the President of India",
+      "B": "the Speaker of the Parliament",
+      "C": "the Prime Minister of India",
+      "D": "the Governor of Reserve Bank of India"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q196",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 196,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "The Constitution (Seventh Amendment) Act, 1956 is made to make payment for the maintenance of Hindu Temples and Shrines from the consolidated fund of the state of",
+    "options": {
+      "A": "Jammu & Kashmir",
+      "B": "Assam & West Bengal",
+      "C": "Uttar Pradesh & Kashmir",
+      "D": "Kerala & Tamil Nadu"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q197",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 197,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "The Goods and Services Tax is a result of",
+    "options": {
+      "A": "123rd Amendment of the Constitution of India.",
+      "B": "112th Amendment of the Constitution of India.",
+      "C": "122nd Amendment of the Constitution of India.",
+      "D": "124th Amendment of the Constitution of India."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q200",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 200,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "The final authority to determine a Bill as Money Bill vests with",
+    "options": {
+      "A": "the Speaker of the Lok Sabha.",
+      "B": "the Leader of the Opposition.",
+      "C": "the Finance Minister of India.",
+      "D": "the Governor of the Reserve Bank of India."
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q029",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 29,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy, C&AG & Public Finance",
+    "question_text": "Who presides over the meetings of National Development Council?",
+    "options": {
+      "A": "Prime Minister",
+      "B": "Planning Minister",
+      "C": "Vice-President",
+      "D": "Cabinet Secretary"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q032",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 32,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy, C&AG & Public Finance",
+    "question_text": "Who appoints the Chairman and Members of Finance Commission?",
+    "options": {
+      "A": "Chairman, Rajya Sabha",
+      "B": "President",
+      "C": "Finance Minister",
+      "D": "Finance Secretary"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q042",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 42,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy, C&AG & Public Finance",
+    "question_text": "Which Committee of Parliament in India examines the Audit Report of Comptroller and Auditor General?",
+    "options": {
+      "A": "Estimates Committee",
+      "B": "Committee on Public Undertakings",
+      "C": "Assurance Committee",
+      "D": "Public Accounts Committee"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q044",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 44,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy, C&AG & Public Finance",
+    "question_text": "State Financial Corporations in India give assistance mainly to",
+    "options": {
+      "A": "only small scale industries",
+      "B": "only medium scale industries",
+      "C": "medium and small scale industries",
+      "D": "irrigation projects"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q051",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 51,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy, C&AG & Public Finance",
+    "question_text": "Which one of the following is the function of the Finance Commission?",
+    "options": {
+      "A": "Preparation of the Central Budget",
+      "B": "Assessing income-tax proceeds",
+      "C": "Determining the principles governing grants-in-aid to States",
+      "D": "Exercising control over Government expenditure"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q059",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 59,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy, C&AG & Public Finance",
+    "question_text": "Which Article in the Indian Constitution provides for the Finance Commission?",
+    "options": {
+      "A": "Article 323",
+      "B": "Article 280",
+      "C": "Article 256",
+      "D": "Article 378"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q064",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 64,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy, C&AG & Public Finance",
+    "question_text": "What is the most important source of gross domestic savings in India?",
+    "options": {
+      "A": "Private corporate sector savings",
+      "B": "Public sector savings",
+      "C": "Household sector savings",
+      "D": "Government revenue surpluses"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q066",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 66,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy, C&AG & Public Finance",
+    "question_text": "Which one of the following bodies regularly reviews the progress of the Five Year Plans?",
+    "options": {
+      "A": "National Development Council",
+      "B": "Planning Commission",
+      "C": "Cabinet Secretariat",
+      "D": "Union Cabinet"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q068",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 68,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy, C&AG & Public Finance",
+    "question_text": "Which of the following estimates the National Income in India?",
+    "options": {
+      "A": "Central Statistical Organization",
+      "B": "Reserve Bank of India",
+      "C": "National Income Committee",
+      "D": "Planning Commission"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q071",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 71,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy, C&AG & Public Finance",
+    "question_text": "In which year did the Finance Commission of India come into existence?",
+    "options": {
+      "A": "1947",
+      "B": "1948",
+      "C": "1951",
+      "D": "1961"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q074",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 74,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy, C&AG & Public Finance",
+    "question_text": "What is the full form of SEBI?",
+    "options": {
+      "A": "Stock Exchange Board of India",
+      "B": "Security Exchange Board of India",
+      "C": "Stock Exchange Business of India",
+      "D": "Small Entrepreneurship Board of India"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q077",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 77,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy, C&AG & Public Finance",
+    "question_text": "Which one of the following is not correct about NITI Aayog?",
+    "options": {
+      "A": "It was set up to replace the planning commission",
+      "B": "It has a full time chairman",
+      "C": "It was set up in Jan 2015",
+      "D": "It is based on the principle of cooperative federalism"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q079",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 79,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy, C&AG & Public Finance",
+    "question_text": "Who was the Chairman of the First Finance Commission of India that was appointed in 1951?",
+    "options": {
+      "A": "K. C. Neogy",
+      "B": "K. Santhanam",
+      "C": "Y. V. Reddy",
+      "D": "K. C. Pant"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q080",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 80,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy, C&AG & Public Finance",
+    "question_text": "Which concept of money supply is referred to as Broad Money by RBI?",
+    "options": {
+      "A": "$M_1$",
+      "B": "$M_2$",
+      "C": "$M_3$",
+      "D": "$M_0$"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q087",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 87,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy, C&AG & Public Finance",
+    "question_text": "Which Article in the Constitution of India provides for the post of Comptroller and Auditor General of India (CAG)?",
+    "options": {
+      "A": "Article 148",
+      "B": "Article 343",
+      "C": "Article 266",
+      "D": "Article 248"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q091",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 91,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy, C&AG & Public Finance",
+    "question_text": "What is the foundation of Indian economy?",
+    "options": {
+      "A": "Industry",
+      "B": "Agriculture",
+      "C": "Service sector",
+      "D": "Public sector"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q102",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 102,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy, C&AG & Public Finance",
+    "question_text": "Who decides whether a bill is a money bill or not?",
+    "options": {
+      "A": "Speaker of Lok Sabha",
+      "B": "Chairman of Rajya Sabha",
+      "C": "Prime Minister",
+      "D": "Minister of Parliamentary Affairs"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q106",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 106,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy, C&AG & Public Finance",
+    "question_text": "Who appoints the Chairman and members of Finance Commission?",
+    "options": {
+      "A": "Chairman, Rajya Sabha",
+      "B": "President",
+      "C": "Finance Minister",
+      "D": "Finance Secretary"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q107",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 107,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy, C&AG & Public Finance",
+    "question_text": "The First Five-Year Plan in India was launched in the year",
+    "options": {
+      "A": "1951",
+      "B": "1947",
+      "C": "1948",
+      "D": "1949"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q113",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 113,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy, C&AG & Public Finance",
+    "question_text": "The Comptroller and Auditor-General of India acts as the Chief Accountant and Auditor for the",
+    "options": {
+      "A": "Union Government",
+      "B": "State Governments",
+      "C": "Union and State Governments",
+      "D": "Neither Union nor State Governments"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q119",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 119,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy, C&AG & Public Finance",
+    "question_text": "In what way the Finance Commission can recommend to the Centre for transfer of resources to States?",
+    "options": {
+      "A": "Debts, subsidy and tax share",
+      "B": "Debt and subsidy",
+      "C": "Debt and tax share",
+      "D": "Subsidy and tax share"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q123",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 123,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy, C&AG & Public Finance",
+    "question_text": "The most suitable measure of India's economic growth is its",
+    "options": {
+      "A": "Gross Domestic Product",
+      "B": "Net Domestic Product",
+      "C": "Gross National Product",
+      "D": "Per Capita Real Income"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q126",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 126,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy, C&AG & Public Finance",
+    "question_text": "First Five-Year Plan was started in",
+    "options": {
+      "A": "1951-52",
+      "B": "1956-57",
+      "C": "1961-62",
+      "D": "1966-67"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q129",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 129,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy, C&AG & Public Finance",
+    "question_text": "Which bank gives long-term loan to farmers?",
+    "options": {
+      "A": "NABARD",
+      "B": "Land Development Bank",
+      "C": "SBI",
+      "D": "Rural Banks"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q131",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 131,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy, C&AG & Public Finance",
+    "question_text": "Which Five-Year Plan stated the objective of stabilizing the population growth as the central feature of economic planning?",
+    "options": {
+      "A": "Second",
+      "B": "Third",
+      "C": "Fourth",
+      "D": "Fifth"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q134",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 134,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy, C&AG & Public Finance",
+    "question_text": "The Largest public sector bank in India is",
+    "options": {
+      "A": "Central Bank",
+      "B": "State Bank of India",
+      "C": "Punjab National Bank",
+      "D": "Indian Overseas Bank"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q137",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 137,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy, C&AG & Public Finance",
+    "question_text": "Which of the following taxes is/are levied by the Union and collected and appropriated by the states?",
+    "options": {
+      "A": "Estate duties",
+      "B": "Stamp duties",
+      "C": "Taxes on newsprint",
+      "D": "Passenger and goods tax"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q139",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 139,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy, C&AG & Public Finance",
+    "question_text": "Reserve Bank of India was set up in",
+    "options": {
+      "A": "1935",
+      "B": "1949",
+      "C": "1951",
+      "D": "1955"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q145",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 145,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy, C&AG & Public Finance",
+    "question_text": "In India farm credit is regulated by",
+    "options": {
+      "A": "RBI",
+      "B": "SBI",
+      "C": "Union Government",
+      "D": "NABARD"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q157",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 157,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy, C&AG & Public Finance",
+    "question_text": "Which one of the following is not a feature of the Indian money market?",
+    "options": {
+      "A": "Existence of Indigenous bankers",
+      "B": "Seasonal stringency of money",
+      "C": "Developed commercial bill market",
+      "D": "Highly volatile call money market"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q158",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 158,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy, C&AG & Public Finance",
+    "question_text": "The Chairman of the Public Accounts Committee of the Parliament is appointed by",
+    "options": {
+      "A": "Speaker of Lok Sabha",
+      "B": "Prime Minister of India",
+      "C": "President of India",
+      "D": "Chairman of Rajya Sabha"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q163",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 163,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy, C&AG & Public Finance",
+    "question_text": "What is FEMA?",
+    "options": {
+      "A": "Foreign Exchange Management Act",
+      "B": "Foreign Exchequer Management Act",
+      "C": "Free Export Management Act",
+      "D": "Foreign Earnings Management Act"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q164",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 164,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy, C&AG & Public Finance",
+    "question_text": "The Central Government imposed a cess for 'Swachh Bharat' on Nov. 6, 2015. The rate of this cess is",
+    "options": {
+      "A": "0.20%",
+      "B": "0.25%",
+      "C": "0.05%",
+      "D": "0.50%"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q169",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 169,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy, C&AG & Public Finance",
+    "question_text": "Which is the most important source of earning for the Government of India?",
+    "options": {
+      "A": "Income Tax",
+      "B": "Excise Duty",
+      "C": "Service Tax",
+      "D": "Custom Duties"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q182",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 182,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy, C&AG & Public Finance",
+    "question_text": "Who is the nominator for Comptroller and Auditor General of India?",
+    "options": {
+      "A": "President of India",
+      "B": "Prime Minister of India",
+      "C": "Chief Justice of India",
+      "D": "Finance Minister of India"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q030",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 30,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy & Public Finance",
+    "question_text": "The average GDP growth rate of India during the Tenth Five Year Plan was",
+    "options": {
+      "A": "6.54%",
+      "B": "7.93%",
+      "C": "5.35%",
+      "D": "3.58%"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q033",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 33,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy & Public Finance",
+    "question_text": "Which one of the following is not an objective of Indian Planning?",
+    "options": {
+      "A": "Economic growth",
+      "B": "Self-reliance",
+      "C": "Modernization",
+      "D": "Population control"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q039",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 39,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy & Public Finance",
+    "question_text": "MGNREGS mandates participation of women by",
+    "options": {
+      "A": "50 per cent",
+      "B": "33 per cent",
+      "C": "40 per cent",
+      "D": "30 per cent"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q045",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 45,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy & Public Finance",
+    "question_text": "Domestic budgetary resources for plan finance in India include",
+    "options": {
+      "A": "Contribution of public enterprises",
+      "B": "Surplus from current revenues",
+      "C": "Private savings",
+      "D": "All of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q048",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 48,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy & Public Finance",
+    "question_text": "To improve competitiveness the Special Economic Zones get from the government",
+    "options": {
+      "A": "Subsidies",
+      "B": "Special tax benefits",
+      "C": "Investment incentives",
+      "D": "Export incentives"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q052",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 52,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy & Public Finance",
+    "question_text": "The Deputy Chairman of the Planning Commission enjoys the same rank of",
+    "options": {
+      "A": "a member of Rajya Sabha",
+      "B": "a Cabinet Minister",
+      "C": "the Speaker",
+      "D": "none of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q053",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 53,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy & Public Finance",
+    "question_text": "The Eleventh Plan's focus on inclusive growth has resulted in great attention to",
+    "options": {
+      "A": "Micro and Small industries",
+      "B": "Heavy and basic industries",
+      "C": "Electronic software industries",
+      "D": "Engineering industries"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q060",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 60,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy & Public Finance",
+    "question_text": "The Railway Budget was separated from the Central Budget in the year",
+    "options": {
+      "A": "1920",
+      "B": "1921",
+      "C": "1922",
+      "D": "1923"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q061",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 61,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy & Public Finance",
+    "question_text": "The industrial growth rate achieved in the Tenth Five Year Plan was",
+    "options": {
+      "A": "4.3%",
+      "B": "9.2%",
+      "C": "7.7%",
+      "D": "8.5%"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q065",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 65,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy & Public Finance",
+    "question_text": "Choose the correct name of the committee headed by the economist which recommended total decontrol of oil and petroleum products and complete withdrawal of subsidy from the sector.",
+    "options": {
+      "A": "D. R. Gadgil Committee",
+      "B": "Tendulkar Committee",
+      "C": "Kirit Parikh Committee",
+      "D": "Arjun Sengupta Committee"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q067",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 67,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy & Public Finance",
+    "question_text": "The projected unemployment rate at the end of the Eleventh Five Year Plan is",
+    "options": {
+      "A": "8.28%",
+      "B": "8.36%",
+      "C": "4.83%",
+      "D": "1.12%"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q072",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 72,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy & Public Finance",
+    "question_text": "Reservation for the scheduled castes and scheduled tribes in the services has been provided in the Indian Constitution under",
+    "options": {
+      "A": "Article 315",
+      "B": "Article 375",
+      "C": "Article 365",
+      "D": "Article 335"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q080",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 80,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy & Public Finance",
+    "question_text": "Which State of the following has adopted VAT (Value Added Tax) w.e.f. January 1, 2007?",
+    "options": {
+      "A": "Tamil Nadu",
+      "B": "Uttar Pradesh",
+      "C": "Gujarat",
+      "D": "Goa"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q081",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 81,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy & Public Finance",
+    "question_text": "Board for Industrial and Financial Reconstruction (BIFR) was set up in terms of provisions of which Act?",
+    "options": {
+      "A": "Companies Act (Amended), 2002",
+      "B": "The Sick Industrial Companies Act, 1985",
+      "C": "Industries (Development and Regulation) Act, 1951",
+      "D": "None of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q086",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 86,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy & Public Finance",
+    "question_text": "Which Committee was appointed by the Government of India to introduce banking sector reforms quite in time with overall economic reforms programme?",
+    "options": {
+      "A": "Chakravarty Committee",
+      "B": "Narasimham Committee",
+      "C": "Rangarajan Committee",
+      "D": "None of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q088",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 88,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy & Public Finance",
+    "question_text": "NABARD was established on the recommendation of",
+    "options": {
+      "A": "Public Accounts Committee",
+      "B": "Shivaraman Committee",
+      "C": "Narasimham Committee",
+      "D": "None of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q092",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 92,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy & Public Finance",
+    "question_text": "What is the present share of manufactured products in the total basket of Indian exports?",
+    "options": {
+      "A": "45.3%",
+      "B": "51.2%",
+      "C": "68.6%",
+      "D": "71.5%"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q097",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 97,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy & Public Finance",
+    "question_text": "VAT is imposed",
+    "options": {
+      "A": "Directly on consumer",
+      "B": "On final stage of production",
+      "C": "On first stage of production",
+      "D": "On all stages between production and final sale"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q098",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 98,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy & Public Finance",
+    "question_text": "Name the economist who for the first time undertook a division of an economy into three component parts - agriculture and allied activities, manufacturing and mining and services.",
+    "options": {
+      "A": "Adam Smith",
+      "B": "Colin Clark",
+      "C": "Simon Kuznets",
+      "D": "Amartya Sen"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q107",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 107,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy & Public Finance",
+    "question_text": "Which of the following is a better measure of economic development?",
+    "options": {
+      "A": "Employment",
+      "B": "Size of exports",
+      "C": "Rural consumption",
+      "D": "National Income"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q112",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 112,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy & Public Finance",
+    "question_text": "Which factor you consider most important for industrial development in India?",
+    "options": {
+      "A": "Emergence of an independent capitalist class",
+      "B": "Non-interference on the part of Government in industrial development",
+      "C": "A fully competitive environment in the market",
+      "D": "Availability of sufficient capital"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q114",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 114,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy & Public Finance",
+    "question_text": "The largest percentage of National Income in India is",
+    "options": {
+      "A": "Service Sector",
+      "B": "Agriculture",
+      "C": "Industrial Sector",
+      "D": "Trade Sector"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q123",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 123,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy & Public Finance",
+    "question_text": "In which year EURO was adopted as the official currency of the European Union countries?",
+    "options": {
+      "A": "2000",
+      "B": "2001",
+      "C": "2002",
+      "D": "2003"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q126",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 126,
+    "subject": "Auditing & Public Finance",
+    "topic": "Auditing & Company Law",
+    "question_text": "The company auditor acts as",
+    "options": {
+      "A": "an employee of the company",
+      "B": "an agent of the government",
+      "C": "an agent of the share-holders",
+      "D": "an agent of the Directors"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q128",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 128,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy & Public Finance",
+    "question_text": "Who is the inventor of liquidity preference theory?",
+    "options": {
+      "A": "Keynes",
+      "B": "Adam Smith",
+      "C": "Schumpeter",
+      "D": "Peter F. Drucker"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q137",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 137,
+    "subject": "Auditing & Public Finance",
+    "topic": "Auditing & Company Law",
+    "question_text": "The name of the learned Judge in the case of 'The Kingston Cotton Mill Co. Ltd. 1896' was",
+    "options": {
+      "A": "Lindley",
+      "B": "Lopes",
+      "C": "Lord Denning",
+      "D": "Holmes"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q138",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 138,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy & Public Finance",
+    "question_text": "Which Commission appointed by the Government of India has recently recommended the reservation of jobs for the minority Community?",
+    "options": {
+      "A": "Sachar Commission",
+      "B": "Sarkaria Commission",
+      "C": "Mr. Justice Ranganath Misra Commission",
+      "D": "Minority Welfare Commission"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q143",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 143,
+    "subject": "Auditing & Public Finance",
+    "topic": "Auditing & Company Law",
+    "question_text": "ICAI was established in the year",
+    "options": {
+      "A": "1956",
+      "B": "1961",
+      "C": "1949",
+      "D": "1950"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q146",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 146,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy & Public Finance",
+    "question_text": "What is the objective of introducing National Rural Employment Guarantee Scheme?",
+    "options": {
+      "A": "To ensure employment to all the able-bodied citizens of India in rural areas for 100 days a year",
+      "B": "To provide employment in the organised industries of India",
+      "C": "To provide employment in urban areas of India",
+      "D": "None of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q151",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 151,
+    "subject": "Auditing & Public Finance",
+    "topic": "Auditing & Company Law",
+    "question_text": "AAS 28 deals with",
+    "options": {
+      "A": "Treatment of contingent liability",
+      "B": "Valuation of intangibles",
+      "C": "Form and content of audit report",
+      "D": "Form and content of audit certificate"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q170",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 170,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy & Public Finance",
+    "question_text": "Reservation of seats in educational institutions in favour of Scheduled Castes and Scheduled Tribes is governed by",
+    "options": {
+      "A": "Article 15(4)",
+      "B": "Article 16(4)",
+      "C": "Article 23",
+      "D": "Both A and B"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "auditing_public_finance"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q172",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 172,
+    "subject": "Auditing & Public Finance",
+    "topic": "Indian Economy & Public Finance",
+    "question_text": "Who has the Constitutional authority to decide tax share in India?",
+    "options": {
+      "A": "Union Cabinet",
+      "B": "Planning Commission",
+      "C": "Finance Minister",
+      "D": "Finance Commission"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
       "prelims",
       "auditing_public_finance"
     ]

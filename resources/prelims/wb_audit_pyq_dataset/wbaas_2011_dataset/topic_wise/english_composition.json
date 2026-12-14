@@ -1,0 +1,652 @@
+[
+  {
+    "id": "wbaas-2011-prelims-q001",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 1,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Choose the correct preposition to fill up the gap: He has given ___ the ghost.",
+    "options": {
+      "A": "for",
+      "B": "with",
+      "C": "before",
+      "D": "up"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q002",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 2,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Choose the correct preposition to fill up the gap: The patient is ___ an ace of death.",
+    "options": {
+      "A": "through",
+      "B": "upon",
+      "C": "within",
+      "D": "down"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q003",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 3,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Choose the correct preposition to fill up the gap: There is no one here I can confide ___.",
+    "options": {
+      "A": "in",
+      "B": "to",
+      "C": "for",
+      "D": "with"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q004",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 4,
+    "subject": "English Composition",
+    "topic": "One-Word Substitution & Vocabulary",
+    "question_text": "Attempt one-word substitution: A state of complete continence is",
+    "options": {
+      "A": "maidenhood",
+      "B": "matriarchy",
+      "C": "celibacy",
+      "D": "censorious"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q005",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 5,
+    "subject": "English Composition",
+    "topic": "One-Word Substitution & Vocabulary",
+    "question_text": "Attempt one-word substitution: One who knows everything is",
+    "options": {
+      "A": "omniscient",
+      "B": "omnipotent",
+      "C": "ambivalent",
+      "D": "consistent"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q006",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 6,
+    "subject": "English Composition",
+    "topic": "One-Word Substitution & Vocabulary",
+    "question_text": "Attempt one-word substitution: The art of good eating is called",
+    "options": {
+      "A": "physiognomy",
+      "B": "gastronomy",
+      "C": "monogamy",
+      "D": "astronomy"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q007",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 7,
+    "subject": "English Composition",
+    "topic": "Synonyms & Meaning in Context",
+    "question_text": "Choose the word nearest in meaning to the underlined part of the sentence: After considering all the facts, the experienced judge exonerated the accused.",
+    "options": {
+      "A": "exhibited",
+      "B": "exculpated",
+      "C": "exhumed",
+      "D": "examined"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q008",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 8,
+    "subject": "English Composition",
+    "topic": "Synonyms & Meaning in Context",
+    "question_text": "Choose the word nearest in meaning to the underlined part of the sentence: On their way to the village they were lost in the quagmire.",
+    "options": {
+      "A": "hog",
+      "B": "log",
+      "C": "fog",
+      "D": "bog"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q009",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 9,
+    "subject": "English Composition",
+    "topic": "Synonyms & Meaning in Context",
+    "question_text": "Choose the word nearest in meaning to the underlined part of the sentence: The officer felt no qualms about borrowing money from his subordinate.",
+    "options": {
+      "A": "misgivings",
+      "B": "inconveniences",
+      "C": "bars",
+      "D": "difficulties"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q010",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 10,
+    "subject": "English Composition",
+    "topic": "Synonyms & Meaning in Context",
+    "question_text": "Choose the word nearest in meaning to the underlined part of the sentence: That indeed was a prodigious performance.",
+    "options": {
+      "A": "profitable",
+      "B": "wonderful",
+      "C": "nervous",
+      "D": "ferocious"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q011",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 11,
+    "subject": "English Composition",
+    "topic": "Word Forms & Grammatical Roots",
+    "question_text": "Detect the correct grammatical root of the underlined word: Gubernatorial is the adjectival form of",
+    "options": {
+      "A": "government",
+      "B": "governor",
+      "C": "gaberdine",
+      "D": "armageddon"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q012",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 12,
+    "subject": "English Composition",
+    "topic": "Word Forms & Grammatical Roots",
+    "question_text": "Detect the correct grammatical root of the underlined word: Vernal is the adjectival form of",
+    "options": {
+      "A": "summer",
+      "B": "autumn",
+      "C": "winter",
+      "D": "spring"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q013",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 13,
+    "subject": "English Composition",
+    "topic": "Word Forms & Grammatical Roots",
+    "question_text": "Detect the correct grammatical root of the underlined word: Stupefy is the verbal form of",
+    "options": {
+      "A": "stupor",
+      "B": "stupid",
+      "C": "subtlety",
+      "D": "stoppage"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q014",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 14,
+    "subject": "English Composition",
+    "topic": "Word Forms & Grammatical Roots",
+    "question_text": "Detect the correct grammatical root of the underlined word: Kitchen is the nominal form of",
+    "options": {
+      "A": "cutlery",
+      "B": "cubicle",
+      "C": "culinary",
+      "D": "cylindrical"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q015",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 15,
+    "subject": "English Composition",
+    "topic": "Word Forms & Grammatical Roots",
+    "question_text": "Detect the correct grammatical root of the underlined word: Tongue is the nominal form of",
+    "options": {
+      "A": "linguistic",
+      "B": "literal",
+      "C": "lateral",
+      "D": "lingual"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q016",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 16,
+    "subject": "English Composition",
+    "topic": "Synonyms & Antonyms",
+    "question_text": "Choose the word nearest in meaning to the opposite of the underlined part of the sentence: Be humble and submissive if you wish to prosper in life.",
+    "options": {
+      "A": "haughty",
+      "B": "modest",
+      "C": "hefty",
+      "D": "hasty"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q017",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 17,
+    "subject": "English Composition",
+    "topic": "Synonyms & Antonyms",
+    "question_text": "Choose the word nearest in meaning to the opposite of the underlined part of the sentence: Where ignorance is bliss, it is folly to be wise.",
+    "options": {
+      "A": "profundity",
+      "B": "prudence",
+      "C": "wisdom",
+      "D": "knowledge"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q018",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 18,
+    "subject": "English Composition",
+    "topic": "Synonyms & Antonyms",
+    "question_text": "Choose the word nearest in meaning to the opposite of the underlined part of the sentence: He was eager to reach the pinnacle of glory by fair means or foul.",
+    "options": {
+      "A": "zenith",
+      "B": "acme",
+      "C": "threshold",
+      "D": "nadir"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q019",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 19,
+    "subject": "English Composition",
+    "topic": "Idioms & Phrases",
+    "question_text": "Choose appropriate phrase to replace the underlined one: Property was the bone of contention between the two brothers.",
+    "options": {
+      "A": "apple of one's eye",
+      "B": "apple of discord",
+      "C": "bad blood",
+      "D": "blue blood"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q020",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 20,
+    "subject": "English Composition",
+    "topic": "Idioms & Phrases",
+    "question_text": "Choose appropriate phrase to replace the underlined one: The scheme ended in smoke for want of foresight.",
+    "options": {
+      "A": "fell flat",
+      "B": "won the laurels",
+      "C": "fell through",
+      "D": "won the palm"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q021",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 21,
+    "subject": "English Composition",
+    "topic": "Sentence Completion & Vocabulary",
+    "question_text": "Fill in the blank with appropriate word: He has amassed a huge amount by working in ___ with a rake.",
+    "options": {
+      "A": "collision",
+      "B": "coalition",
+      "C": "collation",
+      "D": "collusion"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q022",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 22,
+    "subject": "English Composition",
+    "topic": "Sentence Completion & Vocabulary",
+    "question_text": "Fill in the blank with appropriate word: The idol was safely placed on the ___.",
+    "options": {
+      "A": "alter",
+      "B": "altar",
+      "C": "babbling brook",
+      "D": "cloudy canopy"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q023",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 23,
+    "subject": "English Composition",
+    "topic": "Sentence Completion & Vocabulary",
+    "question_text": "Fill in the blank with appropriate word: You had to keep mum lest he ___ be angry with you.",
+    "options": {
+      "A": "may",
+      "B": "would",
+      "C": "should",
+      "D": "might"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q024",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 24,
+    "subject": "English Composition",
+    "topic": "Idioms & Phrases",
+    "question_text": "Choose the most appropriate word/phrase in place of the underlined one: By dint of their good deeds they have been able to make amends for their sinful past.",
+    "options": {
+      "A": "consolidate",
+      "B": "cater",
+      "C": "co-operate",
+      "D": "compensate"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "english_composition"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q025",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 25,
+    "subject": "English Composition",
+    "topic": "Idioms & Phrases",
+    "question_text": "Choose the most appropriate word/phrase in place of the underlined one: He has spent a whole year in pursuit of his career and lost a large sum into the bargain.",
+    "options": {
+      "A": "through negotiation",
+      "B": "in addition",
+      "C": "in thought of profit and loss",
+      "D": "higgling and haggling"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "english_composition"
+    ]
+  }
+]

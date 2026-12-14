@@ -21,8 +21,8 @@ interface NavbarProps {
 
 export const Navbar: React.FC<NavbarProps> = ({ theme, onToggleTheme }) => {
   const [mobileOpen, setMobileOpen] = useState(false);
-  const { keyedCount, questions } = useExamData();
-  const totalCount = questions.length || 400;
+  const { manifest, keyedCount, questions } = useExamData();
+  const totalCount = manifest?.total_questions ?? questions.length;
 
   const navItems = [
     { to: '/', label: 'Dashboard', icon: LayoutDashboard, end: true },

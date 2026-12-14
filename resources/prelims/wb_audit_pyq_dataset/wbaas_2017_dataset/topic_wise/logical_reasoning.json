@@ -1,0 +1,158 @@
+[
+  {
+    "id": "wbaas-2017-prelims-q173",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 173,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "Find out the missing term in the series: 1, 1, 2, 3, 5, 8, ___, 21, 34, 55",
+    "options": {
+      "A": "13",
+      "B": "12",
+      "C": "9",
+      "D": "11"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q177",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 177,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "The next term in the series BDF, CFI, DHL, ___ is",
+    "options": {
+      "A": "EGI",
+      "B": "EGK",
+      "C": "EJI",
+      "D": "EJO"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q185",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 185,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "Choose the correct option: Number : Mathematics :: Notes : ?",
+    "options": {
+      "A": "Currency",
+      "B": "Language",
+      "C": "Music",
+      "D": "Teacher"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q190",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 190,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "Choose the one which is different from the rest:",
+    "options": {
+      "A": "Conscience",
+      "B": "Morality",
+      "C": "Conduct",
+      "D": "Weight"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q191",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 191,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "Five English letters are so standing that they form a circle. R is between X and T. S is to left of Y and X to the left of S. Who is to the right of R?",
+    "options": {
+      "A": "Y",
+      "B": "X",
+      "C": "T",
+      "D": "R"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q198",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 198,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "The diagram that represents the relationship among the following: Library, Books, Magazines is [Venn diagram options (A), (B), (C), (D)]",
+    "options": {
+      "A": "Diagram (A)",
+      "B": "Diagram (B)",
+      "C": "Diagram (C)",
+      "D": "Diagram (D)"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": true,
+    "tags": [
+      "2017",
+      "prelims",
+      "logical_reasoning"
+    ]
+  }
+]

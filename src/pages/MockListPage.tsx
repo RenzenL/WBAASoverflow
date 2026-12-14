@@ -171,8 +171,8 @@ export const MockListPage: React.FC = () => {
 
         {mockResults.length === 0 ? (
           <div className="rounded-xl border border-dashed border-slate-300 dark:border-slate-700 p-8 text-center text-sm text-slate-500 dark:text-slate-400">
-            No completed mock tests yet. Start either the 2020 or 2022 PYQ paper above to track
-            your scores and subject-wise accuracy.
+            No completed mock tests yet. Start any of the {manifest?.tests.length ?? 0} PYQ papers
+            above to track your scores and subject-wise accuracy.
           </div>
         ) : (
           <div className="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 overflow-x-auto">

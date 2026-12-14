@@ -1,0 +1,418 @@
+[
+  {
+    "id": "wbaas-2015-prelims-q035",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 35,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting & Taxation",
+    "question_text": "A contingent asset",
+    "options": {
+      "A": "should be recognized",
+      "B": "should not be recognized",
+      "C": "should be treated in the Trading A/c",
+      "D": "should be treated in the balance sheet"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q036",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 36,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting & Taxation",
+    "question_text": "If a contingency results in loss then it is prudent to",
+    "options": {
+      "A": "provide for that loss in the financial statements",
+      "B": "not treat it",
+      "C": "treat it partially",
+      "D": "provide for that loss when it actually occurs"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q076",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 76,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting & Taxation",
+    "question_text": "When several assets are purchased for a consolidated price, the consideration is apportioned to the various assets on a fair basis as determined by",
+    "options": {
+      "A": "Competent valuers",
+      "B": "Accountants",
+      "C": "Auditors",
+      "D": "Directors"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q086",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 86,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting & Taxation",
+    "question_text": "Accounting for Fixed Assets is stated in Accounting Standard",
+    "options": {
+      "A": "9",
+      "B": "10",
+      "C": "2",
+      "D": "1"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q092",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 92,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting & Taxation",
+    "question_text": "Which of the following is not included in the definition of revenue as per Accounting Standard 9?",
+    "options": {
+      "A": "Sale of goods",
+      "B": "rendering services",
+      "C": "royalty",
+      "D": "sales tax"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q101",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 101,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting & Taxation",
+    "question_text": "In the current year, unabsorbed depreciation can be set off against",
+    "options": {
+      "A": "any head of income",
+      "B": "income from house property",
+      "C": "income from other sources",
+      "D": "None of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q120",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 120,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "Contribution minus Fixed Cost results in",
+    "options": {
+      "A": "loss",
+      "B": "profit",
+      "C": "margin of safety",
+      "D": "PVR"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q136",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 136,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "At break even point 'Loss' is",
+    "options": {
+      "A": "negative",
+      "B": "positive",
+      "C": "partial",
+      "D": "zero"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q142",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 142,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "In a linear cost function",
+    "options": {
+      "A": "fixed costs remain constant",
+      "B": "variable costs remain constant in total",
+      "C": "profit remains constant",
+      "D": "total contribution remains constant"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q150",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 150,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "The excess of an organization's expected future sales above the break even point is",
+    "options": {
+      "A": "Break even sales",
+      "B": "Margin of safety",
+      "C": "Profit",
+      "D": "Contribution"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q153",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 153,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting & Taxation",
+    "question_text": "The process of writing off intangible assets is called",
+    "options": {
+      "A": "Depreciation",
+      "B": "Amortization",
+      "C": "Appreciation",
+      "D": "Carry forward"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q167",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 167,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "If we divide the contribution margin by profit, it will result in",
+    "options": {
+      "A": "degree of financial leverage",
+      "B": "loss",
+      "C": "margin of safety",
+      "D": "degree of operating leverage"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q181",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 181,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Management",
+    "question_text": "Cost of equity share is",
+    "options": {
+      "A": "Cost of retained earnings + floatation cost",
+      "B": "Cost of retained earnings - floatation cost",
+      "C": "Cost of retained earnings",
+      "D": "Floatation cost"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q188",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 188,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Management",
+    "question_text": "As per the Net Income approach of capital structure theory, cost of equity is",
+    "options": {
+      "A": "equal to cost of debt",
+      "B": "less than cost of debt",
+      "C": "greater than cost of debt",
+      "D": "equal to cost of retained earnings"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q197",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 197,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting & Taxation",
+    "question_text": "Which one is not a convention of accounting?",
+    "options": {
+      "A": "Conservatism",
+      "B": "Consistency",
+      "C": "Materiality",
+      "D": "Cost concept"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2015-prelims-q198",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2015,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 198,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting & Taxation",
+    "question_text": "The difference in the trial balance is put temporarily in the",
+    "options": {
+      "A": "Suspense Account",
+      "B": "Profit & Loss Account",
+      "C": "Profit & Loss Appropriation Account",
+      "D": "Trading Account"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2015",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  }
+]

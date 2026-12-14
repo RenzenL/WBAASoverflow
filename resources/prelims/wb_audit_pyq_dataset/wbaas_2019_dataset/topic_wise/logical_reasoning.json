@@ -1,0 +1,132 @@
+[
+  {
+    "id": "wbaas-2019-prelims-q063",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2019,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 63,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "Rajiv is the brother of Atul; Sonia is the sister of Sunil; Atul is the son of Sonia. How is Rajiv related to Sonia?",
+    "options": {
+      "A": "Nephew",
+      "B": "Son",
+      "C": "Brother",
+      "D": "Father"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2019",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2019-prelims-q064",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2019,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 64,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "What is found once in tea, twice in coffee but not in milk?",
+    "options": {
+      "A": "Cream",
+      "B": "Water",
+      "C": "Sugar",
+      "D": "'e'"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2019",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2019-prelims-q067",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2019,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 67,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "Shoe : Leather :: Highway : ?",
+    "options": {
+      "A": "Passage",
+      "B": "Road",
+      "C": "Asphalt",
+      "D": "Trail"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2019",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2019-prelims-q111",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2019,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 111,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "Find the odd one out of the following:",
+    "options": {
+      "A": "Maize",
+      "B": "Wheat",
+      "C": "Rice",
+      "D": "Sugarcane"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2019",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2019-prelims-q114",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2019,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 114,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "Shout : Whisper :: Run : ?",
+    "options": {
+      "A": "Stay",
+      "B": "Stand",
+      "C": "Walk",
+      "D": "Hop"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2019",
+      "prelims",
+      "logical_reasoning"
+    ]
+  }
+]

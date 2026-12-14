@@ -61,8 +61,13 @@ export const MathText: React.FC<MathTextProps> = React.memo(({ text, className =
         return <React.Fragment key={idx}>{seg.content}</React.Fragment>;
       }
       const displayMode = seg.type === 'display-math';
+      // Escape unescaped underscores inside \text{...} (e.g. \text{ ___ } in fill-in-the-blank series)
+      const safeLatex = seg.content.replace(/\\text\{([^{}]*)\}/g, (_, inner: string) => {
+        const escaped = inner.replace(/(?<!\\)_/g, '\\_');
+        return `\\text{${escaped}}`;
+      });
       try {
-        const html = katex.renderToString(seg.content, {
+        const html = katex.renderToString(safeLatex, {
           displayMode,
           throwOnError: false,
           strict: 'ignore',

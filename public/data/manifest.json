@@ -1,7 +1,27 @@
 {
   "exam": "West Bengal Audit & Accounts Service (WBAAS) Prelims",
-  "total_questions": 400,
+  "total_questions": 1600,
   "tests": [
+    {
+      "id": "wbaas-2022-prelims",
+      "year": 2022,
+      "series": "C",
+      "questions": 200,
+      "duration_minutes": 150,
+      "full_marks": 200,
+      "negative_marking": 0.333,
+      "file": "full_tests/wbaas_2022_prelims.json"
+    },
+    {
+      "id": "wbaas-2021-prelims",
+      "year": 2021,
+      "series": "A",
+      "questions": 200,
+      "duration_minutes": 150,
+      "full_marks": 200,
+      "negative_marking": 0.333,
+      "file": "full_tests/wbaas_2021_prelims.json"
+    },
     {
       "id": "wbaas-2020-prelims",
       "year": 2020,
@@ -13,74 +33,138 @@
       "file": "full_tests/wbaas_2020_prelims.json"
     },
     {
-      "id": "wbaas-2022-prelims",
-      "year": 2022,
+      "id": "wbaas-2019-prelims",
+      "year": 2019,
+      "series": "A",
+      "questions": 200,
+      "duration_minutes": 150,
+      "full_marks": 200,
+      "negative_marking": 0.333,
+      "file": "full_tests/wbaas_2019_prelims.json"
+    },
+    {
+      "id": "wbaas-2018-prelims",
+      "year": 2018,
+      "series": "A",
+      "questions": 200,
+      "duration_minutes": 150,
+      "full_marks": 200,
+      "negative_marking": 0.333,
+      "file": "full_tests/wbaas_2018_prelims.json"
+    },
+    {
+      "id": "wbaas-2017-prelims",
+      "year": 2017,
+      "series": "D",
+      "questions": 200,
+      "duration_minutes": 150,
+      "full_marks": 200,
+      "negative_marking": 0.333,
+      "file": "full_tests/wbaas_2017_prelims.json"
+    },
+    {
+      "id": "wbaas-2015-prelims",
+      "year": 2015,
       "series": "C",
       "questions": 200,
       "duration_minutes": 150,
       "full_marks": 200,
       "negative_marking": 0.333,
-      "file": "full_tests/wbaas_2022_prelims.json"
+      "file": "full_tests/wbaas_2015_prelims.json"
+    },
+    {
+      "id": "wbaas-2011-prelims",
+      "year": 2011,
+      "series": "C",
+      "questions": 200,
+      "duration_minutes": 150,
+      "full_marks": 200,
+      "negative_marking": 0.333,
+      "file": "full_tests/wbaas_2011_prelims.json"
     }
   ],
   "subjects": {
-    "English Composition": {
-      "total": 101,
-      "file": "topic_wise/english_composition.json",
-      "topics": {
-        "Grammar, Prepositions & Usage": 40,
-        "Voice, Narration & Transformation": 24,
-        "One-Word Substitution & Vocabulary": 13,
-        "Phrasal Verbs": 13,
-        "Synonyms & Antonyms": 7,
-        "Idioms & Phrases": 4
-      }
-    },
     "General Studies & Current Affairs": {
-      "total": 82,
+      "total": 521,
       "file": "topic_wise/general_studies_current_affairs.json",
       "topics": {
-        "Static GK & Miscellaneous": 29,
-        "Geography & Environment": 21,
-        "Indian History": 21,
-        "Current Affairs": 11
+        "Indian History": 106,
+        "Static GK & Science": 100,
+        "Geography & Environment": 99,
+        "Indian Polity & Constitution": 97,
+        "Current Affairs": 80,
+        "Static GK & Miscellaneous": 39
+      }
+    },
+    "English Composition": {
+      "total": 351,
+      "file": "topic_wise/english_composition.json",
+      "topics": {
+        "Grammar, Prepositions & Usage": 122,
+        "Voice, Narration & Transformation": 46,
+        "One-Word Substitution & Vocabulary": 44,
+        "Idioms & Phrases": 40,
+        "Synonyms & Antonyms": 38,
+        "Phrasal Verbs": 21,
+        "Synonyms & Meaning in Context": 13,
+        "Word Forms & Grammatical Roots": 10,
+        "Sentence Completion & Vocabulary": 8,
+        "Sentence Completion": 5,
+        "Spelling & Vocabulary": 4
       }
     },
     "Accounting & Financial Management": {
-      "total": 73,
+      "total": 276,
       "file": "topic_wise/accounting_financial_management.json",
       "topics": {
-        "Ratio Analysis & Financial Management": 25,
-        "Financial Accounting": 19,
-        "Cost & Management Accounting": 17,
-        "Corporate Accounting": 12
-      }
-    },
-    "Business Mathematics & Statistics": {
-      "total": 67,
-      "file": "topic_wise/business_mathematics_statistics.json",
-      "topics": {
-        "Statistics & Probability": 32,
-        "Algebra, Matrices & Calculus": 17,
-        "Combinatorics, Binomial & Sets": 12,
-        "Commercial Math & Annuities": 6
+        "Financial Accounting": 99,
+        "Cost & Management Accounting": 95,
+        "Ratio Analysis & Financial Management": 41,
+        "Corporate Accounting": 12,
+        "Financial Accounting & Taxation": 9,
+        "Corporate Accounting & Finance": 6,
+        "Financial & Corporate Accounting": 6,
+        "Company Law & Management": 3,
+        "Taxation": 3,
+        "Financial Management": 2
       }
     },
     "Auditing & Public Finance": {
-      "total": 67,
+      "total": 208,
       "file": "topic_wise/auditing_public_finance.json",
       "topics": {
+        "C&AG, Finance Commission & Public Finance": 64,
+        "Indian Economy, C&AG & Public Finance": 35,
+        "Indian Economy & Public Finance": 28,
         "C&AG & DPC Act 1971": 26,
         "Finance Commission": 19,
         "NITI Aayog": 15,
-        "Union Budget & Public Finance": 7
+        "C&AG, Budget & Public Finance": 10,
+        "Union Budget & Public Finance": 7,
+        "Auditing & Company Law": 4
+      }
+    },
+    "Business Mathematics & Statistics": {
+      "total": 205,
+      "file": "topic_wise/business_mathematics_statistics.json",
+      "topics": {
+        "Statistics & Probability": 79,
+        "Combinatorics, Binomial & Sets": 35,
+        "Commercial Math & Annuities": 24,
+        "Algebra, Ratios & Arithmetic": 18,
+        "Algebra, Matrices & Calculus": 17,
+        "Algebra, Series & Ratios": 12,
+        "Algebra, Matrices & Sets": 8,
+        "Algebra, Series & Logarithms": 5,
+        "Arithmetic & Quantitative Aptitude": 4,
+        "Commercial Math & Arithmetic": 3
       }
     },
     "Logical Reasoning": {
-      "total": 10,
+      "total": 39,
       "file": "topic_wise/logical_reasoning.json",
       "topics": {
-        "Series, Puzzles & Reasoning": 10
+        "Series, Puzzles & Reasoning": 39
       }
     }
   }

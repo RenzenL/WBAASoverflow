@@ -1,83 +1,5 @@
 [
   {
-    "id": "wbaas-2020-prelims-q074",
-    "exam": "WB Audit & Accounts Service",
-    "year": 2020,
-    "paper": "Prelims",
-    "series": "B",
-    "question_number": 74,
-    "subject": "Logical Reasoning",
-    "topic": "Series, Puzzles & Reasoning",
-    "question_text": "Find the value of X in the following figure: [Triangle/number puzzle with 15, 33, 27, 36, 32, 18, 9, 22, 11, 12, X]",
-    "options": {
-      "A": "3",
-      "B": "4",
-      "C": "8",
-      "D": "12"
-    },
-    "correct_option": null,
-    "marks": 1,
-    "negative_marks": 0.333,
-    "has_diagram": true,
-    "tags": [
-      "2020",
-      "prelims",
-      "logical_reasoning"
-    ]
-  },
-  {
-    "id": "wbaas-2020-prelims-q076",
-    "exam": "WB Audit & Accounts Service",
-    "year": 2020,
-    "paper": "Prelims",
-    "series": "B",
-    "question_number": 76,
-    "subject": "Logical Reasoning",
-    "topic": "Series, Puzzles & Reasoning",
-    "question_text": "Choose the one which is different from the rest three:",
-    "options": {
-      "A": "37s9",
-      "B": "2e36",
-      "C": "6927",
-      "D": "4836"
-    },
-    "correct_option": null,
-    "marks": 1,
-    "negative_marks": 0.333,
-    "has_diagram": false,
-    "tags": [
-      "2020",
-      "prelims",
-      "logical_reasoning"
-    ]
-  },
-  {
-    "id": "wbaas-2020-prelims-q081",
-    "exam": "WB Audit & Accounts Service",
-    "year": 2020,
-    "paper": "Prelims",
-    "series": "B",
-    "question_number": 81,
-    "subject": "Logical Reasoning",
-    "topic": "Series, Puzzles & Reasoning",
-    "question_text": "Which term will replace the question mark in the series? ABD, DGK, HMS, MTB, SBL, ?",
-    "options": {
-      "A": "zKU",
-      "B": "ZKW",
-      "C": "zAB",
-      "D": "xKW"
-    },
-    "correct_option": null,
-    "marks": 1,
-    "negative_marks": 0.333,
-    "has_diagram": false,
-    "tags": [
-      "2020",
-      "prelims",
-      "logical_reasoning"
-    ]
-  },
-  {
     "id": "wbaas-2022-prelims-q031",
     "exam": "WB Audit & Accounts Service",
     "year": 2022,
@@ -255,6 +177,838 @@
     "has_diagram": true,
     "tags": [
       "2022",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q053",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 53,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "Find the wrong term: 1, 3, 12, 25, 48",
+    "options": {
+      "A": "3",
+      "B": "12",
+      "C": "48",
+      "D": "25"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q088",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 88,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "24 : 60 :: 120 : ?",
+    "options": {
+      "A": "160",
+      "B": "220",
+      "C": "300",
+      "D": "108"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q090",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 90,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "Find the odd one from the given alternatives.",
+    "options": {
+      "A": "Corn",
+      "B": "Cotton",
+      "C": "Wheat",
+      "D": "Jowar"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q091",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 91,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "Find the missing number: 7, 8, 18, 57, ?, 1165",
+    "options": {
+      "A": "174",
+      "B": "224",
+      "C": "228",
+      "D": "232"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q111",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 111,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "Find the missing number in the table: Row 1: 56, 65, 78 | Row 2: 12, ?, 30 | Row 3: 44, 14, 48",
+    "options": {
+      "A": "14",
+      "B": "44",
+      "C": "62",
+      "D": "51"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q114",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 114,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "Find the odd one from the given alternatives.",
+    "options": {
+      "A": "Needle",
+      "B": "Pin",
+      "C": "Stick",
+      "D": "Nail"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q158",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 158,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "What will come at the place of question mark? 6, 11, 21, 36, 56, ?",
+    "options": {
+      "A": "91",
+      "B": "51",
+      "C": "81",
+      "D": "42"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q174",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 174,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "Find the wrong term: 11, 5, 20, 12, 40, 26, 74, 54",
+    "options": {
+      "A": "5",
+      "B": "20",
+      "C": "40",
+      "D": "26"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q180",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 180,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "Find the odd set of numbers from the given alternatives.",
+    "options": {
+      "A": "37, 46",
+      "B": "54, 61",
+      "C": "65, 74",
+      "D": "86, 95"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q184",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 184,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "Book : Cover :: Painting : ?",
+    "options": {
+      "A": "Example",
+      "B": "Wall",
+      "C": "Colour",
+      "D": "Frame"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q074",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 74,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "Find the value of X in the following figure: [Triangle/number puzzle with 15, 33, 27, 36, 32, 18, 9, 22, 11, 12, X]",
+    "options": {
+      "A": "3",
+      "B": "4",
+      "C": "8",
+      "D": "12"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": true,
+    "tags": [
+      "2020",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q076",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 76,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "Choose the one which is different from the rest three:",
+    "options": {
+      "A": "37s9",
+      "B": "2e36",
+      "C": "6927",
+      "D": "4836"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2020-prelims-q081",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2020,
+    "paper": "Prelims",
+    "series": "B",
+    "question_number": 81,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "Which term will replace the question mark in the series? ABD, DGK, HMS, MTB, SBL, ?",
+    "options": {
+      "A": "zKU",
+      "B": "ZKW",
+      "C": "zAB",
+      "D": "xKW"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2020",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2019-prelims-q063",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2019,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 63,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "Rajiv is the brother of Atul; Sonia is the sister of Sunil; Atul is the son of Sonia. How is Rajiv related to Sonia?",
+    "options": {
+      "A": "Nephew",
+      "B": "Son",
+      "C": "Brother",
+      "D": "Father"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2019",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2019-prelims-q064",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2019,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 64,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "What is found once in tea, twice in coffee but not in milk?",
+    "options": {
+      "A": "Cream",
+      "B": "Water",
+      "C": "Sugar",
+      "D": "'e'"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2019",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2019-prelims-q067",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2019,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 67,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "Shoe : Leather :: Highway : ?",
+    "options": {
+      "A": "Passage",
+      "B": "Road",
+      "C": "Asphalt",
+      "D": "Trail"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2019",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2019-prelims-q111",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2019,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 111,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "Find the odd one out of the following:",
+    "options": {
+      "A": "Maize",
+      "B": "Wheat",
+      "C": "Rice",
+      "D": "Sugarcane"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2019",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2019-prelims-q114",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2019,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 114,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "Shout : Whisper :: Run : ?",
+    "options": {
+      "A": "Stay",
+      "B": "Stand",
+      "C": "Walk",
+      "D": "Hop"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2019",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q083",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 83,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "B : 16 :: D : ?",
+    "options": {
+      "A": "120",
+      "B": "150",
+      "C": "200",
+      "D": "256"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q084",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 84,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "In a certain code, INACTIVE is written as VITCANIE. How is COMPUTER written in the same code?",
+    "options": {
+      "A": "PMOCRETU",
+      "B": "ETUPMOCR",
+      "C": "UTEPMOCR",
+      "D": "MOCPETUR"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q085",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 85,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "A, B, C, D, E and F are sitting around a round table. A is between E and F, E is opposite to D and C is not in either of the neighbouring seats of E. Who is opposite to B?",
+    "options": {
+      "A": "C",
+      "B": "D",
+      "C": "F",
+      "D": "None of these"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q086",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 86,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "A woman says, \"If you reverse my own age, the figures represent my husband's age. He is, of course, senior to me and the difference between our ages is one-eleventh of their sum\". The woman's age is",
+    "options": {
+      "A": "23 years",
+      "B": "34 years",
+      "C": "45 years",
+      "D": "60 years"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q087",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 87,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "Find the missing number in the figure [Diagram with numbers 101, 43, 48, 34, 38, 35, 15, 56, 184, ?]:",
+    "options": {
+      "A": "127",
+      "B": "142",
+      "C": "158",
+      "D": "198"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": true,
+    "tags": [
+      "2018",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q088",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 88,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "The six faces of a dice have been marked with alphabets A, B, C, D, E and F respectively. This dice is rolled down three times [Three dice positions shown: (i) A, B, C; (ii) D, C, E; (iii) F, E, B]. Find the alphabet opposite to A.",
+    "options": {
+      "A": "C",
+      "B": "D",
+      "C": "E",
+      "D": "F"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": true,
+    "tags": [
+      "2018",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q089",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 89,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "Find the number of triangles in the figure [Geometric triangle counting diagram]:",
+    "options": {
+      "A": "22",
+      "B": "24",
+      "C": "26",
+      "D": "28"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": true,
+    "tags": [
+      "2018",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2018-prelims-q090",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 90,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "If Tuesday falls on the fourth of the month, then which day will fall three days after the 24th?",
+    "options": {
+      "A": "Monday",
+      "B": "Tuesday",
+      "C": "Thursday",
+      "D": "Friday"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q173",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 173,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "Find out the missing term in the series: 1, 1, 2, 3, 5, 8, ___, 21, 34, 55",
+    "options": {
+      "A": "13",
+      "B": "12",
+      "C": "9",
+      "D": "11"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q177",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 177,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "The next term in the series BDF, CFI, DHL, ___ is",
+    "options": {
+      "A": "EGI",
+      "B": "EGK",
+      "C": "EJI",
+      "D": "EJO"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q185",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 185,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "Choose the correct option: Number : Mathematics :: Notes : ?",
+    "options": {
+      "A": "Currency",
+      "B": "Language",
+      "C": "Music",
+      "D": "Teacher"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q190",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 190,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "Choose the one which is different from the rest:",
+    "options": {
+      "A": "Conscience",
+      "B": "Morality",
+      "C": "Conduct",
+      "D": "Weight"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q191",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 191,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "Five English letters are so standing that they form a circle. R is between X and T. S is to left of Y and X to the left of S. Who is to the right of R?",
+    "options": {
+      "A": "Y",
+      "B": "X",
+      "C": "T",
+      "D": "R"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2017",
+      "prelims",
+      "logical_reasoning"
+    ]
+  },
+  {
+    "id": "wbaas-2017-prelims-q198",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2017,
+    "paper": "Prelims",
+    "series": "D",
+    "question_number": 198,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "The diagram that represents the relationship among the following: Library, Books, Magazines is [Venn diagram options (A), (B), (C), (D)]",
+    "options": {
+      "A": "Diagram (A)",
+      "B": "Diagram (B)",
+      "C": "Diagram (C)",
+      "D": "Diagram (D)"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": true,
+    "tags": [
+      "2017",
       "prelims",
       "logical_reasoning"
     ]

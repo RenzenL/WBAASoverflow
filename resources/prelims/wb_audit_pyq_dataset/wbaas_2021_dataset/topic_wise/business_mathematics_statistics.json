@@ -1,0 +1,548 @@
+[
+  {
+    "id": "wbaas-2021-prelims-q068",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 68,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "Which of the following is NOT a measure of variability?",
+    "options": {
+      "A": "Median",
+      "B": "Variance",
+      "C": "Standard deviation",
+      "D": "Range"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q069",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 69,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "If $P(A) = 0.25$ and $P(B/A) = 0.15$, what is the value of $P(AB)$?",
+    "options": {
+      "A": "0.375",
+      "B": "0.0375",
+      "C": "0.80",
+      "D": "1"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q080",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 80,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Algebra, Matrices & Sets",
+    "question_text": "$A \\cup (B \\cap C) =$",
+    "options": {
+      "A": "$A \\cap (B \\cup C)$",
+      "B": "$(A \\cap B) \\cup (A \\cap C)$",
+      "C": "$AB + C$",
+      "D": "$A \\times B + A \\times C$"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q083",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 83,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Algebra, Matrices & Sets",
+    "question_text": "A matrix is a ___ array of numbers.",
+    "options": {
+      "A": "square",
+      "B": "triangular",
+      "C": "rectangular",
+      "D": "None of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q100",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 100,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Commercial Math & Annuities",
+    "question_text": "If $P =$ principal, $R =$ rate of interest per annum, $T =$ time in years and $I =$ simple interest, then $I = ?$",
+    "options": {
+      "A": "$P \\cdot R / T$",
+      "B": "$PR / T \\times 100$",
+      "C": "$PRT / 100$",
+      "D": "None of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q103",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 103,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Commercial Math & Annuities",
+    "question_text": "The unknown value in the proportion $2 : x = 3 : 9$, is",
+    "options": {
+      "A": "5",
+      "B": "6",
+      "C": "7",
+      "D": "8"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q117",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 117,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Algebra, Matrices & Sets",
+    "question_text": "$(U^C)^C =$",
+    "options": {
+      "A": "$U$",
+      "B": "$B$",
+      "C": "$A \\cup B$",
+      "D": "$A$"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q131",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 131,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Commercial Math & Annuities",
+    "question_text": "Nauman earned 8% profit on investment of Rs. 1000 and in the next deal he has a loss of 8% on the earned amount. What is his original amount now?",
+    "options": {
+      "A": "Rs. 1000",
+      "B": "Rs. 993.6",
+      "C": "Rs. 1004",
+      "D": "None of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q132",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 132,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Algebra, Matrices & Sets",
+    "question_text": "Power set is the set containing all the ___ of a set arranged together.",
+    "options": {
+      "A": "complements",
+      "B": "supersets",
+      "C": "inverse",
+      "D": "subsets"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q135",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 135,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Commercial Math & Annuities",
+    "question_text": "What shall be compound interest earned on Rs. 750 invested at 12% per annum for 8 years?",
+    "options": {
+      "A": "Rs. 1857",
+      "B": "Rs. 750",
+      "C": "Rs. 1107",
+      "D": "None of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q142",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 142,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Algebra, Matrices & Sets",
+    "question_text": "Any matrix in which numbers of rows and columns are equal is called ___ matrix.",
+    "options": {
+      "A": "Identity",
+      "B": "Triangular",
+      "C": "Diagonal",
+      "D": "Square"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q144",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 144,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Algebra, Matrices & Sets",
+    "question_text": "Solution of linear equation: $0x + 8 = 5$",
+    "options": {
+      "A": "can never be determined",
+      "B": "-3",
+      "C": "0",
+      "D": "-13"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q151",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 151,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "Poisson distribution may be used as a limiting case of Binomial distribution when",
+    "options": {
+      "A": "$N \\to \\infty, P \\to 0$",
+      "B": "$N \\to 0, P \\to \\infty$",
+      "C": "$N \\to 0, P \\to 0$",
+      "D": "$N \\to \\infty, P \\to \\infty$"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q152",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 152,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "If $P(A) = 0.25$ and $P(B/A) = 0.20$, what is the value of $P(AB)$?",
+    "options": {
+      "A": "0.375",
+      "B": "0.0500",
+      "C": "0.80",
+      "D": "1"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q154",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 154,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Algebra, Matrices & Sets",
+    "question_text": "Identity matrix is also a ___ matrix.",
+    "options": {
+      "A": "square",
+      "B": "triangular",
+      "C": "diagonal",
+      "D": "Both (A) and (C)"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q167",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 167,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "The value of Standard Normal Variable $Z$ lies between",
+    "options": {
+      "A": "$-\\infty$ to $+\\infty$",
+      "B": "0 to 1",
+      "C": "-1 to +1",
+      "D": "1 to $n$"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q177",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 177,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Algebra, Matrices & Sets",
+    "question_text": "$n(A) + n(B) - n(A \\cap B) =$",
+    "options": {
+      "A": "$n(A \\cup B)$",
+      "B": "$n(AB)$",
+      "C": "$n(A \\subset B)$",
+      "D": "$n(A = B)$"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q183",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 183,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Commercial Math & Annuities",
+    "question_text": "The H.C.F. of the three numbers 15, 45 and 105 is",
+    "options": {
+      "A": "15",
+      "B": "105",
+      "C": "23",
+      "D": "37"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q186",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 186,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Commercial Math & Annuities",
+    "question_text": "After the new admission to the school, there is an increase of 30 per cent of students. If the total number of students is now 1200, then what were total number of students before admission?",
+    "options": {
+      "A": "823",
+      "B": "923",
+      "C": "1023",
+      "D": "1123"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q195",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 195,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "Rejecting a true null hypothesis is called as",
+    "options": {
+      "A": "Type I error",
+      "B": "Type II error",
+      "C": "Testing of hypothesis",
+      "D": "None of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  },
+  {
+    "id": "wbaas-2021-prelims-q196",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2021,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 196,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Commercial Math & Annuities",
+    "question_text": "The formula $FV \\text{ (ordinary annuity)} = C \\times [((1+i)^n - 1)/i]$ is used to find the value of",
+    "options": {
+      "A": "future value of the annuity.",
+      "B": "accumulation factor.",
+      "C": "amount of annuity.",
+      "D": "None of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2021",
+      "prelims",
+      "business_mathematics_statistics"
+    ]
+  }
+]

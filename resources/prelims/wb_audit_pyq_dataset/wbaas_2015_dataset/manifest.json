@@ -1,0 +1,59 @@
+{
+  "exam": "West Bengal Audit & Accounts Service (WBAAS) Prelims 2015",
+  "year": 2015,
+  "series": "C",
+  "total_questions": 200,
+  "duration_minutes": 150,
+  "full_marks": 200,
+  "negative_marking": 0.333,
+  "full_test_file": "full_test/wbaas_2015_prelims.json",
+  "subjects": {
+    "General Studies & Current Affairs": {
+      "total": 121,
+      "file": "topic_wise/general_studies_current_affairs.json",
+      "topics": {
+        "Static GK & Science": 30,
+        "Geography & Environment": 26,
+        "Indian History": 24,
+        "Indian Polity & Constitution": 22,
+        "Current Affairs": 19
+      }
+    },
+    "Auditing, Economy & Public Finance": {
+      "total": 35,
+      "file": "topic_wise/auditing_economy_public_finance.json",
+      "topics": {
+        "Indian Economy, C&AG & Public Finance": 35
+      }
+    },
+    "English Composition": {
+      "total": 25,
+      "file": "topic_wise/english_composition.json",
+      "topics": {
+        "Sentence Completion & Vocabulary": 5,
+        "Word Forms & Grammatical Roots": 5,
+        "Synonyms & Meaning in Context": 4,
+        "Synonyms & Antonyms": 3,
+        "One-Word Substitution & Vocabulary": 3,
+        "Grammar, Prepositions & Usage": 3,
+        "Idioms & Phrases": 2
+      }
+    },
+    "Accounting & Financial Management": {
+      "total": 16,
+      "file": "topic_wise/accounting_financial_management.json",
+      "topics": {
+        "Financial Accounting & Taxation": 9,
+        "Cost & Management Accounting": 5,
+        "Financial Management": 2
+      }
+    },
+    "Business Mathematics & Statistics": {
+      "total": 3,
+      "file": "topic_wise/business_mathematics_statistics.json",
+      "topics": {
+        "Arithmetic & Quantitative Aptitude": 3
+      }
+    }
+  }
+}

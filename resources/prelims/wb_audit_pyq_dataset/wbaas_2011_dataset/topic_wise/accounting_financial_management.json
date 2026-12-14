@@ -1,0 +1,522 @@
+[
+  {
+    "id": "wbaas-2011-prelims-q036",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 36,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "Two parts of material cost variance are material price variance and",
+    "options": {
+      "A": "Material usage variance",
+      "B": "Material yield usage variance",
+      "C": "Material mix variance",
+      "D": "Material wastage variance"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q037",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 37,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "Angle of incidence is the angle at the point of intersection of",
+    "options": {
+      "A": "Fixed cost and variable cost line",
+      "B": "Profit line and fixed cost line",
+      "C": "Total cost line and sales line",
+      "D": "None of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q038",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 38,
+    "subject": "Accounting & Financial Management",
+    "topic": "Company Law & Management",
+    "question_text": "How many days prior to the statutory meeting should statutory report be sent to the members?",
+    "options": {
+      "A": "7 days",
+      "B": "14 days",
+      "C": "21 days",
+      "D": "30 days"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q077",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 77,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "When the price of a raw material is on rise then it is valued under",
+    "options": {
+      "A": "FIFO",
+      "B": "LIFO",
+      "C": "Simple Average",
+      "D": "Weighted Average"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q082",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 82,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "Who did first introduce differential piece wage rate?",
+    "options": {
+      "A": "James Rowan",
+      "B": "Merrick",
+      "C": "F. W. Taylor",
+      "D": "Emerson"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q087",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 87,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "Under Halsey premium bonus plan the percentage of bonus is",
+    "options": {
+      "A": "30%",
+      "B": "40%",
+      "C": "33%",
+      "D": "50%"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q093",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 93,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "If actual overhead is more than predetermined overhead it is known as",
+    "options": {
+      "A": "Underabsorption of overhead",
+      "B": "Overabsorption of overhead",
+      "C": "Actual absorption of overhead",
+      "D": "Abnormal absorption of overhead"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q101",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 101,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "'Contribution' means",
+    "options": {
+      "A": "Sales - Total Cost",
+      "B": "Sales - Fixed Cost",
+      "C": "Sales - Variable Cost",
+      "D": "Turnover"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q102",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 102,
+    "subject": "Accounting & Financial Management",
+    "topic": "Taxation",
+    "question_text": "What is the status of a club as an assessee?",
+    "options": {
+      "A": "an Association of persons",
+      "B": "a Body of individuals",
+      "C": "an Artificial Juridical person",
+      "D": "a firm"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q115",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 115,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "The budget prepared by co-ordinating all the functional budgets is called",
+    "options": {
+      "A": "Adjustment Budget",
+      "B": "Total Budget",
+      "C": "Zero Base Budget",
+      "D": "Master Budget"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q121",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 121,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial & Corporate Accounting",
+    "question_text": "Secret Reserve may be created by",
+    "options": {
+      "A": "Overstating the value of goodwill",
+      "B": "Showing capital expenditure as revenue expenditure",
+      "C": "Charging lower depreciation on fixed assets",
+      "D": "All of the above"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q154",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 154,
+    "subject": "Accounting & Financial Management",
+    "topic": "Company Law & Management",
+    "question_text": "'Management is the art of getting things done by others' - who told?",
+    "options": {
+      "A": "Henry Fayol",
+      "B": "J. L. Massie",
+      "C": "F. W. Taylor",
+      "D": "Lawrence Appley"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q163",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 163,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial & Corporate Accounting",
+    "question_text": "Which of the following transactions are not recorded in the journal proper?",
+    "options": {
+      "A": "Opening entries",
+      "B": "Rectification entries",
+      "C": "Bill discounting entries",
+      "D": "Adjustment entries"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q168",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 168,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial & Corporate Accounting",
+    "question_text": "Who does send 'proforma invoice' and to whom?",
+    "options": {
+      "A": "Consignee to Consignor",
+      "B": "Buyer to Seller",
+      "C": "Seller to Sales Tax Department",
+      "D": "Consignor to Consignee"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q176",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 176,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial & Corporate Accounting",
+    "question_text": "Who is to bear the noting charges on a dishonoured bill?",
+    "options": {
+      "A": "Drawer",
+      "B": "Drawee",
+      "C": "Endorsee",
+      "D": "Bank"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q182",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 182,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial & Corporate Accounting",
+    "question_text": "Profit on re-issue of forfeited share is transferred to",
+    "options": {
+      "A": "Capital reserve",
+      "B": "General reserve",
+      "C": "Profit and Loss Account",
+      "D": "Capital redemption reserve account"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q189",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 189,
+    "subject": "Accounting & Financial Management",
+    "topic": "Taxation",
+    "question_text": "Under section 10(13A), Rule 2A of the Income Tax Act 1961, exemption is allowed for",
+    "options": {
+      "A": "Medical allowance",
+      "B": "Education allowance",
+      "C": "Entertainment allowance",
+      "D": "House Rent allowance"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q193",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 193,
+    "subject": "Accounting & Financial Management",
+    "topic": "Taxation",
+    "question_text": "As per Income Tax Act 1961 deduction for disability is allowed under section",
+    "options": {
+      "A": "80D",
+      "B": "80DD",
+      "C": "80C",
+      "D": "80U"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q198",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 198,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial & Corporate Accounting",
+    "question_text": "The part of the equity share capital that is not called unless and until the company goes into liquidation is called",
+    "options": {
+      "A": "Reserve capital",
+      "B": "Capital reserve",
+      "C": "Uncalled capital",
+      "D": "Secret capital"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  },
+  {
+    "id": "wbaas-2011-prelims-q199",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2011,
+    "paper": "Prelims",
+    "series": "C",
+    "question_number": 199,
+    "subject": "Accounting & Financial Management",
+    "topic": "Company Law & Management",
+    "question_text": "When can the chairperson adjourn a meeting?",
+    "options": {
+      "A": "When there is no quorum",
+      "B": "When there is a chaos",
+      "C": "When the business is completed before time",
+      "D": "In all of the above situations"
+    },
+    "correct_option": null,
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2011",
+      "prelims",
+      "accounting_financial_management"
+    ]
+  }
+]
