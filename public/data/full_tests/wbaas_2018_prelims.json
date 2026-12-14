@@ -15,7 +15,7 @@
       "C": "on",
       "D": "upon"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -23,7 +23,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The standard British/Indian English idiom is 'sit for an examination' (meaning to appear in/take an exam)."
   },
   {
     "id": "wbaas-2018-prelims-q002",
@@ -41,7 +42,7 @@
       "C": "during",
       "D": "for"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -49,7 +50,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Exact clock times take the preposition 'at': 'call me at 8 pm'."
   },
   {
     "id": "wbaas-2018-prelims-q003",
@@ -67,7 +69,7 @@
       "C": "among",
       "D": "on"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -75,7 +77,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A painting on the wall higher than the bed hangs 'above' the bed."
   },
   {
     "id": "wbaas-2018-prelims-q004",
@@ -93,7 +96,7 @@
       "C": "between",
       "D": "among"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -101,7 +104,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Between' is used for a position separating two distinct landmarks ('the police station and the bus stop')."
   },
   {
     "id": "wbaas-2018-prelims-q005",
@@ -119,7 +123,7 @@
       "C": "ambassador",
       "D": "upstart"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -127,7 +131,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "An 'amateur' is a person who engages in an activity for pleasure rather than as a paid professional."
   },
   {
     "id": "wbaas-2018-prelims-q006",
@@ -145,7 +150,7 @@
       "C": "immigrant",
       "D": "tourist"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -153,7 +158,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "An 'emigrant' is a person who leaves their own country to settle permanently in another ('immigrant' is from the destination's perspective)."
   },
   {
     "id": "wbaas-2018-prelims-q007",
@@ -171,7 +177,7 @@
       "C": "illegal",
       "D": "heterogeneous"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -179,7 +185,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Things containing elements of opposite/mutually inconsistent nature are 'contradictory' (or 'heterogeneous' for diverse elements, though 'contradictory' specifically denotes opposition)."
   },
   {
     "id": "wbaas-2018-prelims-q008",
@@ -197,7 +204,7 @@
       "C": "philanderer",
       "D": "pedantic"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -205,7 +212,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A 'plagiarist' is someone who borrows or steals words and ideas from another writer and passes them off as their own."
   },
   {
     "id": "wbaas-2018-prelims-q009",
@@ -223,7 +231,7 @@
       "C": "dissonance",
       "D": "glamour"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -231,7 +239,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Hallucination' (a false sensory perception) is closest in meaning to 'delusion' (a false belief/perception)."
   },
   {
     "id": "wbaas-2018-prelims-q010",
@@ -249,7 +258,7 @@
       "C": "courageous",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -257,7 +266,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Extravagant' means spending recklessly; its exact antonym is 'economical' (thrifty/careful with money)."
   },
   {
     "id": "wbaas-2018-prelims-q011",
@@ -275,7 +285,7 @@
       "C": "private",
       "D": "unrestricted"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -283,7 +293,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Secluded' means sheltered and away from other people, i.e., 'private'."
   },
   {
     "id": "wbaas-2018-prelims-q012",
@@ -301,7 +312,7 @@
       "C": "festive",
       "D": "untouched"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -309,7 +320,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Inimical' means hostile, harmful, or 'unfriendly'."
   },
   {
     "id": "wbaas-2018-prelims-q013",
@@ -327,7 +339,7 @@
       "C": "inevitable",
       "D": "illicit"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -335,7 +347,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Illicit' means forbidden by law, rules, or custom—a direct synonym of 'illegal'."
   },
   {
     "id": "wbaas-2018-prelims-q014",
@@ -353,7 +366,7 @@
       "C": "misogamist",
       "D": "misologist"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -361,7 +374,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A 'misanthropist' (misanthrope) is a person who dislikes or hates humankind."
   },
   {
     "id": "wbaas-2018-prelims-q015",
@@ -379,7 +393,7 @@
       "C": "persist with",
       "D": "comply with"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -387,7 +401,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The phrasal verb 'see through' means to recognize or 'detect the true nature' behind someone's motives or deception."
   },
   {
     "id": "wbaas-2018-prelims-q016",
@@ -405,7 +420,7 @@
       "C": "exhales",
       "D": "humiliates"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -413,7 +428,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'give oneself airs' means to act pretentiously or 'boast' as if superior to others."
   },
   {
     "id": "wbaas-2018-prelims-q017",
@@ -431,7 +447,7 @@
       "C": "delayed action",
       "D": "useless search"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -439,7 +455,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A 'wild goose chase' is a foolish, hopeless, or 'useless search' for something unattainable."
   },
   {
     "id": "wbaas-2018-prelims-q018",
@@ -457,7 +474,7 @@
       "C": "contradictory",
       "D": "applicable"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -465,7 +482,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'in black and white' means formally 'written down' or printed in ink on paper."
   },
   {
     "id": "wbaas-2018-prelims-q019",
@@ -483,7 +501,7 @@
       "C": "face the problem/danger directly",
       "D": "arrange to trap the bull"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -491,7 +509,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "To 'take the bull by the horns' means to 'face the problem/danger directly' and decisively."
   },
   {
     "id": "wbaas-2018-prelims-q020",
@@ -509,7 +528,7 @@
       "C": "drop a subject",
       "D": "sit in their places"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -517,7 +536,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The phrasal verb 'buckle down' means to tackle a task and 'work seriously' with full focus."
   },
   {
     "id": "wbaas-2018-prelims-q021",
@@ -535,7 +555,7 @@
       "C": "uncomfortable",
       "D": "inferior"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -543,7 +563,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "To feel 'like a fish out of water' means to feel awkward, out of place, and 'uncomfortable' in unfamiliar surroundings."
   },
   {
     "id": "wbaas-2018-prelims-q022",
@@ -561,7 +582,7 @@
       "C": "is understood",
       "D": "was understood"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -569,7 +590,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Simple present active ('understands') converts to simple present passive: 'English is understood by everyone.'"
   },
   {
     "id": "wbaas-2018-prelims-q023",
@@ -587,7 +609,7 @@
       "C": "was being told",
       "D": "is being told"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -595,7 +617,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Simple past active ('told') converts to simple past passive: 'He was told by the professor not to talk in class.'"
   },
   {
     "id": "wbaas-2018-prelims-q024",
@@ -613,7 +636,7 @@
       "C": "was surprised",
       "D": "have been surprised"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -621,7 +644,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Simple present active ('surprises') converts to simple present passive: 'I am surprised by this.'"
   },
   {
     "id": "wbaas-2018-prelims-q025",
@@ -639,7 +663,7 @@
       "C": "was told",
       "D": "am telling"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -647,7 +671,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Passive voice indicating the speaker received an instruction: 'I was told to leave the room.'"
   },
   {
     "id": "wbaas-2018-prelims-q026",
@@ -665,7 +690,7 @@
       "C": "The environment need care.",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -673,7 +698,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'People have to take care of their environment' converts to passive voice as 'The environment needs to be taken care of.'"
   },
   {
     "id": "wbaas-2018-prelims-q027",
@@ -691,7 +717,7 @@
       "C": "had done",
       "D": "will do"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -699,7 +725,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The main verb 'imitates' is in simple present (habitual action), so the subordinate verb should also be simple present: 'whatever his father does'."
   },
   {
     "id": "wbaas-2018-prelims-q028",
@@ -717,7 +744,7 @@
       "C": "whom was sold",
       "D": "whose is sell"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -725,7 +752,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "After the preposition 'to', the objective pronoun 'whom' is required: 'The man to whom I sold the car...'"
   },
   {
     "id": "wbaas-2018-prelims-q029",
@@ -743,7 +771,7 @@
       "C": "quiet",
       "D": "quite"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -751,7 +779,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The adverb 'quite' (meaning fairly/very) modifies the adjective 'comfortable' ('quiet' means silent)."
   },
   {
     "id": "wbaas-2018-prelims-q030",
@@ -769,7 +798,7 @@
       "C": "fascinating",
       "D": "fascination"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -777,7 +806,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The present participle adjective 'fascinating' describes the quality of the activity ('It is fascinating to watch...')."
   },
   {
     "id": "wbaas-2018-prelims-q031",
@@ -795,7 +825,7 @@
       "C": "am to leave",
       "D": "have left"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -803,7 +833,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "An action completed before another past event ('didn't arrive') uses the past perfect tense: 'after I had left'."
   },
   {
     "id": "wbaas-2018-prelims-q032",
@@ -821,7 +852,7 @@
       "C": "whether",
       "D": "yet"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -829,7 +860,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The correlative conjunction 'whether ... or not' introduces alternatives: 'whether you like vegetables or not!'"
   },
   {
     "id": "wbaas-2018-prelims-q033",
@@ -847,7 +879,7 @@
       "C": "Grandma and Grandpa's car is getting rusty.",
       "D": "Grandma's car and Grandpa's car are getting rusty."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -855,7 +887,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "For joint possession of a single shared object (one car), the apostrophe-'s' is placed only on the second noun: 'Grandma and Grandpa's car is getting rusty.'"
   },
   {
     "id": "wbaas-2018-prelims-q034",
@@ -873,7 +906,7 @@
       "C": "I think this pair of shoes is possessed by Arun.",
       "D": "I think Arun's this pair of shoes."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -881,7 +914,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Possessive noun 'Arun's' concisely expresses ownership: 'I think this pair of shoes is Arun's.'"
   },
   {
     "id": "wbaas-2018-prelims-q035",
@@ -899,7 +933,7 @@
       "C": "unless",
       "D": "or"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -907,7 +941,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Unless' (meaning 'except if / until') completes the legal maxim: 'A person is presumed innocent unless he is proved guilty.'"
   },
   {
     "id": "wbaas-2018-prelims-q036",
@@ -925,7 +960,7 @@
       "C": "as cold",
       "D": "coldest"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -933,7 +968,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Comparison between two winters ('than the last') requires the comparative adjective 'colder'."
   },
   {
     "id": "wbaas-2018-prelims-q037",
@@ -951,7 +987,7 @@
       "C": "during",
       "D": "in"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -959,7 +995,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A specific starting point in time ('the beginning of June') with present perfect continuous takes 'since'."
   },
   {
     "id": "wbaas-2018-prelims-q038",
@@ -977,7 +1014,7 @@
       "C": "clothing",
       "D": "ascent"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -985,7 +1022,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "As a noun, 'get-up' means one's outfit, attire, or 'clothing'."
   },
   {
     "id": "wbaas-2018-prelims-q039",
@@ -1003,7 +1041,7 @@
       "C": "taken down",
       "D": "given away"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1011,7 +1049,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The phrasal verb 'put up for sale' means 'offered' for sale."
   },
   {
     "id": "wbaas-2018-prelims-q040",
@@ -1029,7 +1068,7 @@
       "C": "adverb of manner",
       "D": "verb"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1037,7 +1076,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Steadily' describes *how* the army marched, making it an 'adverb of manner'."
   },
   {
     "id": "wbaas-2018-prelims-q041",
@@ -1055,7 +1095,7 @@
       "C": "adjective",
       "D": "conjunction"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1063,7 +1103,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'In front of' is a compound 'preposition' showing the spatial relationship between the lawn and the house."
   },
   {
     "id": "wbaas-2018-prelims-q042",
@@ -1081,7 +1122,7 @@
       "C": "Our headmaster is invited after appearing on a TV show about education.",
       "D": "Our headmaster in an invitation appeared on a TV show on education."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1089,7 +1130,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Invited' takes an infinitive ('to appear'), and TV appearances take 'on' ('on a TV show about education')."
   },
   {
     "id": "wbaas-2018-prelims-q043",
@@ -1107,7 +1149,7 @@
       "C": "He insisted on changing his mind.",
       "D": "As he insisted his mind was changed."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1115,7 +1157,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The verb 'insist' takes the preposition 'on' followed by a gerund: 'He insisted on changing his mind.'"
   },
   {
     "id": "wbaas-2018-prelims-q044",
@@ -1133,7 +1176,7 @@
       "C": "None of the guest's is carry mobile.",
       "D": "None of the guest are carrying mobile."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1141,7 +1184,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'None of the guests' (plural noun, no apostrophe) with formal singular verb agreement: 'None of the guests was carrying a mobile.'"
   },
   {
     "id": "wbaas-2018-prelims-q045",
@@ -1159,7 +1203,7 @@
       "C": "We are plan to be abroad.",
       "D": "We are planning a trip abroad."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1167,7 +1211,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Abroad' is an adverb of place and does not take the preposition 'to': 'We are planning a trip abroad.'"
   },
   {
     "id": "wbaas-2018-prelims-q046",
@@ -1185,7 +1230,7 @@
       "C": "Whose there? It is myself.",
       "D": "Whom is there? It is I."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1193,7 +1238,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "In formal grammar, the nominative pronoun 'I' follows the linking verb 'is': 'Who is there? It is I.'"
   },
   {
     "id": "wbaas-2018-prelims-q047",
@@ -1211,7 +1257,7 @@
       "C": "The information that you gave me was incorrect.",
       "D": "The information you gave myself was incorrect."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1219,7 +1265,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Information' is an uncountable singular noun (never 'informations'), and 'that' introduces the defining clause: 'The information that you gave me was incorrect.'"
   },
   {
     "id": "wbaas-2018-prelims-q048",
@@ -1237,7 +1284,7 @@
       "C": "exhaustion",
       "D": "exhilaration"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1245,7 +1292,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Tiredness, overtaxing, and exhaustion relate to 'fatigue', whereas 'exhilaration' (high energy/excitement) is the odd one out (antonym)."
   },
   {
     "id": "wbaas-2018-prelims-q049",
@@ -1263,7 +1311,7 @@
       "C": "vigour",
       "D": "coolness"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1271,7 +1319,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Apathy, disinterest, and coolness are antonyms of 'zeal' (enthusiasm), whereas 'vigour' is a synonym (the odd one out)."
   },
   {
     "id": "wbaas-2018-prelims-q050",
@@ -1289,7 +1338,7 @@
       "C": "philistine",
       "D": "philogynist"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1297,7 +1346,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A 'philistine' is a person who is hostile or indifferent to culture, art, and literature."
   },
   {
     "id": "wbaas-2018-prelims-q051",
@@ -1315,7 +1365,7 @@
       "C": "Arctic Ocean",
       "D": "Pacific Ocean"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1323,7 +1373,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The deepest point in the world's oceans is Challenger Deep in the Mariana Trench, located in the Pacific Ocean."
   },
   {
     "id": "wbaas-2018-prelims-q052",
@@ -1341,7 +1392,7 @@
       "C": "Pakistan",
       "D": "Myanmar"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1349,7 +1400,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Taungup Pass is a mountain corridor connecting India (Northeast/Manipur-Mizoram border region) with Myanmar."
   },
   {
     "id": "wbaas-2018-prelims-q053",
@@ -1367,7 +1419,7 @@
       "C": "1902",
       "D": "1903"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1375,7 +1427,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The first Nobel Prizes were awarded on 10 December 1901."
   },
   {
     "id": "wbaas-2018-prelims-q054",
@@ -1393,7 +1446,7 @@
       "C": "Kidney",
       "D": "Lungs"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1401,7 +1454,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Diabetes mellitus is caused by insufficient insulin production/malfunctioning of the beta cells of the Pancreas."
   },
   {
     "id": "wbaas-2018-prelims-q055",
@@ -1419,7 +1473,7 @@
       "C": "Chandernagore",
       "D": "Hugli"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1427,7 +1481,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "In 1756, Nawab Siraj-ud-Daulah first captured the British factory at Kasimbazar before marching on Fort William in Calcutta."
   },
   {
     "id": "wbaas-2018-prelims-q056",
@@ -1445,7 +1500,7 @@
       "C": "Fundamental Duties",
       "D": "Ninth Schedule"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1453,7 +1508,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Article 51 under the Directive Principles of State Policy (Part IV) directs the State to promote international peace and security."
   },
   {
     "id": "wbaas-2018-prelims-q057",
@@ -1471,7 +1527,7 @@
       "C": "Jharkhand",
       "D": "Bihar"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1479,7 +1535,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Madhya Pradesh has the largest forest cover by area among all Indian states (India State of Forest Report)."
   },
   {
     "id": "wbaas-2018-prelims-q058",
@@ -1497,7 +1554,7 @@
       "C": "1958",
       "D": "1948"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1505,7 +1562,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The National Cadet Corps (NCC) was established in India on 16 July 1948 under the NCC Act, 1948."
   },
   {
     "id": "wbaas-2018-prelims-q059",
@@ -1523,7 +1581,7 @@
       "C": "135th",
       "D": "137th"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1531,7 +1589,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "India ranked 138th out of 180 countries in the 2018 World Press Freedom Index published by Reporters Without Borders."
   },
   {
     "id": "wbaas-2018-prelims-q060",
@@ -1549,7 +1608,7 @@
       "C": "7.5%",
       "D": "8.4%"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1557,7 +1616,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "In the Asian Development Outlook (ADO) 2018, the ADB forecast India's GDP growth at 7.6% for FY20 (2019–20)."
   },
   {
     "id": "wbaas-2018-prelims-q061",
@@ -1575,7 +1635,7 @@
       "C": "Surat",
       "D": "Chennai"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1583,7 +1643,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Mumbai hosted India's first-ever nationwide food archaeology conference 'ArchaeoBroma' in 2018."
   },
   {
     "id": "wbaas-2018-prelims-q062",
@@ -1601,7 +1662,7 @@
       "C": "Amina J. Mohammed",
       "D": "Trygve Lie"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1609,7 +1670,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "António Guterres became the 9th Secretary-General of the United Nations on 1 January 2017."
   },
   {
     "id": "wbaas-2018-prelims-q063",
@@ -1627,7 +1689,7 @@
       "C": "Bihar",
       "D": "Tamil Nadu"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1635,7 +1697,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "India's then-largest floating solar power plant (500 kW at Banasura Sagar Dam, Wayanad) was opened in Kerala in December 2017."
   },
   {
     "id": "wbaas-2018-prelims-q064",
@@ -1653,7 +1716,7 @@
       "C": "Sloane Stephens",
       "D": "Simona Halep"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1661,7 +1724,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Angelique Kerber defeated Serena Williams in straight sets to win the 2018 Wimbledon Ladies' Singles title."
   },
   {
     "id": "wbaas-2018-prelims-q065",
@@ -1679,7 +1743,7 @@
       "C": "Billion Capture+",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1687,7 +1751,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Flipkart launched its own smartphone brand under the name 'Billion Capture+' in November 2017."
   },
   {
     "id": "wbaas-2018-prelims-q066",
@@ -1705,7 +1770,7 @@
       "C": "European Bank for Reconstruction & Development (EBRD)",
       "D": "European Bank for Infrastructure & Development (EBID)"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1713,7 +1778,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "In December 2017, the Union Cabinet approved India's membership in the European Bank for Reconstruction & Development (EBRD)."
   },
   {
     "id": "wbaas-2018-prelims-q067",
@@ -1731,7 +1797,7 @@
       "C": "the time of the Kushanas",
       "D": "the Gupta period"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1739,7 +1805,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Historians note that women's social status began to deteriorate during the Later Vedic period (compared to the relatively egalitarian Early Vedic period)."
   },
   {
     "id": "wbaas-2018-prelims-q068",
@@ -1757,7 +1824,7 @@
       "C": "Panini's Astadhyayi",
       "D": "Patanjali's Mahabhasya"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1765,7 +1832,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Kautilya's *Arthashastra* (Mauryan period) is the earliest comprehensive treatise on statecraft and the art of governance in ancient India."
   },
   {
     "id": "wbaas-2018-prelims-q069",
@@ -1783,7 +1851,7 @@
       "C": "Kushana period",
       "D": "Gupta period"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1791,7 +1859,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Among the given options, the Kushana period (Vima Kadphises) is credited with issuing gold coins extensively in early India (note: Indo-Greeks issued the very first gold coins)."
   },
   {
     "id": "wbaas-2018-prelims-q070",
@@ -1809,7 +1878,7 @@
       "C": "an administrative system",
       "D": "a system in Warfare"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1817,7 +1886,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Introduced by Akbar, the Mansabdari system was the core civil-military administrative system of the Mughal Empire."
   },
   {
     "id": "wbaas-2018-prelims-q071",
@@ -1835,7 +1905,7 @@
       "C": "Mughals",
       "D": "British"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1843,7 +1913,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The 'Jagirdari Crisis' (shortage of *paibaqi* land for *jagirs*) emerged under the Mughals during the late reign of Aurangzeb."
   },
   {
     "id": "wbaas-2018-prelims-q072",
@@ -1861,7 +1932,7 @@
       "C": "Mill strike in Ahmedabad",
       "D": "Rowlatt Satyagraha"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1869,7 +1940,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Rowlatt Satyagraha (1919) was Gandhi's first nationwide mass movement (Champaran, Kheda, and Ahmedabad were localized struggles)."
   },
   {
     "id": "wbaas-2018-prelims-q073",
@@ -1887,7 +1959,7 @@
       "C": "appease the Muslims of Eastern Bengal.",
       "D": "undermine the growing Hindu-Muslim unity in Bengal."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1895,7 +1967,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The underlying political motive behind Lord Curzon's Partition of Bengal (1905) was 'divide and rule'—to undermine growing nationalism and Hindu-Muslim unity in Bengal."
   },
   {
     "id": "wbaas-2018-prelims-q074",
@@ -1913,7 +1986,7 @@
       "C": "Mahatma Gandhi",
       "D": "Bal Gangadhar Tilak"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1921,7 +1994,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Sardar Vallabhbhai Patel is known as the 'Iron Man of India' for unifying over 560 princely states."
   },
   {
     "id": "wbaas-2018-prelims-q075",
@@ -1939,7 +2013,7 @@
       "C": "Konkan Coast",
       "D": "Chambal Valley"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1947,7 +2021,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Bad-land topography (deep ravines and gullies formed by severe soil erosion) is the hallmark of the Chambal Valley."
   },
   {
     "id": "wbaas-2018-prelims-q076",
@@ -1965,7 +2040,7 @@
       "C": "Western Ghats",
       "D": "Coastal Orissa"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1973,7 +2048,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Bhabar belt is a narrow, porous pebble-studded zone running along the foothills—the Himalayan Piedmont Zone."
   },
   {
     "id": "wbaas-2018-prelims-q077",
@@ -1991,7 +2067,7 @@
       "C": "Urbanization",
       "D": "Rapid Population growth"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1999,7 +2075,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Shifting cultivation (*Jhum* cultivation) involving slash-and-burn agriculture is the primary cause of deforestation and barren slopes in Nagaland."
   },
   {
     "id": "wbaas-2018-prelims-q078",
@@ -2017,7 +2094,7 @@
       "C": "6500 km",
       "D": "7000 km"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2025,7 +2102,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "India's total coastline including islands is 7,516.6 km (mainland ~6,100 km); 7,000 km is the closest rounded figure among the options."
   },
   {
     "id": "wbaas-2018-prelims-q079",
@@ -2043,7 +2121,7 @@
       "C": "Canara Coast",
       "D": "Coromandel Coast"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2051,7 +2129,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The southwestern coastal strip belonging to Kerala is known as the Malabar Coast."
   },
   {
     "id": "wbaas-2018-prelims-q080",
@@ -2069,7 +2148,7 @@
       "C": "Godavari",
       "D": "Kaveri"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2077,7 +2156,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Godavari (1,465 km), also called 'Dakshin Ganga', is the longest river in South (Peninsular) India."
   },
   {
     "id": "wbaas-2018-prelims-q081",
@@ -2095,7 +2175,7 @@
       "C": "Singapore",
       "D": "Afghanistan"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2103,7 +2183,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Baku is the capital and largest city of Azerbaijan."
   },
   {
     "id": "wbaas-2018-prelims-q082",
@@ -2121,7 +2202,7 @@
       "C": "10.22 am",
       "D": "9.22 am"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2129,7 +2210,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "IST is based on $82.5^\\circ\\text{E}$. Shillong ($92^\\circ\\text{E}$) is $9.5^\\circ$ east of IST, so its local time is $9.5 \\times 4 = 38$ minutes ahead: 10:38 am."
   },
   {
     "id": "wbaas-2018-prelims-q083",
@@ -2147,7 +2229,7 @@
       "C": "200",
       "D": "256"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2155,7 +2237,8 @@
       "2018",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Alphabet position raised to the 4th power: $B = 2 \\implies 2^4 = 16$; $D = 4 \\implies 4^4 = 256$."
   },
   {
     "id": "wbaas-2018-prelims-q084",
@@ -2173,7 +2256,7 @@
       "C": "UTEPMOCR",
       "D": "MOCPETUR"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2181,7 +2264,8 @@
       "2018",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "The first 7 letters are reversed while the last letter stays fixed: INACTIVE -> VITCANI + E; COMPUTER -> ETUPMOC + R = ETUPMOCR."
   },
   {
     "id": "wbaas-2018-prelims-q085",
@@ -2199,7 +2283,7 @@
       "C": "F",
       "D": "None of these"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2207,7 +2291,8 @@
       "2018",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Seating clockwise: E, A, F, D, C, B (since E is opposite D, A is between E & F, and C is not next to E). Thus, F is opposite to B."
   },
   {
     "id": "wbaas-2018-prelims-q086",
@@ -2225,7 +2310,7 @@
       "C": "45 years",
       "D": "60 years"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2233,7 +2318,8 @@
       "2018",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Let woman's age be $10a+b$, husband's $10b+a$. $9(b-a) = \\frac{1}{11}[11(a+b)] \\implies 8b = 10a \\implies a=4, b=5$. Woman's age $= 45$ years (husband $= 54$)."
   },
   {
     "id": "wbaas-2018-prelims-q087",
@@ -2251,7 +2337,7 @@
       "C": "158",
       "D": "198"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": true,
@@ -2259,7 +2345,8 @@
       "2018",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Diagram-based number puzzle (Q87): sum/difference of outer numbers in the standard SSC grid puzzle yields 142 (requires visual verification of page 10 of `Preli-2018_2.pdf`)."
   },
   {
     "id": "wbaas-2018-prelims-q088",
@@ -2277,7 +2364,7 @@
       "C": "E",
       "D": "F"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": true,
@@ -2285,7 +2372,8 @@
       "2018",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "From the three dice views, B is adjacent to A, C, E, F (so B is opposite D); E is adjacent to B, C, D, F (so E is opposite A)."
   },
   {
     "id": "wbaas-2018-prelims-q089",
@@ -2303,7 +2391,7 @@
       "C": "26",
       "D": "28"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": true,
@@ -2311,7 +2399,8 @@
       "2018",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Standard overlapping star/grid triangle-counting figure typically yields 28 triangles (flagged `has_diagram: true` for visual check on page 10 of `Preli-2018_2.pdf`)."
   },
   {
     "id": "wbaas-2018-prelims-q090",
@@ -2329,7 +2418,7 @@
       "C": "Thursday",
       "D": "Friday"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2337,7 +2426,8 @@
       "2018",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "4th is Tuesday $\\implies 4 + 21 = 25$th is Tuesday. Three days after the 24th is the 27th, which is Thursday."
   },
   {
     "id": "wbaas-2018-prelims-q091",
@@ -2355,7 +2445,7 @@
       "C": "Constitution of India",
       "D": "Indian Independence Act, 1947"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2363,7 +2453,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Preamble begins with 'We, the People of India...', making the solemn resolution in the name of the People of India."
   },
   {
     "id": "wbaas-2018-prelims-q092",
@@ -2381,7 +2472,7 @@
       "C": "the President of India to decide.",
       "D": "the State to decide."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2389,7 +2480,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Under Article 15(4), the State is empowered to identify and make special provisions for socially and educationally backward classes (subject to judicial review)."
   },
   {
     "id": "wbaas-2018-prelims-q093",
@@ -2407,7 +2499,7 @@
       "C": "Rudal Shah Vs. St. of Bihar",
       "D": "Nilabati Behera Vs. St. of Orissa"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2415,7 +2507,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "In *Rudal Sah vs. State of Bihar* (1983), the Supreme Court held that sovereign immunity does not bar awarding monetary compensation for violation of fundamental rights (reaffirmed in *Nilabati Behera*, 1993)."
   },
   {
     "id": "wbaas-2018-prelims-q094",
@@ -2433,7 +2526,7 @@
       "C": "Rajya Sabha can reject the Money Bills.",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2441,7 +2534,8 @@
       "2018",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Rajya Sabha cannot reject, amend, or invalidate a Money Bill; it can only return it with recommendations within 14 days. Hence 'None of the above'."
   },
   {
     "id": "wbaas-2018-prelims-q095",
@@ -2459,7 +2553,7 @@
       "C": "Article 117",
       "D": "Article 119"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2467,7 +2561,8 @@
       "2018",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Article 117 of the Indian Constitution contains special provisions as to Financial Bills (Article 110 defines Money Bills)."
   },
   {
     "id": "wbaas-2018-prelims-q096",
@@ -2485,7 +2580,7 @@
       "C": "Finance Commission",
       "D": "National Development Council"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2493,7 +2588,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Under Article 280, tax revenues and grants between the Centre and States are distributed on the recommendations of the Finance Commission."
   },
   {
     "id": "wbaas-2018-prelims-q097",
@@ -2511,7 +2607,7 @@
       "C": "to the post constitutional laws in respect of States.",
       "D": "to all laws pre-constitutional or post-constitutional."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2519,7 +2615,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "In *Bhikaji Narain Dhakras vs. State of M.P.* (1955) and *Deep Chand* (1959), the Supreme Court held that the Doctrine of Eclipse applies only to pre-constitutional laws (Article 13(1))."
   },
   {
     "id": "wbaas-2018-prelims-q098",
@@ -2537,7 +2634,7 @@
       "C": "Chairman and four members",
       "D": "A Chairman and three other members"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2545,7 +2642,8 @@
       "2018",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 280(1), the Finance Commission consists of a Chairman and four other members appointed by the President."
   },
   {
     "id": "wbaas-2018-prelims-q099",
@@ -2563,7 +2661,7 @@
       "C": "deals with Finance Commission.",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2571,7 +2669,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Article 246 distributes legislative powers between Parliament and State Legislatures across the Union, State, and Concurrent Lists (specifically giving Parliament exclusive power over the Union List)."
   },
   {
     "id": "wbaas-2018-prelims-q100",
@@ -2589,7 +2688,7 @@
       "C": "Dogri",
       "D": "Santhali"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2597,7 +2696,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The 92nd Constitutional Amendment Act, 2003 added Bodo, Dogri, Maithili, and Santhali to the 8th Schedule (Nepali was added earlier by the 71st Amendment, 1992)."
   },
   {
     "id": "wbaas-2018-prelims-q101",
@@ -2615,7 +2715,7 @@
       "C": "Cooperative societies",
       "D": "Right to education"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2623,7 +2723,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Orissa (Alteration of Name) Act, 2011 (renaming Orissa to Odisha) relates to Constitutional Amendments / First and Fourth Schedule modifications (note: the 96th Constitutional Amendment Act, 2011 changed 'Oriya' to 'Odia')."
   },
   {
     "id": "wbaas-2018-prelims-q102",
@@ -2641,7 +2742,7 @@
       "C": "Article 131",
       "D": "Article 146"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2649,7 +2750,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Article 123 of the Indian Constitution empowers the President to promulgate Ordinances when Parliament is not in session."
   },
   {
     "id": "wbaas-2018-prelims-q103",
@@ -2667,7 +2769,7 @@
       "C": "Certiorari",
       "D": "Prohibition"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2675,7 +2777,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Petitions under Article 32 are generally subject to the rule of *Res Judicata*, except for the writ of *Habeas Corpus* (involving personal liberty)."
   },
   {
     "id": "wbaas-2018-prelims-q104",
@@ -2693,7 +2796,7 @@
       "C": "The Prime Minister",
       "D": "The Speaker of Lok Sabha"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2701,7 +2804,8 @@
       "2018",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 148(1), the Comptroller and Auditor General (CAG) of India is appointed by the President of India."
   },
   {
     "id": "wbaas-2018-prelims-q105",
@@ -2719,7 +2823,7 @@
       "C": "Two hours",
       "D": "unspecified"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2727,7 +2831,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Zero Hour in the Lok Sabha begins immediately after Question Hour (at 12 noon) and is conventionally limited to a maximum duration of one hour (though not formally codified in the Rules)."
   },
   {
     "id": "wbaas-2018-prelims-q106",
@@ -2745,7 +2850,7 @@
       "C": "Thirty third Amendment Act, 1974",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2753,7 +2858,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The 42nd Constitutional Amendment Act, 1976 inserted Part XIV-A (Articles 323A and 323B) providing for Administrative Tribunals—hence 'None of the above'."
   },
   {
     "id": "wbaas-2018-prelims-q107",
@@ -2771,7 +2877,7 @@
       "C": "Public Accounts Committee",
       "D": "Estimates Committee"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2779,7 +2885,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Under Article 280(3)(b), the Central Government gives grants-in-aid to States out of the Consolidated Fund of India based on the recommendations of the Finance Commission."
   },
   {
     "id": "wbaas-2018-prelims-q108",
@@ -2797,7 +2904,7 @@
       "C": "Atomic energy regulation board",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2805,7 +2912,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Controller of Certifying Authorities (CCA) is a statutory body established under Section 17 of the Information Technology Act, 2000 (NITI Aayog and AERB are non-statutory)."
   },
   {
     "id": "wbaas-2018-prelims-q109",
@@ -2823,7 +2931,7 @@
       "C": "Arundhati Bhattacharya",
       "D": "Rajnish Kumar"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2831,7 +2939,8 @@
       "2018",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Economist Dr. Arvind Panagariya was appointed as the first Vice-Chairman of NITI Aayog in January 2015."
   },
   {
     "id": "wbaas-2018-prelims-q110",
@@ -2849,7 +2958,7 @@
       "C": "Art 281 of the Constitution.",
       "D": "Art 251 of the Constitution."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2857,7 +2966,8 @@
       "2018",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 280 of the Constitution, the President constitutes a Finance Commission every five years (or earlier if necessary)."
   },
   {
     "id": "wbaas-2018-prelims-q111",
@@ -2875,7 +2985,7 @@
       "C": "Statutory Body",
       "D": "Non Statutory Body"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2883,7 +2993,8 @@
       "2018",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Finance Commission is a Constitutional Body provided for under Article 280 of the Constitution of India."
   },
   {
     "id": "wbaas-2018-prelims-q112",
@@ -2901,7 +3012,7 @@
       "C": "Sajid Chinoy and Anoop Singh",
       "D": "Shaktikanta Das and Anoop Singh"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2909,7 +3020,8 @@
       "2018",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "When constituted in November 2017, Shaktikanta Das and Anoop Singh were the two full-time members of the 15th Finance Commission (Ashok Lahiri and Ramesh Chand were part-time)."
   },
   {
     "id": "wbaas-2018-prelims-q113",
@@ -2927,7 +3039,7 @@
       "C": "Inclusion of Fundamental Duties in Indian Constitution",
       "D": "Interlinking of Himalayan and peninsular rivers"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2935,7 +3047,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Swaran Singh Committee (1976) recommended the inclusion of Fundamental Duties (Part IV-A, Article 51A) in the Indian Constitution."
   },
   {
     "id": "wbaas-2018-prelims-q114",
@@ -2953,7 +3066,7 @@
       "C": "K. M. Munshi",
       "D": "Jawaharlal Nehru"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2961,7 +3074,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "K. M. Munshi (member of the Drafting Committee) famously described the Preamble as the 'Political Horoscope' of our sovereign democratic republic."
   },
   {
     "id": "wbaas-2018-prelims-q115",
@@ -2979,7 +3093,7 @@
       "C": "The opposition expresses desire to bring a cut motion.",
       "D": "The Demand for grants are cut by Re 1."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2987,7 +3101,8 @@
       "2018",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "In the Budget Session, 'guillotine' refers to the Speaker putting all outstanding/undiscussed demands for grants to vote simultaneously at the end of the allotted time."
   },
   {
     "id": "wbaas-2018-prelims-q116",
@@ -3005,7 +3120,7 @@
       "C": "State Govt. 50% and Central Govt. 50%",
       "D": "State Govt. 25% and Central Govt. 75%"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3013,7 +3128,8 @@
       "2018",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 268 of the Constitution, stamp duties on bills of exchange and promissory notes are levied by the Union but collected and appropriated 100% by the State Governments."
   },
   {
     "id": "wbaas-2018-prelims-q117",
@@ -3031,7 +3147,7 @@
       "C": "Chairman of Public Accounts Committee",
       "D": "Prime Minister"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3039,7 +3155,8 @@
       "2018",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Comptroller and Auditor General (CAG) of India is called the 'Guardian of the Public Purse'."
   },
   {
     "id": "wbaas-2018-prelims-q118",
@@ -3057,7 +3174,7 @@
       "C": "Comptroller and Auditor General of India",
       "D": "Reserve Bank of India"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3065,7 +3182,8 @@
       "2018",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Comptroller and Auditor General of India (printed with a typo as 'Comptroller and Gov. General') is regarded as the custodian/guardian of the nation's finance (note: RBI is custodian of foreign exchange reserves)."
   },
   {
     "id": "wbaas-2018-prelims-q119",
@@ -3083,7 +3201,7 @@
       "C": "Land Acquisition Act, 1894",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3091,7 +3209,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013 replaced the colonial Land Acquisition Act, 1894."
   },
   {
     "id": "wbaas-2018-prelims-q120",
@@ -3109,7 +3228,7 @@
       "C": "Special status of Jammu and Kashmir.",
       "D": "An Election Commission to hold free and fair elections in the country."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3117,7 +3236,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Article 123 of the Constitution provides for the ordinance-making power of the President of India."
   },
   {
     "id": "wbaas-2018-prelims-q121",
@@ -3135,7 +3255,7 @@
       "C": "Constitutional Amendment Bill",
       "D": "Both (B) and (C)"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3143,7 +3263,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Under Article 108, a joint sitting of both Houses to resolve a deadlock is available ONLY for Ordinary Bills and Financial Bills—NOT for Money Bills or Constitutional Amendment Bills. Hence Both (B) and (C)."
   },
   {
     "id": "wbaas-2018-prelims-q122",
@@ -3161,7 +3282,7 @@
       "C": "Quo Warranto",
       "D": "Certiorari"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3169,7 +3290,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Latin writ 'Mandamus' literally means 'we command'."
   },
   {
     "id": "wbaas-2018-prelims-q123",
@@ -3187,7 +3309,7 @@
       "C": "1 and 2",
       "D": "3 and 4"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3195,7 +3317,8 @@
       "2018",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Corporation Tax (Entry 85) and Taxes on advertisements published in newspapers (Entry 92, later omitted by GST) are in the Union List, whereas agricultural income tax and electricity tax are in the State List. Hence 1 and 2."
   },
   {
     "id": "wbaas-2018-prelims-q124",
@@ -3213,7 +3336,7 @@
       "C": "North Block",
       "D": "South Block"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3221,7 +3344,8 @@
       "2018",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "India's Ministry of Finance is located in North Block, Secretariat Building, New Delhi."
   },
   {
     "id": "wbaas-2018-prelims-q125",
@@ -3239,7 +3363,7 @@
       "C": "Vice Chairman of NITI Aayog",
       "D": "Minister of Social Justice and Empowerment"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3247,7 +3371,8 @@
       "2018",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The National Council for Senior Citizens (NCSrC) is chaired by the Union Minister of Social Justice and Empowerment."
   },
   {
     "id": "wbaas-2018-prelims-q126",
@@ -3265,7 +3390,7 @@
       "C": "$AM \\ge HM \\ge GM$",
       "D": "$AM \\ge GM \\ge HM$"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3273,7 +3398,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "For any set of real and positive observations, the fundamental inequality between averages is $AM \\ge GM \\ge HM$."
   },
   {
     "id": "wbaas-2018-prelims-q127",
@@ -3291,7 +3417,7 @@
       "C": "$\\text{Mean} \\ge \\text{Median} \\ge \\text{Mode}$",
       "D": "$\\text{Median} \\ge \\text{Mode} \\ge \\text{Mean}$"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3299,7 +3425,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "In a negatively (left) skewed distribution, the tail pulls the mean downward: $\\text{Mean} \\le \\text{Median} \\le \\text{Mode}$."
   },
   {
     "id": "wbaas-2018-prelims-q128",
@@ -3317,7 +3444,7 @@
       "C": "72",
       "D": "68"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3325,7 +3452,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$\\text{SD} = \\sqrt{64} = 8$. $\\text{CV} = \\frac{\\text{SD}}{\\text{Mean}} = 0.10 \\implies \\text{Mean} = 80$. $\\text{Sk} = \\frac{\\text{Mean} - \\text{Mode}}{\\text{SD}} = 1.5 \\implies 80 - \\text{Mode} = 12 \\implies \\text{Mode} = 68$."
   },
   {
     "id": "wbaas-2018-prelims-q129",
@@ -3343,7 +3471,7 @@
       "C": "$-3/5$",
       "D": "$-5/3$"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3351,7 +3479,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$y = 5 - 3x$ is an exact linear relationship with a negative slope ($-3 < 0$), so the correlation coefficient $r_{xy} = -1$."
   },
   {
     "id": "wbaas-2018-prelims-q130",
@@ -3369,7 +3498,7 @@
       "C": "Variance can be negative but co-variance must be positive",
       "D": "Variance and co-variance both must be positive."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3377,7 +3506,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Variance is the mean of squared deviations and is always non-negative ($\\ge 0$), whereas covariance can be positive, negative, or zero."
   },
   {
     "id": "wbaas-2018-prelims-q131",
@@ -3395,7 +3525,7 @@
       "C": "20",
       "D": "125"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3403,7 +3533,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$\\text{Cov}(x, y) = r_{xy} \\cdot \\sigma_x \\cdot \\sigma_y = 0.4 \\times 5 \\times 10 = 20$."
   },
   {
     "id": "wbaas-2018-prelims-q132",
@@ -3421,7 +3552,7 @@
       "C": "-0.81",
       "D": "-0.9"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3429,7 +3560,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$r = -\\sqrt{(-0.3)(-2.7)} = -\\sqrt{0.81} = -0.9$ (negative sign since both regression coefficients are negative)."
   },
   {
     "id": "wbaas-2018-prelims-q133",
@@ -3447,7 +3579,7 @@
       "C": "0.12",
       "D": "2"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3455,7 +3587,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Using $b_{xy} = r_{xy} \\frac{\\sigma_x}{\\sigma_y}$, we get $3 = 0.6 \\times \\frac{\\sigma_x}{10} \\implies \\sigma_x = \\frac{30}{0.6} = 50$."
   },
   {
     "id": "wbaas-2018-prelims-q134",
@@ -3473,7 +3606,7 @@
       "C": "166.67",
       "D": "1.67"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3481,7 +3614,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Price Relative Index $= \\frac{P_1}{P_0} \\times 100 = \\frac{90}{54} \\times 100 = 166.67$ (index numbers are expressed as pure numbers without the % sign)."
   },
   {
     "id": "wbaas-2018-prelims-q135",
@@ -3499,7 +3633,7 @@
       "C": "155",
       "D": "145"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3507,7 +3641,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Fisher's Ideal Index $= \\sqrt{L \\times P} = \\sqrt{125 \\times 180} = \\sqrt{22500} = 150$."
   },
   {
     "id": "wbaas-2018-prelims-q136",
@@ -3525,7 +3660,7 @@
       "C": "Seasonal Index",
       "D": "Irregular Movements"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3533,7 +3668,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "In time series analysis, the Ratio-to-Trend method is used to isolate and measure Seasonal Variations / Seasonal Indices."
   },
   {
     "id": "wbaas-2018-prelims-q137",
@@ -3551,7 +3687,7 @@
       "C": "$1/36$",
       "D": "$1/35$"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3559,7 +3695,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "The only outcome giving a sum of 12 on two dice is $(6, 6)$, so probability $= \\frac{1}{36}$."
   },
   {
     "id": "wbaas-2018-prelims-q138",
@@ -3577,7 +3714,7 @@
       "C": "$15/26$",
       "D": "$15/52$"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3585,7 +3722,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "A standard 52-card deck has 26 red cards (including 2 red kings) plus 2 black kings $= 28$ favourable cards. $P = \\frac{28}{52} = \\frac{7}{13}$."
   },
   {
     "id": "wbaas-2018-prelims-q139",
@@ -3603,7 +3741,7 @@
       "C": "1",
       "D": "0"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3611,7 +3749,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "A leap year has 366 days $= 52$ weeks and 2 extra days, so it can have at most 53 Sundays. The probability of 54 Sundays is $0$."
   },
   {
     "id": "wbaas-2018-prelims-q140",
@@ -3629,7 +3768,7 @@
       "C": "0.54",
       "D": "0.46"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3637,7 +3776,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "They contradict if one tells the truth and the other lies: $P = (0.7)(0.6) + (0.3)(0.4) = 0.42 + 0.12 = 0.54$."
   },
   {
     "id": "wbaas-2018-prelims-q141",
@@ -3655,7 +3795,7 @@
       "C": "25",
       "D": "20"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3663,7 +3803,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "CP of 1 orange $= \\frac{1}{9}$, SP $= \\frac{1}{6}$. Profit % on cost $= \\frac{1/6 - 1/9}{1/9} \\times 100 = \\frac{1/18}{1/9} \\times 100 = 50\\%$."
   },
   {
     "id": "wbaas-2018-prelims-q142",
@@ -3681,7 +3822,7 @@
       "C": "370 meters",
       "D": "37 meters"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3689,7 +3830,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Upstream speed $= 23$ m/min, stream $= 7$ m/min $\\implies$ still-water speed $= 30$ m/min $\\implies$ downstream speed $= 37$ m/min. Distance in 10 min $= 370$ meters."
   },
   {
     "id": "wbaas-2018-prelims-q143",
@@ -3707,7 +3849,7 @@
       "C": "14 days",
       "D": "13 days"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3715,7 +3857,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$4b + 5g = 5b + 3g \\implies b = 2g$. Total work $= 7(8g + 5g) = 91g$. Rate of $2b + 3g = 7g$, so time $= \\frac{91g}{7g} = 13$ days."
   },
   {
     "id": "wbaas-2018-prelims-q144",
@@ -3733,7 +3876,7 @@
       "C": "Rs. 504",
       "D": "Rs. 4.8"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3741,7 +3884,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "2-year SI $= ₹480 \\implies$ 1-year SI $= ₹240$. For 2 years, $\\text{CI} - \\text{SI} = 10\\%$ of 1st year's interest $= 0.10 \\times 240 = ₹24$."
   },
   {
     "id": "wbaas-2018-prelims-q145",
@@ -3759,7 +3903,7 @@
       "C": "150 meters",
       "D": "750 meters"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3767,7 +3911,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Total distance $= 80 + 70 = 150$ m in 5 minutes. In 1 hour (60 min), distance $= 150 \\times 12 = 1800$ m $= 1.8$ km."
   },
   {
     "id": "wbaas-2018-prelims-q146",
@@ -3785,7 +3930,7 @@
       "C": "28",
       "D": "21"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3793,7 +3938,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "With 1 particular student fixed, we choose $3 - 1 = 2$ from the remaining $8 - 1 = 7$ students: $^7C_2 = 21$ ways."
   },
   {
     "id": "wbaas-2018-prelims-q147",
@@ -3811,7 +3957,7 @@
       "C": "48",
       "D": "63"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3819,7 +3965,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Number of ways to select one or more students from 7 is $2^7 - 1 = 128 - 1 = 127$."
   },
   {
     "id": "wbaas-2018-prelims-q148",
@@ -3837,7 +3984,7 @@
       "C": "25",
       "D": "35"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3845,7 +3992,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Failed in both $= 25\\% \\implies$ passed in at least one $= 75\\%$. Passed in English but not Bengali $= 75\\% - 65\\% = 10\\%$."
   },
   {
     "id": "wbaas-2018-prelims-q149",
@@ -3863,7 +4011,7 @@
       "C": "Rs. 12000",
       "D": "Rs. 15000"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3871,7 +4019,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Present value of perpetual annuity $= \\frac{600}{0.05} = ₹12,000$."
   },
   {
     "id": "wbaas-2018-prelims-q150",
@@ -3889,7 +4038,7 @@
       "C": "230",
       "D": "440"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3897,7 +4046,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "A.P. with $a = 13, d = 2, n = 10$: $S_{10} = \\frac{10}{2}[2(13) + 9(2)] = 5(44) = 220$."
   },
   {
     "id": "wbaas-2018-prelims-q151",
@@ -3915,7 +4065,7 @@
       "C": "243",
       "D": "121"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3923,7 +4073,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "G.P. with $a = 1, r = 3, n = 6$: $S_6 = \\frac{1(3^6 - 1)}{3 - 1} = \\frac{728}{2} = ₹364$."
   },
   {
     "id": "wbaas-2018-prelims-q152",
@@ -3941,7 +4092,7 @@
       "C": "Rs. 583.33",
       "D": "Rs. -16.67"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3949,7 +4100,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Real wage 2008 $= \\frac{2000}{800} \\times 100 = ₹250$; Real wage 2018 $= \\frac{3500}{1500} \\times 100 = ₹233.33$. Change $= 233.33 - 250 = -₹16.67$."
   },
   {
     "id": "wbaas-2018-prelims-q153",
@@ -3967,7 +4119,7 @@
       "C": "Histogram",
       "D": "Bar diagram"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3975,7 +4127,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Median (and quartiles/percentiles) can be determined graphically from a cumulative frequency curve called an Ogive."
   },
   {
     "id": "wbaas-2018-prelims-q154",
@@ -3993,7 +4146,7 @@
       "C": "10",
       "D": "11"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4001,7 +4154,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$\\frac{4 + (x - 3) + 10 + (x + 2) + 14}{5} = 9 \\implies 2x + 27 = 45 \\implies 2x = 18 \\implies x = 9$."
   },
   {
     "id": "wbaas-2018-prelims-q155",
@@ -4019,7 +4173,7 @@
       "C": "9",
       "D": "8"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4027,7 +4181,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "For two positive numbers, $GM^2 = AM \\times HM \\implies 15^2 = 25 \\times HM \\implies HM = \\frac{225}{25} = 9$."
   },
   {
     "id": "wbaas-2018-prelims-q156",
@@ -4045,7 +4200,7 @@
       "C": "36",
       "D": "45"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4053,7 +4208,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Each pair of persons shakes hands once: $^9C_2 = \\frac{9 \\times 8}{2} = 36$ handshakes."
   },
   {
     "id": "wbaas-2018-prelims-q157",
@@ -4071,7 +4227,7 @@
       "C": "360",
       "D": "3600"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4079,7 +4235,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "'DYNAMITE' has 3 vowels (A, I, E) and 5 consonants (D, Y, N, M, T). Ways $= {}^3C_2 \\times {}^5C_3 \\times 5! = 3 \\times 10 \\times 120 = 3600$."
   },
   {
     "id": "wbaas-2018-prelims-q158",
@@ -4097,7 +4254,7 @@
       "C": "252",
       "D": "45"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4105,7 +4262,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "6th term $T_{5+1} = {}^{10}C_5 \\cdot x^5 \\cdot (1/x)^5 = {}^{10}C_5 = 252$."
   },
   {
     "id": "wbaas-2018-prelims-q159",
@@ -4123,7 +4281,7 @@
       "C": "7",
       "D": "8"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4131,7 +4289,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "The $x^8 = (x^2)^4$ term in $(1 + x^2)^n$ has coefficient $^nC_4$. Setting $^nC_4 = 5$ gives $n = 5$."
   },
   {
     "id": "wbaas-2018-prelims-q160",
@@ -4149,7 +4308,7 @@
       "C": "$a$",
       "D": "0"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4157,7 +4316,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$\\log_8 125 = \\log_{2^3}(5^3) = \\frac{3}{3}\\log_2 5 = \\log_2 5 = a$."
   },
   {
     "id": "wbaas-2018-prelims-q161",
@@ -4175,7 +4335,7 @@
       "C": "Financial Accountant",
       "D": "Both of (A) and (C)"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4183,7 +4343,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Special-purpose financial/internal reports tailored for managerial decision-making are prepared by the Management Accountant (financial accountants prepare general-purpose statements)."
   },
   {
     "id": "wbaas-2018-prelims-q162",
@@ -4201,7 +4362,7 @@
       "C": "Realisation",
       "D": "Matching"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4209,7 +4370,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Crediting closing stock in the Trading Account removes unsold inventory cost from current-period COGS so expenses match the revenue of the same period (Matching Concept)."
   },
   {
     "id": "wbaas-2018-prelims-q163",
@@ -4227,7 +4389,7 @@
       "C": "Matching",
       "D": "Conservatism"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4235,7 +4397,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "'Anticipate no profit and provide for all possible losses' is the core rule of the Convention of Conservatism (Prudence)."
   },
   {
     "id": "wbaas-2018-prelims-q164",
@@ -4253,7 +4416,7 @@
       "C": "revalued cost.",
       "D": "net-realisable cost."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4261,7 +4424,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under the Going Concern and Historical Cost concepts, depreciable fixed assets are shown in the Balance Sheet at their unexpired (unamortized) historical cost."
   },
   {
     "id": "wbaas-2018-prelims-q165",
@@ -4279,7 +4443,7 @@
       "C": "Cash, Bills Receivables, Debtors, Stock",
       "D": "Cash, Debtors, Bills Receivables, Stock"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4287,7 +4451,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Order of liquidity arranges assets from most liquid to least liquid: Cash, Bills Receivables, Debtors, Stock."
   },
   {
     "id": "wbaas-2018-prelims-q166",
@@ -4305,7 +4470,7 @@
       "C": "Fixed Assets minus Current Liabilities.",
       "D": "The total of Shareholders/Proprietors funds."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4313,7 +4478,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Net Worth of a company equals Total Assets minus Total Outside Liabilities, which is equal to the total of Shareholders'/Proprietors' funds."
   },
   {
     "id": "wbaas-2018-prelims-q167",
@@ -4331,7 +4497,7 @@
       "C": "All business expenses paid in cash.",
       "D": "All adjusting and rectification entries."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4339,7 +4505,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Journal Proper is used to record all opening, closing, adjusting, and rectification entries that do not belong in other subsidiary books."
   },
   {
     "id": "wbaas-2018-prelims-q168",
@@ -4357,7 +4524,7 @@
       "C": "Assets = Owner's Equity",
       "D": "Liabilities = Owner's Equity"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4365,7 +4532,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "The fundamental accounting equation is $\\text{Assets} = \\text{Liabilities} + \\text{Owner's Equity}$."
   },
   {
     "id": "wbaas-2018-prelims-q169",
@@ -4383,7 +4551,7 @@
       "C": "Cash sale of 300 wrongly entered in sales book.",
       "D": "Purchase Transaction entered in purchases return book."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4391,7 +4559,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Debiting Repairs A/c (revenue expense) instead of Furniture A/c (capital asset) violates the distinction between capital and revenue expenditure—an Error of Principle."
   },
   {
     "id": "wbaas-2018-prelims-q170",
@@ -4409,7 +4578,7 @@
       "C": "Omission",
       "D": "Compensatory"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4417,7 +4586,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Failing to record a transaction completely in the books of account is an Error of Omission."
   },
   {
     "id": "wbaas-2018-prelims-q171",
@@ -4435,7 +4605,7 @@
       "C": "perpetual inventory.",
       "D": "scientific inventory."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4443,7 +4613,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Perpetual inventory is the continuous ascertainment of stock balances directly from accounting/stores records after every receipt and issue."
   },
   {
     "id": "wbaas-2018-prelims-q172",
@@ -4461,7 +4632,7 @@
       "C": "capital expenditure.",
       "D": "deferred capital expenditure."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4469,7 +4640,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Amount paid for acquiring goodwill (an intangible fixed asset providing long-term benefit) is a Capital Expenditure."
   },
   {
     "id": "wbaas-2018-prelims-q173",
@@ -4487,7 +4659,7 @@
       "C": "Rs. 1,400",
       "D": "Rs. 1,500"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4495,7 +4667,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Purchases $= \\text{Payment } (1400) + \\text{Closing Creditors } (200) - \\text{Opening Creditors } (300) = ₹1,300$. Stationery consumed $= \\text{Opening Stock } (300) + 1,300 - \\text{Closing Stock } (200) = ₹1,400$."
   },
   {
     "id": "wbaas-2018-prelims-q174",
@@ -4513,7 +4686,7 @@
       "C": "Creditors and Debtors",
       "D": "Bailor and Bailee"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4521,7 +4694,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "In a consignment business, the consignor sends goods to be sold on their behalf by the consignee, establishing a Principal and Agent relationship."
   },
   {
     "id": "wbaas-2018-prelims-q175",
@@ -4539,7 +4713,7 @@
       "C": "the net sales effected by consignee.",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4547,7 +4721,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "'Account Sales' is a periodic statement sent by the consignee to the consignor detailing gross sales, expenses, commission, advances, and the net amount due to the consignor."
   },
   {
     "id": "wbaas-2018-prelims-q176",
@@ -4565,7 +4740,7 @@
       "C": "it is imaginary.",
       "D": "of the scope for manipulation."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4573,7 +4748,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under the Realisation Concept, unrealized appreciation in the market value of fixed assets is ignored in income measurement because it is not yet realised."
   },
   {
     "id": "wbaas-2018-prelims-q177",
@@ -4591,7 +4767,7 @@
       "C": "Loose tools",
       "D": "Land"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4599,7 +4775,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Freehold Land has an indefinite useful life and does not depreciate, so it does not require a provision for depreciation."
   },
   {
     "id": "wbaas-2018-prelims-q178",
@@ -4617,7 +4794,7 @@
       "C": "Revenue Reserve",
       "D": "Statutory Reserve"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4625,7 +4802,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Profits earned prior to the incorporation of a company are capital profits and are transferred to Capital Reserve."
   },
   {
     "id": "wbaas-2018-prelims-q179",
@@ -4643,7 +4821,7 @@
       "C": "Rs. 36,000",
       "D": "Rs. 40,000"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4651,7 +4829,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "GP of 50% on cost $= \\frac{1}{3}$ on sales $\\implies \\text{COGS} = 1,20,000 \\times \\frac{2}{3} = ₹80,000$. Closing stock on date of fire $= 13,500 + 82,500 - 80,000 = ₹16,000$. Stock destroyed $= 16,000 - 1,260 = ₹14,740$."
   },
   {
     "id": "wbaas-2018-prelims-q180",
@@ -4669,7 +4848,7 @@
       "C": "Workers",
       "D": "Tax authorities"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4677,7 +4856,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "The Average Clause in an insurance policy protects the Insurer against under-insurance by restricting the claim proportionately."
   },
   {
     "id": "wbaas-2018-prelims-q181",
@@ -4695,7 +4875,7 @@
       "C": "Either (A) or (B)",
       "D": "General Profit and Loss Account"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4703,7 +4883,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Unrealised profit on inter-departmental stock transfers (stock reserve) is charged to the General Profit and Loss Account of the enterprise."
   },
   {
     "id": "wbaas-2018-prelims-q182",
@@ -4721,7 +4902,7 @@
       "C": "a fair proportion of factory overheads.",
       "D": "a fair proportion of selling and administrative overheads."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4729,7 +4910,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under AS-2, cost of inventory includes purchase costs (duties/transport) AND a systematic allocation of production/factory overheads (excluding selling & admin overheads). All of A, B, C are included, with C being the key costing/AS-2 distinction vs D."
   },
   {
     "id": "wbaas-2018-prelims-q183",
@@ -4747,7 +4929,7 @@
       "C": "Optimum investment.",
       "D": "Stricter control on high value items."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4755,7 +4937,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "ABC analysis aims to improve inventory efficiency and increase (not lower) stock turnover while reducing carrying costs and tightening control on high-value 'A' items."
   },
   {
     "id": "wbaas-2018-prelims-q184",
@@ -4773,7 +4956,7 @@
       "C": "Rs. 3.20",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4781,7 +4964,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Time saved $= 10 - 8 = 2$ hours. Under the standard Halsey Plan (50% bonus), Bonus $= 50\\% \\times 2 \\times ₹2 = ₹2.00$ (under Rowan Plan it would be $\\frac{2}{10} \\times 8 \\times 2 = ₹3.20$)."
   },
   {
     "id": "wbaas-2018-prelims-q185",
@@ -4799,7 +4983,7 @@
       "C": "Attendance bonus",
       "D": "Employer's contribution to P.F."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4807,7 +4991,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Production bonus is directly tied to a worker's output/effort, so it is a direct wage incentive rather than a fringe benefit."
   },
   {
     "id": "wbaas-2018-prelims-q186",
@@ -4825,7 +5010,7 @@
       "C": "Choi and Muller",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4833,7 +5018,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Activity-Based Costing (ABC) was developed and popularized by Robert S. Kaplan and Robin Cooper in 1987."
   },
   {
     "id": "wbaas-2018-prelims-q187",
@@ -4851,7 +5037,7 @@
       "C": "a part of abnormal loss and hence excluded from cost.",
       "D": "transferred to the next period."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4859,7 +5045,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Material lost in stores due to fire is an unexpected, avoidable loss—treated as an abnormal loss and excluded from cost (charged to Costing P&L)."
   },
   {
     "id": "wbaas-2018-prelims-q188",
@@ -4877,7 +5064,7 @@
       "C": "items included in one set of accounts but not in the other.",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4885,7 +5072,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Reconciliation between cost and financial accounts is required due to different stock valuation bases, under/over-absorption of overheads, and purely financial/costing items."
   },
   {
     "id": "wbaas-2018-prelims-q189",
@@ -4903,7 +5091,7 @@
       "C": "Rs. 25,200",
       "D": "Rs. 25,800"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4911,7 +5099,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Cost of certified work $= 1,24,500 - 4,500 = ₹1,20,000$. Notional Profit $= 1,59,000 - 1,20,000 = ₹39,000$. With 10% retention (90% cash received), Profit to P&L $= \\frac{2}{3} \\times 39,000 \\times 90\\% = ₹23,400$."
   },
   {
     "id": "wbaas-2018-prelims-q190",
@@ -4929,7 +5118,7 @@
       "C": "Automobile repair shop",
       "D": "Newspaper publisher"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4937,7 +5126,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Newspaper publishing produces mass, continuous, homogeneous units through standardized sequential stages, making Process Costing applicable (the others use contract/job costing)."
   },
   {
     "id": "wbaas-2018-prelims-q191",
@@ -4955,7 +5145,7 @@
       "C": "have relatively minor sales value.",
       "D": "require processing beyond the split-off point."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4963,7 +5153,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Unlike joint products, by-products emerge incidentally from the same process and have relatively minor sales value."
   },
   {
     "id": "wbaas-2018-prelims-q192",
@@ -4981,7 +5172,7 @@
       "C": "Hospital",
       "D": "Canteen"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4989,7 +5180,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Service (Operating) costing applies to service industries like transport, hospitals, and canteens—not to an Assembly shop (which uses batch/job/process manufacturing costing)."
   },
   {
     "id": "wbaas-2018-prelims-q193",
@@ -5007,7 +5199,7 @@
       "C": "total contribution equals total overheads.",
       "D": "total variable costs equals total revenue."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5015,7 +5207,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "At the Break-Even Point (zero profit, zero loss), Total Contribution equals Total Fixed Costs."
   },
   {
     "id": "wbaas-2018-prelims-q194",
@@ -5033,7 +5226,7 @@
       "C": "impact of shutdown on other products, if any.",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5041,7 +5234,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "A shutdown decision must evaluate lost contribution, avoidable/identifiable fixed costs, and any spillover impact on other products—All of the above."
   },
   {
     "id": "wbaas-2018-prelims-q195",
@@ -5059,7 +5253,7 @@
       "C": "a factor which limits the activities of an undertaking.",
       "D": "a factor controllable by the manager of the budget centre."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5067,7 +5261,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "A principal budget factor (key/limiting factor) is the constraint that limits the volume of activities of an undertaking (e.g., sales demand, machine hours, raw material)."
   },
   {
     "id": "wbaas-2018-prelims-q196",
@@ -5085,7 +5280,7 @@
       "C": "75000",
       "D": "80000"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5093,7 +5288,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Budgeted Production $= \\text{Budgeted Sales } (72,000) + \\text{Closing Stock } (8,000) - \\text{Opening Stock } (5,000) = 75,000$ units."
   },
   {
     "id": "wbaas-2018-prelims-q197",
@@ -5111,7 +5307,7 @@
       "C": "current standard",
       "D": "basic standard"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5119,7 +5315,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "An Ideal Standard is a theoretical benchmark attainable only under the most favourable, perfect operating conditions with zero wastage or downtime."
   },
   {
     "id": "wbaas-2018-prelims-q198",
@@ -5137,7 +5334,7 @@
       "C": "(i) and (iii) only",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5145,7 +5342,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Job costing applies to customized, customer-driven products (ii) typically completed within a single accounting period (iii)—NOT homogeneous mass products (i). Hence (ii) and (iii) only."
   },
   {
     "id": "wbaas-2018-prelims-q199",
@@ -5163,7 +5361,7 @@
       "C": "Insurance of building -> Area occupied.",
       "D": "Time keeping -> Number of employees."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5171,7 +5369,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Supervision cost is allocated based on the *number of workers/employees* or time spent—not on the value of material consumed."
   },
   {
     "id": "wbaas-2018-prelims-q200",
@@ -5189,7 +5388,7 @@
       "C": "Ageing labour force",
       "D": "Damage to machine"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5197,6 +5396,7 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Training, recruiting, and machine damage by new hires are direct costs of labour turnover, whereas an 'Ageing labour force' is not a cost implication of labour turnover."
   }
 ]

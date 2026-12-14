@@ -128,17 +128,20 @@ export function ExamDataProvider({ children }: { children: React.ReactNode }) {
     };
   }, []);
 
-  // Merge custom answer keys on top of base dataset
+  // Merge custom answer keys on top of base dataset without hiding official keys/explanations
   const applyCustomKeys = useCallback(
     (list: Question[]): Question[] =>
       list.map((q) => {
         const override = customKeys[q.id];
         if (!override) return q;
+        const customExp =
+          typeof override.explanation === 'string' && override.explanation.trim().length > 0
+            ? override.explanation
+            : undefined;
         return {
           ...q,
-          correct_option: override.correct_option,
-          explanation:
-            override.explanation !== undefined ? override.explanation : q.explanation,
+          correct_option: override.correct_option ?? q.correct_option,
+          explanation: customExp ?? q.explanation,
         };
       }),
     [customKeys]

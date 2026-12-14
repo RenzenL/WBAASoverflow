@@ -15,7 +15,7 @@
       "C": "he could camouflage everything.",
       "D": "he had to keep cloistered."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -23,7 +23,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Despite' introduces a contrast: even though he tried to hide his feelings, people could read him clearly."
   },
   {
     "id": "wbaas-2019-prelims-q002",
@@ -41,7 +42,7 @@
       "C": "to make",
       "D": "to making"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -49,7 +50,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The verb 'stop' meaning to cease an activity is followed by a gerund (-ing form): 'stop making so many mistakes.'"
   },
   {
     "id": "wbaas-2019-prelims-q003",
@@ -67,7 +69,7 @@
       "C": "Vindicate",
       "D": "Create a buzz"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -75,7 +77,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Embezzle' means to steal or misappropriate money placed in one's trust."
   },
   {
     "id": "wbaas-2019-prelims-q004",
@@ -93,7 +96,7 @@
       "C": "Bushel-grain",
       "D": "Animal-planet"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -101,7 +104,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Distance is measured in miles; similarly, liquid is measured in litres ('Liquid-litre')."
   },
   {
     "id": "wbaas-2019-prelims-q005",
@@ -119,7 +123,7 @@
       "C": "Genre-Generation",
       "D": "Genre-Generic"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -127,7 +131,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Genre' (a category or class) corresponds etymologically and semantically to 'Generic' (characteristic of a class/group)."
   },
   {
     "id": "wbaas-2019-prelims-q006",
@@ -145,7 +150,7 @@
       "C": "The singer could not sing well.",
       "D": "The singer whispered."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -153,7 +158,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'not in voice' means a singer is unable to sing well (due to vocal strain or illness)."
   },
   {
     "id": "wbaas-2019-prelims-q007",
@@ -171,7 +177,7 @@
       "C": "Vastness",
       "D": "Entirety"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -179,7 +185,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "In standard exam usage, 'enormity' is tested as a synonym for 'Vastness' (great size/scale), though traditionally it also means extreme wickedness."
   },
   {
     "id": "wbaas-2019-prelims-q008",
@@ -197,7 +204,7 @@
       "C": "Oases",
       "D": "Alumna"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -205,7 +212,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Alumna' (female graduate) is singular (plural: alumnae); Minutiae, Formulae, and Oases are all plural forms."
   },
   {
     "id": "wbaas-2019-prelims-q009",
@@ -223,7 +231,7 @@
       "C": "Gazing",
       "D": "Staring"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -231,7 +239,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Star-crossed', 'shooting star', and 'stargazing' are standard expressions with 'star', whereas 'Staring' is unrelated."
   },
   {
     "id": "wbaas-2019-prelims-q010",
@@ -249,7 +258,7 @@
       "C": "and, but",
       "D": "and, thus"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -257,7 +266,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'And' joins two similar likes ('cooking and eating'), while 'but' introduces the contrast ('but I don't like cleaning')."
   },
   {
     "id": "wbaas-2019-prelims-q011",
@@ -275,7 +285,7 @@
       "C": "eloquence",
       "D": "sense of fashion"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -283,7 +293,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Gift of the gab' means fluency and persuasiveness in speaking, i.e., 'eloquence'."
   },
   {
     "id": "wbaas-2019-prelims-q012",
@@ -301,7 +312,7 @@
       "C": "Guess",
       "D": "Challenge"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -309,7 +320,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'call in question' means to challenge, dispute, or express doubt about something."
   },
   {
     "id": "wbaas-2019-prelims-q013",
@@ -327,7 +339,7 @@
       "C": "To goad",
       "D": "To find"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -335,7 +347,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The common proverb/expression is 'To find fault is easy.'"
   },
   {
     "id": "wbaas-2019-prelims-q014",
@@ -353,7 +366,7 @@
       "C": "nearest",
       "D": "closest"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -361,7 +374,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Next', 'nearest', and 'closest' naturally collocate with 'to my house'; 'farthest' (which takes 'from') is the most unsuitable word."
   },
   {
     "id": "wbaas-2019-prelims-q015",
@@ -379,7 +393,7 @@
       "C": "for",
       "D": "from"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -387,7 +401,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Duration of time ('several minutes') takes the preposition 'for'."
   },
   {
     "id": "wbaas-2019-prelims-q016",
@@ -405,7 +420,7 @@
       "C": "very hard for the",
       "D": "forthcoming matches"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -413,7 +428,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Note: In strict grammar, 'along with' leaves the subject singular ('The captain... was practicing'), so the sentence is actually correct; however, some exam keys flag (B) expecting 'were' or British spelling 'practising'."
   },
   {
     "id": "wbaas-2019-prelims-q017",
@@ -431,7 +447,7 @@
       "C": "conclude",
       "D": "delude"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -439,7 +455,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Blab' means to reveal secrets or talk indiscreetly/inform on others to the authorities."
   },
   {
     "id": "wbaas-2019-prelims-q018",
@@ -457,7 +474,7 @@
       "C": "on",
       "D": "to"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -465,7 +482,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The standard preposition for talking by telephone is 'on' ('on the phone')."
   },
   {
     "id": "wbaas-2019-prelims-q019",
@@ -483,7 +501,7 @@
       "C": "A book",
       "D": "A servant"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -491,7 +509,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Historically and in hospitality, a 'page' also means a young attendant or 'servant' (pageboy)."
   },
   {
     "id": "wbaas-2019-prelims-q020",
@@ -509,7 +528,7 @@
       "C": "White cardigan",
       "D": "Bleached cart"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -517,7 +536,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The French loan phrase 'carte blanche' means complete freedom or unrestricted authority to act as one wishes."
   },
   {
     "id": "wbaas-2019-prelims-q021",
@@ -535,7 +555,7 @@
       "C": "someone whose illness will cause death.",
       "D": "someone who fails to understand terms."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -543,7 +563,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Terminally ill' describes a person suffering from an incurable disease that will inevitably cause death."
   },
   {
     "id": "wbaas-2019-prelims-q022",
@@ -561,7 +582,7 @@
       "C": "Rites",
       "D": "Rights"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -569,7 +590,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Last rites' (plural) refers to the religious ceremonies performed for a person who has died or is about to die."
   },
   {
     "id": "wbaas-2019-prelims-q023",
@@ -587,7 +609,7 @@
       "C": "on intimate terms",
       "D": "in a boxing match"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -595,7 +617,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'hand in glove' (or 'hand and glove') means on very intimate, close, or collusive terms."
   },
   {
     "id": "wbaas-2019-prelims-q024",
@@ -613,7 +636,7 @@
       "C": "Nonplussed",
       "D": "Unhurt"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -621,7 +644,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Unabashed' means not embarrassed, disconcerted, or ashamed."
   },
   {
     "id": "wbaas-2019-prelims-q025",
@@ -639,7 +663,7 @@
       "C": "Feeling excited",
       "D": "Wants to stay out"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -647,7 +671,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'under the weather' means feeling slightly unwell or ill."
   },
   {
     "id": "wbaas-2019-prelims-q026",
@@ -665,7 +690,7 @@
       "C": "held on",
       "D": "held"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -673,7 +698,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The past tense phrasal verb 'held on' (to her job) means kept or retained possession of something despite difficulty."
   },
   {
     "id": "wbaas-2019-prelims-q027",
@@ -691,7 +717,7 @@
       "C": "transportation",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -699,7 +725,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Translation is the art of 'transference' of meaning from a source language into a target language."
   },
   {
     "id": "wbaas-2019-prelims-q028",
@@ -717,7 +744,7 @@
       "C": "Have patience.",
       "D": "Do not run."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -725,7 +752,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'Hold your horses' means to wait a moment and have patience."
   },
   {
     "id": "wbaas-2019-prelims-q029",
@@ -743,7 +771,7 @@
       "C": "Elegy",
       "D": "Ballad"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -751,7 +779,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Dirge, Requiem, and Elegy are all mournful songs/poems for the dead, whereas a 'Ballad' is a narrative poem/song (not necessarily sad)."
   },
   {
     "id": "wbaas-2019-prelims-q030",
@@ -769,7 +798,7 @@
       "C": "Necrophobic",
       "D": "Cobwebphobic"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -777,7 +806,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A person with an irrational fear of spiders is called 'Arachnophobic' (from Greek *arachne*, spider)."
   },
   {
     "id": "wbaas-2019-prelims-q031",
@@ -795,7 +825,7 @@
       "C": "Objects collected because of their links with people or events",
       "D": "Object with curio value"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -803,7 +833,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Memorabilia' refers to objects kept or collected because of their historical interest or links with famous people or events."
   },
   {
     "id": "wbaas-2019-prelims-q032",
@@ -821,7 +852,7 @@
       "C": "He got his father's business.",
       "D": "He inherited the business that belonged to his father."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -829,7 +860,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A complex sentence contains a subordinate clause: 'He inherited the business *that belonged to his father*.'"
   },
   {
     "id": "wbaas-2019-prelims-q033",
@@ -847,7 +879,7 @@
       "C": "Copious",
       "D": "Eternal"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -855,7 +887,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Abundant' means plentiful; its exact antonym is 'Sparse' (scanty or thinly dispersed)."
   },
   {
     "id": "wbaas-2019-prelims-q034",
@@ -873,7 +906,7 @@
       "C": "Only B",
       "D": "Both C and D"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -881,7 +914,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Cricket' signifies both an insect (animal) and a sport/game (unlike Book, Sofa, or Finch)."
   },
   {
     "id": "wbaas-2019-prelims-q035",
@@ -899,7 +933,7 @@
       "C": "cadb",
       "D": "cbda"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -907,7 +941,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Logical sequence C-A-D-B: She said something in his ears -> He was amused -> He retorted with a pun -> They almost fell off their chairs laughing."
   },
   {
     "id": "wbaas-2019-prelims-q036",
@@ -925,7 +960,7 @@
       "C": "Popper",
       "D": "Pauper"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -933,7 +968,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A 'Pauper' is a very poor person—what one becomes if not prudent with money."
   },
   {
     "id": "wbaas-2019-prelims-q037",
@@ -951,7 +987,7 @@
       "C": "Stunned",
       "D": "Bemused"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -959,7 +995,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Bewildered', 'Stunned', and 'Bemused' are all synonyms of 'stupefied'; 'Impressed' is the closest opposite among the choices."
   },
   {
     "id": "wbaas-2019-prelims-q038",
@@ -977,7 +1014,7 @@
       "C": "megalomaniac",
       "D": "misanthrope"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -985,7 +1022,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "An 'extrovert' is an outgoing, sociable person who enjoys being with others."
   },
   {
     "id": "wbaas-2019-prelims-q039",
@@ -1003,7 +1041,7 @@
       "C": "Bravo!",
       "D": "Oh brother!"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1011,7 +1049,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The interjection 'Bravo!' is used to express approval or praise for a performance."
   },
   {
     "id": "wbaas-2019-prelims-q040",
@@ -1029,7 +1068,7 @@
       "C": "Immediate",
       "D": "Perennial"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1037,7 +1076,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Imminent' means about to happen very soon, i.e., 'Immediate' or impending."
   },
   {
     "id": "wbaas-2019-prelims-q041",
@@ -1055,7 +1095,7 @@
       "C": "Look down",
       "D": "Look onto"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1063,7 +1103,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The phrasal verb 'look into' means to investigate or examine closely."
   },
   {
     "id": "wbaas-2019-prelims-q042",
@@ -1081,7 +1122,7 @@
       "C": "Neither A nor D is correct.",
       "D": "Only D is correct."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1089,7 +1130,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Literally' means actually/without exaggeration. Only Option D ('literally occupied Wall Street') uses it in a strictly literal sense."
   },
   {
     "id": "wbaas-2019-prelims-q043",
@@ -1107,7 +1149,7 @@
       "C": "Mistakenly",
       "D": "Oppositely"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1115,7 +1157,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'head over heels in love' means completely, deeply, or madly in love."
   },
   {
     "id": "wbaas-2019-prelims-q044",
@@ -1133,7 +1176,7 @@
       "C": "Unintentional",
       "D": "Adverbed"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1141,7 +1184,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Inadvertent' means not resulting from deliberate planning, i.e., 'Unintentional'."
   },
   {
     "id": "wbaas-2019-prelims-q045",
@@ -1159,7 +1203,7 @@
       "C": "White noise",
       "D": "Chatter"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1167,7 +1211,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Cacophony' is a harsh, discordant mixture of sounds; its exact opposite is 'Harmony'."
   },
   {
     "id": "wbaas-2019-prelims-q046",
@@ -1185,7 +1230,7 @@
       "C": "at, of",
       "D": "of, at"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1193,7 +1238,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Afraid' takes the preposition 'of' ('afraid of ghosts'), and 'alarmed' takes 'at' ('alarmed at the weird noises')."
   },
   {
     "id": "wbaas-2019-prelims-q047",
@@ -1211,7 +1257,7 @@
       "C": "make statues out of stone.",
       "D": "enjoy everything."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1219,7 +1265,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A 'stoic' is a person who endures pain, hardship, or adversities without complaining or showing emotion."
   },
   {
     "id": "wbaas-2019-prelims-q048",
@@ -1237,7 +1284,7 @@
       "C": "for, from",
       "D": "this, for"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1245,7 +1292,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The restrictive relative pronoun 'that' and preposition 'for' complete the sentence naturally: 'Here is the watch that you asked for.'"
   },
   {
     "id": "wbaas-2019-prelims-q049",
@@ -1263,7 +1311,7 @@
       "C": "Only A",
       "D": "Only C"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1271,7 +1319,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Option C ('Pack of birds') is wrong—the collective noun for birds is a 'flock', whereas pride of lions, school of fish, and murder of crows are all correct."
   },
   {
     "id": "wbaas-2019-prelims-q050",
@@ -1289,7 +1338,7 @@
       "C": "hold up",
       "D": "hold out"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1297,7 +1346,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A 'hold-up' means an armed robbery (especially of a bank, train, or vehicle)."
   },
   {
     "id": "wbaas-2019-prelims-q051",
@@ -1315,7 +1365,7 @@
       "C": "July",
       "D": "September"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1323,7 +1373,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "NITI Aayog was formed on 1st January, 2015 via a Union Cabinet resolution."
   },
   {
     "id": "wbaas-2019-prelims-q052",
@@ -1341,7 +1392,7 @@
       "C": "earth's rotation accompanied with its revolution.",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1349,7 +1400,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Day and night are caused by the Earth's rotation around its own axis once every ~24 hours."
   },
   {
     "id": "wbaas-2019-prelims-q053",
@@ -1367,7 +1419,7 @@
       "C": "370",
       "D": "360"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1375,7 +1427,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Article 360 of the Constitution of India provides for the declaration of a Financial Emergency."
   },
   {
     "id": "wbaas-2019-prelims-q054",
@@ -1393,7 +1446,7 @@
       "C": "Gujarat",
       "D": "Himachal Pradesh"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1401,7 +1454,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Luni (also called Lavanavari) is the largest river in the Thar Desert of Rajasthan."
   },
   {
     "id": "wbaas-2019-prelims-q055",
@@ -1419,7 +1473,7 @@
       "C": "Bangalore City and Chennai Central",
       "D": "Hyderabad and Vijayawada"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1427,7 +1481,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Indian Railways' 2nd UDAY (Utkarsh Double Decker AC Yatri) Express runs between Visakhapatnam and Vijayawada."
   },
   {
     "id": "wbaas-2019-prelims-q056",
@@ -1445,7 +1500,7 @@
       "C": "281 of the Constitution",
       "D": "251 of the Constitution"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1453,7 +1508,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 280 of the Constitution, the President constitutes a Finance Commission every five years."
   },
   {
     "id": "wbaas-2019-prelims-q057",
@@ -1471,7 +1527,7 @@
       "C": "Dr. Abdul Kalam",
       "D": "Lala Amarnath"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1479,7 +1535,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "In September 2019, Delhi's Feroz Shah Kotla Stadium was renamed Arun Jaitley Stadium."
   },
   {
     "id": "wbaas-2019-prelims-q058",
@@ -1497,7 +1554,7 @@
       "C": "Keynes",
       "D": "Chelmsford"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1505,7 +1562,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Reserve Bank of India (RBI) was established in 1935 on the recommendation of the Hilton Young Commission (Royal Commission on Indian Currency and Finance, 1926)."
   },
   {
     "id": "wbaas-2019-prelims-q059",
@@ -1523,7 +1581,7 @@
       "C": "Dr. Rajendra Prasad",
       "D": "Dr. Abdul Kalam"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1531,7 +1589,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Dr. Rajendra Prasad had the longest tenure as President of India (12 years, from 1950 to 1962)."
   },
   {
     "id": "wbaas-2019-prelims-q060",
@@ -1549,7 +1608,7 @@
       "C": "South Block",
       "D": "North Block"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1557,7 +1616,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Ministry of Finance of India is housed in North Block, Secretariat Building, New Delhi."
   },
   {
     "id": "wbaas-2019-prelims-q061",
@@ -1575,7 +1635,7 @@
       "C": "1960",
       "D": "1965"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1583,7 +1643,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The First Finance Commission of India was constituted in November 1951 (headed by K.C. Neogy)."
   },
   {
     "id": "wbaas-2019-prelims-q062",
@@ -1601,7 +1662,7 @@
       "C": "K. M. Munshi",
       "D": "Jawaharlal Nehru"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1609,7 +1670,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Pandit Thakur Das Bhargava famously described the Preamble as the 'soul of the Constitution' (while K.M. Munshi called it the 'political horoscope')."
   },
   {
     "id": "wbaas-2019-prelims-q063",
@@ -1627,7 +1689,7 @@
       "C": "Brother",
       "D": "Father"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1635,7 +1697,8 @@
       "2019",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Atul is Sonia's son, and Rajiv is Atul's brother; therefore, Rajiv is also Sonia's son."
   },
   {
     "id": "wbaas-2019-prelims-q064",
@@ -1653,7 +1716,7 @@
       "C": "Sugar",
       "D": "'e'"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1661,7 +1724,8 @@
       "2019",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "The letter 'e' appears once in 't**e**a', twice in 'coff**ee**', and not at all in 'milk'."
   },
   {
     "id": "wbaas-2019-prelims-q065",
@@ -1679,7 +1743,7 @@
       "C": "Lord William Bentinck",
       "D": "Rabindranath Tagore"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1687,7 +1751,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "India's first English newspaper, *Hicky's Bengal Gazette*, was started in Calcutta in 1780 by James Augustus Hicky."
   },
   {
     "id": "wbaas-2019-prelims-q066",
@@ -1705,7 +1770,7 @@
       "C": "The Opposition expresses desire to bring a cut motion.",
       "D": "The Demand for grants are cut by Rs. 1."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1713,7 +1778,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "In parliamentary budget procedure, 'guillotine' refers to the Speaker putting all remaining undiscussed demands for grants to vote at once on the last allotted day."
   },
   {
     "id": "wbaas-2019-prelims-q067",
@@ -1731,7 +1797,7 @@
       "C": "Asphalt",
       "D": "Trail"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1739,7 +1805,8 @@
       "2019",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "A shoe is made of leather; similarly, a highway is paved/made with asphalt."
   },
   {
     "id": "wbaas-2019-prelims-q068",
@@ -1757,7 +1824,7 @@
       "C": "Non-Statutory Body",
       "D": "Regulatory Body"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1765,7 +1832,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Finance Commission is a Constitutional Body established under Article 280 of the Constitution of India."
   },
   {
     "id": "wbaas-2019-prelims-q069",
@@ -1783,7 +1851,7 @@
       "C": "Tamil Nadu",
       "D": "Kerala"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1791,7 +1859,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Shimsha Hydro-Electric Station (on the Shimsha River, a tributary of the Kaveri) is located in Mandya district, Karnataka."
   },
   {
     "id": "wbaas-2019-prelims-q070",
@@ -1809,7 +1878,7 @@
       "C": "1",
       "D": "4"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1817,7 +1886,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Dividing $13294$ by $97$: $13294 = 97 \\times 137 + 5$. Thus, $5$ must be subtracted to make it exactly divisible by $97$."
   },
   {
     "id": "wbaas-2019-prelims-q071",
@@ -1835,7 +1905,7 @@
       "C": "Article 131",
       "D": "Article 146"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1843,7 +1913,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Article 123 empowers the President of India to promulgate Ordinances during the recess of Parliament."
   },
   {
     "id": "wbaas-2019-prelims-q072",
@@ -1861,7 +1932,7 @@
       "C": "London",
       "D": "Boston"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1869,7 +1940,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "London was ranked the world's best city for students for the second consecutive year in the QS Best Student Cities 2019 ranking."
   },
   {
     "id": "wbaas-2019-prelims-q073",
@@ -1887,7 +1959,7 @@
       "C": "69",
       "D": "72"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1895,7 +1967,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "In the World Bank's Doing Business 2019 report (released Oct 2018), India jumped 23 places to rank 77th."
   },
   {
     "id": "wbaas-2019-prelims-q074",
@@ -1913,7 +1986,7 @@
       "C": "Padman",
       "D": "Badhaai Ho"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1921,7 +1994,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "*Badhaai Ho* won the Best Popular Film Providing Wholesome Entertainment at the 66th National Film Awards (2019)."
   },
   {
     "id": "wbaas-2019-prelims-q075",
@@ -1939,7 +2013,7 @@
       "C": "Amitabh Kant",
       "D": "Narendra Modi"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1947,7 +2021,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Amitabh Kant served as the CEO of NITI Aayog in April 2019 (Rajiv Kumar was Vice-Chairman)."
   },
   {
     "id": "wbaas-2019-prelims-q076",
@@ -1965,7 +2040,7 @@
       "C": "Prime Minister",
       "D": "Speaker"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1973,7 +2048,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 148(1), the Comptroller and Auditor General of India is appointed by the President of India."
   },
   {
     "id": "wbaas-2019-prelims-q077",
@@ -1991,7 +2067,7 @@
       "C": "1950 - Setting up of the Planning Commission",
       "D": "1951 - Establishment of Atomic Energy Commission"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1999,7 +2075,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Atomic Energy Commission of India was established in August 1948 (not 1951), making (D) incorrectly matched."
   },
   {
     "id": "wbaas-2019-prelims-q078",
@@ -2017,7 +2094,7 @@
       "C": "Bhopal",
       "D": "Surat"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2025,7 +2102,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "CSIR–Indian Institute of Petroleum (IIP) set up India's first waste plastic-to-diesel conversion plant in Dehradun in August 2019."
   },
   {
     "id": "wbaas-2019-prelims-q079",
@@ -2043,7 +2121,7 @@
       "C": "78",
       "D": "75"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2051,7 +2129,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "India ranked 68th in the World Economic Forum's Global Competitiveness Index 2019."
   },
   {
     "id": "wbaas-2019-prelims-q080",
@@ -2069,7 +2148,7 @@
       "C": "Between 75 to 150 crores",
       "D": "Between 150 to 200 crores"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2077,7 +2156,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Under the 2018 proposed turnover-based MSME classification (Union Cabinet, Feb 2018), Small Enterprises had an annual turnover limit of Rs. 5 crore to Rs. 75 crore."
   },
   {
     "id": "wbaas-2019-prelims-q081",
@@ -2095,7 +2175,7 @@
       "C": "Remains constant",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2103,7 +2183,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Demonetization (Nov 2016) caused a sharp short-term liquidity crunch, leading to a decrease in aggregate demand."
   },
   {
     "id": "wbaas-2019-prelims-q082",
@@ -2121,7 +2202,7 @@
       "C": "14th August, 1920",
       "D": "3rd July, 1930"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2129,7 +2210,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Jallianwala Bagh Massacre occurred on 13th April, 1919 in Amritsar."
   },
   {
     "id": "wbaas-2019-prelims-q083",
@@ -2147,7 +2229,7 @@
       "C": "Laterite",
       "D": "Red"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2155,7 +2237,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Black soil (Regur soil) retains moisture well and is most conducive for the cultivation of cotton."
   },
   {
     "id": "wbaas-2019-prelims-q084",
@@ -2173,7 +2256,7 @@
       "C": "Shah Jahan",
       "D": "Aurangzeb"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2181,7 +2264,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Both French physician François Bernier and Italian traveller Niccolao Manucci visited India during the reign of Aurangzeb (and late Shah Jahan)."
   },
   {
     "id": "wbaas-2019-prelims-q085",
@@ -2199,7 +2283,7 @@
       "C": "Chairman of Public Accounts Committee",
       "D": "Prime Minister"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2207,7 +2291,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Comptroller and Auditor General (CAG) of India is known as the 'Watchdog/Guardian of the Public Purse'."
   },
   {
     "id": "wbaas-2019-prelims-q086",
@@ -2225,7 +2310,7 @@
       "C": "25 years",
       "D": "30 years"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2233,7 +2318,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "In August 2019, Saudi Arabia allowed women aged 21 years and above to apply for passports and travel abroad without male guardian permission."
   },
   {
     "id": "wbaas-2019-prelims-q087",
@@ -2251,7 +2337,7 @@
       "C": "Vice-chairman of NITI Aayog",
       "D": "Minister of Social Justice and Empowerment"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2259,7 +2345,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The National Council of Senior Citizens (NCSrC) is headed by the Union Minister of Social Justice and Empowerment."
   },
   {
     "id": "wbaas-2019-prelims-q088",
@@ -2277,7 +2364,7 @@
       "C": "Anna George Malhotra",
       "D": "Ms. Leila Seth"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2285,7 +2372,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Justice Leila Seth became the first woman Chief Justice of a High Court in India (Himachal Pradesh High Court, 1991)."
   },
   {
     "id": "wbaas-2019-prelims-q089",
@@ -2303,7 +2391,7 @@
       "C": "Wealth Tax",
       "D": "Excise duty"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2311,7 +2399,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Wealth Tax is a direct tax (levied directly on net wealth of individuals/entities), whereas VAT, GST, and Excise Duty are indirect taxes."
   },
   {
     "id": "wbaas-2019-prelims-q090",
@@ -2329,7 +2418,7 @@
       "C": "Bankim Chandra Chatterji",
       "D": "Ajay Ghosh"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2337,7 +2426,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "*Pather Dabi* (1926), a Bengali novel about armed revolution banned by the British, was written by Sarat Chandra Chattopadhyay."
   },
   {
     "id": "wbaas-2019-prelims-q091",
@@ -2355,7 +2445,7 @@
       "C": "18% of India's GDP",
       "D": "20% of India's GDP"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2363,7 +2453,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Maharashtra is India's largest state economy, contributing roughly 15% of India's total GDP."
   },
   {
     "id": "wbaas-2019-prelims-q092",
@@ -2381,7 +2472,7 @@
       "C": "West Bengal",
       "D": "Tamil Nadu"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2389,7 +2480,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Indian Museum in Kolkata, West Bengal (founded in 1814), is the oldest and largest museum in India."
   },
   {
     "id": "wbaas-2019-prelims-q093",
@@ -2407,7 +2499,7 @@
       "C": "M. G. Ranade",
       "D": "R. G. Bhandarkar"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2415,7 +2507,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Prarthana Samaj was founded in Bombay in 1867 by Dr. Atmaram Pandurang."
   },
   {
     "id": "wbaas-2019-prelims-q094",
@@ -2433,7 +2526,7 @@
       "C": "15 years",
       "D": "12 years"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2441,7 +2534,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Let Shivani's age be $S$ and mother's be $M$. $M - 5 = 3(S - 5) \\implies M = 3S - 10$. Also $M + 5 = 2(S + 5) \\implies 3S - 5 = 2S + 10 \\implies S = 15$ years."
   },
   {
     "id": "wbaas-2019-prelims-q095",
@@ -2459,7 +2553,7 @@
       "C": "35 members",
       "D": "38 members"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2467,7 +2561,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Estimates Committee of Parliament consists of 30 members, all drawn exclusively from the Lok Sabha."
   },
   {
     "id": "wbaas-2019-prelims-q096",
@@ -2485,7 +2580,7 @@
       "C": "Non-Banking Financial Corporation",
       "D": "Net Banking Financial Corporation"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2493,7 +2588,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "NBFC stands for Non-Banking Financial Company."
   },
   {
     "id": "wbaas-2019-prelims-q097",
@@ -2511,7 +2607,7 @@
       "C": "Attendance bonus",
       "D": "Employer's contribution to P. F."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2519,7 +2615,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Production bonus is directly linked to a worker's output/direct effort, so it is a direct incentive rather than a fringe benefit."
   },
   {
     "id": "wbaas-2019-prelims-q098",
@@ -2537,7 +2634,7 @@
       "C": "Budapest",
       "D": "Vienna"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2545,7 +2642,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Vienna is the capital city of Austria."
   },
   {
     "id": "wbaas-2019-prelims-q099",
@@ -2563,7 +2661,7 @@
       "C": "Quo-Warranto",
       "D": "Certiorari"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2571,7 +2669,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Latin writ 'Mandamus' literally means 'we command' (issued by a court ordering a public official to perform a duty)."
   },
   {
     "id": "wbaas-2019-prelims-q100",
@@ -2589,7 +2688,7 @@
       "C": "inclusion of Fundamental Duties in Indian Constitution.",
       "D": "interlinking of Himalayan and Peninsular rivers."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2597,7 +2696,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Swaran Singh Committee (1976) recommended the inclusion of Fundamental Duties (Part IV-A, Article 51A) in the Indian Constitution."
   },
   {
     "id": "wbaas-2019-prelims-q101",
@@ -2615,7 +2715,7 @@
       "C": "democratic decentralisation.",
       "D": "financial mobilisation."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2623,7 +2723,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The fundamental objective of the Panchayati Raj system (73rd Amendment) is to ensure democratic decentralisation of power to the grassroots."
   },
   {
     "id": "wbaas-2019-prelims-q102",
@@ -2641,7 +2742,7 @@
       "C": "Myanmar",
       "D": "China"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2649,7 +2750,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Taiwan is separated from the southeastern coast of mainland China by the narrow Taiwan Strait (~130–180 km wide)."
   },
   {
     "id": "wbaas-2019-prelims-q103",
@@ -2667,7 +2769,7 @@
       "C": "Matangini Hazra",
       "D": "Satish Chandra Samanta"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2675,7 +2777,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Satish Chandra Samanta was the first Sarbadhinayaka (supreme leader) of the Tamralipta Jatiya Sarkar set up in Tamluk (Midnapore) in December 1942."
   },
   {
     "id": "wbaas-2019-prelims-q104",
@@ -2693,7 +2796,7 @@
       "C": "18",
       "D": "20"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2701,7 +2804,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Let $\\text{HCF} = h$, then $\\text{LCM} = 5h$. Since $\\text{HCF} \\times \\text{LCM} = \\text{Product}$, $5h^2 = 720 \\implies h^2 = 144 \\implies h = 12$."
   },
   {
     "id": "wbaas-2019-prelims-q105",
@@ -2719,7 +2823,7 @@
       "C": "8.65%",
       "D": "7.95%"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2727,7 +2831,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Employees' Provident Fund Organisation (EPFO) declared an interest rate of 8.65% for FY 2018–19."
   },
   {
     "id": "wbaas-2019-prelims-q106",
@@ -2745,7 +2850,7 @@
       "C": "Narayan Pandit",
       "D": "Kamandaka"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2753,7 +2858,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "*Mitakshara*, the famous legal commentary on Yajnavalkya Smriti governing Hindu inheritance law, was written by Vijnaneshwara (Vigneswara)."
   },
   {
     "id": "wbaas-2019-prelims-q107",
@@ -2771,7 +2877,7 @@
       "C": "Kalahandi",
       "D": "Guru Mahasani"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2779,7 +2885,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Kodarma (in Jharkhand) is famously known as the 'Mica Capital of India' and a major centre of mica mining."
   },
   {
     "id": "wbaas-2019-prelims-q108",
@@ -2797,7 +2904,7 @@
       "C": "Dadabhai Naoroji",
       "D": "Chidambaram Pillai"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2805,7 +2912,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "V. O. Chidambaram Pillai founded the Swadeshi Steam Navigation Company (Swadeshi Shipping Corporation) in Tuticorin in 1906."
   },
   {
     "id": "wbaas-2019-prelims-q109",
@@ -2823,7 +2931,7 @@
       "C": "Governor",
       "D": "Finance Minister"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2831,7 +2939,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 202 of the Constitution, the Governor causes the Annual Financial Statement (State Budget) to be laid before the State Legislature (presented in practice by the Finance Minister)."
   },
   {
     "id": "wbaas-2019-prelims-q110",
@@ -2849,7 +2958,7 @@
       "C": "1942",
       "D": "1946"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2857,7 +2966,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Cripps Mission, led by Sir Stafford Cripps, visited India in March 1942."
   },
   {
     "id": "wbaas-2019-prelims-q111",
@@ -2875,7 +2985,7 @@
       "C": "Rice",
       "D": "Sugarcane"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2883,7 +2993,8 @@
       "2019",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Maize, Wheat, and Rice are cereal food crops, whereas Sugarcane is a commercial cash crop."
   },
   {
     "id": "wbaas-2019-prelims-q112",
@@ -2901,7 +3012,7 @@
       "C": "Sajid Chinoy and Anoop Singh",
       "D": "Shaktikanta Das and Anoop Singh"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2909,7 +3020,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "At the constitution of the 15th Finance Commission (Nov 2017), Shaktikanta Das and Anoop Singh were appointed as the two full-time members (Ashok Lahiri and Ramesh Chand were part-time)."
   },
   {
     "id": "wbaas-2019-prelims-q113",
@@ -2927,7 +3039,7 @@
       "C": "20th January, 1951",
       "D": "26th January, 1950"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2935,7 +3047,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Constitution of India came into force (into being) on 26th January, 1950 (adopted on 26th November, 1949)."
   },
   {
     "id": "wbaas-2019-prelims-q114",
@@ -2953,7 +3066,7 @@
       "C": "Walk",
       "D": "Hop"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2961,7 +3074,8 @@
       "2019",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Shout is the loud/intense version of speaking while Whisper is the soft/slow version; similarly, Run is fast while Walk is the slower counterpart."
   },
   {
     "id": "wbaas-2019-prelims-q115",
@@ -2979,7 +3093,7 @@
       "C": "Leila Seth",
       "D": "P.K. Thresia"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2987,7 +3101,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Kiran Bedi became the first woman IPS (Indian Police Service) officer in India in 1972."
   },
   {
     "id": "wbaas-2019-prelims-q116",
@@ -3005,7 +3120,7 @@
       "C": "Separate electorates",
       "D": "Adult franchise"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3013,7 +3128,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Government of India Act, 1919 (Montagu-Chelmsford Reforms) introduced 'Diarchy' (dual government) in the provinces."
   },
   {
     "id": "wbaas-2019-prelims-q117",
@@ -3031,7 +3147,7 @@
       "C": "15, 35",
       "D": "20, 25"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3039,7 +3155,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Let boys $= b$ and girls $= 50 - b$. $2.60b + 1.80(50 - b) = 118 \\implies 0.80b = 28 \\implies b = 35$, so girls $= 15$."
   },
   {
     "id": "wbaas-2019-prelims-q118",
@@ -3057,7 +3174,7 @@
       "C": "Speaker",
       "D": "President"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3065,7 +3182,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 110(3), the Speaker of the Lok Sabha has the final authority to certify whether a Bill is a Money Bill or not."
   },
   {
     "id": "wbaas-2019-prelims-q119",
@@ -3083,7 +3201,7 @@
       "C": "C. V. Raman",
       "D": "None of them"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3091,7 +3209,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Khan Abdul Ghaffar Khan ('Frontier Gandhi') was the first non-Indian (foreigner) to receive the Bharat Ratna in 1987."
   },
   {
     "id": "wbaas-2019-prelims-q120",
@@ -3109,7 +3228,7 @@
       "C": "Reserve Bank of India",
       "D": "Finance Commission"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3117,7 +3236,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Section 22 of the RBI Act, 1934, the Reserve Bank of India (RBI) has the sole right to issue/print currency notes (except ₹1 notes, issued by the Ministry of Finance)."
   },
   {
     "id": "wbaas-2019-prelims-q121",
@@ -3135,7 +3255,7 @@
       "C": "July, 2018",
       "D": "July, 2015"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3143,7 +3263,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Goods and Services Tax (GST) in India was implemented from 1st July, 2017."
   },
   {
     "id": "wbaas-2019-prelims-q122",
@@ -3161,7 +3282,7 @@
       "C": "Constitution of India",
       "D": "Indian Independence Act, 1947"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3169,7 +3290,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Preamble begins with 'We, the People of India...' — making the solemn resolution in the name of the People of India."
   },
   {
     "id": "wbaas-2019-prelims-q123",
@@ -3187,7 +3309,7 @@
       "C": "the Public Undertakings Committee",
       "D": "the Joint Committee"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3195,7 +3317,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Public Accounts Committee (PAC) of Parliament examines the Appropriation Accounts and Finance Accounts of the Central Government along with the CAG report."
   },
   {
     "id": "wbaas-2019-prelims-q124",
@@ -3213,7 +3336,7 @@
       "C": "Tanzania",
       "D": "Nigeria"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3221,7 +3344,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Harare is the capital city of Zimbabwe."
   },
   {
     "id": "wbaas-2019-prelims-q125",
@@ -3239,7 +3363,7 @@
       "C": "President",
       "D": "Finance Minister"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3247,7 +3371,8 @@
       "2019",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Prime Minister of India serves as the ex-officio Chairman of the National Development Council (NDC)."
   },
   {
     "id": "wbaas-2019-prelims-q126",
@@ -3265,7 +3390,7 @@
       "C": "3",
       "D": "2"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3273,7 +3398,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Using $\\log_a(a^k) = k$, we get $\\log_3(3^3) = 3$."
   },
   {
     "id": "wbaas-2019-prelims-q127",
@@ -3291,7 +3417,7 @@
       "C": "1 / Cost of living index",
       "D": "(Cost of living index) $\\times$ Actual income"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3299,7 +3425,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Real Income $= \\frac{\\text{Actual (Money) Income}}{\\text{Cost of Living Index}} (\\times 100)$, adjusting nominal income for inflation."
   },
   {
     "id": "wbaas-2019-prelims-q128",
@@ -3317,7 +3444,7 @@
       "C": "125",
       "D": "225"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3325,7 +3452,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Each of the 3 distinct prizes can be given to any of the 5 students independently: $5^3 = 125$ ways."
   },
   {
     "id": "wbaas-2019-prelims-q129",
@@ -3343,7 +3471,7 @@
       "C": "15",
       "D": "10"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3351,7 +3479,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Number of diagonals in an $n$-sided polygon $= \\frac{n(n-3)}{2}$. For a hexagon ($n = 6$), $\\frac{6 \\times 3}{2} = 9$."
   },
   {
     "id": "wbaas-2019-prelims-q130",
@@ -3369,7 +3498,7 @@
       "C": "-0.6",
       "D": "-0.8"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3377,7 +3506,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$r = -\\sqrt{b_{xy} \\cdot b_{yx}} = -\\sqrt{(-0.8)(-0.45)} = -\\sqrt{0.36} = -0.6$ (negative sign since both regression coefficients are negative)."
   },
   {
     "id": "wbaas-2019-prelims-q131",
@@ -3395,7 +3525,7 @@
       "C": "0",
       "D": "0.5"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3403,7 +3533,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Correlation coefficient is invariant under change of origin and positive change of scale ($3 > 0, 2 > 0$), so $r(u, v) = r(x, y) = 0.5$."
   },
   {
     "id": "wbaas-2019-prelims-q132",
@@ -3421,7 +3552,7 @@
       "C": "45",
       "D": "22"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3429,7 +3560,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Ways to invite 4 or more out of 6 friends $= {}^6C_4 + {}^6C_5 + {}^6C_6 = 15 + 6 + 1 = 22$."
   },
   {
     "id": "wbaas-2019-prelims-q133",
@@ -3447,7 +3579,7 @@
       "C": "4",
       "D": "36"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3455,7 +3587,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Using $n(M \\cup P) = n(M) + n(P) - n(M \\cap P)$: $20 = 12 + n(P) - 4 \\implies n(P) = 12$."
   },
   {
     "id": "wbaas-2019-prelims-q134",
@@ -3473,7 +3606,7 @@
       "C": "1 : 1",
       "D": "8 : 15"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3481,7 +3614,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Expenditure = Price $\\times$ Quantity. Ratio $= (2 \\times 5) : (3 \\times 4) = 10 : 12 = 5 : 6$."
   },
   {
     "id": "wbaas-2019-prelims-q135",
@@ -3499,7 +3633,7 @@
       "C": "360",
       "D": "288"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3507,7 +3641,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Units digit must be odd ($\\{1, 5, 7\\}$: 3 choices). First digit cannot be 0 or the units digit (4 choices). Remaining 4 digits fill middle places in $4! = 24$ ways. Total $= 3 \\times 4 \\times 24 = 288$."
   },
   {
     "id": "wbaas-2019-prelims-q136",
@@ -3525,7 +3660,7 @@
       "C": "1",
       "D": "$\\frac{1}{3}$"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3533,7 +3668,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$\\log_b(c^{1/2}) \\cdot \\log_a(b^3) \\cdot \\log_c(a^{2/3}) = \\frac{1}{2} \\cdot 3 \\cdot \\frac{2}{3} \\cdot \\frac{\\log c}{\\log b} \\cdot \\frac{\\log b}{\\log a} \\cdot \\frac{\\log a}{\\log c} = 1$."
   },
   {
     "id": "wbaas-2019-prelims-q137",
@@ -3551,7 +3687,7 @@
       "C": "Rs. 2325.03",
       "D": "Rs. 2104.90"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3559,7 +3695,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Annual sinking fund instalment $A = \\frac{FV \\cdot i}{(1+i)^n - 1} = \\frac{1,00,000 \\times 0.04}{(1.04)^{25} - 1} = \\frac{4000}{2.6658 - 1} \\approx ₹2,400.96$."
   },
   {
     "id": "wbaas-2019-prelims-q138",
@@ -3577,7 +3714,7 @@
       "C": "7",
       "D": "5"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3585,7 +3722,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$^{20}C_r = {}^{20}C_{r+4} \\implies r + (r + 4) = 20 \\implies 2r = 16 \\implies r = 8$."
   },
   {
     "id": "wbaas-2019-prelims-q139",
@@ -3603,7 +3741,7 @@
       "C": "Rs. 1,200",
       "D": "Rs. 15,000"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3611,7 +3749,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Since CPI doubled from 100 to 200, expected salary to maintain the same standard of living $= 7,500 \\times \\frac{200}{100} = ₹15,000$."
   },
   {
     "id": "wbaas-2019-prelims-q140",
@@ -3629,7 +3768,7 @@
       "C": "7.1 years",
       "D": "12 years"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3637,7 +3776,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "At 10% p.a. compounded half-yearly (5% per half-year), $(1.05)^{2t} = 2 \\implies 2t = \\frac{\\ln 2}{\\ln 1.05} \\approx 14.21 \\implies t \\approx 7.1$ years."
   },
   {
     "id": "wbaas-2019-prelims-q141",
@@ -3655,7 +3795,7 @@
       "C": "$\\sqrt{\\frac{\\sum p_n q_0}{\\sum p_0 q_0} \\times \\frac{\\sum p_n q_n}{\\sum p_0 q_n}} \\times 100$",
       "D": "$\\frac{\\sum p_n (q_0 + q_n)}{\\sum p_0 (q_0 + q_n)} \\times 100$"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3663,7 +3803,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Laspeyres Price Index uses base-year quantities ($q_0$) as weights: $P_{0n}^L = \\frac{\\sum p_n q_0}{\\sum p_0 q_0} \\times 100$."
   },
   {
     "id": "wbaas-2019-prelims-q142",
@@ -3681,7 +3822,7 @@
       "C": "$\\{1, 2, 3\\}$",
       "D": "$\\{1, 3, 5\\}$"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3689,7 +3830,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$A^c = \\{3, 4, 5\\}$ and $B^c = \\{1, 2, 4, 5\\}$, so $A^c \\cap B^c = \\{4, 5\\}$."
   },
   {
     "id": "wbaas-2019-prelims-q143",
@@ -3707,7 +3849,7 @@
       "C": "47",
       "D": "66"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3715,7 +3857,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Having already chosen the first 3 mandatory questions, the student must choose $5 - 3 = 2$ from the remaining $8 - 3 = 5$ questions: $^5C_2 = 10$ choices."
   },
   {
     "id": "wbaas-2019-prelims-q144",
@@ -3733,7 +3876,7 @@
       "C": "Rs. 4985",
       "D": "Rs. 5200"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3741,7 +3884,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$FV = 300 \\times \\frac{(1.03)^{15} - 1}{0.03} = 300 \\times \\frac{1.558 - 1}{0.03} = 300 \\times \\frac{0.558}{0.03} = ₹5,580$."
   },
   {
     "id": "wbaas-2019-prelims-q145",
@@ -3759,7 +3903,7 @@
       "C": "$(A \\cap B) - A$",
       "D": "$A \\cap (A \\cup B)$"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3767,7 +3911,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Every element of $A \\cap B$ is already in $A$, so removing $A$ leaves the empty (null) set: $(A \\cap B) - A = \\phi$."
   },
   {
     "id": "wbaas-2019-prelims-q146",
@@ -3785,7 +3930,7 @@
       "C": "$xyz = 1$",
       "D": "$yz = x^2$"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3793,7 +3938,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Let $\\frac{\\log x}{1} = \\frac{\\log y}{2} = \\frac{\\log z}{3} = k$. Then $\\log x + \\log z = 4k = 2(2k) = 2\\log y \\implies \\log(xz) = \\log(y^2) \\implies xz = y^2$."
   },
   {
     "id": "wbaas-2019-prelims-q147",
@@ -3811,7 +3957,7 @@
       "C": "$\\frac{15}{2}$",
       "D": "3"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3819,7 +3965,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "In A.P., $2(6x - 2) = (8x + 4) + (2x + 7) \\implies 12x - 4 = 10x + 11 \\implies 2x = 15 \\implies x = \\frac{15}{2}$."
   },
   {
     "id": "wbaas-2019-prelims-q148",
@@ -3837,7 +3984,7 @@
       "C": "72",
       "D": "63"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3845,7 +3992,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Total ways to draw 3 from 9 balls $= {}^9C_3 = 84$. Ways with no red balls (all from 6 non-red) $= {}^6C_3 = 20$. At least one red $= 84 - 20 = 64$."
   },
   {
     "id": "wbaas-2019-prelims-q149",
@@ -3863,7 +4011,7 @@
       "C": "0",
       "D": "$\\frac{1}{256}$"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3871,7 +4019,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Sum to infinity of G.P. with $a = 1, r = \\frac{1}{2}$ is $S_\\infty = \\frac{a}{1 - r} = \\frac{1}{1 - 1/2} = 2$."
   },
   {
     "id": "wbaas-2019-prelims-q150",
@@ -3889,7 +4038,7 @@
       "C": "$A = B$",
       "D": "$A \\in B$"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3897,7 +4046,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Since $A$ is always a subset of itself ($A \\subseteq A$), $A$ is an element of its own power set $B = P(A)$, i.e., $A \\in B$."
   },
   {
     "id": "wbaas-2019-prelims-q151",
@@ -3915,7 +4065,7 @@
       "C": "435",
       "D": "294"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3923,7 +4073,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Cost of Living Index $= \\frac{\\sum I W}{\\sum W} = \\frac{525(40) + 325(16) + 240(15) + 180(20) + 200(9)}{100} = \\frac{35,200}{100} = 352$."
   },
   {
     "id": "wbaas-2019-prelims-q152",
@@ -3941,7 +4092,7 @@
       "C": "10",
       "D": "6"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3949,7 +4100,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Terms are $2^4, 2^3, \\dots, 2^{-5}$. Number of terms $= 4 - (-5) + 1 = 10$."
   },
   {
     "id": "wbaas-2019-prelims-q153",
@@ -3967,7 +4119,7 @@
       "C": "35 years",
       "D": "50 years"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3975,7 +4127,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Let ages be $7k$ and $2k$. $\\frac{7k+10}{2k+10} = \\frac{9}{4} \\implies 28k + 40 = 18k + 90 \\implies k = 5$. Father's present age $= 7 \\times 5 = 35$ years."
   },
   {
     "id": "wbaas-2019-prelims-q154",
@@ -3993,7 +4146,7 @@
       "C": "9",
       "D": "8"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4001,7 +4154,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "A set with $n = 3$ elements has $2^3 = 8$ elements in its power set."
   },
   {
     "id": "wbaas-2019-prelims-q155",
@@ -4019,7 +4173,7 @@
       "C": "8",
       "D": "12"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4027,7 +4181,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$\\log_4 x + \\log_8 x = \\frac{1}{2}\\log_2 x + \\frac{1}{3}\\log_2 x = \\frac{5}{6}\\log_2 x = \\frac{5}{3} \\implies \\log_2 x = 2 \\implies x = 4$."
   },
   {
     "id": "wbaas-2019-prelims-q156",
@@ -4045,7 +4200,7 @@
       "C": "$\\frac{x + 2}{2}$",
       "D": "$x + 2$"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4053,7 +4208,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$\\log_{100} 700 = \\frac{\\log_{10}(7 \\times 100)}{\\log_{10} 100} = \\frac{\\log_{10} 7 + 2}{2} = \\frac{x + 2}{2}$."
   },
   {
     "id": "wbaas-2019-prelims-q157",
@@ -4071,7 +4227,7 @@
       "C": "0.632",
       "D": "0.742"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4079,7 +4235,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Spearman's rank correlation $\\rho = 1 - \\frac{6\\sum D^2}{N(N^2 - 1)} = 1 - \\frac{6 \\times 30}{10 \\times 99} = 1 - \\frac{180}{990} = \\frac{9}{11} \\approx 0.818$."
   },
   {
     "id": "wbaas-2019-prelims-q158",
@@ -4097,7 +4254,7 @@
       "C": "8 : 5",
       "D": "9 : 2"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4105,7 +4262,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "In the same time, dog covers $3$ dog-leaps $= 3 \\times 3 = 9$ hare-leaps while hare covers $5$ hare-leaps; speed ratio $= 9 : 5$."
   },
   {
     "id": "wbaas-2019-prelims-q159",
@@ -4123,7 +4281,7 @@
       "C": "$a^3$",
       "D": "$a^{1/3}$"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4131,7 +4289,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$\\log_{\\sqrt{2}} x = a \\implies 2\\log_2 x = a$. Since $2\\sqrt{2} = 2^{3/2}$, $\\log_{2\\sqrt{2}} x = \\frac{2}{3}\\log_2 x = \\frac{a}{3}$."
   },
   {
     "id": "wbaas-2019-prelims-q160",
@@ -4149,7 +4308,7 @@
       "C": "30 Lts",
       "D": "50 Lts"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4157,7 +4316,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "In 60 L (2:1), Milk = 40 L, Water = 20 L. To make Milk:Water = 1:2, Water must be $2 \\times 40 = 80$ L, so $80 - 20 = 60$ L of water must be added."
   },
   {
     "id": "wbaas-2019-prelims-q161",
@@ -4175,7 +4335,7 @@
       "C": "Dividend collected by bank directly",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4183,7 +4343,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "A cheque that has already been deposited AND cleared is recorded in both the Cash Book and Pass Book, so it causes no difference and needs no BRS adjustment."
   },
   {
     "id": "wbaas-2019-prelims-q162",
@@ -4201,7 +4362,7 @@
       "C": "Closing Capital minus Opening Capital.",
       "D": "Closing Capital plus Opening Capital minus Drawings minus Further Capital."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4209,7 +4370,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under Single Entry (Statement of Affairs method), $\\text{Profit} = \\text{Closing Capital} - \\text{Opening Capital} + \\text{Drawings} - \\text{Further Capital}$."
   },
   {
     "id": "wbaas-2019-prelims-q163",
@@ -4227,7 +4389,7 @@
       "C": "Noting charges are borne by the drawee in case of dishonour of bill.",
       "D": "A bill contains an unconditional promise to pay."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4235,7 +4397,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Noting charges paid to the Notary Public upon dishonour of a bill of exchange are ultimately borne by the drawee (acceptor)."
   },
   {
     "id": "wbaas-2019-prelims-q164",
@@ -4253,7 +4416,7 @@
       "C": "capital ratio",
       "D": "gaining ratio"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4261,7 +4424,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "On retirement of a partner, the retiring partner's share of goodwill is compensated by debiting the continuing partners in their gaining ratio."
   },
   {
     "id": "wbaas-2019-prelims-q165",
@@ -4279,7 +4443,7 @@
       "C": "All cash purchases",
       "D": "Transactions which do not find place in any other subsidiary book"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4287,7 +4451,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Journal Proper is a residuary book used to record transactions that do not fit into any of the special subsidiary books (opening, closing, adjustment, rectification entries)."
   },
   {
     "id": "wbaas-2019-prelims-q166",
@@ -4305,7 +4470,7 @@
       "C": "Gross Profit + Interest + Depreciation",
       "D": "Net Profit before Depreciation, Interest and Tax"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4313,7 +4478,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Cash Profit is commonly calculated as Net Profit plus non-cash expenses charged to P&L (primarily Depreciation): $\\text{Net Profit} + \\text{Depreciation}$."
   },
   {
     "id": "wbaas-2019-prelims-q167",
@@ -4331,7 +4497,7 @@
       "C": "To tally the trial balance",
       "D": "None of the above."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4339,7 +4505,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "A Suspense Account is temporarily opened to tally a disagreeing Trial Balance so that final accounts can be prepared pending detection of one-sided errors."
   },
   {
     "id": "wbaas-2019-prelims-q168",
@@ -4357,7 +4524,7 @@
       "C": "The Journal Proper",
       "D": "The Ledger"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4365,7 +4532,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Annual depreciation is a non-cash adjustment entry and is therefore recorded in the Journal Proper."
   },
   {
     "id": "wbaas-2019-prelims-q169",
@@ -4383,7 +4551,7 @@
       "C": "All expenses relating to revenue of that period are to be taken into consideration.",
       "D": "None of the above."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4391,7 +4559,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "The Matching Principle requires that all expenses incurred in generating the revenue of a specific accounting period be matched against that period's revenue."
   },
   {
     "id": "wbaas-2019-prelims-q170",
@@ -4409,7 +4578,7 @@
       "C": "Current Market Value",
       "D": "Historical Cost"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4417,7 +4586,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under AS-2 / Ind AS 2, damaged or obsolete inventory is valued at its Net Realizable Value (NRV) since NRV is lower than historical cost."
   },
   {
     "id": "wbaas-2019-prelims-q171",
@@ -4435,7 +4605,7 @@
       "C": "Rs. 1,350",
       "D": "Rs. 1,500"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4443,7 +4613,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Amount debited to Income & Expenditure A/c $= \\text{Cash paid } (1000) + \\text{Prepaid last yr } (400) - \\text{Prepaid this yr } (150) + \\text{Outstanding this yr } (350) = ₹1,600$."
   },
   {
     "id": "wbaas-2019-prelims-q172",
@@ -4461,7 +4632,7 @@
       "C": "Book Building",
       "D": "Road Show"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4469,7 +4640,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Underwriting, Green Shoe Option, and Book Building are formal IPO pricing/issue mechanisms, whereas a Road Show is a pre-IPO marketing/promotional presentation."
   },
   {
     "id": "wbaas-2019-prelims-q173",
@@ -4487,7 +4659,7 @@
       "C": "the purchases are numerous.",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4495,7 +4667,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "The Simple Average Method for pricing material issues is suitable when lots cannot be easily identified, prices do not fluctuate widely, and purchases are numerous."
   },
   {
     "id": "wbaas-2019-prelims-q174",
@@ -4513,7 +4686,7 @@
       "C": "Process Costing and Operating Costing",
       "D": "Job Costing and Process Costing"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4521,7 +4694,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Hosiery Mills produce garments in standardized lots (Batch Costing), while Paper Mills involve continuous sequential manufacturing stages (Process Costing)."
   },
   {
     "id": "wbaas-2019-prelims-q175",
@@ -4539,7 +4713,7 @@
       "C": "never balanced.",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4547,7 +4721,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "The discount columns of a three-column cash book are merely memorandum columns and are never balanced; their totals are posted directly to Discount Allowed/Received A/cs."
   },
   {
     "id": "wbaas-2019-prelims-q176",
@@ -4565,7 +4740,7 @@
       "C": "Fair Value Method",
       "D": "Super Profit Method"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4573,7 +4748,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Super Profit Method is a method for valuing *Goodwill*, whereas Intrinsic Value, Yield, and Fair Value methods are used for valuing equity shares."
   },
   {
     "id": "wbaas-2019-prelims-q177",
@@ -4591,7 +4767,7 @@
       "C": "not transferred to realization A/c.",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4599,7 +4775,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "A loan from a partner's relative (e.g., spouse) is treated as an outside third-party liability and is transferred to the Realization Account on dissolution."
   },
   {
     "id": "wbaas-2019-prelims-q178",
@@ -4617,7 +4794,7 @@
       "C": "it is the combination of lower and upper price bands.",
       "D": "maximum price of the share."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4625,7 +4802,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "In a book-built IPO, the 'price band' is the range consisting of a lower floor price and an upper cap price within which investors can bid."
   },
   {
     "id": "wbaas-2019-prelims-q179",
@@ -4643,7 +4821,7 @@
       "C": "Both (A) and (B)",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4651,7 +4829,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Material Mix Variance $= (\\text{RSQ} - \\text{AQ}) \\times \\text{SR} = (\\text{RSQ} \\times \\text{SR}) - (\\text{AQ} \\times \\text{SR})$ (ignoring sign convention, both algebraic expressions in A and B are equivalent)."
   },
   {
     "id": "wbaas-2019-prelims-q180",
@@ -4669,7 +4848,7 @@
       "C": "20%",
       "D": "35%"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4677,7 +4856,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "$\\text{P/V Ratio} = 100\\% - \\text{Variable Cost Ratio} = 100\\% - 70\\% = 30\\%$."
   },
   {
     "id": "wbaas-2019-prelims-q181",
@@ -4695,7 +4875,7 @@
       "C": "Rs. 4",
       "D": "Rs. 4.5"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4703,7 +4883,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Total cost $= 1500 \\times 4 = ₹6,000$. Normal output $= 1500 - 20\\% = 1,200$ units. Cost per completed unit $= \\frac{6,000}{1,200} = ₹5$."
   },
   {
     "id": "wbaas-2019-prelims-q182",
@@ -4721,7 +4902,7 @@
       "C": "may have a debit balance or a credit balance.",
       "D": "can never have a debit balance."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4729,7 +4910,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under the fixed capital method, a partner's Current Account may show either a debit balance (overdrawn) or a credit balance."
   },
   {
     "id": "wbaas-2019-prelims-q183",
@@ -4747,7 +4929,7 @@
       "C": "old materials gradually become obsolete.",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4755,7 +4937,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "FIFO (First-In, First-Out) is suitable when materials are slow-moving or prone to obsolescence, and during deflation/falling prices."
   },
   {
     "id": "wbaas-2019-prelims-q184",
@@ -4773,7 +4956,7 @@
       "C": "Live-stock",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4781,7 +4964,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "The Revaluation Method of depreciation is commonly used for assets like Live-stock and Loose Tools whose lives cannot be easily predicted."
   },
   {
     "id": "wbaas-2019-prelims-q185",
@@ -4799,7 +4983,7 @@
       "C": "Reserve Capital",
       "D": "Contributory Capital"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4807,7 +4991,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Reserve Capital is the portion of uncalled capital that a company resolves to call up only in the event of winding up."
   },
   {
     "id": "wbaas-2019-prelims-q186",
@@ -4825,7 +5010,7 @@
       "C": "during inflation.",
       "D": "materials are slow moving."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4833,7 +5018,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "LIFO (Last-In, First-Out) charges recent higher prices to production during inflation, preventing overstatement of profits and reducing tax outflow."
   },
   {
     "id": "wbaas-2019-prelims-q187",
@@ -4851,7 +5037,7 @@
       "C": "Factory Overhead",
       "D": "Both (A) and (B)"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4859,7 +5045,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Prime Cost = Direct Material + Direct Labour (+ Direct Expenses); Conversion Cost = Direct Labour + Factory Overhead. Thus Direct Labour Costs are common to both."
   },
   {
     "id": "wbaas-2019-prelims-q188",
@@ -4877,7 +5064,7 @@
       "C": "Provision for discount on Debtors",
       "D": "Provision for Depreciation"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4885,7 +5072,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Provision for discount on creditors represents an anticipated gain (debit balance, violating conservatism), whereas the other three are credit-balance provisions for anticipated losses/expenses."
   },
   {
     "id": "wbaas-2019-prelims-q189",
@@ -4903,7 +5091,7 @@
       "C": "Partners' Current Account",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4911,7 +5099,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "On dissolution of a partnership, cash realized from an unrecorded asset is credited to the Realization Account."
   },
   {
     "id": "wbaas-2019-prelims-q190",
@@ -4929,7 +5118,7 @@
       "C": "Capital Receipts",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4937,7 +5126,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Life Membership Fees received by a non-profit organisation are non-recurring and treated as Capital Receipts (added to Capital Fund in the Balance Sheet)."
   },
   {
     "id": "wbaas-2019-prelims-q191",
@@ -4955,7 +5145,7 @@
       "C": "Rs. 25,000",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4963,7 +5153,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Profit of $33\\frac{1}{3}\\%$ on cost $= 25\\%$ on sales, so $\\text{COGS} = 80,000 \\times 75\\% = ₹60,000$. Closing Stock $= 20,000 + 50,000 + 5,000 - 60,000 = ₹15,000$."
   },
   {
     "id": "wbaas-2019-prelims-q192",
@@ -4981,7 +5172,7 @@
       "C": "Rs. 60,000",
       "D": "Rs. 75,000"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4989,7 +5180,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Total Variable Cost $= 60,000 + 30,000 + 10,000 = ₹1,00,000$. $\\text{P/V Ratio} = \\frac{2,00,000 - 1,00,000}{2,00,000} = 50\\%$. $\\text{BEP} = \\frac{30,000}{0.50} = ₹60,000$."
   },
   {
     "id": "wbaas-2019-prelims-q193",
@@ -5007,7 +5199,7 @@
       "C": "a book which is maintained by each account holder.",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5015,7 +5207,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "A Bank Pass Book (Bank Statement) is a copy of the customer's account as maintained in the bank's ledger."
   },
   {
     "id": "wbaas-2019-prelims-q194",
@@ -5033,7 +5226,7 @@
       "C": "3,000 units",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5041,7 +5234,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "SP/unit $= ₹3$, VC/unit $= ₹1.50$, Contribution/unit $= ₹1.50$. $\\text{BEP units} = \\frac{9,000}{1.50} = 6,000$. Margin of Safety $= 10,000 - 6,000 = 4,000$ units."
   },
   {
     "id": "wbaas-2019-prelims-q195",
@@ -5059,7 +5253,7 @@
       "C": "Capital of a business is equal to Assets.",
       "D": "Assets of a business are always equal to the total of Capital and Liabilities."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5067,7 +5261,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "The fundamental Accounting Equation signifies that Assets of a business are always equal to the total of Capital and Liabilities."
   },
   {
     "id": "wbaas-2019-prelims-q196",
@@ -5085,7 +5280,7 @@
       "C": "Rs. 1,50,000",
       "D": "Rs. 2,50,000"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5093,7 +5288,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "2016 Profit $= -10,000$; 2017 Profit $= +30,000$. $\\text{P/V Ratio} = \\frac{\\Delta \\text{Profit}}{\\Delta \\text{Sales}} = \\frac{40,000}{1,00,000} = 40\\%$. Fixed Cost $= 1,50,000(0.4) - 30,000 = 30,000$. Required Sales $= \\frac{30,000 + 50,000}{0.40} = ₹2,00,000$."
   },
   {
     "id": "wbaas-2019-prelims-q197",
@@ -5111,7 +5307,7 @@
       "C": "Dr. B and Cr. A with Rs. 5,000.",
       "D": "Dr. B and Cr. A with Rs. 500."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5119,7 +5315,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Old ratio 3:2 (6/10, 4/10); New ratio 1:1 (5/10, 5/10). A sacrifices 1/10, B gains 1/10. Adjustment $= \\frac{1}{10} \\times 50,000 = ₹5,000$: Dr. B (gaining) and Cr. A (sacrificing) with Rs. 5,000."
   },
   {
     "id": "wbaas-2019-prelims-q198",
@@ -5137,7 +5334,7 @@
       "C": "Total Cost.",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5145,7 +5342,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Cost of Sales = Cost of Goods Sold + Selling & Distribution Overhead = Total Cost = Selling Price $-$ Profit; hence All of the above."
   },
   {
     "id": "wbaas-2019-prelims-q199",
@@ -5163,7 +5361,7 @@
       "C": "companies.",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5171,7 +5369,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Preparing a Statement of Retained Earnings (or Statement of Changes in Equity / P&L Appropriation) is a standard accounting practice of companies."
   },
   {
     "id": "wbaas-2019-prelims-q200",
@@ -5189,7 +5388,7 @@
       "C": "At the end of the day the actual expenses reimbursed to the petty cashier.",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5197,6 +5396,7 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under the Imprest System of Petty Cash Book, a fixed sum (imprest amount) is given to the petty cashier at the beginning of a period and replenished periodically for actual expenses spent."
   }
 ]

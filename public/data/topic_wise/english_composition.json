@@ -15,7 +15,7 @@
       "C": "It is always difficult in company to speak freely.",
       "D": "Seldom it is difficult in company to speak freely."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -23,7 +23,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Not always easy' affirmatively means 'often difficult' (not 'always difficult')."
   },
   {
     "id": "wbaas-2022-prelims-q003",
@@ -41,7 +42,7 @@
       "C": "binding - binary",
       "D": "dissuade - persuade"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -49,7 +50,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Dissuade' (discourage from doing) and 'persuade' (convince to do) are exact antonyms."
   },
   {
     "id": "wbaas-2022-prelims-q005",
@@ -67,7 +69,7 @@
       "C": "Have we bled when we are pricked?",
       "D": "Haven't we bled when we are pricked?"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -75,7 +77,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "An affirmative statement is transformed into a rhetorical interrogative using a negative question: 'Don't we bleed when we are pricked?'"
   },
   {
     "id": "wbaas-2022-prelims-q010",
@@ -93,7 +96,7 @@
       "C": "on",
       "D": "for"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -101,7 +104,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The standard idiomatic expression is 'in the lap of nature'."
   },
   {
     "id": "wbaas-2022-prelims-q013",
@@ -119,7 +123,7 @@
       "C": "Is there anybody that doesn't know the name of Rabindranath Tagore?",
       "D": "Who does not know the name of Rabindranath Tagore?"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -127,7 +131,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Affirmative sentences starting with 'Everybody' are transformed into interrogative form using 'Who does not...'."
   },
   {
     "id": "wbaas-2022-prelims-q014",
@@ -145,7 +150,7 @@
       "C": "They could not build Rome in a day.",
       "D": "They were not building Rome in a day."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -153,7 +158,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Passive 'was not built' (simple past) converts to active voice as 'They did not build Rome in a day.'"
   },
   {
     "id": "wbaas-2022-prelims-q019",
@@ -171,7 +177,7 @@
       "C": "SQRP",
       "D": "PSQR"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -179,7 +185,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The logical sentence order is R-Q-P-S: 'Isaac Newton is credited with discovering the law of gravity.'"
   },
   {
     "id": "wbaas-2022-prelims-q020",
@@ -197,7 +204,7 @@
       "C": "Ooze",
       "D": "Occlude"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -205,7 +212,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Exude' means to discharge or ooze slowly through pores or small openings."
   },
   {
     "id": "wbaas-2022-prelims-q022",
@@ -223,7 +231,7 @@
       "C": "do blush",
       "D": "have been blushing"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -231,7 +239,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Many a' is always followed by a singular noun and a singular verb ('blushes')."
   },
   {
     "id": "wbaas-2022-prelims-q025",
@@ -249,7 +258,7 @@
       "C": "Would her be helped by us?",
       "D": "Should her be helped by us?"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -257,7 +266,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "In passive voice, 'her' becomes subject 'she', which takes 'Will' in interrogative future tense: 'Will she be helped by us?'"
   },
   {
     "id": "wbaas-2022-prelims-q029",
@@ -275,7 +285,7 @@
       "C": "are sleeping",
       "D": "sleep"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -283,7 +293,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "When two subjects are joined by 'with', the verb agrees with the first subject ('The father' -> singular 'was sleeping')."
   },
   {
     "id": "wbaas-2022-prelims-q030",
@@ -301,7 +312,7 @@
       "C": "were a; so that; could; a few",
       "D": "is a; that; will; some few"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -309,7 +320,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Subjunctive mood after 'I wish' uses 'were'; 'so that we could do a few things together' is grammatically and idiomatically correct."
   },
   {
     "id": "wbaas-2022-prelims-q040",
@@ -327,7 +339,7 @@
       "C": "odds and ins",
       "D": "far ends"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -335,7 +347,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'ins and outs' means all the intricate details of a matter."
   },
   {
     "id": "wbaas-2022-prelims-q050",
@@ -353,7 +366,7 @@
       "C": "Bravery deserves the fair.",
       "D": "A brave soul deserves the fair."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -361,7 +374,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'None but' in a negative sentence is replaced by 'Only' in an affirmative sentence: 'Only the brave deserves the fair.'"
   },
   {
     "id": "wbaas-2022-prelims-q053",
@@ -379,7 +393,7 @@
       "C": "He is always negligent about his lessons.",
       "D": "He always minds his lessons."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -387,7 +401,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Never neglects' affirmatively means 'always minds': 'He always minds his lessons.'"
   },
   {
     "id": "wbaas-2022-prelims-q057",
@@ -405,7 +420,7 @@
       "C": "put up",
       "D": "put by"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -413,7 +428,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The phrasal verb 'put off' means to postpone."
   },
   {
     "id": "wbaas-2022-prelims-q060",
@@ -431,7 +447,7 @@
       "C": "Roses and thorns are synonymous.",
       "D": "No rose, no thorn."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -439,7 +455,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Every rose has a thorn' converts to a negative sentence without changing meaning as 'There is no rose without a thorn.'"
   },
   {
     "id": "wbaas-2022-prelims-q062",
@@ -457,7 +474,7 @@
       "C": "Both (A) and (B)",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -465,7 +482,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Superlative 'one of the most precious' can be changed to positive ('Very few... as precious as') or comparative ('more precious than most other'). Both (A) and (B) are correct."
   },
   {
     "id": "wbaas-2022-prelims-q070",
@@ -483,7 +501,7 @@
       "C": "Mt. Everest had been the highest mountain peak in the universe.",
       "D": "Mt. Everest is the highest mountain peak in the universe."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -491,7 +509,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A negative rhetorical question in present simple ('Isn't...') converts to an affirmative statement in present simple: 'Mt. Everest is the highest mountain peak in the universe.'"
   },
   {
     "id": "wbaas-2022-prelims-q087",
@@ -509,7 +528,7 @@
       "C": "see round",
       "D": "come round"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -517,7 +536,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The phrasal verb 'come round' means to recover consciousness or recover from illness."
   },
   {
     "id": "wbaas-2022-prelims-q089",
@@ -535,7 +555,7 @@
       "C": "put up with",
       "D": "come with"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -543,7 +563,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The phrasal verb 'put up with' means to tolerate or endure."
   },
   {
     "id": "wbaas-2022-prelims-q090",
@@ -561,7 +582,7 @@
       "C": "Refuse",
       "D": "Glorify"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -569,7 +590,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Condone' means to forgive, overlook, or pardon an offense."
   },
   {
     "id": "wbaas-2022-prelims-q092",
@@ -587,7 +609,7 @@
       "C": "come through",
       "D": "gone through"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -595,7 +617,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Go through' means to read; since the sentence uses 'Have you...' (present perfect), the past participle 'gone through' is required."
   },
   {
     "id": "wbaas-2022-prelims-q096",
@@ -613,7 +636,7 @@
       "C": "This is easier than all other subjects.",
       "D": "This is easier than most other subjects."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -621,7 +644,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Superlative 'one of the easiest' changes to comparative degree as 'easier than most other subjects'."
   },
   {
     "id": "wbaas-2022-prelims-q098",
@@ -639,7 +663,7 @@
       "C": "He asked me, \"Are you going to your aunt's house?\"",
       "D": "He asked me, \"Whether are you going to your aunt's house?\""
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -647,7 +671,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Indirect 'whether I was going to my aunt's house' converts to direct question: 'He asked me, \"Are you going to your aunt's house?\"'"
   },
   {
     "id": "wbaas-2022-prelims-q100",
@@ -665,7 +690,7 @@
       "C": "Both (A) and (B)",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -673,7 +698,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Both 'It is known to me that the work was done by him' and 'That the work was done by him is known to me' are valid passive transformations."
   },
   {
     "id": "wbaas-2022-prelims-q101",
@@ -691,7 +717,7 @@
       "C": "turn to",
       "D": "turned to"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -699,7 +725,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Turn up' means to arrive; after 'have already' (present perfect), the past participle 'turned up' is required."
   },
   {
     "id": "wbaas-2022-prelims-q104",
@@ -717,7 +744,7 @@
       "C": "gives with",
       "D": "gives in"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -725,7 +752,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The phrasal verb 'give in' means to surrender or yield ('gives in' for singular subject 'The brave')."
   },
   {
     "id": "wbaas-2022-prelims-q108",
@@ -743,7 +771,7 @@
       "C": "by dint of",
       "D": "by far"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -751,7 +779,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'by and by' means soon or before long."
   },
   {
     "id": "wbaas-2022-prelims-q109",
@@ -769,7 +798,7 @@
       "C": "was",
       "D": "has"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -777,7 +806,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'The French' refers to the people of France (plural), so it takes the plural verb 'are'."
   },
   {
     "id": "wbaas-2022-prelims-q114",
@@ -795,7 +825,7 @@
       "C": "$B_2C_3D$",
       "D": "$BCD_7$"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -803,7 +833,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Numbers increase by 1 ($2, 3, 4, 5, 6$) and the subscript cycles across B, C, D: $B_2CD, BC_3D, BCD_4, B_5CD, BC_6D$."
   },
   {
     "id": "wbaas-2022-prelims-q115",
@@ -821,7 +852,7 @@
       "C": "Complex sentence",
       "D": "Exclamatory sentence"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -829,7 +860,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "It has one dependent adverbial clause ('Although there is a heatwave') and one independent clause ('I will still go to school'), making it a complex sentence."
   },
   {
     "id": "wbaas-2022-prelims-q116",
@@ -847,7 +879,7 @@
       "C": "looking",
       "D": "have been looking"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -855,7 +887,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The singular subject 'The man' (ignoring the prepositional phrase 'with the roses') takes the singular verb 'looks'."
   },
   {
     "id": "wbaas-2022-prelims-q120",
@@ -873,7 +906,7 @@
       "C": "should get",
       "D": "should not"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -881,7 +914,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The conjunction 'lest' is always followed by 'should' (and never 'not', since 'lest' is already negative): 'lest you should get late.'"
   },
   {
     "id": "wbaas-2022-prelims-q122",
@@ -899,7 +933,7 @@
       "C": "A tiger is not more ferocious than him.",
       "D": "He is more ferocious than a tiger."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -907,7 +941,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Positive 'as ferocious as' converts to comparative as 'A tiger is not more ferocious than he (is).' (Nominative pronoun 'he' is grammatically standard)."
   },
   {
     "id": "wbaas-2022-prelims-q123",
@@ -925,7 +960,7 @@
       "C": "gone down",
       "D": "made down"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -933,7 +968,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The phrasal verb 'turn down' means to reject an offer or request."
   },
   {
     "id": "wbaas-2022-prelims-q125",
@@ -951,7 +987,7 @@
       "C": "at home",
       "D": "at his wit's end"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -959,7 +995,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'at one's wit's end' means completely perplexed or not knowing what to do."
   },
   {
     "id": "wbaas-2022-prelims-q131",
@@ -977,7 +1014,7 @@
       "C": "He is a very much competent man.",
       "D": "His competency does not lack."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -985,7 +1022,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Among the given options, 'He is at least as competent as any other man' best captures the positive degree sense of 'one of the most competent men'."
   },
   {
     "id": "wbaas-2022-prelims-q143",
@@ -1003,7 +1041,7 @@
       "C": "set for",
       "D": "set in"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1011,7 +1049,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The phrasal verb 'set in' means to begin (especially of a season or weather)."
   },
   {
     "id": "wbaas-2022-prelims-q149",
@@ -1029,7 +1068,7 @@
       "C": "Pathetic fallacy",
       "D": "Paradox"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1037,7 +1076,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Repetition of the initial consonant sound 's' ('She sells sea shells on the sea shore') is Alliteration."
   },
   {
     "id": "wbaas-2022-prelims-q151",
@@ -1055,7 +1095,7 @@
       "C": "must have been",
       "D": "could have been"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1063,7 +1103,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Must be' expresses strong present logical certainty ('There must be something wrong with the cooker today')."
   },
   {
     "id": "wbaas-2022-prelims-q157",
@@ -1081,7 +1122,7 @@
       "C": "Preposition",
       "D": "Modal verb"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1089,7 +1130,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Last' modifies the verb 'came' (telling in what order/manner he came), so it functions as an Adverb."
   },
   {
     "id": "wbaas-2022-prelims-q158",
@@ -1107,7 +1149,7 @@
       "C": "It must be endured if we cannot cure.",
       "D": "If we cannot cure it, we must endure it."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1115,7 +1157,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Both passive clauses ('cannot be cured' and 'must be endured') convert to active voice with the implied subject 'We': 'We must endure what we cannot cure.'"
   },
   {
     "id": "wbaas-2022-prelims-q160",
@@ -1133,7 +1176,7 @@
       "C": "in every time",
       "D": "in no time"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1141,7 +1184,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'in no time' means very quickly or almost immediately."
   },
   {
     "id": "wbaas-2022-prelims-q161",
@@ -1159,7 +1203,7 @@
       "C": "has brought",
       "D": "was brought"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1167,7 +1211,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'News' is an uncountable singular noun, so passive past tense requires 'was brought'."
   },
   {
     "id": "wbaas-2022-prelims-q172",
@@ -1185,7 +1230,7 @@
       "C": "compliment",
       "D": "complement"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1193,7 +1238,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Complement' means to enhance or go well with something ('compliment' means to praise)."
   },
   {
     "id": "wbaas-2022-prelims-q188",
@@ -1211,7 +1257,7 @@
       "C": "can",
       "D": "could"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1219,7 +1265,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "In a purpose clause with 'so that' in the present tense, the modal 'may' is used: 'We eat so that we may live.'"
   },
   {
     "id": "wbaas-2022-prelims-q191",
@@ -1237,7 +1284,7 @@
       "C": "Misery is one of the few mysteries.",
       "D": "There is no mystery so great as misery."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1245,7 +1292,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Superlative 'the greatest of all' converts to positive degree using 'There is no ... so great as ...': 'There is no mystery so great as misery.'"
   },
   {
     "id": "wbaas-2022-prelims-q192",
@@ -1263,7 +1311,7 @@
       "C": "on",
       "D": "to"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1271,7 +1319,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The correct preposition for birds flying in the sky is 'in' ('fly high in the sky')."
   },
   {
     "id": "wbaas-2022-prelims-q197",
@@ -1289,7 +1338,7 @@
       "C": "It never pours when it pours.",
       "D": "Raining and pouring happen simultaneously."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1297,7 +1346,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'It never rains but pours' affirmatively means 'It always pours when it rains.'"
   },
   {
     "id": "wbaas-2022-prelims-q199",
@@ -1315,7 +1365,7 @@
       "C": "turn up",
       "D": "show up"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1323,7 +1373,8 @@
       "2022",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The phrasal verb 'come off' means to take place or be held (as planned)."
   },
   {
     "id": "wbaas-2021-prelims-q001",
@@ -1341,7 +1392,7 @@
       "C": "whereas",
       "D": "unless"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1349,7 +1400,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The coordinating conjunction 'or' expresses an alternative/consequence: 'You must start at once or you will be late.'"
   },
   {
     "id": "wbaas-2021-prelims-q002",
@@ -1367,7 +1419,7 @@
       "C": "I've",
       "D": "I h've"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1375,7 +1427,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The standard contracted form of 'I have' is 'I've'."
   },
   {
     "id": "wbaas-2021-prelims-q003",
@@ -1393,7 +1446,7 @@
       "C": "bleat",
       "D": "growl"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1401,7 +1454,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The characteristic sound made by elephants is called 'trumpet'."
   },
   {
     "id": "wbaas-2021-prelims-q004",
@@ -1419,7 +1473,7 @@
       "C": "that am",
       "D": "that is"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1427,7 +1481,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The relative pronoun 'who' refers to 'I', so the verb must agree with 'I': 'I, who am your king, will lead you.'"
   },
   {
     "id": "wbaas-2021-prelims-q005",
@@ -1445,7 +1500,7 @@
       "C": "Part of a large church",
       "D": "A private hall"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1453,7 +1508,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A 'chapel' is a small building for Christian worship or a part/section of a larger church."
   },
   {
     "id": "wbaas-2021-prelims-q006",
@@ -1471,7 +1527,7 @@
       "C": "migrant",
       "D": "vagrant"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1479,7 +1535,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "An 'immigrant' is a person who comes to a foreign country to settle there permanently ('emigrant' leaves their own country)."
   },
   {
     "id": "wbaas-2021-prelims-q007",
@@ -1497,7 +1554,7 @@
       "C": "quota",
       "D": "fauna"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1505,7 +1562,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Fauna' refers to the animals of a particular region, habitat, or geological period."
   },
   {
     "id": "wbaas-2021-prelims-q008",
@@ -1523,7 +1581,7 @@
       "C": "easy job",
       "D": "useless activity"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1531,7 +1589,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'a piece of cake' means an easy job or task."
   },
   {
     "id": "wbaas-2021-prelims-q009",
@@ -1549,7 +1608,7 @@
       "C": "How sweetly the cuckoo sings!",
       "D": "None of the above."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1557,7 +1616,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "An assertive sentence with 'very + adverb' converts to exclamatory using 'How + adverb': 'How sweetly the cuckoo sings!'"
   },
   {
     "id": "wbaas-2021-prelims-q010",
@@ -1575,7 +1635,7 @@
       "C": "Knowing",
       "D": "Saw"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1583,7 +1643,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The present participle 'Following' introduces the participial phrase showing cause/action: 'Following the teacher's suggestion...'"
   },
   {
     "id": "wbaas-2021-prelims-q011",
@@ -1601,7 +1662,7 @@
       "C": "to assist someone.",
       "D": "to believe someone without asking for proof."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1609,7 +1670,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Give the benefit of the doubt' means to regard someone as innocent or truthful without asking for proof."
   },
   {
     "id": "wbaas-2021-prelims-q012",
@@ -1627,7 +1689,7 @@
       "C": "Bravo!",
       "D": "Alas!"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1635,7 +1697,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The interjection 'Hush!' is used to ask for or maintain silence."
   },
   {
     "id": "wbaas-2021-prelims-q013",
@@ -1653,7 +1716,7 @@
       "C": "connoisseur",
       "D": "cinematography"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1661,7 +1724,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Cinematography' is the art and technique of motion-picture photography, including camera angles and lighting."
   },
   {
     "id": "wbaas-2021-prelims-q014",
@@ -1679,7 +1743,7 @@
       "C": "fled",
       "D": "flown"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1687,7 +1751,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The past participle of 'fly' is 'flown' ('have flown away')."
   },
   {
     "id": "wbaas-2021-prelims-q015",
@@ -1705,7 +1770,7 @@
       "C": "sank",
       "D": "sinked"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1713,7 +1778,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Simple past tense of 'sink' is 'sank': 'The child's voice sank to a whisper in fear.'"
   },
   {
     "id": "wbaas-2021-prelims-q016",
@@ -1731,7 +1797,7 @@
       "C": "stolen",
       "D": "broken"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1739,7 +1805,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'at sixes and sevens' means in a state of total confusion or disorder."
   },
   {
     "id": "wbaas-2021-prelims-q017",
@@ -1757,7 +1824,7 @@
       "C": "Astrophile",
       "D": "Selenophile"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1765,7 +1832,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A 'Pluviophile' is a lover of rain—someone who finds joy and peace of mind during rainy days."
   },
   {
     "id": "wbaas-2021-prelims-q018",
@@ -1783,7 +1851,7 @@
       "C": "called for",
       "D": "called in"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1791,7 +1859,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The phrasal verb 'called for' means demanded or required ('called for an explanation')."
   },
   {
     "id": "wbaas-2021-prelims-q019",
@@ -1809,7 +1878,7 @@
       "C": "on",
       "D": "through"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1817,7 +1886,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The standard collocation is 'keep pace with' (progress at the same rate as)."
   },
   {
     "id": "wbaas-2021-prelims-q020",
@@ -1835,7 +1905,7 @@
       "C": "Excitement",
       "D": "Sadness"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1843,7 +1913,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "In polite English, 'I'm afraid...' is used to express regret when delivering unwelcome news."
   },
   {
     "id": "wbaas-2021-prelims-q021",
@@ -1861,7 +1932,7 @@
       "C": "on",
       "D": "under"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1869,7 +1940,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The verb 'yield' takes the preposition 'to' ('yielded to death')."
   },
   {
     "id": "wbaas-2021-prelims-q022",
@@ -1887,7 +1959,7 @@
       "C": "introvert",
       "D": "qualm"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1895,7 +1967,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Flora' refers to the plants and flowers of a particular region or habitat."
   },
   {
     "id": "wbaas-2021-prelims-q023",
@@ -1913,7 +1986,7 @@
       "C": "inaccurate",
       "D": "unstable"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1921,7 +1994,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Versatile' means able to adapt to many different functions; its opposite is 'inflexible'."
   },
   {
     "id": "wbaas-2021-prelims-q024",
@@ -1939,7 +2013,7 @@
       "C": "She wanted to go on vacation and saved her money.",
       "D": "Although she saved her money, she wanted to go on vacation."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1947,7 +2021,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Using a participial phrase removes the conjunction and creates a simple sentence: 'Wanting to go on a vacation, she saved money.'"
   },
   {
     "id": "wbaas-2021-prelims-q025",
@@ -1965,7 +2040,7 @@
       "C": "upon",
       "D": "over"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1973,7 +2048,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The fixed military/legal idiom is 'surrender at discretion' (surrender unconditionally)."
   },
   {
     "id": "wbaas-2021-prelims-q026",
@@ -1991,7 +2067,7 @@
       "C": "rustling",
       "D": "whisper"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1999,7 +2075,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Clatter' is the continuous rattling sound made by hard/metallic objects like tools striking each other."
   },
   {
     "id": "wbaas-2021-prelims-q027",
@@ -2017,7 +2094,7 @@
       "C": "I had know her",
       "D": "I have been known to her"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2025,7 +2102,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Passive 'She is known to me' (simple present) converts to active voice as 'I know her.'"
   },
   {
     "id": "wbaas-2021-prelims-q028",
@@ -2043,7 +2121,7 @@
       "C": "fool",
       "D": "fill"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2051,7 +2129,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The correct suffix for quantities is '-ful' (one 'l'): 'handful'."
   },
   {
     "id": "wbaas-2021-prelims-q029",
@@ -2069,7 +2148,7 @@
       "C": "maintain",
       "D": "endure"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2077,7 +2156,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "To 'standby' (be on standby) means to be ready and available for action or assistance."
   },
   {
     "id": "wbaas-2021-prelims-q030",
@@ -2095,7 +2175,7 @@
       "C": "irregular",
       "D": "habitual"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2103,7 +2183,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Incorrigible' means not able to be corrected or reformed, i.e., confirmed or 'habitual'."
   },
   {
     "id": "wbaas-2021-prelims-q031",
@@ -2121,7 +2202,7 @@
       "C": "hen",
       "D": "deer"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2129,7 +2210,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The classical idiom 'like Juno's swans' (from Shakespeare's *As You Like It*) means coupled and inseparable."
   },
   {
     "id": "wbaas-2021-prelims-q032",
@@ -2147,7 +2229,7 @@
       "C": "sad",
       "D": "humiliated"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2155,7 +2237,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "To 'excoriate' means to censure or criticize severely, which would make someone feel humiliated."
   },
   {
     "id": "wbaas-2021-prelims-q033",
@@ -2173,7 +2256,7 @@
       "C": "would have left",
       "D": "will leave"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2181,7 +2264,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "For an action completed before another past action ('when we reached'), the past perfect tense 'had left' is used."
   },
   {
     "id": "wbaas-2021-prelims-q034",
@@ -2199,7 +2283,7 @@
       "C": "The, a",
       "D": "A, a"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2207,7 +2291,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'The board of directors' (specific group) and 'a unanimous resolution' ('unanimous' starts with a consonant /j/ sound, so 'a')."
   },
   {
     "id": "wbaas-2021-prelims-q035",
@@ -2225,7 +2310,7 @@
       "C": "instigate",
       "D": "assume"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2233,7 +2318,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The phrasal verb 'see about' means to attend to, arrange, or organise something."
   },
   {
     "id": "wbaas-2021-prelims-q036",
@@ -2251,7 +2337,7 @@
       "C": "Clever",
       "D": "Witty"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2259,7 +2345,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Brevity' (conciseness) is the noun form of the adjective 'Brief'."
   },
   {
     "id": "wbaas-2021-prelims-q037",
@@ -2277,7 +2364,7 @@
       "C": "sparing",
       "D": "economic"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2285,7 +2372,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Extravagant' means spending recklessly; its nearest synonym here is 'thriftless'."
   },
   {
     "id": "wbaas-2021-prelims-q038",
@@ -2303,7 +2391,7 @@
       "C": "We have been expecting good news.",
       "D": "Good news is expected."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2311,7 +2399,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Active 'We expect good news' (simple present) converts to passive as 'Good news is expected (by us).'"
   },
   {
     "id": "wbaas-2021-prelims-q039",
@@ -2329,7 +2418,7 @@
       "C": "The tiger is the fiercest of all animals.",
       "D": "The tiger is as ferocious as any other animal."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2337,7 +2426,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Superlative 'the most ferocious of all' converts to positive degree as 'No other animal is as ferocious as the tiger.'"
   },
   {
     "id": "wbaas-2021-prelims-q040",
@@ -2355,7 +2445,7 @@
       "C": "for",
       "D": "upon"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2363,7 +2453,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The standard preposition with 'overwhelmed' for emotions is 'with' ('overwhelmed with grief')."
   },
   {
     "id": "wbaas-2021-prelims-q041",
@@ -2381,7 +2472,7 @@
       "C": "Bashful",
       "D": "Innovative"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2389,7 +2480,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Ingenious' means clever, original, and inventive—nearest in meaning to 'Innovative'."
   },
   {
     "id": "wbaas-2021-prelims-q042",
@@ -2407,7 +2499,7 @@
       "C": "careless",
       "D": "indisciplined"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2415,7 +2507,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Meticulous' means showing great attention to detail; its antonym is 'careless'."
   },
   {
     "id": "wbaas-2021-prelims-q043",
@@ -2433,7 +2526,7 @@
       "C": "exterior",
       "D": "ulterior"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2441,7 +2534,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Posterior' means further back in position; its exact antonym is 'anterior' (nearer the front)."
   },
   {
     "id": "wbaas-2021-prelims-q044",
@@ -2459,7 +2553,7 @@
       "C": "Prelude",
       "D": "Epilogue"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2467,7 +2561,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A 'Prelude' is an introductory part, action, or event preceding a main speech or performance."
   },
   {
     "id": "wbaas-2021-prelims-q045",
@@ -2485,7 +2580,7 @@
       "C": "on",
       "D": "of"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2493,7 +2588,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom is 'the gift of the gab' (ability to speak fluently and persuasively)."
   },
   {
     "id": "wbaas-2021-prelims-q046",
@@ -2511,7 +2607,7 @@
       "C": "very active",
       "D": "talk about unimportant things"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2519,7 +2615,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'To beat around the bush' means to avoid getting to the point and talk about unimportant things."
   },
   {
     "id": "wbaas-2021-prelims-q047",
@@ -2537,7 +2634,7 @@
       "C": "to take stock",
       "D": "of their positions"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2545,7 +2642,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'When dawn broke' is an adverbial clause of time modifying the main verb 'ceased'."
   },
   {
     "id": "wbaas-2021-prelims-q048",
@@ -2563,7 +2661,7 @@
       "C": "Where will you meet me?",
       "D": "Can't you meet me?"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2571,7 +2669,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'At the station' answers a place question, so the corresponding interrogative is 'Where will you meet me?'"
   },
   {
     "id": "wbaas-2021-prelims-q049",
@@ -2589,7 +2688,7 @@
       "C": "suddenly",
       "D": "soon"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2597,7 +2696,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'In cold blood' means without feeling or mercy, deliberately and ruthlessly."
   },
   {
     "id": "wbaas-2021-prelims-q050",
@@ -2615,7 +2715,7 @@
       "C": "Records",
       "D": "Disks"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2623,7 +2723,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Annals, Chronicles, and Records all refer to historical accounts/archives; 'Disks' is the odd one out."
   },
   {
     "id": "wbaas-2020-prelims-q001",
@@ -2641,7 +2742,7 @@
       "C": "with",
       "D": "a"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2649,7 +2750,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Archaic/idiomatic English uses 'went a-hunting' ('a' as a reduced form of 'on' before a gerund, as in 'went a-hunting')."
   },
   {
     "id": "wbaas-2020-prelims-q002",
@@ -2667,7 +2769,7 @@
       "C": "alien",
       "D": "sylph"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2675,7 +2777,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Aquatic' means living or growing in water ('amphibious' means living both on land and in water)."
   },
   {
     "id": "wbaas-2020-prelims-q003",
@@ -2693,7 +2796,7 @@
       "C": "after",
       "D": "below"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2701,7 +2804,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The standard aviation/idiomatic phrase is 'on the descent' (descending)."
   },
   {
     "id": "wbaas-2020-prelims-q004",
@@ -2719,7 +2823,7 @@
       "C": "The USA are a rich country.",
       "D": "USA are a rich country."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2727,7 +2831,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Country names with plural/united forms take the definite article 'The' and a singular verb: 'The USA is a rich country.'"
   },
   {
     "id": "wbaas-2020-prelims-q005",
@@ -2745,7 +2850,7 @@
       "C": "with",
       "D": "inside"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2753,7 +2858,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The preposition 'at' is used for a specific venue or social gathering place: 'at the club'."
   },
   {
     "id": "wbaas-2020-prelims-q006",
@@ -2771,7 +2877,7 @@
       "C": "bilingual",
       "D": "bibliography"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2779,7 +2885,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A 'bibliophile' is a great lover or collector of books."
   },
   {
     "id": "wbaas-2020-prelims-q007",
@@ -2797,7 +2904,7 @@
       "C": "between",
       "D": "in"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2805,7 +2912,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Between' is used when dividing something among exactly two persons or things ('between the two brothers')."
   },
   {
     "id": "wbaas-2020-prelims-q008",
@@ -2823,7 +2931,7 @@
       "C": "Inspite of her wealth she is honest.",
       "D": "She is rich and honest."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2831,7 +2939,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A complex sentence has an independent clause and a subordinate clause introduced by a subordinating conjunction ('Though she is rich...')."
   },
   {
     "id": "wbaas-2020-prelims-q009",
@@ -2849,7 +2958,7 @@
       "C": "producer-pleasure",
       "D": "prominent-undulated"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2857,7 +2966,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Obligatory' (mandatory) and 'voluntary' (optional/by free choice) are exact opposites."
   },
   {
     "id": "wbaas-2020-prelims-q010",
@@ -2875,7 +2985,7 @@
       "C": "in",
       "D": "by a"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2883,7 +2993,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'In a week' means at the end of a period of one week from now."
   },
   {
     "id": "wbaas-2020-prelims-q011",
@@ -2901,7 +3012,7 @@
       "C": "called for",
       "D": "called forth"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2909,7 +3020,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The phrasal verb 'called for' means demanded or required ('called for an urgent action')."
   },
   {
     "id": "wbaas-2020-prelims-q012",
@@ -2927,7 +3039,7 @@
       "C": "wild",
       "D": "unknown"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2935,7 +3047,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The opposite of 'domestic' (tame/household) is 'wild'."
   },
   {
     "id": "wbaas-2020-prelims-q013",
@@ -2953,7 +3066,7 @@
       "C": "sets off",
       "D": "sets on"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2961,7 +3074,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The phrasal verb 'sets aside' means rejects, annuls, or disregards a proposal or decision."
   },
   {
     "id": "wbaas-2020-prelims-q014",
@@ -2979,7 +3093,7 @@
       "C": "put down",
       "D": "put out"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2987,7 +3101,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "In Shakespeare's *Othello* ('Put out the light, and then put out the light'), 'put out' means to extinguish."
   },
   {
     "id": "wbaas-2020-prelims-q015",
@@ -3005,7 +3120,7 @@
       "C": "murdering maximum",
       "D": "killing terrorists B-3 ACP/20"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3013,7 +3128,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Genocide' means the deliberate mass killing/murdering of a large group of people (best matched by 'murdering maximum' among the given options)."
   },
   {
     "id": "wbaas-2020-prelims-q016",
@@ -3031,7 +3147,7 @@
       "C": "caw",
       "D": "chirp"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3039,7 +3155,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The characteristic cry/sound of a crow is called 'caw'."
   },
   {
     "id": "wbaas-2020-prelims-q017",
@@ -3057,7 +3174,7 @@
       "C": "He ordered for the work.",
       "D": "He wanted to do the work."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3065,7 +3182,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Imperative 'Do the work' converts to indirect speech using an infinitive: 'He told (me/us) to do the work.'"
   },
   {
     "id": "wbaas-2020-prelims-q018",
@@ -3083,7 +3201,7 @@
       "C": "the",
       "D": "no article"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3091,7 +3209,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'M.A.' begins with a vowel sound (/em/), so it takes the indefinite article 'an' ('an M.A.')."
   },
   {
     "id": "wbaas-2020-prelims-q019",
@@ -3109,7 +3228,7 @@
       "C": "man-eater",
       "D": "beef-eater"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3117,7 +3236,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A 'cannibal' (spelled 'Cannible' in the paper) is a person who eats human flesh—a 'man-eater'."
   },
   {
     "id": "wbaas-2020-prelims-q020",
@@ -3135,7 +3255,7 @@
       "C": "craftsman",
       "D": "labourer"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3143,7 +3263,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "An 'artisan' is a skilled manual worker/craftsman (and starts with a vowel sound, matching the article 'an')."
   },
   {
     "id": "wbaas-2020-prelims-q021",
@@ -3161,7 +3282,7 @@
       "C": "Exonerate",
       "D": "Epidemic"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3169,7 +3290,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Extempore' means a speech delivered without previous preparation."
   },
   {
     "id": "wbaas-2020-prelims-q022",
@@ -3187,7 +3309,7 @@
       "C": "out",
       "D": "off"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3195,7 +3317,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The fixed collocation is 'speak the truth'."
   },
   {
     "id": "wbaas-2020-prelims-q023",
@@ -3213,7 +3336,7 @@
       "C": "peacemaker",
       "D": "rioteer"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3221,7 +3344,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Beneficent' means doing good or generous; among the options, 'mischief-maker' is the closest antonym."
   },
   {
     "id": "wbaas-2020-prelims-q024",
@@ -3239,7 +3363,7 @@
       "C": "You are told to give a book.",
       "D": "You are told to give me a book."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3247,7 +3371,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Polite imperative 'Please give me a book' converts to passive voice as 'You are requested to give me a book.'"
   },
   {
     "id": "wbaas-2020-prelims-q025",
@@ -3265,7 +3390,7 @@
       "C": "He told that gtass had been green.",
       "D": "He told that grass is green."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3273,7 +3398,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Universal truths ('grass is green') do not change tense in indirect speech: 'He told that grass is green.'"
   },
   {
     "id": "wbaas-2020-prelims-q026",
@@ -3291,7 +3417,7 @@
       "C": "influenced",
       "D": "approached"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3299,7 +3425,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The phrasal verb 'worked out' (a plan) means 'devised' or formulated."
   },
   {
     "id": "wbaas-2020-prelims-q027",
@@ -3317,7 +3444,7 @@
       "C": "He resembles with his father",
       "D": "He resembles in his father."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3325,7 +3452,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The verb 'resemble' is transitive and takes no preposition: 'He resembles his father.'"
   },
   {
     "id": "wbaas-2020-prelims-q028",
@@ -3343,7 +3471,7 @@
       "C": "splash",
       "D": "crash"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3351,7 +3479,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Swash' (or splash/crash) refers to the rushing sound of waves/seas; in standard sound-matching lists, 'swash' is associated with seas."
   },
   {
     "id": "wbaas-2020-prelims-q029",
@@ -3369,7 +3498,7 @@
       "C": "Versatile",
       "D": "Virile"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3377,7 +3506,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Versatile' means skilled or expert in many different subjects or activities."
   },
   {
     "id": "wbaas-2020-prelims-q030",
@@ -3395,7 +3525,7 @@
       "C": "Expressed",
       "D": "Stated"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3403,7 +3533,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Confessed' is the more precise verb for acknowledging a fault or wrongdoing ('He confessed his fault')."
   },
   {
     "id": "wbaas-2020-prelims-q031",
@@ -3421,7 +3552,7 @@
       "C": "are",
       "D": "have been"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3429,7 +3560,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'A number of' + plural noun takes a plural verb; 'there' (past context) pairs with 'were'."
   },
   {
     "id": "wbaas-2020-prelims-q032",
@@ -3447,7 +3579,7 @@
       "C": "Incorrigible",
       "D": "Irritable"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3455,7 +3587,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Inaudible' means unable to be heard."
   },
   {
     "id": "wbaas-2020-prelims-q033",
@@ -3473,7 +3606,7 @@
       "C": "Clump",
       "D": "Troop"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3481,7 +3614,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The collective noun for a group of horses (especially cavalry/riding horses) is a 'Troop'."
   },
   {
     "id": "wbaas-2020-prelims-q034",
@@ -3499,7 +3633,7 @@
       "C": "Civilised",
       "D": "Illicit"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3507,7 +3641,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "An 'Epicure' is a person who is fond of refined enjoyment, especially in food and drink."
   },
   {
     "id": "wbaas-2020-prelims-q035",
@@ -3525,7 +3660,7 @@
       "C": "do with",
       "D": "keeP with"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3533,7 +3668,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Among the given options, 'do with' (or 'put up with' in standard English) is the intended phrasal verb for 'tolerate'."
   },
   {
     "id": "wbaas-2020-prelims-q036",
@@ -3551,7 +3687,7 @@
       "C": "practice of marrying many men.",
       "D": "practice of having more than one wife at a time."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3559,7 +3695,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Polygamy' (specifically polygyny) is commonly defined in exam banks as the practice of having more than one wife at a time."
   },
   {
     "id": "wbaas-2020-prelims-q037",
@@ -3577,7 +3714,7 @@
       "C": "is",
       "D": "have been"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3585,7 +3722,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Titles of books, even if plural in form ('Arabian Nights'), take a singular verb ('is')."
   },
   {
     "id": "wbaas-2020-prelims-q038",
@@ -3603,7 +3741,7 @@
       "C": "Hi he is a great fool!",
       "D": "He is surprisingly a great fool!"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3611,7 +3749,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Assertive 'He is a great fool' transforms into exclamatory as 'What a fool he is!'"
   },
   {
     "id": "wbaas-2020-prelims-q039",
@@ -3629,7 +3768,7 @@
       "C": "atheist",
       "D": "theist"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3637,7 +3776,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "An 'atheist' is a person who does not believe in the existence of God."
   },
   {
     "id": "wbaas-2020-prelims-q040",
@@ -3655,7 +3795,7 @@
       "C": "A swzum of ladies",
       "D": "A bevY of ladies Please T[rn Over"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3663,7 +3803,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The collective noun for a group of ladies is a 'bevy' ('A bevy of ladies')."
   },
   {
     "id": "wbaas-2020-prelims-q041",
@@ -3681,7 +3822,7 @@
       "C": "looking at",
       "D": "looking down"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3689,7 +3830,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The phrasal verb 'looking forward to' + gerund ('seeing') means eagerly anticipating."
   },
   {
     "id": "wbaas-2020-prelims-q042",
@@ -3707,7 +3849,7 @@
       "C": "colleague",
       "D": "companion"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3715,7 +3857,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A 'contemporary' is a person living or occurring at the same period/age."
   },
   {
     "id": "wbaas-2020-prelims-q043",
@@ -3733,7 +3876,7 @@
       "C": "with",
       "D": "of"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3741,7 +3884,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The verb 'rob' takes the preposition 'of': 'robs me of natural joys'."
   },
   {
     "id": "wbaas-2020-prelims-q044",
@@ -3759,7 +3903,7 @@
       "C": "of same type",
       "D": "of same localiry"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3767,7 +3911,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'birds of the same feather' means people of the same type, character, or interests."
   },
   {
     "id": "wbaas-2020-prelims-q045",
@@ -3785,7 +3930,7 @@
       "C": "feather",
       "D": "fire"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3793,7 +3938,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The standard English simile is 'as light as a feather'."
   },
   {
     "id": "wbaas-2020-prelims-q046",
@@ -3811,7 +3957,7 @@
       "C": "for",
       "D": "within"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3819,7 +3965,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The preposition 'by' is used before modes of transport without an article: 'by metro'."
   },
   {
     "id": "wbaas-2020-prelims-q047",
@@ -3837,7 +3984,7 @@
       "C": "chatter",
       "D": "hiss"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3845,7 +3992,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The characteristic sound made by snakes is 'hiss'."
   },
   {
     "id": "wbaas-2020-prelims-q048",
@@ -3863,7 +4011,7 @@
       "C": "raining",
       "D": "was raining"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3871,7 +4019,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "An action that started in the past ('since last week') and continues into the present takes the present perfect continuous tense: 'has been raining'."
   },
   {
     "id": "wbaas-2020-prelims-q049",
@@ -3889,7 +4038,7 @@
       "C": "dropped away",
       "D": "dropped off"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3897,7 +4046,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The phrasal verb 'dropped off' means decreased or declined ('Infiltration dropped off since the snowfall')."
   },
   {
     "id": "wbaas-2020-prelims-q050",
@@ -3915,7 +4065,7 @@
       "C": "behind",
       "D": "with"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3923,7 +4073,8 @@
       "2020",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The phrasal verb 'ran after' means chased or pursued ('The police ran after the thief')."
   },
   {
     "id": "wbaas-2019-prelims-q001",
@@ -3941,7 +4092,7 @@
       "C": "he could camouflage everything.",
       "D": "he had to keep cloistered."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3949,7 +4100,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Despite' introduces a contrast: even though he tried to hide his feelings, people could read him clearly."
   },
   {
     "id": "wbaas-2019-prelims-q002",
@@ -3967,7 +4119,7 @@
       "C": "to make",
       "D": "to making"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3975,7 +4127,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The verb 'stop' meaning to cease an activity is followed by a gerund (-ing form): 'stop making so many mistakes.'"
   },
   {
     "id": "wbaas-2019-prelims-q003",
@@ -3993,7 +4146,7 @@
       "C": "Vindicate",
       "D": "Create a buzz"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4001,7 +4154,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Embezzle' means to steal or misappropriate money placed in one's trust."
   },
   {
     "id": "wbaas-2019-prelims-q004",
@@ -4019,7 +4173,7 @@
       "C": "Bushel-grain",
       "D": "Animal-planet"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4027,7 +4181,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Distance is measured in miles; similarly, liquid is measured in litres ('Liquid-litre')."
   },
   {
     "id": "wbaas-2019-prelims-q005",
@@ -4045,7 +4200,7 @@
       "C": "Genre-Generation",
       "D": "Genre-Generic"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4053,7 +4208,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Genre' (a category or class) corresponds etymologically and semantically to 'Generic' (characteristic of a class/group)."
   },
   {
     "id": "wbaas-2019-prelims-q006",
@@ -4071,7 +4227,7 @@
       "C": "The singer could not sing well.",
       "D": "The singer whispered."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4079,7 +4235,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'not in voice' means a singer is unable to sing well (due to vocal strain or illness)."
   },
   {
     "id": "wbaas-2019-prelims-q007",
@@ -4097,7 +4254,7 @@
       "C": "Vastness",
       "D": "Entirety"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4105,7 +4262,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "In standard exam usage, 'enormity' is tested as a synonym for 'Vastness' (great size/scale), though traditionally it also means extreme wickedness."
   },
   {
     "id": "wbaas-2019-prelims-q008",
@@ -4123,7 +4281,7 @@
       "C": "Oases",
       "D": "Alumna"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4131,7 +4289,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Alumna' (female graduate) is singular (plural: alumnae); Minutiae, Formulae, and Oases are all plural forms."
   },
   {
     "id": "wbaas-2019-prelims-q009",
@@ -4149,7 +4308,7 @@
       "C": "Gazing",
       "D": "Staring"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4157,7 +4316,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Star-crossed', 'shooting star', and 'stargazing' are standard expressions with 'star', whereas 'Staring' is unrelated."
   },
   {
     "id": "wbaas-2019-prelims-q010",
@@ -4175,7 +4335,7 @@
       "C": "and, but",
       "D": "and, thus"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4183,7 +4343,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'And' joins two similar likes ('cooking and eating'), while 'but' introduces the contrast ('but I don't like cleaning')."
   },
   {
     "id": "wbaas-2019-prelims-q011",
@@ -4201,7 +4362,7 @@
       "C": "eloquence",
       "D": "sense of fashion"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4209,7 +4370,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Gift of the gab' means fluency and persuasiveness in speaking, i.e., 'eloquence'."
   },
   {
     "id": "wbaas-2019-prelims-q012",
@@ -4227,7 +4389,7 @@
       "C": "Guess",
       "D": "Challenge"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4235,7 +4397,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'call in question' means to challenge, dispute, or express doubt about something."
   },
   {
     "id": "wbaas-2019-prelims-q013",
@@ -4253,7 +4416,7 @@
       "C": "To goad",
       "D": "To find"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4261,7 +4424,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The common proverb/expression is 'To find fault is easy.'"
   },
   {
     "id": "wbaas-2019-prelims-q014",
@@ -4279,7 +4443,7 @@
       "C": "nearest",
       "D": "closest"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4287,7 +4451,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Next', 'nearest', and 'closest' naturally collocate with 'to my house'; 'farthest' (which takes 'from') is the most unsuitable word."
   },
   {
     "id": "wbaas-2019-prelims-q015",
@@ -4305,7 +4470,7 @@
       "C": "for",
       "D": "from"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4313,7 +4478,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Duration of time ('several minutes') takes the preposition 'for'."
   },
   {
     "id": "wbaas-2019-prelims-q016",
@@ -4331,7 +4497,7 @@
       "C": "very hard for the",
       "D": "forthcoming matches"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4339,7 +4505,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Note: In strict grammar, 'along with' leaves the subject singular ('The captain... was practicing'), so the sentence is actually correct; however, some exam keys flag (B) expecting 'were' or British spelling 'practising'."
   },
   {
     "id": "wbaas-2019-prelims-q017",
@@ -4357,7 +4524,7 @@
       "C": "conclude",
       "D": "delude"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4365,7 +4532,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Blab' means to reveal secrets or talk indiscreetly/inform on others to the authorities."
   },
   {
     "id": "wbaas-2019-prelims-q018",
@@ -4383,7 +4551,7 @@
       "C": "on",
       "D": "to"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4391,7 +4559,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The standard preposition for talking by telephone is 'on' ('on the phone')."
   },
   {
     "id": "wbaas-2019-prelims-q019",
@@ -4409,7 +4578,7 @@
       "C": "A book",
       "D": "A servant"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4417,7 +4586,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Historically and in hospitality, a 'page' also means a young attendant or 'servant' (pageboy)."
   },
   {
     "id": "wbaas-2019-prelims-q020",
@@ -4435,7 +4605,7 @@
       "C": "White cardigan",
       "D": "Bleached cart"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4443,7 +4613,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The French loan phrase 'carte blanche' means complete freedom or unrestricted authority to act as one wishes."
   },
   {
     "id": "wbaas-2019-prelims-q021",
@@ -4461,7 +4632,7 @@
       "C": "someone whose illness will cause death.",
       "D": "someone who fails to understand terms."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4469,7 +4640,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Terminally ill' describes a person suffering from an incurable disease that will inevitably cause death."
   },
   {
     "id": "wbaas-2019-prelims-q022",
@@ -4487,7 +4659,7 @@
       "C": "Rites",
       "D": "Rights"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4495,7 +4667,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Last rites' (plural) refers to the religious ceremonies performed for a person who has died or is about to die."
   },
   {
     "id": "wbaas-2019-prelims-q023",
@@ -4513,7 +4686,7 @@
       "C": "on intimate terms",
       "D": "in a boxing match"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4521,7 +4694,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'hand in glove' (or 'hand and glove') means on very intimate, close, or collusive terms."
   },
   {
     "id": "wbaas-2019-prelims-q024",
@@ -4539,7 +4713,7 @@
       "C": "Nonplussed",
       "D": "Unhurt"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4547,7 +4721,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Unabashed' means not embarrassed, disconcerted, or ashamed."
   },
   {
     "id": "wbaas-2019-prelims-q025",
@@ -4565,7 +4740,7 @@
       "C": "Feeling excited",
       "D": "Wants to stay out"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4573,7 +4748,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'under the weather' means feeling slightly unwell or ill."
   },
   {
     "id": "wbaas-2019-prelims-q026",
@@ -4591,7 +4767,7 @@
       "C": "held on",
       "D": "held"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4599,7 +4775,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The past tense phrasal verb 'held on' (to her job) means kept or retained possession of something despite difficulty."
   },
   {
     "id": "wbaas-2019-prelims-q027",
@@ -4617,7 +4794,7 @@
       "C": "transportation",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4625,7 +4802,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Translation is the art of 'transference' of meaning from a source language into a target language."
   },
   {
     "id": "wbaas-2019-prelims-q028",
@@ -4643,7 +4821,7 @@
       "C": "Have patience.",
       "D": "Do not run."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4651,7 +4829,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'Hold your horses' means to wait a moment and have patience."
   },
   {
     "id": "wbaas-2019-prelims-q029",
@@ -4669,7 +4848,7 @@
       "C": "Elegy",
       "D": "Ballad"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4677,7 +4856,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Dirge, Requiem, and Elegy are all mournful songs/poems for the dead, whereas a 'Ballad' is a narrative poem/song (not necessarily sad)."
   },
   {
     "id": "wbaas-2019-prelims-q030",
@@ -4695,7 +4875,7 @@
       "C": "Necrophobic",
       "D": "Cobwebphobic"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4703,7 +4883,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A person with an irrational fear of spiders is called 'Arachnophobic' (from Greek *arachne*, spider)."
   },
   {
     "id": "wbaas-2019-prelims-q031",
@@ -4721,7 +4902,7 @@
       "C": "Objects collected because of their links with people or events",
       "D": "Object with curio value"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4729,7 +4910,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Memorabilia' refers to objects kept or collected because of their historical interest or links with famous people or events."
   },
   {
     "id": "wbaas-2019-prelims-q032",
@@ -4747,7 +4929,7 @@
       "C": "He got his father's business.",
       "D": "He inherited the business that belonged to his father."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4755,7 +4937,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A complex sentence contains a subordinate clause: 'He inherited the business *that belonged to his father*.'"
   },
   {
     "id": "wbaas-2019-prelims-q033",
@@ -4773,7 +4956,7 @@
       "C": "Copious",
       "D": "Eternal"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4781,7 +4964,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Abundant' means plentiful; its exact antonym is 'Sparse' (scanty or thinly dispersed)."
   },
   {
     "id": "wbaas-2019-prelims-q034",
@@ -4799,7 +4983,7 @@
       "C": "Only B",
       "D": "Both C and D"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4807,7 +4991,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Cricket' signifies both an insect (animal) and a sport/game (unlike Book, Sofa, or Finch)."
   },
   {
     "id": "wbaas-2019-prelims-q035",
@@ -4825,7 +5010,7 @@
       "C": "cadb",
       "D": "cbda"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4833,7 +5018,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Logical sequence C-A-D-B: She said something in his ears -> He was amused -> He retorted with a pun -> They almost fell off their chairs laughing."
   },
   {
     "id": "wbaas-2019-prelims-q036",
@@ -4851,7 +5037,7 @@
       "C": "Popper",
       "D": "Pauper"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4859,7 +5045,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A 'Pauper' is a very poor person—what one becomes if not prudent with money."
   },
   {
     "id": "wbaas-2019-prelims-q037",
@@ -4877,7 +5064,7 @@
       "C": "Stunned",
       "D": "Bemused"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4885,7 +5072,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Bewildered', 'Stunned', and 'Bemused' are all synonyms of 'stupefied'; 'Impressed' is the closest opposite among the choices."
   },
   {
     "id": "wbaas-2019-prelims-q038",
@@ -4903,7 +5091,7 @@
       "C": "megalomaniac",
       "D": "misanthrope"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4911,7 +5099,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "An 'extrovert' is an outgoing, sociable person who enjoys being with others."
   },
   {
     "id": "wbaas-2019-prelims-q039",
@@ -4929,7 +5118,7 @@
       "C": "Bravo!",
       "D": "Oh brother!"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4937,7 +5126,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The interjection 'Bravo!' is used to express approval or praise for a performance."
   },
   {
     "id": "wbaas-2019-prelims-q040",
@@ -4955,7 +5145,7 @@
       "C": "Immediate",
       "D": "Perennial"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4963,7 +5153,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Imminent' means about to happen very soon, i.e., 'Immediate' or impending."
   },
   {
     "id": "wbaas-2019-prelims-q041",
@@ -4981,7 +5172,7 @@
       "C": "Look down",
       "D": "Look onto"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4989,7 +5180,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The phrasal verb 'look into' means to investigate or examine closely."
   },
   {
     "id": "wbaas-2019-prelims-q042",
@@ -5007,7 +5199,7 @@
       "C": "Neither A nor D is correct.",
       "D": "Only D is correct."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5015,7 +5207,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Literally' means actually/without exaggeration. Only Option D ('literally occupied Wall Street') uses it in a strictly literal sense."
   },
   {
     "id": "wbaas-2019-prelims-q043",
@@ -5033,7 +5226,7 @@
       "C": "Mistakenly",
       "D": "Oppositely"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5041,7 +5234,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'head over heels in love' means completely, deeply, or madly in love."
   },
   {
     "id": "wbaas-2019-prelims-q044",
@@ -5059,7 +5253,7 @@
       "C": "Unintentional",
       "D": "Adverbed"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5067,7 +5261,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Inadvertent' means not resulting from deliberate planning, i.e., 'Unintentional'."
   },
   {
     "id": "wbaas-2019-prelims-q045",
@@ -5085,7 +5280,7 @@
       "C": "White noise",
       "D": "Chatter"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5093,7 +5288,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Cacophony' is a harsh, discordant mixture of sounds; its exact opposite is 'Harmony'."
   },
   {
     "id": "wbaas-2019-prelims-q046",
@@ -5111,7 +5307,7 @@
       "C": "at, of",
       "D": "of, at"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5119,7 +5315,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Afraid' takes the preposition 'of' ('afraid of ghosts'), and 'alarmed' takes 'at' ('alarmed at the weird noises')."
   },
   {
     "id": "wbaas-2019-prelims-q047",
@@ -5137,7 +5334,7 @@
       "C": "make statues out of stone.",
       "D": "enjoy everything."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5145,7 +5342,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A 'stoic' is a person who endures pain, hardship, or adversities without complaining or showing emotion."
   },
   {
     "id": "wbaas-2019-prelims-q048",
@@ -5163,7 +5361,7 @@
       "C": "for, from",
       "D": "this, for"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5171,7 +5369,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The restrictive relative pronoun 'that' and preposition 'for' complete the sentence naturally: 'Here is the watch that you asked for.'"
   },
   {
     "id": "wbaas-2019-prelims-q049",
@@ -5189,7 +5388,7 @@
       "C": "Only A",
       "D": "Only C"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5197,7 +5396,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Option C ('Pack of birds') is wrong—the collective noun for birds is a 'flock', whereas pride of lions, school of fish, and murder of crows are all correct."
   },
   {
     "id": "wbaas-2019-prelims-q050",
@@ -5215,7 +5415,7 @@
       "C": "hold up",
       "D": "hold out"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5223,7 +5423,8 @@
       "2019",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A 'hold-up' means an armed robbery (especially of a bank, train, or vehicle)."
   },
   {
     "id": "wbaas-2018-prelims-q001",
@@ -5241,7 +5442,7 @@
       "C": "on",
       "D": "upon"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5249,7 +5450,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The standard British/Indian English idiom is 'sit for an examination' (meaning to appear in/take an exam)."
   },
   {
     "id": "wbaas-2018-prelims-q002",
@@ -5267,7 +5469,7 @@
       "C": "during",
       "D": "for"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5275,7 +5477,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Exact clock times take the preposition 'at': 'call me at 8 pm'."
   },
   {
     "id": "wbaas-2018-prelims-q003",
@@ -5293,7 +5496,7 @@
       "C": "among",
       "D": "on"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5301,7 +5504,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A painting on the wall higher than the bed hangs 'above' the bed."
   },
   {
     "id": "wbaas-2018-prelims-q004",
@@ -5319,7 +5523,7 @@
       "C": "between",
       "D": "among"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5327,7 +5531,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Between' is used for a position separating two distinct landmarks ('the police station and the bus stop')."
   },
   {
     "id": "wbaas-2018-prelims-q005",
@@ -5345,7 +5550,7 @@
       "C": "ambassador",
       "D": "upstart"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5353,7 +5558,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "An 'amateur' is a person who engages in an activity for pleasure rather than as a paid professional."
   },
   {
     "id": "wbaas-2018-prelims-q006",
@@ -5371,7 +5577,7 @@
       "C": "immigrant",
       "D": "tourist"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5379,7 +5585,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "An 'emigrant' is a person who leaves their own country to settle permanently in another ('immigrant' is from the destination's perspective)."
   },
   {
     "id": "wbaas-2018-prelims-q007",
@@ -5397,7 +5604,7 @@
       "C": "illegal",
       "D": "heterogeneous"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5405,7 +5612,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Things containing elements of opposite/mutually inconsistent nature are 'contradictory' (or 'heterogeneous' for diverse elements, though 'contradictory' specifically denotes opposition)."
   },
   {
     "id": "wbaas-2018-prelims-q008",
@@ -5423,7 +5631,7 @@
       "C": "philanderer",
       "D": "pedantic"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5431,7 +5639,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A 'plagiarist' is someone who borrows or steals words and ideas from another writer and passes them off as their own."
   },
   {
     "id": "wbaas-2018-prelims-q009",
@@ -5449,7 +5658,7 @@
       "C": "dissonance",
       "D": "glamour"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5457,7 +5666,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Hallucination' (a false sensory perception) is closest in meaning to 'delusion' (a false belief/perception)."
   },
   {
     "id": "wbaas-2018-prelims-q010",
@@ -5475,7 +5685,7 @@
       "C": "courageous",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5483,7 +5693,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Extravagant' means spending recklessly; its exact antonym is 'economical' (thrifty/careful with money)."
   },
   {
     "id": "wbaas-2018-prelims-q011",
@@ -5501,7 +5712,7 @@
       "C": "private",
       "D": "unrestricted"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5509,7 +5720,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Secluded' means sheltered and away from other people, i.e., 'private'."
   },
   {
     "id": "wbaas-2018-prelims-q012",
@@ -5527,7 +5739,7 @@
       "C": "festive",
       "D": "untouched"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5535,7 +5747,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Inimical' means hostile, harmful, or 'unfriendly'."
   },
   {
     "id": "wbaas-2018-prelims-q013",
@@ -5553,7 +5766,7 @@
       "C": "inevitable",
       "D": "illicit"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5561,7 +5774,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Illicit' means forbidden by law, rules, or custom—a direct synonym of 'illegal'."
   },
   {
     "id": "wbaas-2018-prelims-q014",
@@ -5579,7 +5793,7 @@
       "C": "misogamist",
       "D": "misologist"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5587,7 +5801,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A 'misanthropist' (misanthrope) is a person who dislikes or hates humankind."
   },
   {
     "id": "wbaas-2018-prelims-q015",
@@ -5605,7 +5820,7 @@
       "C": "persist with",
       "D": "comply with"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5613,7 +5828,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The phrasal verb 'see through' means to recognize or 'detect the true nature' behind someone's motives or deception."
   },
   {
     "id": "wbaas-2018-prelims-q016",
@@ -5631,7 +5847,7 @@
       "C": "exhales",
       "D": "humiliates"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5639,7 +5855,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'give oneself airs' means to act pretentiously or 'boast' as if superior to others."
   },
   {
     "id": "wbaas-2018-prelims-q017",
@@ -5657,7 +5874,7 @@
       "C": "delayed action",
       "D": "useless search"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5665,7 +5882,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A 'wild goose chase' is a foolish, hopeless, or 'useless search' for something unattainable."
   },
   {
     "id": "wbaas-2018-prelims-q018",
@@ -5683,7 +5901,7 @@
       "C": "contradictory",
       "D": "applicable"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5691,7 +5909,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'in black and white' means formally 'written down' or printed in ink on paper."
   },
   {
     "id": "wbaas-2018-prelims-q019",
@@ -5709,7 +5928,7 @@
       "C": "face the problem/danger directly",
       "D": "arrange to trap the bull"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5717,7 +5936,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "To 'take the bull by the horns' means to 'face the problem/danger directly' and decisively."
   },
   {
     "id": "wbaas-2018-prelims-q020",
@@ -5735,7 +5955,7 @@
       "C": "drop a subject",
       "D": "sit in their places"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5743,7 +5963,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The phrasal verb 'buckle down' means to tackle a task and 'work seriously' with full focus."
   },
   {
     "id": "wbaas-2018-prelims-q021",
@@ -5761,7 +5982,7 @@
       "C": "uncomfortable",
       "D": "inferior"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5769,7 +5990,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "To feel 'like a fish out of water' means to feel awkward, out of place, and 'uncomfortable' in unfamiliar surroundings."
   },
   {
     "id": "wbaas-2018-prelims-q022",
@@ -5787,7 +6009,7 @@
       "C": "is understood",
       "D": "was understood"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5795,7 +6017,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Simple present active ('understands') converts to simple present passive: 'English is understood by everyone.'"
   },
   {
     "id": "wbaas-2018-prelims-q023",
@@ -5813,7 +6036,7 @@
       "C": "was being told",
       "D": "is being told"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5821,7 +6044,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Simple past active ('told') converts to simple past passive: 'He was told by the professor not to talk in class.'"
   },
   {
     "id": "wbaas-2018-prelims-q024",
@@ -5839,7 +6063,7 @@
       "C": "was surprised",
       "D": "have been surprised"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5847,7 +6071,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Simple present active ('surprises') converts to simple present passive: 'I am surprised by this.'"
   },
   {
     "id": "wbaas-2018-prelims-q025",
@@ -5865,7 +6090,7 @@
       "C": "was told",
       "D": "am telling"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5873,7 +6098,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Passive voice indicating the speaker received an instruction: 'I was told to leave the room.'"
   },
   {
     "id": "wbaas-2018-prelims-q026",
@@ -5891,7 +6117,7 @@
       "C": "The environment need care.",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5899,7 +6125,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'People have to take care of their environment' converts to passive voice as 'The environment needs to be taken care of.'"
   },
   {
     "id": "wbaas-2018-prelims-q027",
@@ -5917,7 +6144,7 @@
       "C": "had done",
       "D": "will do"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5925,7 +6152,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The main verb 'imitates' is in simple present (habitual action), so the subordinate verb should also be simple present: 'whatever his father does'."
   },
   {
     "id": "wbaas-2018-prelims-q028",
@@ -5943,7 +6171,7 @@
       "C": "whom was sold",
       "D": "whose is sell"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5951,7 +6179,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "After the preposition 'to', the objective pronoun 'whom' is required: 'The man to whom I sold the car...'"
   },
   {
     "id": "wbaas-2018-prelims-q029",
@@ -5969,7 +6198,7 @@
       "C": "quiet",
       "D": "quite"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5977,7 +6206,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The adverb 'quite' (meaning fairly/very) modifies the adjective 'comfortable' ('quiet' means silent)."
   },
   {
     "id": "wbaas-2018-prelims-q030",
@@ -5995,7 +6225,7 @@
       "C": "fascinating",
       "D": "fascination"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6003,7 +6233,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The present participle adjective 'fascinating' describes the quality of the activity ('It is fascinating to watch...')."
   },
   {
     "id": "wbaas-2018-prelims-q031",
@@ -6021,7 +6252,7 @@
       "C": "am to leave",
       "D": "have left"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6029,7 +6260,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "An action completed before another past event ('didn't arrive') uses the past perfect tense: 'after I had left'."
   },
   {
     "id": "wbaas-2018-prelims-q032",
@@ -6047,7 +6279,7 @@
       "C": "whether",
       "D": "yet"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6055,7 +6287,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The correlative conjunction 'whether ... or not' introduces alternatives: 'whether you like vegetables or not!'"
   },
   {
     "id": "wbaas-2018-prelims-q033",
@@ -6073,7 +6306,7 @@
       "C": "Grandma and Grandpa's car is getting rusty.",
       "D": "Grandma's car and Grandpa's car are getting rusty."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6081,7 +6314,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "For joint possession of a single shared object (one car), the apostrophe-'s' is placed only on the second noun: 'Grandma and Grandpa's car is getting rusty.'"
   },
   {
     "id": "wbaas-2018-prelims-q034",
@@ -6099,7 +6333,7 @@
       "C": "I think this pair of shoes is possessed by Arun.",
       "D": "I think Arun's this pair of shoes."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6107,7 +6341,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Possessive noun 'Arun's' concisely expresses ownership: 'I think this pair of shoes is Arun's.'"
   },
   {
     "id": "wbaas-2018-prelims-q035",
@@ -6125,7 +6360,7 @@
       "C": "unless",
       "D": "or"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6133,7 +6368,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Unless' (meaning 'except if / until') completes the legal maxim: 'A person is presumed innocent unless he is proved guilty.'"
   },
   {
     "id": "wbaas-2018-prelims-q036",
@@ -6151,7 +6387,7 @@
       "C": "as cold",
       "D": "coldest"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6159,7 +6395,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Comparison between two winters ('than the last') requires the comparative adjective 'colder'."
   },
   {
     "id": "wbaas-2018-prelims-q037",
@@ -6177,7 +6414,7 @@
       "C": "during",
       "D": "in"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6185,7 +6422,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A specific starting point in time ('the beginning of June') with present perfect continuous takes 'since'."
   },
   {
     "id": "wbaas-2018-prelims-q038",
@@ -6203,7 +6441,7 @@
       "C": "clothing",
       "D": "ascent"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6211,7 +6449,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "As a noun, 'get-up' means one's outfit, attire, or 'clothing'."
   },
   {
     "id": "wbaas-2018-prelims-q039",
@@ -6229,7 +6468,7 @@
       "C": "taken down",
       "D": "given away"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6237,7 +6476,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The phrasal verb 'put up for sale' means 'offered' for sale."
   },
   {
     "id": "wbaas-2018-prelims-q040",
@@ -6255,7 +6495,7 @@
       "C": "adverb of manner",
       "D": "verb"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6263,7 +6503,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Steadily' describes *how* the army marched, making it an 'adverb of manner'."
   },
   {
     "id": "wbaas-2018-prelims-q041",
@@ -6281,7 +6522,7 @@
       "C": "adjective",
       "D": "conjunction"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6289,7 +6530,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'In front of' is a compound 'preposition' showing the spatial relationship between the lawn and the house."
   },
   {
     "id": "wbaas-2018-prelims-q042",
@@ -6307,7 +6549,7 @@
       "C": "Our headmaster is invited after appearing on a TV show about education.",
       "D": "Our headmaster in an invitation appeared on a TV show on education."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6315,7 +6557,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Invited' takes an infinitive ('to appear'), and TV appearances take 'on' ('on a TV show about education')."
   },
   {
     "id": "wbaas-2018-prelims-q043",
@@ -6333,7 +6576,7 @@
       "C": "He insisted on changing his mind.",
       "D": "As he insisted his mind was changed."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6341,7 +6584,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The verb 'insist' takes the preposition 'on' followed by a gerund: 'He insisted on changing his mind.'"
   },
   {
     "id": "wbaas-2018-prelims-q044",
@@ -6359,7 +6603,7 @@
       "C": "None of the guest's is carry mobile.",
       "D": "None of the guest are carrying mobile."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6367,7 +6611,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'None of the guests' (plural noun, no apostrophe) with formal singular verb agreement: 'None of the guests was carrying a mobile.'"
   },
   {
     "id": "wbaas-2018-prelims-q045",
@@ -6385,7 +6630,7 @@
       "C": "We are plan to be abroad.",
       "D": "We are planning a trip abroad."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6393,7 +6638,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Abroad' is an adverb of place and does not take the preposition 'to': 'We are planning a trip abroad.'"
   },
   {
     "id": "wbaas-2018-prelims-q046",
@@ -6411,7 +6657,7 @@
       "C": "Whose there? It is myself.",
       "D": "Whom is there? It is I."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6419,7 +6665,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "In formal grammar, the nominative pronoun 'I' follows the linking verb 'is': 'Who is there? It is I.'"
   },
   {
     "id": "wbaas-2018-prelims-q047",
@@ -6437,7 +6684,7 @@
       "C": "The information that you gave me was incorrect.",
       "D": "The information you gave myself was incorrect."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6445,7 +6692,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Information' is an uncountable singular noun (never 'informations'), and 'that' introduces the defining clause: 'The information that you gave me was incorrect.'"
   },
   {
     "id": "wbaas-2018-prelims-q048",
@@ -6463,7 +6711,7 @@
       "C": "exhaustion",
       "D": "exhilaration"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6471,7 +6719,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Tiredness, overtaxing, and exhaustion relate to 'fatigue', whereas 'exhilaration' (high energy/excitement) is the odd one out (antonym)."
   },
   {
     "id": "wbaas-2018-prelims-q049",
@@ -6489,7 +6738,7 @@
       "C": "vigour",
       "D": "coolness"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6497,7 +6746,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Apathy, disinterest, and coolness are antonyms of 'zeal' (enthusiasm), whereas 'vigour' is a synonym (the odd one out)."
   },
   {
     "id": "wbaas-2018-prelims-q050",
@@ -6515,7 +6765,7 @@
       "C": "philistine",
       "D": "philogynist"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6523,7 +6773,8 @@
       "2018",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A 'philistine' is a person who is hostile or indifferent to culture, art, and literature."
   },
   {
     "id": "wbaas-2017-prelims-q001",
@@ -6541,7 +6792,7 @@
       "C": "eligible",
       "D": "illegal"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6549,7 +6800,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Eligible' means having the right or qualifications—fit to be chosen."
   },
   {
     "id": "wbaas-2017-prelims-q002",
@@ -6567,7 +6819,7 @@
       "C": "Omnipresent",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6575,7 +6827,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Omnipotent' means all-powerful ('Omniscient' = all-knowing; 'Omnipresent' = present everywhere)."
   },
   {
     "id": "wbaas-2017-prelims-q003",
@@ -6593,7 +6846,7 @@
       "C": "Vegetarian",
       "D": "Non-vegetarian"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6601,7 +6854,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Animals that feed on grass and plants are called 'Herbivorous'."
   },
   {
     "id": "wbaas-2017-prelims-q004",
@@ -6619,7 +6873,7 @@
       "C": "effeminate",
       "D": "delicate"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6627,7 +6881,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Effeminate' describes a man having manners, habits, or characteristics more typical of a woman."
   },
   {
     "id": "wbaas-2017-prelims-q005",
@@ -6645,7 +6900,7 @@
       "C": "Monologue",
       "D": "Epilogue"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6653,7 +6908,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "An 'Epilogue' is the concluding section or speech at the end of a literary work ('Prologue' is the introduction)."
   },
   {
     "id": "wbaas-2017-prelims-q006",
@@ -6671,7 +6927,7 @@
       "C": "It is time for the bell to ring.",
       "D": "It is time for the bell to be rung."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6679,7 +6935,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The infinitive structure 'It is time to + verb + object' converts to passive as 'It is time for + object + to be + past participle': 'It is time for the bell to be rung.'"
   },
   {
     "id": "wbaas-2017-prelims-q007",
@@ -6697,7 +6954,7 @@
       "C": "You were requested to help me.",
       "D": "You have been requested to help me."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6705,7 +6962,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Polite imperative 'Please help me' converts to passive voice as 'You are requested to help me.'"
   },
   {
     "id": "wbaas-2017-prelims-q008",
@@ -6723,7 +6981,7 @@
       "C": "Why has time been wasted by you?",
       "D": "Why is time being wasted by you?"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6731,7 +6989,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Simple present active interrogative ('Why do you waste time?') converts to simple present passive: 'Why is time wasted by you?'"
   },
   {
     "id": "wbaas-2017-prelims-q009",
@@ -6749,7 +7008,7 @@
       "C": "She begged that I not go away.",
       "D": "She begged me not to go away."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6757,7 +7016,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The polite plea 'Please don't go away' converts to indirect speech using 'begged/requested' + 'not to': 'She begged me not to go away.'"
   },
   {
     "id": "wbaas-2017-prelims-q010",
@@ -6775,7 +7035,7 @@
       "C": "He said that he did not know the way and asked me if I did.",
       "D": "He asked me if I knew the way which he did not."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6783,7 +7043,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Direct speech with a negative statement and a question converts to: 'He said that he did not know the way and asked me if I did.'"
   },
   {
     "id": "wbaas-2017-prelims-q011",
@@ -6801,7 +7062,7 @@
       "C": "The spectators encouraged Ranjan saying that he played well.",
       "D": "The spectators applauded Ranjan, saying that he played well."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6809,7 +7070,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Exclamations of praise like 'Bravo!' convert to indirect speech using 'applauded ... saying that': 'The spectators applauded Ranjan, saying that he played well.'"
   },
   {
     "id": "wbaas-2017-prelims-q012",
@@ -6827,7 +7089,7 @@
       "C": "Soveraign",
       "D": "Soverain"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6835,7 +7097,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The correct spelling is 'Sovereign'."
   },
   {
     "id": "wbaas-2017-prelims-q013",
@@ -6853,7 +7116,7 @@
       "C": "Conseive",
       "D": "Consieve"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6861,7 +7124,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The correct spelling is 'Conceive' (following the rule 'i before e except after c')."
   },
   {
     "id": "wbaas-2017-prelims-q014",
@@ -6879,7 +7143,7 @@
       "C": "Buquette",
       "D": "Bouquet"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6887,7 +7151,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The correct spelling is 'Bouquet'."
   },
   {
     "id": "wbaas-2017-prelims-q015",
@@ -6905,7 +7170,7 @@
       "C": "Stagnant",
       "D": "Stagnent"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6913,7 +7178,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The correct spelling is 'Stagnant'."
   },
   {
     "id": "wbaas-2017-prelims-q016",
@@ -6931,7 +7197,7 @@
       "C": "died",
       "D": "expressed"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6939,7 +7205,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'give up the ghost' means to die (or stop working)."
   },
   {
     "id": "wbaas-2017-prelims-q017",
@@ -6957,7 +7224,7 @@
       "C": "to judge",
       "D": "to see intently"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6965,7 +7232,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'mind your eye' means to be careful, watchful, or cautious."
   },
   {
     "id": "wbaas-2017-prelims-q018",
@@ -6983,7 +7251,7 @@
       "C": "pretended to be a fish wife",
       "D": "was quarrelsome"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6991,7 +7259,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "To behave 'like a fishwife' means to shout loudly, coarsely, or abusively."
   },
   {
     "id": "wbaas-2017-prelims-q019",
@@ -7009,7 +7278,7 @@
       "C": "with the flesh removed",
       "D": "the naked truth"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7017,7 +7286,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'the bare bones' means the essential facts or the main point stripped of details."
   },
   {
     "id": "wbaas-2017-prelims-q020",
@@ -7035,7 +7305,7 @@
       "C": "to steal",
       "D": "to outshine somebody"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7043,7 +7313,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'to steal a march (on someone)' means to gain an advantage over or outshine somebody quietly/unexpectedly."
   },
   {
     "id": "wbaas-2017-prelims-q021",
@@ -7061,7 +7332,7 @@
       "C": "bloody fights",
       "D": "quarrels"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7069,7 +7340,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'bad blood' means lingering ill-feeling, hostility, or resentment between two parties."
   },
   {
     "id": "wbaas-2017-prelims-q022",
@@ -7087,7 +7359,7 @@
       "C": "be uncommunicative",
       "D": "be choosy"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7095,7 +7367,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A 'cool customer' is someone who stays calm, composed, and not easily excited or flustered."
   },
   {
     "id": "wbaas-2017-prelims-q023",
@@ -7113,7 +7386,7 @@
       "C": "to resort to wrong tactics",
       "D": "to give a challenge"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7121,7 +7394,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'to throw down the glove (gauntlet)' means to issue or give a challenge."
   },
   {
     "id": "wbaas-2017-prelims-q024",
@@ -7139,7 +7413,7 @@
       "C": "Miraculous touch",
       "D": "A powerful backer"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7147,7 +7421,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Having 'the Midas touch' means having the uncanny ability to succeed (or make money) in all projects one undertakes."
   },
   {
     "id": "wbaas-2017-prelims-q025",
@@ -7165,7 +7440,7 @@
       "C": "to eat a good pie",
       "D": "to have to apologise"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7173,7 +7448,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'to eat humble pie' means to make a humble apology and accept humiliation after being proved wrong."
   },
   {
     "id": "wbaas-2017-prelims-q026",
@@ -7191,7 +7467,7 @@
       "C": "Frightening",
       "D": "Unnatural"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7199,7 +7475,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Weird' means strange, eerie, or 'Unnatural'."
   },
   {
     "id": "wbaas-2017-prelims-q027",
@@ -7217,7 +7494,7 @@
       "C": "Training",
       "D": "Desire"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7225,7 +7502,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A 'penchant' is a strong habitual liking, inclination, or taste for something."
   },
   {
     "id": "wbaas-2017-prelims-q028",
@@ -7243,7 +7521,7 @@
       "C": "secret",
       "D": "not open to the public"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7251,7 +7529,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The legal Latin phrase 'in camera' means held in private chambers—not open to the public."
   },
   {
     "id": "wbaas-2017-prelims-q029",
@@ -7269,7 +7548,7 @@
       "C": "prevented him from doing freely what he had planned to do",
       "D": "prevented the free style"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7277,7 +7556,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "To 'cramp someone's style' means to restrict or prevent them from acting freely as they had planned."
   },
   {
     "id": "wbaas-2017-prelims-q030",
@@ -7295,7 +7575,7 @@
       "C": "to convince",
       "D": "to influence"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7303,7 +7583,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The phrasal verb 'put across' means to communicate or convey ideas clearly to an audience."
   },
   {
     "id": "wbaas-2017-prelims-q031",
@@ -7321,7 +7602,7 @@
       "C": "by",
       "D": "at"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7329,7 +7610,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Prior' is always followed by the preposition 'to': 'Prior to that, he was a clerk.'"
   },
   {
     "id": "wbaas-2017-prelims-q032",
@@ -7347,7 +7629,7 @@
       "C": "on",
       "D": "in"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7355,7 +7637,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The verb 'muse' (reflect deeply) takes the preposition 'on' (or 'over'): 'mused long on life's changes'."
   },
   {
     "id": "wbaas-2017-prelims-q033",
@@ -7373,7 +7656,7 @@
       "C": "upon",
       "D": "to"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7381,7 +7664,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Lean to' (or 'lean toward') means to incline in favour of an opinion: 'He leaned to my opinion.'"
   },
   {
     "id": "wbaas-2017-prelims-q034",
@@ -7399,7 +7683,7 @@
       "C": "with",
       "D": "against"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7407,7 +7691,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The verb 'triumph' takes the preposition 'over': 'He triumphs over the troubles.'"
   },
   {
     "id": "wbaas-2017-prelims-q035",
@@ -7425,7 +7710,7 @@
       "C": "by",
       "D": "on"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7433,7 +7718,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Deal in' is used for trading in commodities/goods ('He deals in rice'), whereas 'deal with' is used for people or problems."
   },
   {
     "id": "wbaas-2017-prelims-q036",
@@ -7451,7 +7737,7 @@
       "C": "with",
       "D": "to"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7459,7 +7745,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Consist in' means 'lies in / has its essence in': 'True happiness consists in contentment.' ('consist of' means composed of)."
   },
   {
     "id": "wbaas-2017-prelims-q037",
@@ -7477,7 +7764,7 @@
       "C": "about",
       "D": "after"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7485,7 +7772,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'ask a favour/loan of someone' takes the preposition 'of': 'He asked a loan of me.'"
   },
   {
     "id": "wbaas-2017-prelims-q038",
@@ -7503,7 +7791,7 @@
       "C": "in",
       "D": "at"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7511,7 +7799,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The standard idiomatic phrase is 'in the wrong' (mistaken or at fault): 'I admit being in the wrong.'"
   },
   {
     "id": "wbaas-2017-prelims-q039",
@@ -7529,7 +7818,7 @@
       "C": "for",
       "D": "to"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7537,7 +7826,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The standard idiom is 'jump to a conclusion' (make a hasty judgment)."
   },
   {
     "id": "wbaas-2017-prelims-q040",
@@ -7555,7 +7845,7 @@
       "C": "on",
       "D": "off"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7563,7 +7853,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The phrasal verb 'bear out' means to confirm or corroborate: 'His report bears out the story.'"
   },
   {
     "id": "wbaas-2017-prelims-q041",
@@ -7581,7 +7872,7 @@
       "C": "well received",
       "D": "tedious"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7589,7 +7880,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Eliciting 'thunderous applause' shows that her acceptance speech was 'well received'."
   },
   {
     "id": "wbaas-2017-prelims-q042",
@@ -7607,7 +7899,7 @@
       "C": "stingy",
       "D": "generous"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7615,7 +7907,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Although' signals a contrast between appearing 'miserly' and his charity contributions showing he is 'generous'."
   },
   {
     "id": "wbaas-2017-prelims-q043",
@@ -7633,7 +7926,7 @@
       "C": "essential",
       "D": "impervious"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7641,7 +7934,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Tangential' means only slightly connected or peripheral—fitting minor characters in a complicated plot."
   },
   {
     "id": "wbaas-2017-prelims-q044",
@@ -7659,7 +7953,7 @@
       "C": "antipathy toward",
       "D": "concurrence with"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7667,7 +7961,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Antipathy toward' (strong opposition/aversion) explains why the Secretary of State had no choice but to resign."
   },
   {
     "id": "wbaas-2017-prelims-q045",
@@ -7685,7 +7980,7 @@
       "C": "losing",
       "D": "aligning"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7693,7 +7988,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Atrophy' means to waste away, thereby 'losing' both its strength and ability to function."
   },
   {
     "id": "wbaas-2017-prelims-q046",
@@ -7711,7 +8007,7 @@
       "C": "inconsistent",
       "D": "irregular"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7719,7 +8015,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Steady' means consistent, regular, and firm; its opposite among the choices is 'inconsistent' (or 'irregular'/'uneven', with 'inconsistent' best contrasting steadfastness)."
   },
   {
     "id": "wbaas-2017-prelims-q047",
@@ -7737,7 +8034,7 @@
       "C": "beneficial",
       "D": "injurious"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7745,7 +8042,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Detrimental' means tending to cause harm; its exact antonym is 'beneficial'."
   },
   {
     "id": "wbaas-2017-prelims-q048",
@@ -7763,7 +8061,7 @@
       "C": "impressed",
       "D": "elated"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7771,7 +8069,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Dejected' means sad and depressed; its exact opposite is 'elated' (ecstatically happy)."
   },
   {
     "id": "wbaas-2017-prelims-q049",
@@ -7789,7 +8088,7 @@
       "C": "imperative",
       "D": "irritating"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7797,7 +8096,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Mandatory' means compulsory/required by rule; its exact opposite is 'optional'."
   },
   {
     "id": "wbaas-2017-prelims-q050",
@@ -7815,7 +8115,7 @@
       "C": "importance",
       "D": "urgency"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7823,7 +8123,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Futility' means pointlessness or uselessness; its direct antonym is 'usefulness'."
   },
   {
     "id": "wbaas-2015-prelims-q001",
@@ -7841,7 +8142,7 @@
       "C": "sonnet",
       "D": "paradigm"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7849,7 +8150,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Threnody' is a song or poem of lamentation for the dead, nearest in meaning to 'elegy'."
   },
   {
     "id": "wbaas-2015-prelims-q002",
@@ -7867,7 +8169,7 @@
       "C": "strange",
       "D": "stolid"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7875,7 +8177,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Bovine' describes a slow, calm, unexcitable temperament—nearest in meaning to 'stolid'."
   },
   {
     "id": "wbaas-2015-prelims-q003",
@@ -7893,7 +8196,7 @@
       "C": "awe inspiring",
       "D": "awry"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7901,7 +8204,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Gauche' means lacking social grace or tact, i.e., 'awkward'."
   },
   {
     "id": "wbaas-2015-prelims-q004",
@@ -7919,7 +8223,7 @@
       "C": "surgical removal of breast",
       "D": "surgical removal of kidney"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7927,7 +8231,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Mastectomy' is the medical term for the surgical removal of a breast."
   },
   {
     "id": "wbaas-2015-prelims-q005",
@@ -7945,7 +8250,7 @@
       "C": "enlightened",
       "D": "enriched"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7953,7 +8258,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Savage' means fierce, uncivilised, or primitive; its direct antonym is 'civilised'."
   },
   {
     "id": "wbaas-2015-prelims-q006",
@@ -7971,7 +8277,7 @@
       "C": "turbulent",
       "D": "tremulous"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7979,7 +8285,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Garrulous' means excessively talkative; its exact antonym is 'taciturn' (reserved/uncommunicative)."
   },
   {
     "id": "wbaas-2015-prelims-q007",
@@ -7997,7 +8304,7 @@
       "C": "indifference",
       "D": "repulsion"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8005,7 +8312,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Contempt' means deep disrespect or scorn; its opposite among the choices is 'reverence' (deep respect)."
   },
   {
     "id": "wbaas-2015-prelims-q008",
@@ -8023,7 +8331,7 @@
       "C": "Xenophobia",
       "D": "Androphobia"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8031,7 +8339,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Cynophobia' is an irrational or morbid fear of dogs (from Greek *kyon*, dog)."
   },
   {
     "id": "wbaas-2015-prelims-q009",
@@ -8049,7 +8358,7 @@
       "C": "Kleptomaniac",
       "D": "Sceptic"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8057,7 +8366,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A 'Kleptomaniac' is a person with a recurrent, irresistible compulsion to steal."
   },
   {
     "id": "wbaas-2015-prelims-q010",
@@ -8075,7 +8385,7 @@
       "C": "Entomology",
       "D": "Etymology"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8083,7 +8393,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Etymology' is the study of the origin, history, and evolution of words."
   },
   {
     "id": "wbaas-2015-prelims-q011",
@@ -8101,7 +8412,7 @@
       "C": "mutable to",
       "D": "addicted to"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8109,7 +8420,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Prone to' means likely to suffer from or exposed to, i.e., 'vulnerable to'."
   },
   {
     "id": "wbaas-2015-prelims-q012",
@@ -8127,7 +8439,7 @@
       "C": "pusillanimous",
       "D": "obtuse"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8135,7 +8447,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Niggardly' means stingy, ungenerous, or 'miserly'."
   },
   {
     "id": "wbaas-2015-prelims-q013",
@@ -8153,7 +8466,7 @@
       "C": "collate",
       "D": "coagulate"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8161,7 +8474,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Collaborate' means to work jointly together on an activity or cause ('collaborate to deal with terrorism')."
   },
   {
     "id": "wbaas-2015-prelims-q014",
@@ -8179,7 +8493,7 @@
       "C": "assent",
       "D": "ascent"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8187,7 +8501,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Ascent' means a rise or climb to a higher position ('His ascent to the top was phenomenal')."
   },
   {
     "id": "wbaas-2015-prelims-q015",
@@ -8205,7 +8520,7 @@
       "C": "aesthetic",
       "D": "agnostic"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8213,7 +8528,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "An 'ascetic' is a person who practices strict self-discipline and abstains from worldly indulgences."
   },
   {
     "id": "wbaas-2015-prelims-q016",
@@ -8231,7 +8547,7 @@
       "C": "Nocturn",
       "D": "Nocuous"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8239,7 +8555,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Nocturnal' (active at night, from Latin *nox/noct-*) is the adjectival form corresponding to 'Night'."
   },
   {
     "id": "wbaas-2015-prelims-q017",
@@ -8257,7 +8574,7 @@
       "C": "Precocial",
       "D": "Precognition"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8265,7 +8582,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Precocious' (having developed abilities earlier than usual) is the adjectival form of the noun 'Precocity'."
   },
   {
     "id": "wbaas-2015-prelims-q018",
@@ -8283,7 +8601,7 @@
       "C": "Predator",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8291,7 +8609,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Predate' (to prey upon) shares its lexical root with 'Predation', 'Predative', and 'Predator' (All of the above)."
   },
   {
     "id": "wbaas-2015-prelims-q019",
@@ -8309,7 +8628,7 @@
       "C": "Teem",
       "D": "Temporary"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8317,7 +8636,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The adjectival form of the noun 'temerity' (excessive boldness/rashness) is 'Temerarious'."
   },
   {
     "id": "wbaas-2015-prelims-q020",
@@ -8335,7 +8655,7 @@
       "C": "Injection",
       "D": "Injury"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8343,7 +8663,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The standard noun form of the verb 'inject' is 'Injection'."
   },
   {
     "id": "wbaas-2015-prelims-q021",
@@ -8361,7 +8682,7 @@
       "C": "to",
       "D": "of"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8369,7 +8690,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The compound preposition is 'according to': 'He acted according to my instructions.'"
   },
   {
     "id": "wbaas-2015-prelims-q022",
@@ -8387,7 +8709,7 @@
       "C": "of",
       "D": "in"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8395,7 +8717,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The fixed idiomatic phrase is 'with a view to': 'With a view to an amicable settlement...'"
   },
   {
     "id": "wbaas-2015-prelims-q023",
@@ -8413,7 +8736,7 @@
       "C": "behind",
       "D": "to"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8421,7 +8744,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The fixed prepositional phrase is 'by reason of' (because of): 'By reason of his perverse attitude...'"
   },
   {
     "id": "wbaas-2015-prelims-q024",
@@ -8439,7 +8763,7 @@
       "C": "are destructive",
       "D": "are appeasing"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8447,7 +8771,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'bear the palm' means to win the prize, triumph, or 'are pre-eminent'."
   },
   {
     "id": "wbaas-2015-prelims-q025",
@@ -8465,7 +8790,7 @@
       "C": "scornful",
       "D": "merciful"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8473,7 +8798,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The biblical idiom 'gall and wormwood' means something extremely bitter, distasteful, or 'hateful'."
   },
   {
     "id": "wbaas-2011-prelims-q001",
@@ -8491,7 +8817,7 @@
       "C": "before",
       "D": "up"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8499,7 +8825,8 @@
       "2011",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'give up the ghost' means to die (or stop functioning)."
   },
   {
     "id": "wbaas-2011-prelims-q002",
@@ -8517,7 +8844,7 @@
       "C": "within",
       "D": "down"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8525,7 +8852,8 @@
       "2011",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'within an ace of' means very close to or on the brink of ('within an ace of death')."
   },
   {
     "id": "wbaas-2011-prelims-q003",
@@ -8543,7 +8871,7 @@
       "C": "for",
       "D": "with"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8551,7 +8879,8 @@
       "2011",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The verb 'confide' takes the preposition 'in' when referring to a person you trust with a secret ('confide in')."
   },
   {
     "id": "wbaas-2011-prelims-q004",
@@ -8569,7 +8898,7 @@
       "C": "celibacy",
       "D": "censorious"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8577,7 +8906,8 @@
       "2011",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Celibacy' is the state of abstaining from marriage and sexual relations (complete continence)."
   },
   {
     "id": "wbaas-2011-prelims-q005",
@@ -8595,7 +8925,7 @@
       "C": "ambivalent",
       "D": "consistent"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8603,7 +8933,8 @@
       "2011",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Omniscient' means knowing everything ('omnipotent' = all-powerful)."
   },
   {
     "id": "wbaas-2011-prelims-q006",
@@ -8621,7 +8952,7 @@
       "C": "monogamy",
       "D": "astronomy"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8629,7 +8960,8 @@
       "2011",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Gastronomy' is the practice or art of choosing, cooking, and eating good food."
   },
   {
     "id": "wbaas-2011-prelims-q007",
@@ -8647,7 +8979,7 @@
       "C": "exhumed",
       "D": "examined"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8655,7 +8987,8 @@
       "2011",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Exonerated' (absolved from blame) is synonymous with 'exculpated'."
   },
   {
     "id": "wbaas-2011-prelims-q008",
@@ -8673,7 +9006,7 @@
       "C": "fog",
       "D": "bog"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8681,7 +9014,8 @@
       "2011",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A 'quagmire' is a soft, miry area of marshland—a 'bog'."
   },
   {
     "id": "wbaas-2011-prelims-q009",
@@ -8699,7 +9033,7 @@
       "C": "bars",
       "D": "difficulties"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8707,7 +9041,8 @@
       "2011",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Qualms' are uneasy feelings of doubt, worry, or conscience—'misgivings'."
   },
   {
     "id": "wbaas-2011-prelims-q010",
@@ -8725,7 +9060,7 @@
       "C": "nervous",
       "D": "ferocious"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8733,7 +9068,8 @@
       "2011",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Prodigious' means remarkably or impressively great in extent, size, or degree—'wonderful'."
   },
   {
     "id": "wbaas-2011-prelims-q011",
@@ -8751,7 +9087,7 @@
       "C": "gaberdine",
       "D": "armageddon"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8759,7 +9095,8 @@
       "2011",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Gubernatorial' (relating to a governor) is the adjectival form corresponding to 'governor'."
   },
   {
     "id": "wbaas-2011-prelims-q012",
@@ -8777,7 +9114,7 @@
       "C": "winter",
       "D": "spring"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8785,7 +9122,8 @@
       "2011",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Vernal' (relating to spring, from Latin *ver*) is the adjectival form of 'spring'."
   },
   {
     "id": "wbaas-2011-prelims-q013",
@@ -8803,7 +9141,7 @@
       "C": "subtlety",
       "D": "stoppage"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8811,7 +9149,8 @@
       "2011",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Stupefy' (make astonished or insensible) is the verbal form related to 'stupor'."
   },
   {
     "id": "wbaas-2011-prelims-q014",
@@ -8829,7 +9168,7 @@
       "C": "culinary",
       "D": "cylindrical"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8837,7 +9176,8 @@
       "2011",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Kitchen' (place for cooking) corresponds as the nominal concept to the adjective 'culinary'."
   },
   {
     "id": "wbaas-2011-prelims-q015",
@@ -8855,7 +9195,7 @@
       "C": "lateral",
       "D": "lingual"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8863,7 +9203,8 @@
       "2011",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Tongue' corresponds as the noun to the adjective 'lingual' (relating to the tongue/language)."
   },
   {
     "id": "wbaas-2011-prelims-q016",
@@ -8881,7 +9222,7 @@
       "C": "hefty",
       "D": "hasty"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8889,7 +9230,8 @@
       "2011",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Humble' and 'submissive' denote modesty/meekness; their opposite is 'haughty' (arrogantly superior)."
   },
   {
     "id": "wbaas-2011-prelims-q017",
@@ -8907,7 +9249,7 @@
       "C": "wisdom",
       "D": "knowledge"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8915,7 +9257,8 @@
       "2011",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The opposite of 'ignorance' is 'knowledge'."
   },
   {
     "id": "wbaas-2011-prelims-q018",
@@ -8933,7 +9276,7 @@
       "C": "threshold",
       "D": "nadir"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8941,7 +9284,8 @@
       "2011",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Pinnacle' means the highest peak or culmination; its exact opposite is 'nadir' (the lowest point)."
   },
   {
     "id": "wbaas-2011-prelims-q019",
@@ -8959,7 +9303,7 @@
       "C": "bad blood",
       "D": "blue blood"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8967,7 +9311,8 @@
       "2011",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'bone of contention' (subject of dispute) is synonymous with 'apple of discord'."
   },
   {
     "id": "wbaas-2011-prelims-q020",
@@ -8985,7 +9330,7 @@
       "C": "fell through",
       "D": "won the palm"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -8993,7 +9338,8 @@
       "2011",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'ended in smoke' (came to nothing/failed) is best replaced by 'fell through'."
   },
   {
     "id": "wbaas-2011-prelims-q021",
@@ -9011,7 +9357,7 @@
       "C": "collation",
       "D": "collusion"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -9019,7 +9365,8 @@
       "2011",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Collusion' means secret or illegal cooperation in order to deceive or defraud others."
   },
   {
     "id": "wbaas-2011-prelims-q022",
@@ -9037,7 +9384,7 @@
       "C": "babbling brook",
       "D": "cloudy canopy"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -9045,7 +9392,8 @@
       "2011",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "An 'altar' is a sacred table or platform in a religious place where an idol or offering is placed ('alter' means to change)."
   },
   {
     "id": "wbaas-2011-prelims-q023",
@@ -9063,7 +9411,7 @@
       "C": "should",
       "D": "might"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -9071,7 +9419,8 @@
       "2011",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The conjunction 'lest' (for fear that) is always followed by the modal auxiliary 'should'."
   },
   {
     "id": "wbaas-2011-prelims-q024",
@@ -9089,7 +9438,7 @@
       "C": "co-operate",
       "D": "compensate"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -9097,7 +9446,8 @@
       "2011",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'make amends for' means to make up for a wrong or 'compensate'."
   },
   {
     "id": "wbaas-2011-prelims-q025",
@@ -9115,7 +9465,7 @@
       "C": "in thought of profit and loss",
       "D": "higgling and haggling"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -9123,6 +9473,7 @@
       "2011",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'into the bargain' means in addition to what was already agreed or expected ('in addition')."
   }
 ]

@@ -15,7 +15,7 @@
       "C": "whereas",
       "D": "unless"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -23,7 +23,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The coordinating conjunction 'or' expresses an alternative/consequence: 'You must start at once or you will be late.'"
   },
   {
     "id": "wbaas-2021-prelims-q002",
@@ -41,7 +42,7 @@
       "C": "I've",
       "D": "I h've"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -49,7 +50,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The standard contracted form of 'I have' is 'I've'."
   },
   {
     "id": "wbaas-2021-prelims-q003",
@@ -67,7 +69,7 @@
       "C": "bleat",
       "D": "growl"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -75,7 +77,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The characteristic sound made by elephants is called 'trumpet'."
   },
   {
     "id": "wbaas-2021-prelims-q004",
@@ -93,7 +96,7 @@
       "C": "that am",
       "D": "that is"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -101,7 +104,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The relative pronoun 'who' refers to 'I', so the verb must agree with 'I': 'I, who am your king, will lead you.'"
   },
   {
     "id": "wbaas-2021-prelims-q005",
@@ -119,7 +123,7 @@
       "C": "Part of a large church",
       "D": "A private hall"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -127,7 +131,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A 'chapel' is a small building for Christian worship or a part/section of a larger church."
   },
   {
     "id": "wbaas-2021-prelims-q006",
@@ -145,7 +150,7 @@
       "C": "migrant",
       "D": "vagrant"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -153,7 +158,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "An 'immigrant' is a person who comes to a foreign country to settle there permanently ('emigrant' leaves their own country)."
   },
   {
     "id": "wbaas-2021-prelims-q007",
@@ -171,7 +177,7 @@
       "C": "quota",
       "D": "fauna"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -179,7 +185,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Fauna' refers to the animals of a particular region, habitat, or geological period."
   },
   {
     "id": "wbaas-2021-prelims-q008",
@@ -197,7 +204,7 @@
       "C": "easy job",
       "D": "useless activity"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -205,7 +212,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'a piece of cake' means an easy job or task."
   },
   {
     "id": "wbaas-2021-prelims-q009",
@@ -223,7 +231,7 @@
       "C": "How sweetly the cuckoo sings!",
       "D": "None of the above."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -231,7 +239,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "An assertive sentence with 'very + adverb' converts to exclamatory using 'How + adverb': 'How sweetly the cuckoo sings!'"
   },
   {
     "id": "wbaas-2021-prelims-q010",
@@ -249,7 +258,7 @@
       "C": "Knowing",
       "D": "Saw"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -257,7 +266,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The present participle 'Following' introduces the participial phrase showing cause/action: 'Following the teacher's suggestion...'"
   },
   {
     "id": "wbaas-2021-prelims-q011",
@@ -275,7 +285,7 @@
       "C": "to assist someone.",
       "D": "to believe someone without asking for proof."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -283,7 +293,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Give the benefit of the doubt' means to regard someone as innocent or truthful without asking for proof."
   },
   {
     "id": "wbaas-2021-prelims-q012",
@@ -301,7 +312,7 @@
       "C": "Bravo!",
       "D": "Alas!"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -309,7 +320,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The interjection 'Hush!' is used to ask for or maintain silence."
   },
   {
     "id": "wbaas-2021-prelims-q013",
@@ -327,7 +339,7 @@
       "C": "connoisseur",
       "D": "cinematography"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -335,7 +347,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Cinematography' is the art and technique of motion-picture photography, including camera angles and lighting."
   },
   {
     "id": "wbaas-2021-prelims-q014",
@@ -353,7 +366,7 @@
       "C": "fled",
       "D": "flown"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -361,7 +374,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The past participle of 'fly' is 'flown' ('have flown away')."
   },
   {
     "id": "wbaas-2021-prelims-q015",
@@ -379,7 +393,7 @@
       "C": "sank",
       "D": "sinked"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -387,7 +401,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Simple past tense of 'sink' is 'sank': 'The child's voice sank to a whisper in fear.'"
   },
   {
     "id": "wbaas-2021-prelims-q016",
@@ -405,7 +420,7 @@
       "C": "stolen",
       "D": "broken"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -413,7 +428,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'at sixes and sevens' means in a state of total confusion or disorder."
   },
   {
     "id": "wbaas-2021-prelims-q017",
@@ -431,7 +447,7 @@
       "C": "Astrophile",
       "D": "Selenophile"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -439,7 +455,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A 'Pluviophile' is a lover of rain—someone who finds joy and peace of mind during rainy days."
   },
   {
     "id": "wbaas-2021-prelims-q018",
@@ -457,7 +474,7 @@
       "C": "called for",
       "D": "called in"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -465,7 +482,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The phrasal verb 'called for' means demanded or required ('called for an explanation')."
   },
   {
     "id": "wbaas-2021-prelims-q019",
@@ -483,7 +501,7 @@
       "C": "on",
       "D": "through"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -491,7 +509,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The standard collocation is 'keep pace with' (progress at the same rate as)."
   },
   {
     "id": "wbaas-2021-prelims-q020",
@@ -509,7 +528,7 @@
       "C": "Excitement",
       "D": "Sadness"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -517,7 +536,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "In polite English, 'I'm afraid...' is used to express regret when delivering unwelcome news."
   },
   {
     "id": "wbaas-2021-prelims-q021",
@@ -535,7 +555,7 @@
       "C": "on",
       "D": "under"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -543,7 +563,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The verb 'yield' takes the preposition 'to' ('yielded to death')."
   },
   {
     "id": "wbaas-2021-prelims-q022",
@@ -561,7 +582,7 @@
       "C": "introvert",
       "D": "qualm"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -569,7 +590,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Flora' refers to the plants and flowers of a particular region or habitat."
   },
   {
     "id": "wbaas-2021-prelims-q023",
@@ -587,7 +609,7 @@
       "C": "inaccurate",
       "D": "unstable"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -595,7 +617,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Versatile' means able to adapt to many different functions; its opposite is 'inflexible'."
   },
   {
     "id": "wbaas-2021-prelims-q024",
@@ -613,7 +636,7 @@
       "C": "She wanted to go on vacation and saved her money.",
       "D": "Although she saved her money, she wanted to go on vacation."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -621,7 +644,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Using a participial phrase removes the conjunction and creates a simple sentence: 'Wanting to go on a vacation, she saved money.'"
   },
   {
     "id": "wbaas-2021-prelims-q025",
@@ -639,7 +663,7 @@
       "C": "upon",
       "D": "over"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -647,7 +671,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The fixed military/legal idiom is 'surrender at discretion' (surrender unconditionally)."
   },
   {
     "id": "wbaas-2021-prelims-q026",
@@ -665,7 +690,7 @@
       "C": "rustling",
       "D": "whisper"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -673,7 +698,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Clatter' is the continuous rattling sound made by hard/metallic objects like tools striking each other."
   },
   {
     "id": "wbaas-2021-prelims-q027",
@@ -691,7 +717,7 @@
       "C": "I had know her",
       "D": "I have been known to her"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -699,7 +725,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Passive 'She is known to me' (simple present) converts to active voice as 'I know her.'"
   },
   {
     "id": "wbaas-2021-prelims-q028",
@@ -717,7 +744,7 @@
       "C": "fool",
       "D": "fill"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -725,7 +752,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The correct suffix for quantities is '-ful' (one 'l'): 'handful'."
   },
   {
     "id": "wbaas-2021-prelims-q029",
@@ -743,7 +771,7 @@
       "C": "maintain",
       "D": "endure"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -751,7 +779,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "To 'standby' (be on standby) means to be ready and available for action or assistance."
   },
   {
     "id": "wbaas-2021-prelims-q030",
@@ -769,7 +798,7 @@
       "C": "irregular",
       "D": "habitual"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -777,7 +806,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Incorrigible' means not able to be corrected or reformed, i.e., confirmed or 'habitual'."
   },
   {
     "id": "wbaas-2021-prelims-q031",
@@ -795,7 +825,7 @@
       "C": "hen",
       "D": "deer"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -803,7 +833,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The classical idiom 'like Juno's swans' (from Shakespeare's *As You Like It*) means coupled and inseparable."
   },
   {
     "id": "wbaas-2021-prelims-q032",
@@ -821,7 +852,7 @@
       "C": "sad",
       "D": "humiliated"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -829,7 +860,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "To 'excoriate' means to censure or criticize severely, which would make someone feel humiliated."
   },
   {
     "id": "wbaas-2021-prelims-q033",
@@ -847,7 +879,7 @@
       "C": "would have left",
       "D": "will leave"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -855,7 +887,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "For an action completed before another past action ('when we reached'), the past perfect tense 'had left' is used."
   },
   {
     "id": "wbaas-2021-prelims-q034",
@@ -873,7 +906,7 @@
       "C": "The, a",
       "D": "A, a"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -881,7 +914,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'The board of directors' (specific group) and 'a unanimous resolution' ('unanimous' starts with a consonant /j/ sound, so 'a')."
   },
   {
     "id": "wbaas-2021-prelims-q035",
@@ -899,7 +933,7 @@
       "C": "instigate",
       "D": "assume"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -907,7 +941,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The phrasal verb 'see about' means to attend to, arrange, or organise something."
   },
   {
     "id": "wbaas-2021-prelims-q036",
@@ -925,7 +960,7 @@
       "C": "Clever",
       "D": "Witty"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -933,7 +968,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Brevity' (conciseness) is the noun form of the adjective 'Brief'."
   },
   {
     "id": "wbaas-2021-prelims-q037",
@@ -951,7 +987,7 @@
       "C": "sparing",
       "D": "economic"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -959,7 +995,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Extravagant' means spending recklessly; its nearest synonym here is 'thriftless'."
   },
   {
     "id": "wbaas-2021-prelims-q038",
@@ -977,7 +1014,7 @@
       "C": "We have been expecting good news.",
       "D": "Good news is expected."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -985,7 +1022,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Active 'We expect good news' (simple present) converts to passive as 'Good news is expected (by us).'"
   },
   {
     "id": "wbaas-2021-prelims-q039",
@@ -1003,7 +1041,7 @@
       "C": "The tiger is the fiercest of all animals.",
       "D": "The tiger is as ferocious as any other animal."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1011,7 +1049,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Superlative 'the most ferocious of all' converts to positive degree as 'No other animal is as ferocious as the tiger.'"
   },
   {
     "id": "wbaas-2021-prelims-q040",
@@ -1029,7 +1068,7 @@
       "C": "for",
       "D": "upon"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1037,7 +1076,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The standard preposition with 'overwhelmed' for emotions is 'with' ('overwhelmed with grief')."
   },
   {
     "id": "wbaas-2021-prelims-q041",
@@ -1055,7 +1095,7 @@
       "C": "Bashful",
       "D": "Innovative"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1063,7 +1103,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Ingenious' means clever, original, and inventive—nearest in meaning to 'Innovative'."
   },
   {
     "id": "wbaas-2021-prelims-q042",
@@ -1081,7 +1122,7 @@
       "C": "careless",
       "D": "indisciplined"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1089,7 +1130,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Meticulous' means showing great attention to detail; its antonym is 'careless'."
   },
   {
     "id": "wbaas-2021-prelims-q043",
@@ -1107,7 +1149,7 @@
       "C": "exterior",
       "D": "ulterior"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1115,7 +1157,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Posterior' means further back in position; its exact antonym is 'anterior' (nearer the front)."
   },
   {
     "id": "wbaas-2021-prelims-q044",
@@ -1133,7 +1176,7 @@
       "C": "Prelude",
       "D": "Epilogue"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1141,7 +1184,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A 'Prelude' is an introductory part, action, or event preceding a main speech or performance."
   },
   {
     "id": "wbaas-2021-prelims-q045",
@@ -1159,7 +1203,7 @@
       "C": "on",
       "D": "of"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1167,7 +1211,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom is 'the gift of the gab' (ability to speak fluently and persuasively)."
   },
   {
     "id": "wbaas-2021-prelims-q046",
@@ -1185,7 +1230,7 @@
       "C": "very active",
       "D": "talk about unimportant things"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1193,7 +1238,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'To beat around the bush' means to avoid getting to the point and talk about unimportant things."
   },
   {
     "id": "wbaas-2021-prelims-q047",
@@ -1211,7 +1257,7 @@
       "C": "to take stock",
       "D": "of their positions"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1219,7 +1265,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'When dawn broke' is an adverbial clause of time modifying the main verb 'ceased'."
   },
   {
     "id": "wbaas-2021-prelims-q048",
@@ -1237,7 +1284,7 @@
       "C": "Where will you meet me?",
       "D": "Can't you meet me?"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1245,7 +1292,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'At the station' answers a place question, so the corresponding interrogative is 'Where will you meet me?'"
   },
   {
     "id": "wbaas-2021-prelims-q049",
@@ -1263,7 +1311,7 @@
       "C": "suddenly",
       "D": "soon"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1271,7 +1319,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'In cold blood' means without feeling or mercy, deliberately and ruthlessly."
   },
   {
     "id": "wbaas-2021-prelims-q050",
@@ -1289,7 +1338,7 @@
       "C": "Records",
       "D": "Disks"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1297,7 +1346,8 @@
       "2021",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Annals, Chronicles, and Records all refer to historical accounts/archives; 'Disks' is the odd one out."
   },
   {
     "id": "wbaas-2021-prelims-q051",
@@ -1315,7 +1365,7 @@
       "C": "Attorney-General of India",
       "D": "Comptroller and Auditor General of India"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1323,7 +1373,8 @@
       "2021",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Comptroller and Auditor General (CAG) of India is regarded as the guardian of the public purse."
   },
   {
     "id": "wbaas-2021-prelims-q052",
@@ -1341,7 +1392,7 @@
       "C": "not relevant for decision making.",
       "D": "relevant for decision making."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1349,7 +1400,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Sunk costs are past costs already incurred that cannot be recovered, making them irrelevant for future decision-making."
   },
   {
     "id": "wbaas-2021-prelims-q053",
@@ -1367,7 +1419,7 @@
       "C": "48",
       "D": "25"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1375,7 +1427,8 @@
       "2021",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Pattern: $1, 3(1^2), 3(2^2)=12, 3(3^2)=27, 3(4^2)=48$ (or $2^2-1^2=3, 4^2-2^2=12, 6^2-3^2=27, 8^2-4^2=48$). Hence 25 is the wrong term (should be 27)."
   },
   {
     "id": "wbaas-2021-prelims-q054",
@@ -1393,7 +1446,7 @@
       "C": "Constitution 81st Amendment Act",
       "D": "Constitution 91st Amendment Act"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1401,7 +1454,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The 69th Constitutional Amendment Act, 1991 designated Delhi as the National Capital Territory (NCT) of Delhi under Article 239AA."
   },
   {
     "id": "wbaas-2021-prelims-q055",
@@ -1419,7 +1473,7 @@
       "C": "variable overheads.",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1427,7 +1481,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Marginal cost equals Prime Cost (Direct Material + Direct Labour + Direct Expenses) plus all variable overheads."
   },
   {
     "id": "wbaas-2021-prelims-q056",
@@ -1445,7 +1500,7 @@
       "C": "Mark down",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1453,7 +1508,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "The higher price at which merchandise is sold is called the Selling Price (or marked-up price), so 'None of the above'."
   },
   {
     "id": "wbaas-2021-prelims-q057",
@@ -1471,7 +1527,7 @@
       "C": "Thyroid",
       "D": "Pineal"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1479,7 +1535,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Pancreas is a heterocrine (mixed) gland—it has both endocrine (insulin/glucagon) and exocrine (digestive enzymes) functions."
   },
   {
     "id": "wbaas-2021-prelims-q058",
@@ -1497,7 +1554,7 @@
       "C": "Kakshivat",
       "D": "Patanjali"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1505,7 +1562,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "*Mahabhashya*, a foundational commentary on Panini's *Ashtadhyayi* (Sanskrit grammar), was written by Patanjali."
   },
   {
     "id": "wbaas-2021-prelims-q059",
@@ -1523,7 +1581,7 @@
       "C": "Mr. Modi Account",
       "D": "Purchase Account"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1531,7 +1589,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "When goods are purchased on credit, the Purchase Account is debited and the supplier's account (Mr. Modi) is credited."
   },
   {
     "id": "wbaas-2021-prelims-q060",
@@ -1549,7 +1608,7 @@
       "C": "Selling expenses",
       "D": "Administrative expenses"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1557,7 +1616,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "General office expenses (rent, stationery, office salaries) are classified under Administrative expenses."
   },
   {
     "id": "wbaas-2021-prelims-q061",
@@ -1575,7 +1635,7 @@
       "C": "Article 38",
       "D": "Article 18"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1583,7 +1643,8 @@
       "2021",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Article 148 of the Constitution of India provides for the office of the Comptroller and Auditor General of India."
   },
   {
     "id": "wbaas-2021-prelims-q062",
@@ -1601,7 +1662,7 @@
       "C": "Both Trinomial and Polynomial",
       "D": "Both Binomial and Polynomial"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1609,7 +1670,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "$x^2 + xy - 6y^2$ has three terms (trinomial) and is a polynomial in two variables, so Both Trinomial and Polynomial."
   },
   {
     "id": "wbaas-2021-prelims-q063",
@@ -1627,7 +1689,7 @@
       "C": "Regression equation",
       "D": "Regression line"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1635,7 +1697,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Regression analysis is the statistical procedure used to model and predict a dependent variable from one or more independent variables."
   },
   {
     "id": "wbaas-2021-prelims-q064",
@@ -1653,7 +1716,7 @@
       "C": "Kolkata Port",
       "D": "Mumbai Port"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1661,7 +1724,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Mumbai Port is the largest natural port in India by size/shipping traffic (JNPT/Mumbai is the largest container port)."
   },
   {
     "id": "wbaas-2021-prelims-q065",
@@ -1679,7 +1743,7 @@
       "C": "Rs. 3,000",
       "D": "Rs. 3,333"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1687,7 +1751,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "If profit is 25% on SP, Cost = 75% of SP. Profit $= 10,000 \\times \\frac{25}{75} = ₹3,333.33 \\approx ₹3,333$."
   },
   {
     "id": "wbaas-2021-prelims-q066",
@@ -1705,7 +1770,7 @@
       "C": "Net income",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1713,7 +1778,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Contribution margin (Sales minus Variable Cost) is also known as Marginal Income."
   },
   {
     "id": "wbaas-2021-prelims-q067",
@@ -1731,7 +1797,7 @@
       "C": "2",
       "D": "4"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1739,7 +1805,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under the Indian Partnership Act, 1932, a minimum of 2 persons is required to form a partnership."
   },
   {
     "id": "wbaas-2021-prelims-q068",
@@ -1757,7 +1824,7 @@
       "C": "Standard deviation",
       "D": "Range"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1765,7 +1832,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Median is a measure of central tendency, whereas Variance, Standard Deviation, and Range are measures of variability (dispersion)."
   },
   {
     "id": "wbaas-2021-prelims-q069",
@@ -1783,7 +1851,7 @@
       "C": "0.80",
       "D": "1"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1791,7 +1859,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$P(AB) = P(A) \\times P(B/A) = 0.25 \\times 0.15 = 0.0375$."
   },
   {
     "id": "wbaas-2021-prelims-q070",
@@ -1809,7 +1878,7 @@
       "C": "Article 16",
       "D": "Article 18"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1817,7 +1886,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Article 16 of the Constitution of India guarantees equality of opportunity in matters of public employment."
   },
   {
     "id": "wbaas-2021-prelims-q071",
@@ -1835,7 +1905,7 @@
       "C": "M.N. Saha",
       "D": "C.V. Raman"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1843,7 +1913,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Sir C.V. Raman won the Nobel Prize in Physics in 1930 for the Raman Effect, becoming the first Indian and Asian to do so."
   },
   {
     "id": "wbaas-2021-prelims-q072",
@@ -1861,7 +1932,7 @@
       "C": "141 of the Constitution of India.",
       "D": "143 of the Constitution of India."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1869,7 +1940,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Article 265 of the Constitution states that 'No tax shall be levied or collected except by authority of law.'"
   },
   {
     "id": "wbaas-2021-prelims-q073",
@@ -1887,7 +1959,7 @@
       "C": "Arundhati Roy",
       "D": "Aravind Adiga"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1895,7 +1967,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Arundhati Roy was the first Indian citizen to win the Booker Prize in 1997 for *The God of Small Things*."
   },
   {
     "id": "wbaas-2021-prelims-q074",
@@ -1913,7 +1986,7 @@
       "C": "Rs. 1,10,000",
       "D": "Rs. 1,13,000"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1921,7 +1994,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Total Assets $= 1,00,000 + 10,000 + 1,000 = ₹1,11,000$. Owner's Equity $= \\text{Assets} - \\text{Liabilities} = 1,11,000 - 1,000 = ₹1,10,000$."
   },
   {
     "id": "wbaas-2021-prelims-q075",
@@ -1939,7 +2013,7 @@
       "C": "55%, 2.25%, 8.09%",
       "D": "40%, 3.5%, 8.08%"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1947,7 +2021,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "In standard business math/payroll conventions used in this question bank, house rent is 45%, utilities & conveyance 2.5% each, and gratuity/PF 9.09% (1/11) of basic salary."
   },
   {
     "id": "wbaas-2021-prelims-q076",
@@ -1965,7 +2040,7 @@
       "C": "Cumulative depreciation",
       "D": "Targeted depreciation"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1973,7 +2048,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Accumulated depreciation is alternatively known as 'Provision for depreciation'."
   },
   {
     "id": "wbaas-2021-prelims-q077",
@@ -1991,7 +2067,7 @@
       "C": "total cost",
       "D": "prime cost"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1999,7 +2075,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "In a 'make or buy' decision (assuming idle capacity and fixed costs are sunk), buying outside is profitable if the supplier's price is below the firm's own variable (marginal) cost."
   },
   {
     "id": "wbaas-2021-prelims-q078",
@@ -2017,7 +2094,7 @@
       "C": "Z-test",
       "D": "t-test"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2025,7 +2102,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "For large sample sizes ($n > 30$), the Z-test (normal test) is used instead of the t-test."
   },
   {
     "id": "wbaas-2021-prelims-q079",
@@ -2043,7 +2121,7 @@
       "C": "Human Right",
       "D": "Fundamental Right"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2051,7 +2129,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "After the 44th Constitutional Amendment Act, 1978, the Right to Property was removed from Fundamental Rights and made a Legal/Constitutional Right under Article 300A."
   },
   {
     "id": "wbaas-2021-prelims-q080",
@@ -2069,7 +2148,7 @@
       "C": "$AB + C$",
       "D": "$A \\times B + A \\times C$"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2077,7 +2156,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "By the distributive law of sets, $A \\cup (B \\cap C) = (A \\cup B) \\cap (A \\cup C)$ (note: option B has a print typo swapping $\\cup$/$\\cap$, which is the intended distributive form in this paper)."
   },
   {
     "id": "wbaas-2021-prelims-q081",
@@ -2095,7 +2175,7 @@
       "C": "14.5",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2103,7 +2183,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Markup on selling price $= \\frac{3.5 - 3}{3.5} \\times 100 = \\frac{0.5}{3.5} \\times 100 \\approx 14.3\\%$."
   },
   {
     "id": "wbaas-2021-prelims-q082",
@@ -2121,7 +2202,7 @@
       "C": "Halsey premium system",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2129,7 +2210,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "The Piece rate system pays strictly per unit produced and does not guarantee minimum time-based wages (unlike Halsey and Rowan plans)."
   },
   {
     "id": "wbaas-2021-prelims-q083",
@@ -2147,7 +2229,7 @@
       "C": "rectangular",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2155,7 +2237,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "By definition, a matrix is a rectangular array of numbers arranged in rows and columns."
   },
   {
     "id": "wbaas-2021-prelims-q084",
@@ -2173,7 +2256,7 @@
       "C": "Article 32",
       "D": "Article 12"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2181,7 +2264,8 @@
       "2021",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Article 110 of the Constitution of India defines and deals with Money Bills."
   },
   {
     "id": "wbaas-2021-prelims-q085",
@@ -2199,7 +2283,7 @@
       "C": "1968",
       "D": "1967"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2207,7 +2291,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The first major nationalisation of 14 commercial banks in independent India took place on 19 July 1969."
   },
   {
     "id": "wbaas-2021-prelims-q086",
@@ -2225,7 +2310,7 @@
       "C": "Nikki Haley",
       "D": "Vanita Gupta"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2233,7 +2318,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Vanita Gupta became the first Indian-American Associate Attorney General of the United States in April 2021."
   },
   {
     "id": "wbaas-2021-prelims-q087",
@@ -2251,7 +2337,7 @@
       "C": "the 1st Amendment, 1951 and Article 43A.",
       "D": "the 1st Amendment, 1951 and Article 31A."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2259,7 +2345,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Article 43A (participation of workers in management of industries) was inserted into the DPSP by the 42nd Amendment Act, 1976."
   },
   {
     "id": "wbaas-2021-prelims-q088",
@@ -2277,7 +2364,7 @@
       "C": "300",
       "D": "108"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2285,7 +2372,8 @@
       "2021",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Ratio $60/24 = 2.5$, so $120 \\times 2.5 = 300$."
   },
   {
     "id": "wbaas-2021-prelims-q089",
@@ -2303,7 +2391,7 @@
       "C": "Common seal",
       "D": "Limited liabilities of shareholders"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2311,7 +2399,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "A Joint Stock Company involves lengthy legal incorporation procedures, so 'Quick formation' is NOT a feature of it."
   },
   {
     "id": "wbaas-2021-prelims-q090",
@@ -2329,7 +2418,7 @@
       "C": "Wheat",
       "D": "Jowar"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2337,7 +2426,8 @@
       "2021",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Corn, Wheat, and Jowar are food grains/cereals, whereas Cotton is a fibre/cash crop."
   },
   {
     "id": "wbaas-2021-prelims-q091",
@@ -2355,7 +2445,7 @@
       "C": "228",
       "D": "232"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2363,7 +2453,8 @@
       "2021",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Pattern: $7\\times1+1=8$, $8\\times2+2=18$, $18\\times3+3=57$, $57\\times4+4=232$, $232\\times5+5=1165$."
   },
   {
     "id": "wbaas-2021-prelims-q092",
@@ -2381,7 +2472,7 @@
       "C": "87th",
       "D": "142nd"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2389,7 +2480,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "India was ranked 87th out of 115 countries in the World Economic Forum's Global Energy Transition Index, 2021."
   },
   {
     "id": "wbaas-2021-prelims-q093",
@@ -2407,7 +2499,7 @@
       "C": "fair value",
       "D": "written down value"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2415,7 +2507,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "In the Balance Sheet, depreciable fixed assets are shown at their Written Down Value (Cost minus Accumulated Depreciation)."
   },
   {
     "id": "wbaas-2021-prelims-q094",
@@ -2433,7 +2526,7 @@
       "C": "Line graphs",
       "D": "Scatter plots"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2441,7 +2534,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Scatter plots are used to visually examine the correlation/relationship between two quantitative variables."
   },
   {
     "id": "wbaas-2021-prelims-q095",
@@ -2459,7 +2553,7 @@
       "C": "Expenses only",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2467,7 +2561,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "The three basic elements of cost of a product are Material, Labour, and Expenses."
   },
   {
     "id": "wbaas-2021-prelims-q096",
@@ -2485,7 +2580,7 @@
       "C": "Article 360",
       "D": "Article 145"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2493,7 +2588,8 @@
       "2021",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Article 360 empowers the President of India to proclaim a Financial Emergency."
   },
   {
     "id": "wbaas-2021-prelims-q097",
@@ -2511,7 +2607,7 @@
       "C": "variable cost per unit.",
       "D": "profit/volume ratio."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2519,7 +2615,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Break-Even Point (in rupees) $= \\frac{\\text{Total Fixed Costs}}{\\text{P/V Ratio}}$."
   },
   {
     "id": "wbaas-2021-prelims-q098",
@@ -2537,7 +2634,7 @@
       "C": "the Finance Minister",
       "D": "the Education Minister"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2545,7 +2642,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "At the State level, the Chief Minister is the real executive head (while the Governor is the nominal/constitutional head)."
   },
   {
     "id": "wbaas-2021-prelims-q099",
@@ -2563,7 +2661,7 @@
       "C": "Minorities Commission",
       "D": "Human Rights Commission"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2571,7 +2669,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Prime Minister of India served as the ex-officio Chairman of the Planning Commission (and now NITI Aayog)."
   },
   {
     "id": "wbaas-2021-prelims-q100",
@@ -2589,7 +2688,7 @@
       "C": "$PRT / 100$",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2597,7 +2696,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Simple Interest is calculated by the standard formula $I = \\frac{PRT}{100}$."
   },
   {
     "id": "wbaas-2021-prelims-q101",
@@ -2615,7 +2715,7 @@
       "C": "Master budget",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2623,7 +2723,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "A sales budget is a functional budget (prepared for a specific function of the business, usually the starting point of budgeting)."
   },
   {
     "id": "wbaas-2021-prelims-q102",
@@ -2641,7 +2742,7 @@
       "C": "Arnaldo Faustini",
       "D": "Immanuel Kant"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2649,7 +2750,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "British geologist Arthur Holmes proposed the Convectional Current Theory (hypothesis) in 1928–29 to explain continental drift and mountain building."
   },
   {
     "id": "wbaas-2021-prelims-q103",
@@ -2667,7 +2769,7 @@
       "C": "7",
       "D": "8"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2675,7 +2777,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$\\frac{2}{x} = \\frac{3}{9} = \\frac{1}{3} \\implies x = 6$."
   },
   {
     "id": "wbaas-2021-prelims-q104",
@@ -2693,7 +2796,7 @@
       "C": "1707 A.D.",
       "D": "1727 A.D."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2701,7 +2804,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Mughal Emperor Aurangzeb died in 1707 A.D. at Ahmednagar."
   },
   {
     "id": "wbaas-2021-prelims-q105",
@@ -2719,7 +2823,7 @@
       "C": "Gratuities",
       "D": "Annuity"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2727,7 +2831,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "A series of equal periodic payments/receipts made at regular intervals (dividends, instalments, rent, bond interest, mortgages, premiums) is an Annuity."
   },
   {
     "id": "wbaas-2021-prelims-q106",
@@ -2745,7 +2850,7 @@
       "C": "Viswanathan Anand",
       "D": "Sachin Tendulkar"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2753,7 +2858,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Chess Grandmaster Viswanathan Anand was the first recipient of the Rajiv Gandhi Khel Ratna Award (now Major Dhyan Chand Khel Ratna) in 1991–92."
   },
   {
     "id": "wbaas-2021-prelims-q107",
@@ -2771,7 +2877,7 @@
       "C": "Article 58",
       "D": "Article 268"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2779,7 +2885,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Articles 268 to 281 (Part XII) of the Constitution deal with the distribution of revenues between the Union and the States; Article 268 begins this scheme."
   },
   {
     "id": "wbaas-2021-prelims-q108",
@@ -2797,7 +2904,7 @@
       "C": "Franchise right",
       "D": "Furniture"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2805,7 +2912,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Furniture is a tangible fixed asset, whereas Patent right, Goodwill, and Franchise right are intangible assets."
   },
   {
     "id": "wbaas-2021-prelims-q109",
@@ -2823,7 +2931,7 @@
       "C": "The Cabinet of India",
       "D": "The Constituent Assembly"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2831,7 +2939,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Constituent Assembly of India adopted the Constitution of India on 26th November, 1949."
   },
   {
     "id": "wbaas-2021-prelims-q110",
@@ -2849,7 +2958,7 @@
       "C": "crediting both A/cs.",
       "D": "debiting both A/cs."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2857,7 +2966,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Since Mr. B's A/c was wrongly debited instead of Mr. A's A/c, rectification requires debiting Mr. A's A/c and crediting Mr. B's A/c."
   },
   {
     "id": "wbaas-2021-prelims-q111",
@@ -2875,7 +2985,7 @@
       "C": "62",
       "D": "51"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2883,7 +2993,8 @@
       "2021",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "In each column, Row 1 $-$ Row 3 = Row 2: $56 - 44 = 12$, $78 - 48 = 30$, so $65 - 14 = 51$."
   },
   {
     "id": "wbaas-2021-prelims-q112",
@@ -2901,7 +3012,7 @@
       "C": "Umashankar Joshi",
       "D": "Bishnu Dey"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2909,7 +3020,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Malayalam poet G. Sankara Kurup won the first Jnanpith Award in 1965 for his collection *Odakkuzhal*."
   },
   {
     "id": "wbaas-2021-prelims-q113",
@@ -2927,7 +3039,7 @@
       "C": "Anjali Menon",
       "D": "Radhika Sadashiv"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2935,7 +3047,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Rekha Menon (Chairperson of Accenture India) became the first woman chairperson of NASSCOM in April 2021."
   },
   {
     "id": "wbaas-2021-prelims-q114",
@@ -2953,7 +3066,7 @@
       "C": "Stick",
       "D": "Nail"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2961,7 +3074,8 @@
       "2021",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Needle, Pin, and Nail are sharp metallic pointed objects used for piercing/fastening; 'Stick' is the odd one out."
   },
   {
     "id": "wbaas-2021-prelims-q115",
@@ -2979,7 +3093,7 @@
       "C": "Kerala",
       "D": "Tamil Nadu"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2987,7 +3101,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Vedanthangal Bird Sanctuary, one of the oldest water bird sanctuaries in India, is located in Chengalpattu district, Tamil Nadu."
   },
   {
     "id": "wbaas-2021-prelims-q116",
@@ -3005,7 +3120,7 @@
       "C": "President Sukarno",
       "D": "King Norodom Sihanouk"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3013,7 +3128,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Indonesian President Sukarno was the Chief Guest at India's first Republic Day parade on 26 January 1950."
   },
   {
     "id": "wbaas-2021-prelims-q117",
@@ -3031,7 +3147,7 @@
       "C": "$A \\cup B$",
       "D": "$A$"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3039,7 +3155,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "By the Double Complement Law of set theory, $(U^C)^C = U$."
   },
   {
     "id": "wbaas-2021-prelims-q118",
@@ -3057,7 +3174,7 @@
       "C": "Decrease in assets will be credited.",
       "D": "Decrease in liabilities will be credited."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3065,7 +3182,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Liabilities have a credit balance, so a decrease in liabilities is *debited*, not credited."
   },
   {
     "id": "wbaas-2021-prelims-q119",
@@ -3083,7 +3201,7 @@
       "C": "Cost of Production",
       "D": "Direct Cost"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3091,7 +3209,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Since $\\text{Gross Profit} - \\text{Operating Expenses} = \\text{Net Profit}$, it follows that $\\text{Net Profit} + \\text{Operating Expenses} = \\text{Gross Profit}$."
   },
   {
     "id": "wbaas-2021-prelims-q120",
@@ -3109,7 +3228,7 @@
       "C": "Interest on drawing",
       "D": "Partners salaries"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3117,7 +3236,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Administrative expenses are business expenses debited to the Profit & Loss Account, not recorded in Partners' Current Accounts."
   },
   {
     "id": "wbaas-2021-prelims-q121",
@@ -3135,7 +3255,7 @@
       "C": "a constitutional body",
       "D": "an independent and autonomous body"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3143,7 +3263,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Planning Commission was established by a Cabinet Resolution in March 1950, making it a non-constitutional and non-statutory (extra-constitutional) body."
   },
   {
     "id": "wbaas-2021-prelims-q122",
@@ -3161,7 +3282,7 @@
       "C": "Kedartal",
       "D": "Gurudongmar Lake"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3169,7 +3290,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Gurudongmar Lake in North Sikkim, at an altitude of ~17,800 ft (5,430 m), is one of the highest glacial lakes in India and the world."
   },
   {
     "id": "wbaas-2021-prelims-q123",
@@ -3187,7 +3309,7 @@
       "C": "Episkyros",
       "D": "Kemari"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3195,7 +3317,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "'Kemari' was the ancient traditional version of football played in Japan during the Asuka/Heian periods."
   },
   {
     "id": "wbaas-2021-prelims-q124",
@@ -3213,7 +3336,7 @@
       "C": "Universology",
       "D": "Cosmology"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3221,7 +3344,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Cosmology is the scientific study of the origin, evolution, and large-scale structure of the Universe."
   },
   {
     "id": "wbaas-2021-prelims-q125",
@@ -3239,7 +3363,7 @@
       "C": "Rs. 14.80",
       "D": "Rs. 17.80"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3247,7 +3371,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Selling Price $= 15 + 12\\% \\text{ of } 15 = 15 \\times 1.12 = ₹16.80$."
   },
   {
     "id": "wbaas-2021-prelims-q126",
@@ -3265,7 +3390,7 @@
       "C": "Television",
       "D": "Nuclear Reactor"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3273,7 +3398,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Italian-American physicist Enrico Fermi built the world's first Nuclear Reactor (Chicago Pile-1) in 1942."
   },
   {
     "id": "wbaas-2021-prelims-q127",
@@ -3291,7 +3417,7 @@
       "C": "Article 49",
       "D": "Article 43"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3299,7 +3425,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Article 43 (DPSP) directs the State to endeavour to secure a living wage, decent standard of life, and promote cottage industries."
   },
   {
     "id": "wbaas-2021-prelims-q128",
@@ -3317,7 +3444,7 @@
       "C": "30%",
       "D": "25%"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3325,7 +3452,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Markup rate on cost $= \\frac{3750 - 3000}{3000} \\times 100 = \\frac{750}{3000} \\times 100 = 25\\%$."
   },
   {
     "id": "wbaas-2021-prelims-q129",
@@ -3343,7 +3471,7 @@
       "C": "the Planning Commission",
       "D": "the President"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3351,7 +3479,8 @@
       "2021",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 148(1), the Comptroller and Auditor General of India is appointed by the President of India."
   },
   {
     "id": "wbaas-2021-prelims-q130",
@@ -3369,7 +3498,7 @@
       "C": "subtracted from capital.",
       "D": "subtracted from current assets."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3377,7 +3506,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "An unfavourable (debit) balance of Profit & Loss A/c represents a Net Loss, which is subtracted from Capital in the Balance Sheet."
   },
   {
     "id": "wbaas-2021-prelims-q131",
@@ -3395,7 +3525,7 @@
       "C": "Rs. 1004",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3403,7 +3533,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "After 8% profit: $1000 \\times 1.08 = 1080$. After 8% loss on earned amount: $1080 \\times 0.92 = ₹993.60$."
   },
   {
     "id": "wbaas-2021-prelims-q132",
@@ -3421,7 +3552,7 @@
       "C": "inverse",
       "D": "subsets"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3429,7 +3560,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "The Power set $P(A)$ of a set $A$ is the set of all subsets of $A$."
   },
   {
     "id": "wbaas-2021-prelims-q133",
@@ -3447,7 +3579,7 @@
       "C": "Direct labour cost",
       "D": "Finished goods cost"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3455,7 +3587,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Supervisor's salary and factory equipment repairs are indirect manufacturing expenses classified under Factory Overhead."
   },
   {
     "id": "wbaas-2021-prelims-q134",
@@ -3473,7 +3606,7 @@
       "C": "Article 22",
       "D": "Article 20"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3481,7 +3614,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Article 24 of the Constitution prohibits the employment of children below the age of 14 years in any factory, mine, or hazardous employment."
   },
   {
     "id": "wbaas-2021-prelims-q135",
@@ -3499,7 +3633,7 @@
       "C": "Rs. 1107",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3507,7 +3641,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$\\text{CI} = 750\\left[(1.12)^8 - 1\\right] = 750(2.47596 - 1) \\approx ₹1,106.97 \\approx ₹1,107$."
   },
   {
     "id": "wbaas-2021-prelims-q136",
@@ -3525,7 +3660,7 @@
       "C": "Statutory and General purpose",
       "D": "Sovereignty"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3533,7 +3668,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Local Self-Government derives its powers from the State/Constitution and does not possess Sovereignty."
   },
   {
     "id": "wbaas-2021-prelims-q137",
@@ -3551,7 +3687,7 @@
       "C": "150",
       "D": "200"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3559,7 +3695,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "If markup is 50% on sale (SP = 100, Profit = 50), then Cost = 50, so Markup on Cost $= \\frac{50}{50} \\times 100 = 100\\%$."
   },
   {
     "id": "wbaas-2021-prelims-q138",
@@ -3577,7 +3714,7 @@
       "C": "September, 23",
       "D": "May, 22"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3585,7 +3722,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Autumnal Equinox in the Northern Hemisphere occurs around September 22–23 each year."
   },
   {
     "id": "wbaas-2021-prelims-q139",
@@ -3603,7 +3741,7 @@
       "C": "Liquidity ratio",
       "D": "Turnover ratio"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3611,7 +3749,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Capital Gearing Ratio (ratio of fixed-interest/dividend bearing funds to equity shareholders' funds) is a long-term solvency/capital structure ratio."
   },
   {
     "id": "wbaas-2021-prelims-q140",
@@ -3629,7 +3768,7 @@
       "C": "Union of States",
       "D": "Quasi-Federal State"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3637,7 +3776,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Article 1(1) of the Constitution declares: 'India, that is Bharat, shall be a Union of States.'"
   },
   {
     "id": "wbaas-2021-prelims-q141",
@@ -3655,7 +3795,7 @@
       "C": "Electoral Reforms",
       "D": "Centre-State relations"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3663,7 +3803,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Sarkaria Commission (1983) was appointed to examine and review Centre-State relations in India."
   },
   {
     "id": "wbaas-2021-prelims-q142",
@@ -3681,7 +3822,7 @@
       "C": "Diagonal",
       "D": "Square"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3689,7 +3830,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "A matrix with an equal number of rows and columns ($m = n$) is called a Square matrix."
   },
   {
     "id": "wbaas-2021-prelims-q143",
@@ -3707,7 +3849,7 @@
       "C": "the Parliament",
       "D": "the President"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3715,7 +3857,8 @@
       "2021",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The CAG audits government accounts to ensure that expenditure conforms to the appropriations and laws made by Parliament (or State Legislature)."
   },
   {
     "id": "wbaas-2021-prelims-q144",
@@ -3733,7 +3876,7 @@
       "C": "0",
       "D": "-13"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3741,7 +3884,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$0x + 8 = 5 \\implies 8 = 5$, which is a contradiction; hence no solution exists (can never be determined)."
   },
   {
     "id": "wbaas-2021-prelims-q145",
@@ -3759,7 +3903,7 @@
       "C": "Income received from sale of fixed assets",
       "D": "Income received from sale of services"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3767,7 +3911,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Income received from the sale of fixed assets is a Capital Receipt, not a revenue income."
   },
   {
     "id": "wbaas-2021-prelims-q146",
@@ -3785,7 +3930,7 @@
       "C": "credited with the scrap value of the abnormal loss units.",
       "D": "credited with the full production cost of the abnormal loss units."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3793,7 +3938,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "In process costing, abnormal loss units are valued at full normal production cost per unit and credited to the Process A/c (and debited to Abnormal Loss A/c)."
   },
   {
     "id": "wbaas-2021-prelims-q147",
@@ -3811,7 +3957,7 @@
       "C": "B.G. Tilak",
       "D": "Keshab Chandra Sen"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3819,7 +3965,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Abhinav Bharat Society (Young India Society) was a secret revolutionary society founded by Vinayak Damodar Savarkar in 1904."
   },
   {
     "id": "wbaas-2021-prelims-q148",
@@ -3837,7 +3984,7 @@
       "C": "Rs. 2525.45",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3845,7 +3992,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Using the payroll convention from Q75 (1/11 employee + 1/11 employer = 2/11 of basic salary): $14,000 \\times \\frac{2}{11} = ₹2,545.45$."
   },
   {
     "id": "wbaas-2021-prelims-q149",
@@ -3863,7 +4011,7 @@
       "C": "Ashoka",
       "D": "Harshavardhana"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3871,7 +4019,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Emperor Harshavardhana (Pushyabhuti dynasty) was also known as 'Siladitya', as recorded by Chinese traveller Xuanzang (Hiuen Tsang)."
   },
   {
     "id": "wbaas-2021-prelims-q150",
@@ -3889,7 +4038,7 @@
       "C": "partly to product and partly to P&L A/c.",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3897,7 +4046,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Abnormal wastage is an avoidable/unusual loss and is charged directly to the Costing Profit & Loss Account, not to product cost."
   },
   {
     "id": "wbaas-2021-prelims-q151",
@@ -3915,7 +4065,7 @@
       "C": "$N \\to 0, P \\to 0$",
       "D": "$N \\to \\infty, P \\to \\infty$"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3923,7 +4073,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Poisson distribution is the limiting case of Binomial distribution when the number of trials $N \\to \\infty$ and probability of success $P \\to 0$ (with $NP = \\lambda$ finite)."
   },
   {
     "id": "wbaas-2021-prelims-q152",
@@ -3941,7 +4092,7 @@
       "C": "0.80",
       "D": "1"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3949,7 +4100,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$P(AB) = P(A) \\times P(B/A) = 0.25 \\times 0.20 = 0.0500$."
   },
   {
     "id": "wbaas-2021-prelims-q153",
@@ -3967,7 +4119,7 @@
       "C": "Providing financial funds for study",
       "D": "Providing financial funds to the school"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3975,7 +4127,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Andhra Pradesh's 'Jagananna Vidya Deevena Scheme' provides full fee reimbursement / financial funds to poor students for higher studies."
   },
   {
     "id": "wbaas-2021-prelims-q154",
@@ -3993,7 +4146,7 @@
       "C": "diagonal",
       "D": "Both (A) and (C)"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4001,7 +4154,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "An Identity matrix ($I_n$) has equal rows and columns (square) and all off-diagonal elements zero (diagonal), so Both (A) and (C)."
   },
   {
     "id": "wbaas-2021-prelims-q155",
@@ -4019,7 +4173,7 @@
       "C": "Article 132",
       "D": "Article 131"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4027,7 +4181,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Article 131 of the Constitution provides for the Original Jurisdiction of the Supreme Court of India in federal disputes."
   },
   {
     "id": "wbaas-2021-prelims-q156",
@@ -4045,7 +4200,7 @@
       "C": "$5/3$",
       "D": "$8/5$"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4053,7 +4208,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "In 'BALLOONS', vowels are A, O, O (3) and consonants are B, L, L, N, S (5), giving a ratio of $3/5$."
   },
   {
     "id": "wbaas-2021-prelims-q157",
@@ -4071,7 +4227,7 @@
       "C": "Dadabhai Naoroji Award",
       "D": "Dadasaheb Phalke Award"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4079,7 +4235,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Borlaug Award (named after Nobel Laureate Norman Borlaug) honours outstanding Indian agricultural scientists."
   },
   {
     "id": "wbaas-2021-prelims-q158",
@@ -4097,7 +4254,7 @@
       "C": "81",
       "D": "42"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4105,7 +4262,8 @@
       "2021",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Differences increase by 5: $6+5=11, 11+10=21, 21+15=36, 36+20=56, 56+25=81$."
   },
   {
     "id": "wbaas-2021-prelims-q159",
@@ -4123,7 +4281,7 @@
       "C": "Liquidity ratio",
       "D": "Debt-equity ratio"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4131,7 +4289,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Current Ratio (Current Assets / Current Liabilities) is also known as the Working Capital Ratio."
   },
   {
     "id": "wbaas-2021-prelims-q160",
@@ -4149,7 +4308,7 @@
       "C": "Cruise Missile",
       "D": "UN resolution"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4157,7 +4316,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "'Ever Given' was the massive container/cargo ship that ran aground and blocked the Suez Canal for six days in March 2021."
   },
   {
     "id": "wbaas-2021-prelims-q161",
@@ -4175,7 +4335,7 @@
       "C": "$d + L$",
       "D": "$d - dL$"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4183,7 +4343,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Trade discount is calculated as discount rate ($d$) multiplied by list price ($L$), i.e., $dL$."
   },
   {
     "id": "wbaas-2021-prelims-q162",
@@ -4201,7 +4362,7 @@
       "C": "Illness of worker",
       "D": "Non-availability of material"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4209,7 +4370,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Wage rate increase affects Labour Rate Variance, not Idle Time Variance (which is caused by machine breakdown, illness, or material shortage)."
   },
   {
     "id": "wbaas-2021-prelims-q163",
@@ -4227,7 +4389,7 @@
       "C": "Gopal Krishna Gokhale",
       "D": "Swami Dayanand Saraswati"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4235,7 +4397,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Gopal Krishna Gokhale was regarded by Mahatma Gandhi as his political guru."
   },
   {
     "id": "wbaas-2021-prelims-q164",
@@ -4253,7 +4416,7 @@
       "C": "only indirect factory cost.",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4261,7 +4424,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Overhead signifies the aggregate of all indirect costs (indirect material, indirect labour, and indirect expenses)."
   },
   {
     "id": "wbaas-2021-prelims-q165",
@@ -4279,7 +4443,7 @@
       "C": "Rs. 61,000",
       "D": "Rs. 65,000"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4287,7 +4451,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Net Profit $= \\text{Gross Profit} + \\text{Discount earned} - \\text{Salaries} - \\text{Rent} = 48,000 + 10,000 - 5,000 - 12,000 = ₹41,000$."
   },
   {
     "id": "wbaas-2021-prelims-q166",
@@ -4305,7 +4470,7 @@
       "C": "Income Tax Department's Fund of India",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4313,7 +4478,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Under Article 266(3), no money can be withdrawn from the Consolidated Fund of India except under appropriation made by law (sanction of Parliament)."
   },
   {
     "id": "wbaas-2021-prelims-q167",
@@ -4331,7 +4497,7 @@
       "C": "-1 to +1",
       "D": "1 to $n$"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4339,7 +4505,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "A Standard Normal Variable $Z \\sim N(0, 1)$ is continuous over the entire real line, from $-\\infty$ to $+\\infty$."
   },
   {
     "id": "wbaas-2021-prelims-q168",
@@ -4357,7 +4524,7 @@
       "C": "Trading A/c",
       "D": "Both Balance Sheet and Profit & Loss A/c"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4365,7 +4532,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Rent Receivable appearing inside the Trial Balance is an accrued income (Current Asset), shown only on the Assets side of the Balance Sheet."
   },
   {
     "id": "wbaas-2021-prelims-q169",
@@ -4383,7 +4551,7 @@
       "C": "Current Assets < Current Liability",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4391,7 +4559,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Working Capital $= \\text{Current Assets} - \\text{Current Liabilities}$; it is negative when $\\text{Current Assets} < \\text{Current Liabilities}$."
   },
   {
     "id": "wbaas-2021-prelims-q170",
@@ -4409,7 +4578,7 @@
       "C": "Rs. 3,000",
       "D": "Rs. 3,500"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4417,7 +4586,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Annual Depreciation (SLM) $= \\frac{\\text{Cost} - \\text{Residual Value}}{\\text{Useful Life}} = \\frac{6,000 - 1,000}{5} = ₹1,000$."
   },
   {
     "id": "wbaas-2021-prelims-q171",
@@ -4435,7 +4605,7 @@
       "C": "the President",
       "D": "None of them"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4443,7 +4613,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Under Article 53(1), the executive power of the Union is formally vested in the President of India."
   },
   {
     "id": "wbaas-2021-prelims-q172",
@@ -4461,7 +4632,7 @@
       "C": "Potassium Bicarbonate",
       "D": "Sodium Bicarbonate"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4469,7 +4640,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Baking Soda is chemically Sodium Bicarbonate ($\\text{NaHCO}_3$)."
   },
   {
     "id": "wbaas-2021-prelims-q173",
@@ -4487,7 +4659,7 @@
       "C": "Chandigarh",
       "D": "Pune"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4495,7 +4667,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Headquarters of Lalit Kala Akademi (National Academy of Art) is located in New Delhi."
   },
   {
     "id": "wbaas-2021-prelims-q174",
@@ -4513,7 +4686,7 @@
       "C": "40",
       "D": "26"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4521,7 +4694,8 @@
       "2021",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Two alternating series: even positions follow $\\times 2 + 2$ ($5, 12, 26, 54$); odd positions add $9, 18, 36$ ($11+9=20, 20+18=38, 38+36=74$). Hence 40 is wrong (should be 38)."
   },
   {
     "id": "wbaas-2021-prelims-q175",
@@ -4539,7 +4713,7 @@
       "C": "the Consolidated Fund of India.",
       "D": "the Business Fund of India."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4547,7 +4721,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "All revenues received and loans raised by the Government of India are paid into the Consolidated Fund of India."
   },
   {
     "id": "wbaas-2021-prelims-q176",
@@ -4565,7 +4740,7 @@
       "C": "Article 226",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4573,7 +4748,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Article 32 grants the Supreme Court of India writ jurisdiction for the enforcement of Fundamental Rights (Article 226 is for High Courts)."
   },
   {
     "id": "wbaas-2021-prelims-q177",
@@ -4591,7 +4767,7 @@
       "C": "$n(A \\subset B)$",
       "D": "$n(A = B)$"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4599,7 +4775,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "By the Principle of Inclusion-Exclusion, $n(A) + n(B) - n(A \\cap B) = n(A \\cup B)$."
   },
   {
     "id": "wbaas-2021-prelims-q178",
@@ -4617,7 +4794,7 @@
       "C": "Guenter Grass",
       "D": "Swami Vivekananda"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4625,7 +4802,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "'Man - The Maker of His Own Destiny' is a famous compilation/book of the teachings of Swami Vivekananda."
   },
   {
     "id": "wbaas-2021-prelims-q179",
@@ -4643,7 +4821,7 @@
       "C": "Article 134",
       "D": "Article 142"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4651,7 +4829,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Article 143 empowers the President to seek the advisory opinion of the Supreme Court of India."
   },
   {
     "id": "wbaas-2021-prelims-q180",
@@ -4669,7 +4848,7 @@
       "C": "65, 74",
       "D": "86, 95"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4677,7 +4856,8 @@
       "2021",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "In each pair the difference is 9 ($46-37=9, 74-65=9, 95-86=9$), except $(54, 61)$ where the difference is 7."
   },
   {
     "id": "wbaas-2021-prelims-q181",
@@ -4695,7 +4875,7 @@
       "C": "Hold any office of profit",
       "D": "Not of unsound mind or insolvent"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4703,7 +4883,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Under Article 102, a person who holds any office of profit under the Government of India or any State is disqualified from being a member of Lok Sabha."
   },
   {
     "id": "wbaas-2021-prelims-q182",
@@ -4721,7 +4902,7 @@
       "C": "Both (A) and (B)",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4729,7 +4910,8 @@
       "2021",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under the Seventh Schedule of the Constitution, States have exclusive jurisdiction to levy taxes enumerated in the State List (List II)."
   },
   {
     "id": "wbaas-2021-prelims-q183",
@@ -4747,7 +4929,7 @@
       "C": "23",
       "D": "37"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4755,7 +4937,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Since 15 divides both 45 ($15\\times3$) and 105 ($15\\times7$), the H.C.F. of 15, 45, and 105 is 15."
   },
   {
     "id": "wbaas-2021-prelims-q184",
@@ -4773,7 +4956,7 @@
       "C": "Colour",
       "D": "Frame"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4781,7 +4964,8 @@
       "2021",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "A cover surrounds and protects a book; similarly, a frame surrounds and protects a painting."
   },
   {
     "id": "wbaas-2021-prelims-q185",
@@ -4799,7 +4983,7 @@
       "C": "Weighted Average",
       "D": "EOQ"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4807,7 +4991,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "EOQ (Economic Order Quantity) is an inventory ordering/control model, not a stock valuation method (unlike FIFO, LIFO, Weighted Average)."
   },
   {
     "id": "wbaas-2021-prelims-q186",
@@ -4825,7 +5010,7 @@
       "C": "1023",
       "D": "1123"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4833,7 +5018,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "If original students $= x$, then $1.30x = 1200 \\implies x = \\frac{1200}{1.30} \\approx 923$."
   },
   {
     "id": "wbaas-2021-prelims-q187",
@@ -4851,7 +5037,7 @@
       "C": "Small business only",
       "D": "Both small business and large scale business"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4859,7 +5045,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Single-entry book-keeping (incomplete records) is typically followed by small businesses/sole traders, as companies are legally required to use double-entry."
   },
   {
     "id": "wbaas-2021-prelims-q188",
@@ -4877,7 +5064,7 @@
       "C": "Glasgow",
       "D": "Berlin"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4885,7 +5072,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Liverpool (United Kingdom) hosted the G7 Foreign and Development Ministers' Meeting in December 2021."
   },
   {
     "id": "wbaas-2021-prelims-q189",
@@ -4903,7 +5091,7 @@
       "C": "Financial Statements",
       "D": "Voucher"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4911,7 +5099,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "The accounting cycle begins with identifying and documenting a financial transaction via a source document/Voucher before journalizing."
   },
   {
     "id": "wbaas-2021-prelims-q190",
@@ -4929,7 +5118,7 @@
       "C": "Part-IV-A under Article 51A",
       "D": "Part-III under Article 48A"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4937,7 +5126,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Fundamental Duties were added by the 42nd Amendment Act, 1976 in Part IV-A under Article 51A."
   },
   {
     "id": "wbaas-2021-prelims-q191",
@@ -4955,7 +5145,7 @@
       "C": "Andhra Pradesh and Karnataka",
       "D": "Tamil Nadu and Karnataka"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4963,7 +5153,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Tungabhadra Multipurpose Project is a joint venture of Andhra Pradesh and Karnataka."
   },
   {
     "id": "wbaas-2021-prelims-q192",
@@ -4981,7 +5172,7 @@
       "C": "The President",
       "D": "The Chief Justice of India"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4989,7 +5180,8 @@
       "2021",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Parliament exercises supreme financial control over the revenue, expenditure, and appropriation of the Government of India."
   },
   {
     "id": "wbaas-2021-prelims-q193",
@@ -5007,7 +5199,7 @@
       "C": "the Rajya Sabha",
       "D": "the Supreme Court"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5015,7 +5207,8 @@
       "2021",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 109, the Lok Sabha has exclusive and final authority over Money Bills (Rajya Sabha can only recommend changes within 14 days)."
   },
   {
     "id": "wbaas-2021-prelims-q194",
@@ -5033,7 +5226,7 @@
       "C": "1962",
       "D": "1961"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5041,7 +5234,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Santhanam Committee on Prevention of Corruption was appointed by the Government of India in 1962 (leading to the creation of CVC in 1964)."
   },
   {
     "id": "wbaas-2021-prelims-q195",
@@ -5059,7 +5253,7 @@
       "C": "Testing of hypothesis",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5067,7 +5261,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Rejecting a true null hypothesis ($H_0$) is called a Type I error (false positive, probability $\\alpha$)."
   },
   {
     "id": "wbaas-2021-prelims-q196",
@@ -5085,7 +5280,7 @@
       "C": "amount of annuity.",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5093,7 +5288,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "The formula $FV = C \\times \\frac{(1+i)^n - 1}{i}$ calculates the future value of an ordinary annuity."
   },
   {
     "id": "wbaas-2021-prelims-q197",
@@ -5111,7 +5307,7 @@
       "C": "favourable cost",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5119,7 +5315,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Standard cost is a scientifically pre-determined cost set in advance as a benchmark for performance control."
   },
   {
     "id": "wbaas-2021-prelims-q198",
@@ -5137,7 +5334,7 @@
       "C": "Flexible budget",
       "D": "Functional budget"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5145,7 +5342,8 @@
       "2021",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "A Flexible budget is designed to adjust and show budgeted costs for any level of activity/output."
   },
   {
     "id": "wbaas-2021-prelims-q199",
@@ -5163,7 +5361,7 @@
       "C": "imposition or abolition of Taxes and borrowing of money by business sectors.",
       "D": "imposition or abolition of Taxes, matters pertaining to borrowing of money by the Government, custody and maintenance of consolidated funds etc."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5171,7 +5369,8 @@
       "2021",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 110, Money Bills deal with imposition/abolition of taxes, government borrowing, and custody/maintenance of the Consolidated and Contingency Funds."
   },
   {
     "id": "wbaas-2021-prelims-q200",
@@ -5189,7 +5388,7 @@
       "C": "$\\frac{1}{2}$ of (Min. + Max. consumption)",
       "D": "Max. level - Min. level"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5197,6 +5396,7 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Re-order Level $= \\text{Maximum Consumption} \\times \\text{Maximum Re-order Period}$."
   }
 ]

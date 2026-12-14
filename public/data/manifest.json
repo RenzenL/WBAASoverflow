@@ -10,7 +10,8 @@
       "duration_minutes": 150,
       "full_marks": 200,
       "negative_marking": 0.333,
-      "file": "full_tests/wbaas_2022_prelims.json"
+      "file": "full_tests/wbaas_2022_prelims.json",
+      "keyed_questions": 200
     },
     {
       "id": "wbaas-2021-prelims",
@@ -20,7 +21,8 @@
       "duration_minutes": 150,
       "full_marks": 200,
       "negative_marking": 0.333,
-      "file": "full_tests/wbaas_2021_prelims.json"
+      "file": "full_tests/wbaas_2021_prelims.json",
+      "keyed_questions": 200
     },
     {
       "id": "wbaas-2020-prelims",
@@ -30,7 +32,8 @@
       "duration_minutes": 150,
       "full_marks": 200,
       "negative_marking": 0.333,
-      "file": "full_tests/wbaas_2020_prelims.json"
+      "file": "full_tests/wbaas_2020_prelims.json",
+      "keyed_questions": 200
     },
     {
       "id": "wbaas-2019-prelims",
@@ -40,7 +43,8 @@
       "duration_minutes": 150,
       "full_marks": 200,
       "negative_marking": 0.333,
-      "file": "full_tests/wbaas_2019_prelims.json"
+      "file": "full_tests/wbaas_2019_prelims.json",
+      "keyed_questions": 200
     },
     {
       "id": "wbaas-2018-prelims",
@@ -50,7 +54,8 @@
       "duration_minutes": 150,
       "full_marks": 200,
       "negative_marking": 0.333,
-      "file": "full_tests/wbaas_2018_prelims.json"
+      "file": "full_tests/wbaas_2018_prelims.json",
+      "keyed_questions": 200
     },
     {
       "id": "wbaas-2017-prelims",
@@ -60,7 +65,8 @@
       "duration_minutes": 150,
       "full_marks": 200,
       "negative_marking": 0.333,
-      "file": "full_tests/wbaas_2017_prelims.json"
+      "file": "full_tests/wbaas_2017_prelims.json",
+      "keyed_questions": 200
     },
     {
       "id": "wbaas-2015-prelims",
@@ -70,7 +76,8 @@
       "duration_minutes": 150,
       "full_marks": 200,
       "negative_marking": 0.333,
-      "file": "full_tests/wbaas_2015_prelims.json"
+      "file": "full_tests/wbaas_2015_prelims.json",
+      "keyed_questions": 200
     },
     {
       "id": "wbaas-2011-prelims",
@@ -80,7 +87,8 @@
       "duration_minutes": 150,
       "full_marks": 200,
       "negative_marking": 0.333,
-      "file": "full_tests/wbaas_2011_prelims.json"
+      "file": "full_tests/wbaas_2011_prelims.json",
+      "keyed_questions": 200
     }
   ],
   "subjects": {
@@ -94,7 +102,8 @@
         "Indian Polity & Constitution": 97,
         "Current Affairs": 80,
         "Static GK & Miscellaneous": 39
-      }
+      },
+      "keyed_questions": 521
     },
     "English Composition": {
       "total": 351,
@@ -111,7 +120,8 @@
         "Sentence Completion & Vocabulary": 8,
         "Sentence Completion": 5,
         "Spelling & Vocabulary": 4
-      }
+      },
+      "keyed_questions": 351
     },
     "Accounting & Financial Management": {
       "total": 276,
@@ -127,7 +137,8 @@
         "Company Law & Management": 3,
         "Taxation": 3,
         "Financial Management": 2
-      }
+      },
+      "keyed_questions": 276
     },
     "Auditing & Public Finance": {
       "total": 208,
@@ -142,7 +153,8 @@
         "C&AG, Budget & Public Finance": 10,
         "Union Budget & Public Finance": 7,
         "Auditing & Company Law": 4
-      }
+      },
+      "keyed_questions": 208
     },
     "Business Mathematics & Statistics": {
       "total": 205,
@@ -158,14 +170,17 @@
         "Algebra, Series & Logarithms": 5,
         "Arithmetic & Quantitative Aptitude": 4,
         "Commercial Math & Arithmetic": 3
-      }
+      },
+      "keyed_questions": 205
     },
     "Logical Reasoning": {
       "total": 39,
       "file": "topic_wise/logical_reasoning.json",
       "topics": {
         "Series, Puzzles & Reasoning": 39
-      }
+      },
+      "keyed_questions": 39
     }
-  }
+  },
+  "keyed_questions": 1600
 }

@@ -15,7 +15,7 @@
       "C": "without any provision for it in the Articles of Association of the company.",
       "D": "out of free reserves built out of genuine profit."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -23,7 +23,8 @@
       "2022",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under Section 63 of the Companies Act, 2013, bonus shares can be issued out of free reserves built out of genuine profits, securities premium account, or CRR—never out of revaluation reserves."
   },
   {
     "id": "wbaas-2022-prelims-q008",
@@ -41,7 +42,7 @@
       "C": "Motor Car sold for cash",
       "D": "Machinery bought for cash"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -49,7 +50,8 @@
       "2022",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Collecting bills receivable converts one current asset (B/R) into another (Cash) by the same amount, leaving total current assets and current ratio unchanged."
   },
   {
     "id": "wbaas-2022-prelims-q017",
@@ -67,7 +69,7 @@
       "C": "helping users of accounting information.",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -75,7 +77,8 @@
       "2022",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "The double-entry system ensures arithmetical accuracy via trial balance, reduces fraud, and provides complete financial information to users."
   },
   {
     "id": "wbaas-2022-prelims-q032",
@@ -93,7 +96,7 @@
       "C": "Lowering Fixed Cost",
       "D": "Decreasing Selling Price"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -101,7 +104,8 @@
       "2022",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "P/V Ratio $= \\frac{\\text{Sales} - \\text{Variable Cost}}{\\text{Sales}}$, which improves by increasing selling price or reducing variable cost."
   },
   {
     "id": "wbaas-2022-prelims-q033",
@@ -119,7 +123,7 @@
       "C": "The elements of cost in marginal costing are divided into fixed and variable components.",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -127,7 +131,8 @@
       "2022",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "In marginal costing, costs are segregated into fixed (period) and variable (product) components."
   },
   {
     "id": "wbaas-2022-prelims-q035",
@@ -145,7 +150,7 @@
       "C": "all appropriations",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -153,7 +158,8 @@
       "2022",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Shareholders' investment (shareholders' funds) includes equity and preference share capital plus all reserves and surplus/appropriations."
   },
   {
     "id": "wbaas-2022-prelims-q037",
@@ -171,7 +177,7 @@
       "C": "Marginal Income",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -179,7 +185,8 @@
       "2022",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Contribution margin (Sales minus Variable Cost) is also known as Marginal Income."
   },
   {
     "id": "wbaas-2022-prelims-q039",
@@ -197,7 +204,7 @@
       "C": "debentures & current liability",
       "D": "reserves"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -205,7 +212,8 @@
       "2022",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "External equity represents total outside liabilities (long-term debt like debentures plus current liabilities)."
   },
   {
     "id": "wbaas-2022-prelims-q043",
@@ -223,7 +231,7 @@
       "C": "40%",
       "D": "50%"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -231,7 +239,8 @@
       "2022",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Solvency Ratio $= \\frac{\\text{Total Outside Liabilities}}{\\text{Total Assets}} = \\frac{2,50,000 + 2,50,000}{6,00,000 + 4,00,000} = \\frac{5,00,000}{10,00,000} = 50\\%$."
   },
   {
     "id": "wbaas-2022-prelims-q045",
@@ -249,7 +258,7 @@
       "C": "to reduce tax burden.",
       "D": "to provide funds for replacement of fixed assets."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -257,7 +266,8 @@
       "2022",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "The primary objective of charging depreciation is to match asset cost with revenue to ascertain the true profit or loss of the business."
   },
   {
     "id": "wbaas-2022-prelims-q056",
@@ -275,7 +285,7 @@
       "C": "Non-operating expenses",
       "D": "Current assets"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -283,7 +293,8 @@
       "2022",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Dividends declared are an appropriation of profit and are therefore shown in the Profit and Loss Appropriation Account."
   },
   {
     "id": "wbaas-2022-prelims-q058",
@@ -301,7 +312,7 @@
       "C": "when the order for goods to be purchased is placed.",
       "D": "when the order for goods to be sold is received."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -309,7 +320,8 @@
       "2022",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under the cash basis of accounting, transactions are recorded only when cash is actually received or paid."
   },
   {
     "id": "wbaas-2022-prelims-q063",
@@ -327,7 +339,7 @@
       "C": "rate of return on equity share capital",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -335,7 +347,8 @@
       "2022",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Net profit divided by paid-up equity share capital gives the rate of return on equity share capital (EPS divides by *number* of shares)."
   },
   {
     "id": "wbaas-2022-prelims-q066",
@@ -353,7 +366,7 @@
       "C": "convention of conservation",
       "D": "convention of consistency"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -361,7 +374,8 @@
       "2022",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "The convention of consistency states that accounting policies and practices should remain uniform from one accounting period to another."
   },
   {
     "id": "wbaas-2022-prelims-q075",
@@ -379,7 +393,7 @@
       "C": "earning per share",
       "D": "net income before preference dividend and interest paid"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -387,7 +401,8 @@
       "2022",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Return on Total Assets (ROA) = Net income before interest and preference dividend (EBIT or Net Profit + Interest) divided by Total Assets."
   },
   {
     "id": "wbaas-2022-prelims-q084",
@@ -405,7 +420,7 @@
       "C": "Decrease in long-term liabilities",
       "D": "Increase in fixed assets"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -413,7 +428,8 @@
       "2022",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "An increase in long-term liabilities (such as issuing debentures or raising a long-term loan) brings in funds and is a source of funds."
   },
   {
     "id": "wbaas-2022-prelims-q086",
@@ -431,7 +447,7 @@
       "C": "under the head 'current assets'.",
       "D": "under the head 'current liabilities'."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -439,7 +455,8 @@
       "2022",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Calls-in-arrears (unpaid calls) are shown as a deduction from called-up share capital on the liabilities side of the Balance Sheet."
   },
   {
     "id": "wbaas-2022-prelims-q088",
@@ -457,7 +474,7 @@
       "C": "(Net Profit - preference dividend) / No. of equity shares",
       "D": "Return on Investment / Net Profit Ratio"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -465,7 +482,8 @@
       "2022",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Return on Investment (ROI) / Return on Capital Employed = Net Profit before interest, tax & dividend (EBIT) / Capital Employed."
   },
   {
     "id": "wbaas-2022-prelims-q103",
@@ -483,7 +501,7 @@
       "C": "Conservatism",
       "D": "Materiality"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -491,7 +509,8 @@
       "2022",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Valuing inventory at cost or market price whichever is lower follows the convention of Conservatism (prudence)."
   },
   {
     "id": "wbaas-2022-prelims-q105",
@@ -509,7 +528,7 @@
       "C": "increase",
       "D": "remain unchanged"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -517,7 +536,8 @@
       "2022",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Issuing additional equity shares increases the denominator (equity capital) without immediately increasing net profit, causing Return on Equity (ROE) to decrease."
   },
   {
     "id": "wbaas-2022-prelims-q107",
@@ -535,7 +555,7 @@
       "C": "Net Worth",
       "D": "Operating Expenses"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -543,7 +563,8 @@
       "2022",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Return on Investment (ROI) evaluates profitability relative to the capital/shareholders' investment employed in the business."
   },
   {
     "id": "wbaas-2022-prelims-q119",
@@ -561,7 +582,7 @@
       "C": "by debiting to sundry debtors account only.",
       "D": "by debiting to sundry debtors account and crediting to bad debts account."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -569,7 +590,8 @@
       "2022",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Bad debts given outside the Trial Balance as an adjustment are recorded by debiting Bad Debts A/c and crediting Sundry Debtors A/c."
   },
   {
     "id": "wbaas-2022-prelims-q128",
@@ -587,7 +609,7 @@
       "C": "on confirmation of orders but before the receipt of goods.",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -595,7 +617,8 @@
       "2022",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under the accrual basis of accounting, revenues and expenses are recorded as and when they occur/are earned or incurred, regardless of cash flow."
   },
   {
     "id": "wbaas-2022-prelims-q138",
@@ -613,7 +636,7 @@
       "C": "Fixed Assets",
       "D": "Miscellaneous Expenditure"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -621,7 +644,8 @@
       "2022",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Bills of exchange (Bills Receivable) are short-term negotiable instruments shown under Current Assets."
   },
   {
     "id": "wbaas-2022-prelims-q142",
@@ -639,7 +663,7 @@
       "C": "depreciation",
       "D": "capital"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -647,7 +671,8 @@
       "2022",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Capital reserve is created out of capital profits and is not freely available for distribution as cash dividend."
   },
   {
     "id": "wbaas-2022-prelims-q146",
@@ -665,7 +690,7 @@
       "C": "Matching Concept",
       "D": "Dual Aspect Concept"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -673,7 +698,8 @@
       "2022",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Dual Aspect Concept underpins the Balance Sheet equation (Assets = Liabilities + Capital), whereas Accounting Period, Accrual, and Matching directly govern the P&L Account."
   },
   {
     "id": "wbaas-2022-prelims-q147",
@@ -691,7 +717,7 @@
       "C": "current liabilities",
       "D": "liquid assets"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -699,7 +725,8 @@
       "2022",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Price-Earnings (P/E) Ratio = Market Price per Equity Share / Earnings per Share (EPS)."
   },
   {
     "id": "wbaas-2022-prelims-q150",
@@ -717,7 +744,7 @@
       "C": "issue of fully paid bonus shares.",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -725,7 +752,8 @@
       "2022",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under Section 55/69 of the Companies Act, 2013, Capital Redemption Reserve (CRR) can be utilized only for issuing fully paid-up bonus shares."
   },
   {
     "id": "wbaas-2022-prelims-q159",
@@ -743,7 +771,7 @@
       "C": "Profit & Loss Account",
       "D": "General Reserve"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -751,7 +779,8 @@
       "2022",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Profit on reissue of forfeited shares is a capital profit and is transferred to Capital Reserve."
   },
   {
     "id": "wbaas-2022-prelims-q165",
@@ -769,7 +798,7 @@
       "C": "Business Entity Concept",
       "D": "Matching Concept"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -777,7 +806,8 @@
       "2022",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "The accounting equation (Assets = Liabilities + Capital) reflects the Business Entity Concept (and Dual Aspect), treating owner's capital as a distinct claim on the entity's assets."
   },
   {
     "id": "wbaas-2022-prelims-q166",
@@ -795,7 +825,7 @@
       "C": "Absorption Costing",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -803,7 +833,8 @@
       "2022",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "In Absorption Costing, both fixed and variable factory overheads are absorbed into product cost and included in inventory valuation."
   },
   {
     "id": "wbaas-2022-prelims-q167",
@@ -821,7 +852,7 @@
       "C": "Break Even Sales - Credit Sales",
       "D": "Credit Sales - Cash Sales"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -829,7 +860,8 @@
       "2022",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Margin of Safety = Actual (or Budgeted) Sales $-$ Break-Even Sales."
   },
   {
     "id": "wbaas-2022-prelims-q183",
@@ -847,7 +879,7 @@
       "C": "not change",
       "D": "turn to zero"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -855,7 +887,8 @@
       "2022",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "When Current Ratio $> 1$ (here $2:1$), an equal increase in both numerator and denominator reduces the ratio (e.g., $\\frac{2+1}{1+1} = 1.5 < 2$)."
   },
   {
     "id": "wbaas-2022-prelims-q185",
@@ -873,7 +906,7 @@
       "C": "Wages paid for the erection of plant and machinery",
       "D": "Asset repairing expenses which do not add to their earning capacity"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -881,7 +914,8 @@
       "2022",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Wages paid for the erection/installation of plant and machinery are capitalized as part of the asset's cost (Capital Expenditure), not revenue expenditure."
   },
   {
     "id": "wbaas-2022-prelims-q193",
@@ -899,7 +933,7 @@
       "C": "not change",
       "D": "become zero"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -907,7 +941,8 @@
       "2022",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Selling inventory on credit converts inventory (excluded from quick assets) into Accounts Receivable (included in quick assets), increasing the Quick Ratio."
   },
   {
     "id": "wbaas-2021-prelims-q052",
@@ -925,7 +960,7 @@
       "C": "not relevant for decision making.",
       "D": "relevant for decision making."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -933,7 +968,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Sunk costs are past costs already incurred that cannot be recovered, making them irrelevant for future decision-making."
   },
   {
     "id": "wbaas-2021-prelims-q055",
@@ -951,7 +987,7 @@
       "C": "variable overheads.",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -959,7 +995,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Marginal cost equals Prime Cost (Direct Material + Direct Labour + Direct Expenses) plus all variable overheads."
   },
   {
     "id": "wbaas-2021-prelims-q056",
@@ -977,7 +1014,7 @@
       "C": "Mark down",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -985,7 +1022,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "The higher price at which merchandise is sold is called the Selling Price (or marked-up price), so 'None of the above'."
   },
   {
     "id": "wbaas-2021-prelims-q059",
@@ -1003,7 +1041,7 @@
       "C": "Mr. Modi Account",
       "D": "Purchase Account"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1011,7 +1049,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "When goods are purchased on credit, the Purchase Account is debited and the supplier's account (Mr. Modi) is credited."
   },
   {
     "id": "wbaas-2021-prelims-q060",
@@ -1029,7 +1068,7 @@
       "C": "Selling expenses",
       "D": "Administrative expenses"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1037,7 +1076,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "General office expenses (rent, stationery, office salaries) are classified under Administrative expenses."
   },
   {
     "id": "wbaas-2021-prelims-q065",
@@ -1055,7 +1095,7 @@
       "C": "Rs. 3,000",
       "D": "Rs. 3,333"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1063,7 +1103,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "If profit is 25% on SP, Cost = 75% of SP. Profit $= 10,000 \\times \\frac{25}{75} = ₹3,333.33 \\approx ₹3,333$."
   },
   {
     "id": "wbaas-2021-prelims-q066",
@@ -1081,7 +1122,7 @@
       "C": "Net income",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1089,7 +1130,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Contribution margin (Sales minus Variable Cost) is also known as Marginal Income."
   },
   {
     "id": "wbaas-2021-prelims-q067",
@@ -1107,7 +1149,7 @@
       "C": "2",
       "D": "4"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1115,7 +1157,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under the Indian Partnership Act, 1932, a minimum of 2 persons is required to form a partnership."
   },
   {
     "id": "wbaas-2021-prelims-q074",
@@ -1133,7 +1176,7 @@
       "C": "Rs. 1,10,000",
       "D": "Rs. 1,13,000"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1141,7 +1184,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Total Assets $= 1,00,000 + 10,000 + 1,000 = ₹1,11,000$. Owner's Equity $= \\text{Assets} - \\text{Liabilities} = 1,11,000 - 1,000 = ₹1,10,000$."
   },
   {
     "id": "wbaas-2021-prelims-q075",
@@ -1159,7 +1203,7 @@
       "C": "55%, 2.25%, 8.09%",
       "D": "40%, 3.5%, 8.08%"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1167,7 +1211,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "In standard business math/payroll conventions used in this question bank, house rent is 45%, utilities & conveyance 2.5% each, and gratuity/PF 9.09% (1/11) of basic salary."
   },
   {
     "id": "wbaas-2021-prelims-q076",
@@ -1185,7 +1230,7 @@
       "C": "Cumulative depreciation",
       "D": "Targeted depreciation"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1193,7 +1238,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Accumulated depreciation is alternatively known as 'Provision for depreciation'."
   },
   {
     "id": "wbaas-2021-prelims-q077",
@@ -1211,7 +1257,7 @@
       "C": "total cost",
       "D": "prime cost"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1219,7 +1265,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "In a 'make or buy' decision (assuming idle capacity and fixed costs are sunk), buying outside is profitable if the supplier's price is below the firm's own variable (marginal) cost."
   },
   {
     "id": "wbaas-2021-prelims-q081",
@@ -1237,7 +1284,7 @@
       "C": "14.5",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1245,7 +1292,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Markup on selling price $= \\frac{3.5 - 3}{3.5} \\times 100 = \\frac{0.5}{3.5} \\times 100 \\approx 14.3\\%$."
   },
   {
     "id": "wbaas-2021-prelims-q082",
@@ -1263,7 +1311,7 @@
       "C": "Halsey premium system",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1271,7 +1319,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "The Piece rate system pays strictly per unit produced and does not guarantee minimum time-based wages (unlike Halsey and Rowan plans)."
   },
   {
     "id": "wbaas-2021-prelims-q089",
@@ -1289,7 +1338,7 @@
       "C": "Common seal",
       "D": "Limited liabilities of shareholders"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1297,7 +1346,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "A Joint Stock Company involves lengthy legal incorporation procedures, so 'Quick formation' is NOT a feature of it."
   },
   {
     "id": "wbaas-2021-prelims-q093",
@@ -1315,7 +1365,7 @@
       "C": "fair value",
       "D": "written down value"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1323,7 +1373,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "In the Balance Sheet, depreciable fixed assets are shown at their Written Down Value (Cost minus Accumulated Depreciation)."
   },
   {
     "id": "wbaas-2021-prelims-q095",
@@ -1341,7 +1392,7 @@
       "C": "Expenses only",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1349,7 +1400,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "The three basic elements of cost of a product are Material, Labour, and Expenses."
   },
   {
     "id": "wbaas-2021-prelims-q097",
@@ -1367,7 +1419,7 @@
       "C": "variable cost per unit.",
       "D": "profit/volume ratio."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1375,7 +1427,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Break-Even Point (in rupees) $= \\frac{\\text{Total Fixed Costs}}{\\text{P/V Ratio}}$."
   },
   {
     "id": "wbaas-2021-prelims-q101",
@@ -1393,7 +1446,7 @@
       "C": "Master budget",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1401,7 +1454,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "A sales budget is a functional budget (prepared for a specific function of the business, usually the starting point of budgeting)."
   },
   {
     "id": "wbaas-2021-prelims-q108",
@@ -1419,7 +1473,7 @@
       "C": "Franchise right",
       "D": "Furniture"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1427,7 +1481,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Furniture is a tangible fixed asset, whereas Patent right, Goodwill, and Franchise right are intangible assets."
   },
   {
     "id": "wbaas-2021-prelims-q110",
@@ -1445,7 +1500,7 @@
       "C": "crediting both A/cs.",
       "D": "debiting both A/cs."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1453,7 +1508,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Since Mr. B's A/c was wrongly debited instead of Mr. A's A/c, rectification requires debiting Mr. A's A/c and crediting Mr. B's A/c."
   },
   {
     "id": "wbaas-2021-prelims-q119",
@@ -1471,7 +1527,7 @@
       "C": "Cost of Production",
       "D": "Direct Cost"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1479,7 +1535,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Since $\\text{Gross Profit} - \\text{Operating Expenses} = \\text{Net Profit}$, it follows that $\\text{Net Profit} + \\text{Operating Expenses} = \\text{Gross Profit}$."
   },
   {
     "id": "wbaas-2021-prelims-q120",
@@ -1497,7 +1554,7 @@
       "C": "Interest on drawing",
       "D": "Partners salaries"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1505,7 +1562,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Administrative expenses are business expenses debited to the Profit & Loss Account, not recorded in Partners' Current Accounts."
   },
   {
     "id": "wbaas-2021-prelims-q125",
@@ -1523,7 +1581,7 @@
       "C": "Rs. 14.80",
       "D": "Rs. 17.80"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1531,7 +1589,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Selling Price $= 15 + 12\\% \\text{ of } 15 = 15 \\times 1.12 = ₹16.80$."
   },
   {
     "id": "wbaas-2021-prelims-q128",
@@ -1549,7 +1608,7 @@
       "C": "30%",
       "D": "25%"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1557,7 +1616,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Markup rate on cost $= \\frac{3750 - 3000}{3000} \\times 100 = \\frac{750}{3000} \\times 100 = 25\\%$."
   },
   {
     "id": "wbaas-2021-prelims-q130",
@@ -1575,7 +1635,7 @@
       "C": "subtracted from capital.",
       "D": "subtracted from current assets."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1583,7 +1643,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "An unfavourable (debit) balance of Profit & Loss A/c represents a Net Loss, which is subtracted from Capital in the Balance Sheet."
   },
   {
     "id": "wbaas-2021-prelims-q133",
@@ -1601,7 +1662,7 @@
       "C": "Direct labour cost",
       "D": "Finished goods cost"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1609,7 +1670,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Supervisor's salary and factory equipment repairs are indirect manufacturing expenses classified under Factory Overhead."
   },
   {
     "id": "wbaas-2021-prelims-q137",
@@ -1627,7 +1689,7 @@
       "C": "150",
       "D": "200"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1635,7 +1697,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "If markup is 50% on sale (SP = 100, Profit = 50), then Cost = 50, so Markup on Cost $= \\frac{50}{50} \\times 100 = 100\\%$."
   },
   {
     "id": "wbaas-2021-prelims-q139",
@@ -1653,7 +1716,7 @@
       "C": "Liquidity ratio",
       "D": "Turnover ratio"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1661,7 +1724,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Capital Gearing Ratio (ratio of fixed-interest/dividend bearing funds to equity shareholders' funds) is a long-term solvency/capital structure ratio."
   },
   {
     "id": "wbaas-2021-prelims-q145",
@@ -1679,7 +1743,7 @@
       "C": "Income received from sale of fixed assets",
       "D": "Income received from sale of services"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1687,7 +1751,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Income received from the sale of fixed assets is a Capital Receipt, not a revenue income."
   },
   {
     "id": "wbaas-2021-prelims-q146",
@@ -1705,7 +1770,7 @@
       "C": "credited with the scrap value of the abnormal loss units.",
       "D": "credited with the full production cost of the abnormal loss units."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1713,7 +1778,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "In process costing, abnormal loss units are valued at full normal production cost per unit and credited to the Process A/c (and debited to Abnormal Loss A/c)."
   },
   {
     "id": "wbaas-2021-prelims-q148",
@@ -1731,7 +1797,7 @@
       "C": "Rs. 2525.45",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1739,7 +1805,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Using the payroll convention from Q75 (1/11 employee + 1/11 employer = 2/11 of basic salary): $14,000 \\times \\frac{2}{11} = ₹2,545.45$."
   },
   {
     "id": "wbaas-2021-prelims-q150",
@@ -1757,7 +1824,7 @@
       "C": "partly to product and partly to P&L A/c.",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1765,7 +1832,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Abnormal wastage is an avoidable/unusual loss and is charged directly to the Costing Profit & Loss Account, not to product cost."
   },
   {
     "id": "wbaas-2021-prelims-q156",
@@ -1783,7 +1851,7 @@
       "C": "$5/3$",
       "D": "$8/5$"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1791,7 +1859,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "In 'BALLOONS', vowels are A, O, O (3) and consonants are B, L, L, N, S (5), giving a ratio of $3/5$."
   },
   {
     "id": "wbaas-2021-prelims-q159",
@@ -1809,7 +1878,7 @@
       "C": "Liquidity ratio",
       "D": "Debt-equity ratio"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1817,7 +1886,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Current Ratio (Current Assets / Current Liabilities) is also known as the Working Capital Ratio."
   },
   {
     "id": "wbaas-2021-prelims-q161",
@@ -1835,7 +1905,7 @@
       "C": "$d + L$",
       "D": "$d - dL$"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1843,7 +1913,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Trade discount is calculated as discount rate ($d$) multiplied by list price ($L$), i.e., $dL$."
   },
   {
     "id": "wbaas-2021-prelims-q162",
@@ -1861,7 +1932,7 @@
       "C": "Illness of worker",
       "D": "Non-availability of material"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1869,7 +1940,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Wage rate increase affects Labour Rate Variance, not Idle Time Variance (which is caused by machine breakdown, illness, or material shortage)."
   },
   {
     "id": "wbaas-2021-prelims-q164",
@@ -1887,7 +1959,7 @@
       "C": "only indirect factory cost.",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1895,7 +1967,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Overhead signifies the aggregate of all indirect costs (indirect material, indirect labour, and indirect expenses)."
   },
   {
     "id": "wbaas-2021-prelims-q165",
@@ -1913,7 +1986,7 @@
       "C": "Rs. 61,000",
       "D": "Rs. 65,000"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1921,7 +1994,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Net Profit $= \\text{Gross Profit} + \\text{Discount earned} - \\text{Salaries} - \\text{Rent} = 48,000 + 10,000 - 5,000 - 12,000 = ₹41,000$."
   },
   {
     "id": "wbaas-2021-prelims-q168",
@@ -1939,7 +2013,7 @@
       "C": "Trading A/c",
       "D": "Both Balance Sheet and Profit & Loss A/c"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1947,7 +2021,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Rent Receivable appearing inside the Trial Balance is an accrued income (Current Asset), shown only on the Assets side of the Balance Sheet."
   },
   {
     "id": "wbaas-2021-prelims-q169",
@@ -1965,7 +2040,7 @@
       "C": "Current Assets < Current Liability",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1973,7 +2048,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Working Capital $= \\text{Current Assets} - \\text{Current Liabilities}$; it is negative when $\\text{Current Assets} < \\text{Current Liabilities}$."
   },
   {
     "id": "wbaas-2021-prelims-q170",
@@ -1991,7 +2067,7 @@
       "C": "Rs. 3,000",
       "D": "Rs. 3,500"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1999,7 +2075,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Annual Depreciation (SLM) $= \\frac{\\text{Cost} - \\text{Residual Value}}{\\text{Useful Life}} = \\frac{6,000 - 1,000}{5} = ₹1,000$."
   },
   {
     "id": "wbaas-2021-prelims-q187",
@@ -2017,7 +2094,7 @@
       "C": "Small business only",
       "D": "Both small business and large scale business"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2025,7 +2102,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Single-entry book-keeping (incomplete records) is typically followed by small businesses/sole traders, as companies are legally required to use double-entry."
   },
   {
     "id": "wbaas-2021-prelims-q189",
@@ -2043,7 +2121,7 @@
       "C": "Financial Statements",
       "D": "Voucher"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2051,7 +2129,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "The accounting cycle begins with identifying and documenting a financial transaction via a source document/Voucher before journalizing."
   },
   {
     "id": "wbaas-2021-prelims-q197",
@@ -2069,7 +2148,7 @@
       "C": "favourable cost",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2077,7 +2156,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Standard cost is a scientifically pre-determined cost set in advance as a benchmark for performance control."
   },
   {
     "id": "wbaas-2021-prelims-q200",
@@ -2095,7 +2175,7 @@
       "C": "$\\frac{1}{2}$ of (Min. + Max. consumption)",
       "D": "Max. level - Min. level"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2103,7 +2183,8 @@
       "2021",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Re-order Level $= \\text{Maximum Consumption} \\times \\text{Maximum Re-order Period}$."
   },
   {
     "id": "wbaas-2020-prelims-q072",
@@ -2121,7 +2202,7 @@
       "C": "Man Singh",
       "D": "Todar Mal"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2129,7 +2210,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Raja Todar Mal, one of Akbar's Navaratnas, was in charge of land revenue administration (introducing the Dahsala/Zabti system)."
   },
   {
     "id": "wbaas-2020-prelims-q127",
@@ -2147,7 +2229,7 @@
       "C": "< s.s",
       "D": "₹3"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2155,7 +2237,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Normal output $= 10,000 - 500 = 9,500$ units; Scrap value $= 500 \\times 4 = ₹2,000$. Cost per unit $= \\frac{40,000 - 2,000}{9,500} = ₹4$."
   },
   {
     "id": "wbaas-2020-prelims-q130",
@@ -2173,7 +2256,7 @@
       "C": "₹4,600",
       "D": "₹5,000"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2181,7 +2264,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Average profit $= \\frac{1700 + 2300 + 2900}{3} = ₹2,300$. Goodwill $= 2 \\times 2,300 = ₹4,600$."
   },
   {
     "id": "wbaas-2020-prelims-q135",
@@ -2199,7 +2283,7 @@
       "C": "Sales A/c Dr. To Bad debt Recovery",
       "D": "No entry"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2207,7 +2291,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Cash was rightly debited, but Sales A/c was wrongly credited instead of Bad Debt Recovery A/c. Rectifying entry: Sales A/c Dr. To Bad Debt Recovery A/c."
   },
   {
     "id": "wbaas-2020-prelims-q138",
@@ -2225,7 +2310,7 @@
       "C": "Fund flow statement",
       "D": "An Auditor's Report"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2233,7 +2318,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "An Auditor's Report is an independent assurance report accompanying financial statements, not a component of the Financial Statements themselves."
   },
   {
     "id": "wbaas-2020-prelims-q139",
@@ -2251,7 +2337,7 @@
       "C": "₹33,000",
       "D": "₹45,000"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2259,7 +2345,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "$CA/CL = 3$ and $CA - CL = 54,000 \\implies CL = 27,000, CA = 81,000$. Taking Quick Liabilities $= CL - \\text{Bank OD} = 18,000$, $QR = 2 \\implies CA - \\text{Stock} = 36,000 \\implies \\text{Stock} = ₹45,000$."
   },
   {
     "id": "wbaas-2020-prelims-q140",
@@ -2277,7 +2364,7 @@
       "C": "unchanged decrease",
       "D": "unchanged increase"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2285,7 +2372,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "A bonus issue capitalizes reserves into share capital: Net Assets remain unchanged while Reserves decrease."
   },
   {
     "id": "wbaas-2020-prelims-q141",
@@ -2303,7 +2391,7 @@
       "C": "Total Sales - Variable Cost",
       "D": "Fixed Cost - Contribution"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2311,7 +2399,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Margin of Safety = Total (Actual) Sales $-$ Break-Even Sales."
   },
   {
     "id": "wbaas-2020-prelims-q143",
@@ -2329,7 +2418,7 @@
       "C": "₹15,50,000",
       "D": "₹16,50,000"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2337,7 +2426,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Initial: 1,50,000 shares. Right issue (1 for 3): $+50,000 = 2,00,000$. Bonus issue (1 for 5): $+40,000 = 2,40,000$ shares. At face value ₹5 each, Share Capital $= 2,40,000 \\times 5 = ₹12,00,000$."
   },
   {
     "id": "wbaas-2020-prelims-q144",
@@ -2355,7 +2445,7 @@
       "C": "Decrease in long-term liabilities",
       "D": "Increase in Fixed Assets"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2363,7 +2453,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "An increase in long-term liabilities (e.g., issuing debentures or taking a long-term loan) is a source of funds."
   },
   {
     "id": "wbaas-2020-prelims-q148",
@@ -2381,7 +2472,7 @@
       "C": "₹15,000",
       "D": "₹60,000"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2389,7 +2480,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Contribution $= 1,00,000 - 80,000 = 20,000 \\implies \\text{P/V Ratio} = 20\\%$. Break-Even Sales $= \\frac{12,000}{0.20} = ₹60,000$."
   },
   {
     "id": "wbaas-2020-prelims-q149",
@@ -2407,7 +2499,7 @@
       "C": "₹730",
       "D": "₹700"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2415,7 +2507,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under FIFO, 60 kg issued on 8.4.2020 comes from opening stock (100 kg @ ₹10). Remaining stock: 40 kg @ ₹10 (₹400) + 30 kg @ ₹11 (₹330) = ₹730."
   },
   {
     "id": "wbaas-2020-prelims-q150",
@@ -2433,7 +2526,7 @@
       "C": "₹72,000",
       "D": "₹50,000"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2441,7 +2534,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "With a 20% margin, the maximum overdraft is 80% of stock value: $0.80 \\times \\text{Stock} = 60,000 \\implies \\text{Stock} = ₹75,000$."
   },
   {
     "id": "wbaas-2020-prelims-q151",
@@ -2459,7 +2553,7 @@
       "C": "₹60,000",
       "D": "₹50,000"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2467,7 +2561,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "$\\text{COGS} = 8 \\times 40,000 = ₹3,20,000$. Profit of 20% on sales equals 25% on COGS: $0.25 \\times 3,20,000 = ₹80,000$."
   },
   {
     "id": "wbaas-2020-prelims-q153",
@@ -2485,7 +2580,7 @@
       "C": "₹30",
       "D": "₹40"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2493,7 +2588,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Using $\\text{P/E Ratio} = \\frac{\\text{Market Price}}{\\text{EPS}}$, with P/E = 20% (0.20) and MP = ₹10: $\\text{EPS} = \\frac{10}{0.20} = ₹50$."
   },
   {
     "id": "wbaas-2020-prelims-q157",
@@ -2511,7 +2607,7 @@
       "C": "₹80,000",
       "D": "₹10,000"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2519,7 +2615,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Fund from Operations $= (\\text{Closing P\\&L} - \\text{Opening P\\&L}) + \\text{Depreciation} + \\text{Loss on sale} = (2,00,000 - 1,60,000) + 10,000 + 20,000 = ₹70,000$."
   },
   {
     "id": "wbaas-2020-prelims-q158",
@@ -2537,7 +2634,7 @@
       "C": "Combined leverage",
       "D": "Pay back period"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2545,7 +2642,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Financial Leverage ($\\frac{\\%\\Delta \\text{EPS}}{\\%\\Delta \\text{EBIT}}$) measures the sensitivity/impact of a change in EBIT on EPS."
   },
   {
     "id": "wbaas-2020-prelims-q163",
@@ -2563,7 +2661,7 @@
       "C": "the risk due to fall in the market price of goods sent.",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2571,7 +2669,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Del-credere commission is an extra commission paid to the consignee so that the consignee bears the risk of bad debts on credit sales."
   },
   {
     "id": "wbaas-2020-prelims-q164",
@@ -2589,7 +2688,7 @@
       "C": "Overhead Adjustment A/c (or Costing P[.- Nc) To Factory Overhead Control A/c",
       "D": "Factory Overhead Control A/c Dr. To Cost Ledger Control A/c"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2597,7 +2696,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Over-recovery of factory overhead leaves a credit balance in Factory Overhead Control A/c, closed by: Factory Overhead Control A/c Dr. To Overhead Adjustment A/c (or Costing P&L A/c)."
   },
   {
     "id": "wbaas-2020-prelims-q167",
@@ -2615,7 +2715,7 @@
       "C": "Providing excess Depreciation on fixed assets.",
       "D": "Issue of bonus share."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2623,7 +2723,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Issuing bonus shares capitalizes disclosed reserves into share capital and does NOT create a Secret Reserve."
   },
   {
     "id": "wbaas-2020-prelims-q168",
@@ -2641,7 +2742,7 @@
       "C": "Proceeds from issue of Debentures at par",
       "D": "Proceeds from issue of Right shares at par"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2649,7 +2750,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under Section 55 of the Companies Act, 2013, preference shares can be redeemed only out of divisible profits or proceeds of a fresh issue of *shares*—NOT from proceeds of debentures."
   },
   {
     "id": "wbaas-2020-prelims-q169",
@@ -2667,7 +2769,7 @@
       "C": "₹160",
       "D": "₹180"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2675,7 +2777,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Rowan Plan wages $= (T \\times R) + \\frac{S - T}{S}(T \\times R) = (80 \\times 2) + \\frac{20}{100}(160) = 160 + 32 = ₹192$."
   },
   {
     "id": "wbaas-2020-prelims-q170",
@@ -2693,7 +2796,7 @@
       "C": "<e",
       "D": "₹6"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2701,7 +2804,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "$\\text{PAT} = 6,00,000 \\times 50\\% = 3,00,000$. Less Pref. Dividend ($15\\%$ of $4,00,000 = 60,000$) $= 2,40,000$. Equity shares $= \\frac{8,00,000}{20} = 40,000$. $\\text{EPS} = \\frac{2,40,000}{40,000} = ₹6$."
   },
   {
     "id": "wbaas-2020-prelims-q171",
@@ -2719,7 +2823,7 @@
       "C": "issue of shares for cash.",
       "D": "sale of fixed assets for cash."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2727,7 +2831,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under AS-3, cash inflows/outflows from buying or selling fixed assets (like sale of fixed assets for cash) are Investing Activities."
   },
   {
     "id": "wbaas-2020-prelims-q172",
@@ -2745,7 +2850,7 @@
       "C": "increase in Profit",
       "D": "increase in P/V ratio (in %)"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2753,7 +2858,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Higher variable cost reduces contribution per unit and P/V ratio, which increases the Break-Even Point (higher BEP)."
   },
   {
     "id": "wbaas-2020-prelims-q173",
@@ -2771,7 +2877,7 @@
       "C": "Over or under absorption ofoverheads",
       "D": "All of the above r(ana)=f tn\"n the value of174. rf r(acuac)i'"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2779,7 +2885,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Disagreement between cost and financial profits arises from differences in stock valuation, depreciation methods, and over/under-absorption of overheads."
   },
   {
     "id": "wbaas-2020-prelims-q175",
@@ -2797,7 +2904,7 @@
       "C": "60%",
       "D": "20%"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2805,7 +2912,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "$\\text{Contribution} = \\text{Fixed Cost} + \\text{Profit} = 90,000 + 60,000 = 1,50,000$. $\\text{P/V Ratio} = \\frac{1,50,000}{3,00,000} \\times 100 = 50\\%$."
   },
   {
     "id": "wbaas-2020-prelims-q176",
@@ -2823,7 +2931,7 @@
       "C": "in the event and for the purpose of the company being wound-uP.",
       "D": "if all directors agree. 3"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2831,7 +2939,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Reserve Capital is the portion of uncalled share capital that can be called up only in the event and for the purpose of the company being wound up."
   },
   {
     "id": "wbaas-2020-prelims-q178",
@@ -2849,7 +2958,7 @@
       "C": "Inventory turnover ratio",
       "D": "Average debt collection period"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2857,7 +2966,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Inventory Turnover Ratio measures how efficiently a firm manages and converts its inventory into sales."
   },
   {
     "id": "wbaas-2020-prelims-q179",
@@ -2875,7 +2985,7 @@
       "C": "Share capital account is debited with the called-up value ofshares forfeited.",
       "D": "Share capital account is neither debited nor credited."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2883,7 +2993,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "At the time of forfeiture of shares, Share Capital A/c is debited with the *called-up* value of the forfeited shares."
   },
   {
     "id": "wbaas-2020-prelims-q180",
@@ -2901,7 +3012,7 @@
       "C": "2: 1",
       "D": "3: 1"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2909,7 +3020,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under Section 68(2)(d) of the Companies Act, 2013, the post buy-back debt-to-equity ratio must not exceed $2 : 1$."
   },
   {
     "id": "wbaas-2020-prelims-q182",
@@ -2927,7 +3039,7 @@
       "C": "₹4",
       "D": "₹6"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2935,7 +3047,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Using the high-low method, $\\text{Variable cost per unit} = \\frac{60,000 - 20,000}{14,000 - 4,000} = \\frac{40,000}{10,000} = ₹4$."
   },
   {
     "id": "wbaas-2020-prelims-q183",
@@ -2953,7 +3066,7 @@
       "C": "$\\frac{4}{10}$ (gain)",
       "D": "$\\frac{1}{15}$ (gain)"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2961,7 +3074,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "X's old share $= \\frac{7}{15} = \\frac{14}{30}$; new share $= \\frac{4}{10} = \\frac{12}{30}$. Sacrifice $= \\frac{14}{30} - \\frac{12}{30} = \\frac{2}{30}$ (sacrifice)."
   },
   {
     "id": "wbaas-2020-prelims-q184",
@@ -2979,7 +3093,7 @@
       "C": "Profit reduced by ( 63,000",
       "D": "Profit increased by t 99,000"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2987,7 +3101,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Omitting ₹18,000 purchase inflates profit by ₹18,000, and wrongly recording ₹81,000 sales inflates profit by ₹81,000; total profit increases by $18,000 + 81,000 = ₹99,000$."
   },
   {
     "id": "wbaas-2020-prelims-q185",
@@ -3005,7 +3120,7 @@
       "C": "when Standard euantity is more than Actual Quantity",
       "D": "when Standard euanrity is less than Actual euantity"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3013,7 +3128,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Material Usage Variance can be further subdivided into Material Mix Variance and Material Yield Variance when two or more materials are used in combination."
   },
   {
     "id": "wbaas-2020-prelims-q194",
@@ -3031,7 +3147,7 @@
       "C": "₹10",
       "D": "₹9"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3039,7 +3155,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Normal idle time (40 hrs) is deducted to get effective working hours ($2040 - 40 = 2000$ hrs); abnormal breakdown (80 hrs) is excluded from cost rate. $\\text{MHR} = \\frac{20,000}{2,000} = ₹10$."
   },
   {
     "id": "wbaas-2020-prelims-q196",
@@ -3057,7 +3174,7 @@
       "C": "Cost of production + Selling & Distribution overhead",
       "D": "Factory overheads + Administration overhead"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3065,7 +3182,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Cost of Sales = Cost of Goods Sold + Selling & Distribution Overhead."
   },
   {
     "id": "wbaas-2020-prelims-q197",
@@ -3083,7 +3201,7 @@
       "C": "operation of law",
       "D": "status"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3091,7 +3209,8 @@
       "2020",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under Section 5 of the Indian Partnership Act, 1932, the relation of partnership arises from contract/agreement and not from status or inheritance."
   },
   {
     "id": "wbaas-2019-prelims-q097",
@@ -3109,7 +3228,7 @@
       "C": "Attendance bonus",
       "D": "Employer's contribution to P. F."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3117,7 +3236,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Production bonus is directly linked to a worker's output/direct effort, so it is a direct incentive rather than a fringe benefit."
   },
   {
     "id": "wbaas-2019-prelims-q161",
@@ -3135,7 +3255,7 @@
       "C": "Dividend collected by bank directly",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3143,7 +3263,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "A cheque that has already been deposited AND cleared is recorded in both the Cash Book and Pass Book, so it causes no difference and needs no BRS adjustment."
   },
   {
     "id": "wbaas-2019-prelims-q162",
@@ -3161,7 +3282,7 @@
       "C": "Closing Capital minus Opening Capital.",
       "D": "Closing Capital plus Opening Capital minus Drawings minus Further Capital."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3169,7 +3290,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under Single Entry (Statement of Affairs method), $\\text{Profit} = \\text{Closing Capital} - \\text{Opening Capital} + \\text{Drawings} - \\text{Further Capital}$."
   },
   {
     "id": "wbaas-2019-prelims-q163",
@@ -3187,7 +3309,7 @@
       "C": "Noting charges are borne by the drawee in case of dishonour of bill.",
       "D": "A bill contains an unconditional promise to pay."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3195,7 +3317,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Noting charges paid to the Notary Public upon dishonour of a bill of exchange are ultimately borne by the drawee (acceptor)."
   },
   {
     "id": "wbaas-2019-prelims-q164",
@@ -3213,7 +3336,7 @@
       "C": "capital ratio",
       "D": "gaining ratio"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3221,7 +3344,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "On retirement of a partner, the retiring partner's share of goodwill is compensated by debiting the continuing partners in their gaining ratio."
   },
   {
     "id": "wbaas-2019-prelims-q165",
@@ -3239,7 +3363,7 @@
       "C": "All cash purchases",
       "D": "Transactions which do not find place in any other subsidiary book"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3247,7 +3371,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Journal Proper is a residuary book used to record transactions that do not fit into any of the special subsidiary books (opening, closing, adjustment, rectification entries)."
   },
   {
     "id": "wbaas-2019-prelims-q166",
@@ -3265,7 +3390,7 @@
       "C": "Gross Profit + Interest + Depreciation",
       "D": "Net Profit before Depreciation, Interest and Tax"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3273,7 +3398,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Cash Profit is commonly calculated as Net Profit plus non-cash expenses charged to P&L (primarily Depreciation): $\\text{Net Profit} + \\text{Depreciation}$."
   },
   {
     "id": "wbaas-2019-prelims-q167",
@@ -3291,7 +3417,7 @@
       "C": "To tally the trial balance",
       "D": "None of the above."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3299,7 +3425,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "A Suspense Account is temporarily opened to tally a disagreeing Trial Balance so that final accounts can be prepared pending detection of one-sided errors."
   },
   {
     "id": "wbaas-2019-prelims-q168",
@@ -3317,7 +3444,7 @@
       "C": "The Journal Proper",
       "D": "The Ledger"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3325,7 +3452,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Annual depreciation is a non-cash adjustment entry and is therefore recorded in the Journal Proper."
   },
   {
     "id": "wbaas-2019-prelims-q169",
@@ -3343,7 +3471,7 @@
       "C": "All expenses relating to revenue of that period are to be taken into consideration.",
       "D": "None of the above."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3351,7 +3479,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "The Matching Principle requires that all expenses incurred in generating the revenue of a specific accounting period be matched against that period's revenue."
   },
   {
     "id": "wbaas-2019-prelims-q170",
@@ -3369,7 +3498,7 @@
       "C": "Current Market Value",
       "D": "Historical Cost"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3377,7 +3506,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under AS-2 / Ind AS 2, damaged or obsolete inventory is valued at its Net Realizable Value (NRV) since NRV is lower than historical cost."
   },
   {
     "id": "wbaas-2019-prelims-q171",
@@ -3395,7 +3525,7 @@
       "C": "Rs. 1,350",
       "D": "Rs. 1,500"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3403,7 +3533,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Amount debited to Income & Expenditure A/c $= \\text{Cash paid } (1000) + \\text{Prepaid last yr } (400) - \\text{Prepaid this yr } (150) + \\text{Outstanding this yr } (350) = ₹1,600$."
   },
   {
     "id": "wbaas-2019-prelims-q172",
@@ -3421,7 +3552,7 @@
       "C": "Book Building",
       "D": "Road Show"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3429,7 +3560,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Underwriting, Green Shoe Option, and Book Building are formal IPO pricing/issue mechanisms, whereas a Road Show is a pre-IPO marketing/promotional presentation."
   },
   {
     "id": "wbaas-2019-prelims-q173",
@@ -3447,7 +3579,7 @@
       "C": "the purchases are numerous.",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3455,7 +3587,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "The Simple Average Method for pricing material issues is suitable when lots cannot be easily identified, prices do not fluctuate widely, and purchases are numerous."
   },
   {
     "id": "wbaas-2019-prelims-q174",
@@ -3473,7 +3606,7 @@
       "C": "Process Costing and Operating Costing",
       "D": "Job Costing and Process Costing"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3481,7 +3614,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Hosiery Mills produce garments in standardized lots (Batch Costing), while Paper Mills involve continuous sequential manufacturing stages (Process Costing)."
   },
   {
     "id": "wbaas-2019-prelims-q175",
@@ -3499,7 +3633,7 @@
       "C": "never balanced.",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3507,7 +3641,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "The discount columns of a three-column cash book are merely memorandum columns and are never balanced; their totals are posted directly to Discount Allowed/Received A/cs."
   },
   {
     "id": "wbaas-2019-prelims-q176",
@@ -3525,7 +3660,7 @@
       "C": "Fair Value Method",
       "D": "Super Profit Method"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3533,7 +3668,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Super Profit Method is a method for valuing *Goodwill*, whereas Intrinsic Value, Yield, and Fair Value methods are used for valuing equity shares."
   },
   {
     "id": "wbaas-2019-prelims-q177",
@@ -3551,7 +3687,7 @@
       "C": "not transferred to realization A/c.",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3559,7 +3695,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "A loan from a partner's relative (e.g., spouse) is treated as an outside third-party liability and is transferred to the Realization Account on dissolution."
   },
   {
     "id": "wbaas-2019-prelims-q178",
@@ -3577,7 +3714,7 @@
       "C": "it is the combination of lower and upper price bands.",
       "D": "maximum price of the share."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3585,7 +3722,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "In a book-built IPO, the 'price band' is the range consisting of a lower floor price and an upper cap price within which investors can bid."
   },
   {
     "id": "wbaas-2019-prelims-q179",
@@ -3603,7 +3741,7 @@
       "C": "Both (A) and (B)",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3611,7 +3749,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Material Mix Variance $= (\\text{RSQ} - \\text{AQ}) \\times \\text{SR} = (\\text{RSQ} \\times \\text{SR}) - (\\text{AQ} \\times \\text{SR})$ (ignoring sign convention, both algebraic expressions in A and B are equivalent)."
   },
   {
     "id": "wbaas-2019-prelims-q180",
@@ -3629,7 +3768,7 @@
       "C": "20%",
       "D": "35%"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3637,7 +3776,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "$\\text{P/V Ratio} = 100\\% - \\text{Variable Cost Ratio} = 100\\% - 70\\% = 30\\%$."
   },
   {
     "id": "wbaas-2019-prelims-q181",
@@ -3655,7 +3795,7 @@
       "C": "Rs. 4",
       "D": "Rs. 4.5"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3663,7 +3803,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Total cost $= 1500 \\times 4 = ₹6,000$. Normal output $= 1500 - 20\\% = 1,200$ units. Cost per completed unit $= \\frac{6,000}{1,200} = ₹5$."
   },
   {
     "id": "wbaas-2019-prelims-q182",
@@ -3681,7 +3822,7 @@
       "C": "may have a debit balance or a credit balance.",
       "D": "can never have a debit balance."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3689,7 +3830,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under the fixed capital method, a partner's Current Account may show either a debit balance (overdrawn) or a credit balance."
   },
   {
     "id": "wbaas-2019-prelims-q183",
@@ -3707,7 +3849,7 @@
       "C": "old materials gradually become obsolete.",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3715,7 +3857,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "FIFO (First-In, First-Out) is suitable when materials are slow-moving or prone to obsolescence, and during deflation/falling prices."
   },
   {
     "id": "wbaas-2019-prelims-q184",
@@ -3733,7 +3876,7 @@
       "C": "Live-stock",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3741,7 +3884,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "The Revaluation Method of depreciation is commonly used for assets like Live-stock and Loose Tools whose lives cannot be easily predicted."
   },
   {
     "id": "wbaas-2019-prelims-q185",
@@ -3759,7 +3903,7 @@
       "C": "Reserve Capital",
       "D": "Contributory Capital"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3767,7 +3911,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Reserve Capital is the portion of uncalled capital that a company resolves to call up only in the event of winding up."
   },
   {
     "id": "wbaas-2019-prelims-q186",
@@ -3785,7 +3930,7 @@
       "C": "during inflation.",
       "D": "materials are slow moving."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3793,7 +3938,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "LIFO (Last-In, First-Out) charges recent higher prices to production during inflation, preventing overstatement of profits and reducing tax outflow."
   },
   {
     "id": "wbaas-2019-prelims-q187",
@@ -3811,7 +3957,7 @@
       "C": "Factory Overhead",
       "D": "Both (A) and (B)"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3819,7 +3965,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Prime Cost = Direct Material + Direct Labour (+ Direct Expenses); Conversion Cost = Direct Labour + Factory Overhead. Thus Direct Labour Costs are common to both."
   },
   {
     "id": "wbaas-2019-prelims-q188",
@@ -3837,7 +3984,7 @@
       "C": "Provision for discount on Debtors",
       "D": "Provision for Depreciation"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3845,7 +3992,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Provision for discount on creditors represents an anticipated gain (debit balance, violating conservatism), whereas the other three are credit-balance provisions for anticipated losses/expenses."
   },
   {
     "id": "wbaas-2019-prelims-q189",
@@ -3863,7 +4011,7 @@
       "C": "Partners' Current Account",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3871,7 +4019,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "On dissolution of a partnership, cash realized from an unrecorded asset is credited to the Realization Account."
   },
   {
     "id": "wbaas-2019-prelims-q190",
@@ -3889,7 +4038,7 @@
       "C": "Capital Receipts",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3897,7 +4046,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Life Membership Fees received by a non-profit organisation are non-recurring and treated as Capital Receipts (added to Capital Fund in the Balance Sheet)."
   },
   {
     "id": "wbaas-2019-prelims-q191",
@@ -3915,7 +4065,7 @@
       "C": "Rs. 25,000",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3923,7 +4073,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Profit of $33\\frac{1}{3}\\%$ on cost $= 25\\%$ on sales, so $\\text{COGS} = 80,000 \\times 75\\% = ₹60,000$. Closing Stock $= 20,000 + 50,000 + 5,000 - 60,000 = ₹15,000$."
   },
   {
     "id": "wbaas-2019-prelims-q192",
@@ -3941,7 +4092,7 @@
       "C": "Rs. 60,000",
       "D": "Rs. 75,000"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3949,7 +4100,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Total Variable Cost $= 60,000 + 30,000 + 10,000 = ₹1,00,000$. $\\text{P/V Ratio} = \\frac{2,00,000 - 1,00,000}{2,00,000} = 50\\%$. $\\text{BEP} = \\frac{30,000}{0.50} = ₹60,000$."
   },
   {
     "id": "wbaas-2019-prelims-q193",
@@ -3967,7 +4119,7 @@
       "C": "a book which is maintained by each account holder.",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3975,7 +4127,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "A Bank Pass Book (Bank Statement) is a copy of the customer's account as maintained in the bank's ledger."
   },
   {
     "id": "wbaas-2019-prelims-q194",
@@ -3993,7 +4146,7 @@
       "C": "3,000 units",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4001,7 +4154,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "SP/unit $= ₹3$, VC/unit $= ₹1.50$, Contribution/unit $= ₹1.50$. $\\text{BEP units} = \\frac{9,000}{1.50} = 6,000$. Margin of Safety $= 10,000 - 6,000 = 4,000$ units."
   },
   {
     "id": "wbaas-2019-prelims-q195",
@@ -4019,7 +4173,7 @@
       "C": "Capital of a business is equal to Assets.",
       "D": "Assets of a business are always equal to the total of Capital and Liabilities."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4027,7 +4181,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "The fundamental Accounting Equation signifies that Assets of a business are always equal to the total of Capital and Liabilities."
   },
   {
     "id": "wbaas-2019-prelims-q196",
@@ -4045,7 +4200,7 @@
       "C": "Rs. 1,50,000",
       "D": "Rs. 2,50,000"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4053,7 +4208,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "2016 Profit $= -10,000$; 2017 Profit $= +30,000$. $\\text{P/V Ratio} = \\frac{\\Delta \\text{Profit}}{\\Delta \\text{Sales}} = \\frac{40,000}{1,00,000} = 40\\%$. Fixed Cost $= 1,50,000(0.4) - 30,000 = 30,000$. Required Sales $= \\frac{30,000 + 50,000}{0.40} = ₹2,00,000$."
   },
   {
     "id": "wbaas-2019-prelims-q197",
@@ -4071,7 +4227,7 @@
       "C": "Dr. B and Cr. A with Rs. 5,000.",
       "D": "Dr. B and Cr. A with Rs. 500."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4079,7 +4235,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Old ratio 3:2 (6/10, 4/10); New ratio 1:1 (5/10, 5/10). A sacrifices 1/10, B gains 1/10. Adjustment $= \\frac{1}{10} \\times 50,000 = ₹5,000$: Dr. B (gaining) and Cr. A (sacrificing) with Rs. 5,000."
   },
   {
     "id": "wbaas-2019-prelims-q198",
@@ -4097,7 +4254,7 @@
       "C": "Total Cost.",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4105,7 +4262,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Cost of Sales = Cost of Goods Sold + Selling & Distribution Overhead = Total Cost = Selling Price $-$ Profit; hence All of the above."
   },
   {
     "id": "wbaas-2019-prelims-q199",
@@ -4123,7 +4281,7 @@
       "C": "companies.",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4131,7 +4289,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Preparing a Statement of Retained Earnings (or Statement of Changes in Equity / P&L Appropriation) is a standard accounting practice of companies."
   },
   {
     "id": "wbaas-2019-prelims-q200",
@@ -4149,7 +4308,7 @@
       "C": "At the end of the day the actual expenses reimbursed to the petty cashier.",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4157,7 +4316,8 @@
       "2019",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under the Imprest System of Petty Cash Book, a fixed sum (imprest amount) is given to the petty cashier at the beginning of a period and replenished periodically for actual expenses spent."
   },
   {
     "id": "wbaas-2018-prelims-q161",
@@ -4175,7 +4335,7 @@
       "C": "Financial Accountant",
       "D": "Both of (A) and (C)"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4183,7 +4343,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Special-purpose financial/internal reports tailored for managerial decision-making are prepared by the Management Accountant (financial accountants prepare general-purpose statements)."
   },
   {
     "id": "wbaas-2018-prelims-q162",
@@ -4201,7 +4362,7 @@
       "C": "Realisation",
       "D": "Matching"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4209,7 +4370,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Crediting closing stock in the Trading Account removes unsold inventory cost from current-period COGS so expenses match the revenue of the same period (Matching Concept)."
   },
   {
     "id": "wbaas-2018-prelims-q163",
@@ -4227,7 +4389,7 @@
       "C": "Matching",
       "D": "Conservatism"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4235,7 +4397,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "'Anticipate no profit and provide for all possible losses' is the core rule of the Convention of Conservatism (Prudence)."
   },
   {
     "id": "wbaas-2018-prelims-q164",
@@ -4253,7 +4416,7 @@
       "C": "revalued cost.",
       "D": "net-realisable cost."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4261,7 +4424,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under the Going Concern and Historical Cost concepts, depreciable fixed assets are shown in the Balance Sheet at their unexpired (unamortized) historical cost."
   },
   {
     "id": "wbaas-2018-prelims-q165",
@@ -4279,7 +4443,7 @@
       "C": "Cash, Bills Receivables, Debtors, Stock",
       "D": "Cash, Debtors, Bills Receivables, Stock"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4287,7 +4451,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Order of liquidity arranges assets from most liquid to least liquid: Cash, Bills Receivables, Debtors, Stock."
   },
   {
     "id": "wbaas-2018-prelims-q166",
@@ -4305,7 +4470,7 @@
       "C": "Fixed Assets minus Current Liabilities.",
       "D": "The total of Shareholders/Proprietors funds."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4313,7 +4478,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Net Worth of a company equals Total Assets minus Total Outside Liabilities, which is equal to the total of Shareholders'/Proprietors' funds."
   },
   {
     "id": "wbaas-2018-prelims-q167",
@@ -4331,7 +4497,7 @@
       "C": "All business expenses paid in cash.",
       "D": "All adjusting and rectification entries."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4339,7 +4505,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Journal Proper is used to record all opening, closing, adjusting, and rectification entries that do not belong in other subsidiary books."
   },
   {
     "id": "wbaas-2018-prelims-q168",
@@ -4357,7 +4524,7 @@
       "C": "Assets = Owner's Equity",
       "D": "Liabilities = Owner's Equity"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4365,7 +4532,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "The fundamental accounting equation is $\\text{Assets} = \\text{Liabilities} + \\text{Owner's Equity}$."
   },
   {
     "id": "wbaas-2018-prelims-q169",
@@ -4383,7 +4551,7 @@
       "C": "Cash sale of 300 wrongly entered in sales book.",
       "D": "Purchase Transaction entered in purchases return book."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4391,7 +4559,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Debiting Repairs A/c (revenue expense) instead of Furniture A/c (capital asset) violates the distinction between capital and revenue expenditure—an Error of Principle."
   },
   {
     "id": "wbaas-2018-prelims-q170",
@@ -4409,7 +4578,7 @@
       "C": "Omission",
       "D": "Compensatory"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4417,7 +4586,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Failing to record a transaction completely in the books of account is an Error of Omission."
   },
   {
     "id": "wbaas-2018-prelims-q171",
@@ -4435,7 +4605,7 @@
       "C": "perpetual inventory.",
       "D": "scientific inventory."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4443,7 +4613,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Perpetual inventory is the continuous ascertainment of stock balances directly from accounting/stores records after every receipt and issue."
   },
   {
     "id": "wbaas-2018-prelims-q172",
@@ -4461,7 +4632,7 @@
       "C": "capital expenditure.",
       "D": "deferred capital expenditure."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4469,7 +4640,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Amount paid for acquiring goodwill (an intangible fixed asset providing long-term benefit) is a Capital Expenditure."
   },
   {
     "id": "wbaas-2018-prelims-q173",
@@ -4487,7 +4659,7 @@
       "C": "Rs. 1,400",
       "D": "Rs. 1,500"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4495,7 +4667,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Purchases $= \\text{Payment } (1400) + \\text{Closing Creditors } (200) - \\text{Opening Creditors } (300) = ₹1,300$. Stationery consumed $= \\text{Opening Stock } (300) + 1,300 - \\text{Closing Stock } (200) = ₹1,400$."
   },
   {
     "id": "wbaas-2018-prelims-q174",
@@ -4513,7 +4686,7 @@
       "C": "Creditors and Debtors",
       "D": "Bailor and Bailee"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4521,7 +4694,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "In a consignment business, the consignor sends goods to be sold on their behalf by the consignee, establishing a Principal and Agent relationship."
   },
   {
     "id": "wbaas-2018-prelims-q175",
@@ -4539,7 +4713,7 @@
       "C": "the net sales effected by consignee.",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4547,7 +4721,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "'Account Sales' is a periodic statement sent by the consignee to the consignor detailing gross sales, expenses, commission, advances, and the net amount due to the consignor."
   },
   {
     "id": "wbaas-2018-prelims-q176",
@@ -4565,7 +4740,7 @@
       "C": "it is imaginary.",
       "D": "of the scope for manipulation."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4573,7 +4748,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under the Realisation Concept, unrealized appreciation in the market value of fixed assets is ignored in income measurement because it is not yet realised."
   },
   {
     "id": "wbaas-2018-prelims-q177",
@@ -4591,7 +4767,7 @@
       "C": "Loose tools",
       "D": "Land"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4599,7 +4775,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Freehold Land has an indefinite useful life and does not depreciate, so it does not require a provision for depreciation."
   },
   {
     "id": "wbaas-2018-prelims-q178",
@@ -4617,7 +4794,7 @@
       "C": "Revenue Reserve",
       "D": "Statutory Reserve"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4625,7 +4802,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Profits earned prior to the incorporation of a company are capital profits and are transferred to Capital Reserve."
   },
   {
     "id": "wbaas-2018-prelims-q179",
@@ -4643,7 +4821,7 @@
       "C": "Rs. 36,000",
       "D": "Rs. 40,000"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4651,7 +4829,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "GP of 50% on cost $= \\frac{1}{3}$ on sales $\\implies \\text{COGS} = 1,20,000 \\times \\frac{2}{3} = ₹80,000$. Closing stock on date of fire $= 13,500 + 82,500 - 80,000 = ₹16,000$. Stock destroyed $= 16,000 - 1,260 = ₹14,740$."
   },
   {
     "id": "wbaas-2018-prelims-q180",
@@ -4669,7 +4848,7 @@
       "C": "Workers",
       "D": "Tax authorities"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4677,7 +4856,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "The Average Clause in an insurance policy protects the Insurer against under-insurance by restricting the claim proportionately."
   },
   {
     "id": "wbaas-2018-prelims-q181",
@@ -4695,7 +4875,7 @@
       "C": "Either (A) or (B)",
       "D": "General Profit and Loss Account"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4703,7 +4883,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Unrealised profit on inter-departmental stock transfers (stock reserve) is charged to the General Profit and Loss Account of the enterprise."
   },
   {
     "id": "wbaas-2018-prelims-q182",
@@ -4721,7 +4902,7 @@
       "C": "a fair proportion of factory overheads.",
       "D": "a fair proportion of selling and administrative overheads."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4729,7 +4910,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under AS-2, cost of inventory includes purchase costs (duties/transport) AND a systematic allocation of production/factory overheads (excluding selling & admin overheads). All of A, B, C are included, with C being the key costing/AS-2 distinction vs D."
   },
   {
     "id": "wbaas-2018-prelims-q183",
@@ -4747,7 +4929,7 @@
       "C": "Optimum investment.",
       "D": "Stricter control on high value items."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4755,7 +4937,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "ABC analysis aims to improve inventory efficiency and increase (not lower) stock turnover while reducing carrying costs and tightening control on high-value 'A' items."
   },
   {
     "id": "wbaas-2018-prelims-q184",
@@ -4773,7 +4956,7 @@
       "C": "Rs. 3.20",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4781,7 +4964,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Time saved $= 10 - 8 = 2$ hours. Under the standard Halsey Plan (50% bonus), Bonus $= 50\\% \\times 2 \\times ₹2 = ₹2.00$ (under Rowan Plan it would be $\\frac{2}{10} \\times 8 \\times 2 = ₹3.20$)."
   },
   {
     "id": "wbaas-2018-prelims-q185",
@@ -4799,7 +4983,7 @@
       "C": "Attendance bonus",
       "D": "Employer's contribution to P.F."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4807,7 +4991,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Production bonus is directly tied to a worker's output/effort, so it is a direct wage incentive rather than a fringe benefit."
   },
   {
     "id": "wbaas-2018-prelims-q186",
@@ -4825,7 +5010,7 @@
       "C": "Choi and Muller",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4833,7 +5018,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Activity-Based Costing (ABC) was developed and popularized by Robert S. Kaplan and Robin Cooper in 1987."
   },
   {
     "id": "wbaas-2018-prelims-q187",
@@ -4851,7 +5037,7 @@
       "C": "a part of abnormal loss and hence excluded from cost.",
       "D": "transferred to the next period."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4859,7 +5045,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Material lost in stores due to fire is an unexpected, avoidable loss—treated as an abnormal loss and excluded from cost (charged to Costing P&L)."
   },
   {
     "id": "wbaas-2018-prelims-q188",
@@ -4877,7 +5064,7 @@
       "C": "items included in one set of accounts but not in the other.",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4885,7 +5072,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Reconciliation between cost and financial accounts is required due to different stock valuation bases, under/over-absorption of overheads, and purely financial/costing items."
   },
   {
     "id": "wbaas-2018-prelims-q189",
@@ -4903,7 +5091,7 @@
       "C": "Rs. 25,200",
       "D": "Rs. 25,800"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4911,7 +5099,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Cost of certified work $= 1,24,500 - 4,500 = ₹1,20,000$. Notional Profit $= 1,59,000 - 1,20,000 = ₹39,000$. With 10% retention (90% cash received), Profit to P&L $= \\frac{2}{3} \\times 39,000 \\times 90\\% = ₹23,400$."
   },
   {
     "id": "wbaas-2018-prelims-q190",
@@ -4929,7 +5118,7 @@
       "C": "Automobile repair shop",
       "D": "Newspaper publisher"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4937,7 +5126,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Newspaper publishing produces mass, continuous, homogeneous units through standardized sequential stages, making Process Costing applicable (the others use contract/job costing)."
   },
   {
     "id": "wbaas-2018-prelims-q191",
@@ -4955,7 +5145,7 @@
       "C": "have relatively minor sales value.",
       "D": "require processing beyond the split-off point."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4963,7 +5153,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Unlike joint products, by-products emerge incidentally from the same process and have relatively minor sales value."
   },
   {
     "id": "wbaas-2018-prelims-q192",
@@ -4981,7 +5172,7 @@
       "C": "Hospital",
       "D": "Canteen"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4989,7 +5180,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Service (Operating) costing applies to service industries like transport, hospitals, and canteens—not to an Assembly shop (which uses batch/job/process manufacturing costing)."
   },
   {
     "id": "wbaas-2018-prelims-q193",
@@ -5007,7 +5199,7 @@
       "C": "total contribution equals total overheads.",
       "D": "total variable costs equals total revenue."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5015,7 +5207,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "At the Break-Even Point (zero profit, zero loss), Total Contribution equals Total Fixed Costs."
   },
   {
     "id": "wbaas-2018-prelims-q194",
@@ -5033,7 +5226,7 @@
       "C": "impact of shutdown on other products, if any.",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5041,7 +5234,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "A shutdown decision must evaluate lost contribution, avoidable/identifiable fixed costs, and any spillover impact on other products—All of the above."
   },
   {
     "id": "wbaas-2018-prelims-q195",
@@ -5059,7 +5253,7 @@
       "C": "a factor which limits the activities of an undertaking.",
       "D": "a factor controllable by the manager of the budget centre."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5067,7 +5261,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "A principal budget factor (key/limiting factor) is the constraint that limits the volume of activities of an undertaking (e.g., sales demand, machine hours, raw material)."
   },
   {
     "id": "wbaas-2018-prelims-q196",
@@ -5085,7 +5280,7 @@
       "C": "75000",
       "D": "80000"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5093,7 +5288,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Budgeted Production $= \\text{Budgeted Sales } (72,000) + \\text{Closing Stock } (8,000) - \\text{Opening Stock } (5,000) = 75,000$ units."
   },
   {
     "id": "wbaas-2018-prelims-q197",
@@ -5111,7 +5307,7 @@
       "C": "current standard",
       "D": "basic standard"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5119,7 +5315,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "An Ideal Standard is a theoretical benchmark attainable only under the most favourable, perfect operating conditions with zero wastage or downtime."
   },
   {
     "id": "wbaas-2018-prelims-q198",
@@ -5137,7 +5334,7 @@
       "C": "(i) and (iii) only",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5145,7 +5342,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Job costing applies to customized, customer-driven products (ii) typically completed within a single accounting period (iii)—NOT homogeneous mass products (i). Hence (ii) and (iii) only."
   },
   {
     "id": "wbaas-2018-prelims-q199",
@@ -5163,7 +5361,7 @@
       "C": "Insurance of building -> Area occupied.",
       "D": "Time keeping -> Number of employees."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5171,7 +5369,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Supervision cost is allocated based on the *number of workers/employees* or time spent—not on the value of material consumed."
   },
   {
     "id": "wbaas-2018-prelims-q200",
@@ -5189,7 +5388,7 @@
       "C": "Ageing labour force",
       "D": "Damage to machine"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5197,7 +5396,8 @@
       "2018",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Training, recruiting, and machine damage by new hires are direct costs of labour turnover, whereas an 'Ageing labour force' is not a cost implication of labour turnover."
   },
   {
     "id": "wbaas-2017-prelims-q071",
@@ -5215,7 +5415,7 @@
       "C": "Transaction",
       "D": "Ledger Posting"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5223,7 +5423,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "The process of transferring journal/day-book entries into their respective ledger accounts is called Ledger Posting."
   },
   {
     "id": "wbaas-2017-prelims-q072",
@@ -5241,7 +5442,7 @@
       "C": "Suppliers Account and Purchase Account",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5249,7 +5450,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Overcasting (totalling error) in the Purchases Journal affects only the total posted to the Purchase Account—individual Suppliers' Accounts are posted line-by-line and remain unaffected."
   },
   {
     "id": "wbaas-2017-prelims-q073",
@@ -5267,7 +5469,7 @@
       "C": "Purchase A/c and Suppliers A/c",
       "D": "Cash A/c"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5275,7 +5477,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Complete omission of a credit purchase affects both the Purchase A/c (understated) and the Supplier's A/c (understated)."
   },
   {
     "id": "wbaas-2017-prelims-q074",
@@ -5293,7 +5496,7 @@
       "C": "Cash and Gagan's Account",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5301,7 +5504,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Cash A/c is properly credited from the Cash Book; posting to the wrong side of Gagan's account is a one-sided ledger posting error affecting only Gagan's Account."
   },
   {
     "id": "wbaas-2017-prelims-q075",
@@ -5319,7 +5523,7 @@
       "C": "Revenue Receipts",
       "D": "Capital Receipts"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5327,7 +5531,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "A donation received for a specific purpose (e.g., building fund) is a Capital Receipt (and shown as a specific fund/liability on the Balance Sheet)."
   },
   {
     "id": "wbaas-2017-prelims-q076",
@@ -5345,7 +5550,7 @@
       "C": "Rs. 10,000",
       "D": "Rs. 1,00,000"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5353,7 +5558,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Preliminary expenses written off is a non-fund/non-cash charge added back to Net Profit: $\\text{Funds from Operations} = 90,000 + 10,000 = ₹1,00,000$."
   },
   {
     "id": "wbaas-2017-prelims-q077",
@@ -5371,7 +5577,7 @@
       "C": "Stock",
       "D": "Prepaid Insurance"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5379,7 +5585,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Long-term Loan is a non-current liability, whereas Debtors, Stock, and Prepaid Insurance are Current Assets."
   },
   {
     "id": "wbaas-2017-prelims-q078",
@@ -5397,7 +5604,7 @@
       "C": "Deferred Revenue Expenditure",
       "D": "Contingent Expenditure"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5405,7 +5612,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Heavy advertising expenditure whose benefit extends over multiple accounting years (3 years) is treated as Deferred Revenue Expenditure."
   },
   {
     "id": "wbaas-2017-prelims-q079",
@@ -5423,7 +5631,7 @@
       "C": "1 : 3",
       "D": "3 : 9"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5431,7 +5639,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Old shares: $X = \\frac{4}{7} = \\frac{8}{14}, Y = \\frac{3}{7} = \\frac{6}{14}$. New shares: $X = \\frac{7}{14}, Y = \\frac{4}{14}$. Sacrifices: $X = \\frac{1}{14}, Y = \\frac{2}{14} \\implies 1 : 2$."
   },
   {
     "id": "wbaas-2017-prelims-q080",
@@ -5449,7 +5658,7 @@
       "C": "Current Asset / Current Liability",
       "D": "Net Profit / Net Sales"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5457,7 +5666,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Debt-Equity Ratio $= \\frac{\\text{Long Term Debt}}{\\text{Equity Capital (Shareholders' Funds)}}$."
   },
   {
     "id": "wbaas-2017-prelims-q081",
@@ -5475,7 +5685,7 @@
       "C": "Machinery A/c",
       "D": "Profit and Loss A/c"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5483,7 +5693,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Wages paid for erecting/installing new machinery are capital expenditure and must be debited to Machinery A/c."
   },
   {
     "id": "wbaas-2017-prelims-q082",
@@ -5501,7 +5712,7 @@
       "C": "Turnover Ratio",
       "D": "Operating Ratio"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5509,7 +5720,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Gross Profit Ratio ($\\frac{\\text{GP}}{\\text{Net Sales}} \\times 100$) is a Profitability Ratio."
   },
   {
     "id": "wbaas-2017-prelims-q084",
@@ -5527,7 +5739,7 @@
       "C": "Non-operating Expenses",
       "D": "Current Assets"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5535,7 +5747,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Dividends declared are an appropriation of net profit and are shown in the Profit and Loss Appropriation Account."
   },
   {
     "id": "wbaas-2017-prelims-q085",
@@ -5553,7 +5766,7 @@
       "C": "no effect on Current Ratio",
       "D": "increase Debtors Turnover"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5561,7 +5774,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Collecting cash from debtors decreases Debtors and increases Cash by the exact same amount—leaving total Current Assets and the Current Ratio unchanged."
   },
   {
     "id": "wbaas-2017-prelims-q088",
@@ -5579,7 +5793,7 @@
       "C": "1 : 1",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5587,7 +5801,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "The standard/ideal benchmark for the Acid Test (Quick) Ratio is $1 : 1$."
   },
   {
     "id": "wbaas-2017-prelims-q106",
@@ -5605,7 +5820,7 @@
       "C": "Reserve A/c",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5613,7 +5828,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "In the direct adjusting entry for depreciation, Depreciation A/c is debited and the respective Asset A/c is credited."
   },
   {
     "id": "wbaas-2017-prelims-q107",
@@ -5631,7 +5847,7 @@
       "C": "Cost or Market Value, whichever is lower",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5639,7 +5855,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under AS-2 and the convention of conservatism, closing stock is valued at Cost Price or Net Realizable (Market) Value, whichever is lower."
   },
   {
     "id": "wbaas-2017-prelims-q108",
@@ -5657,7 +5874,7 @@
       "C": "Intangible Assets",
       "D": "Investments"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5665,7 +5882,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Assets that are expected to be converted into cash or consumed within one year (or one operating cycle) are Current Assets."
   },
   {
     "id": "wbaas-2017-prelims-q109",
@@ -5683,7 +5901,7 @@
       "C": "Intangible Assets",
       "D": "Investments"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5691,7 +5909,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Patents, Copyrights, and Trademarks lack physical substance and are classified as Intangible Assets."
   },
   {
     "id": "wbaas-2017-prelims-q110",
@@ -5709,7 +5928,7 @@
       "C": "Nominal A/c's",
       "D": "Suspense A/c's"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5717,7 +5936,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Nominal Accounts record all expenses, losses, incomes, and gains (Rule: Debit all expenses/losses, Credit all incomes/gains)."
   },
   {
     "id": "wbaas-2017-prelims-q111",
@@ -5735,7 +5955,7 @@
       "C": "4 times",
       "D": "$1\\frac{1}{2}$ times"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5743,7 +5963,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under Section 59 of the Factories Act, 1948, overtime wages are normally paid at twice (2 times) the ordinary rate of wages."
   },
   {
     "id": "wbaas-2017-prelims-q112",
@@ -5761,7 +5982,7 @@
       "C": "Semi-variable",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5769,7 +5990,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Consumable stores (lubricants, cotton waste, small supplies) vary directly with production volume and are treated as Variable expenses."
   },
   {
     "id": "wbaas-2017-prelims-q113",
@@ -5787,7 +6009,7 @@
       "C": "fixed for any level of output",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5795,7 +6017,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Variable overhead changes in total in direct proportion to output, which means it remains fixed (constant) per unit."
   },
   {
     "id": "wbaas-2017-prelims-q114",
@@ -5813,7 +6036,7 @@
       "C": "Overtime wages",
       "D": "Car facilities"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5821,7 +6044,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Overtime wages are paid directly for extra hours worked, whereas recreational facilities, subsidised food, and car facilities are Fringe Benefits."
   },
   {
     "id": "wbaas-2017-prelims-q116",
@@ -5839,7 +6063,7 @@
       "C": "Increase Market",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5847,7 +6071,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Profit can be increased by raising the selling price, reducing costs, or expanding sales volume/market share—All of the above."
   },
   {
     "id": "wbaas-2017-prelims-q119",
@@ -5865,7 +6090,7 @@
       "C": "Vouching",
       "D": "Integrated Accounts"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5873,7 +6098,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "When separate Cost and Financial Books are maintained (non-integrated system), their profit figures often differ, giving rise to the need for Reconciliation."
   },
   {
     "id": "wbaas-2017-prelims-q121",
@@ -5891,7 +6117,7 @@
       "C": "Prime Cost",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5899,7 +6125,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "In a Cost Sheet, Raw Materials consumed are the primary component of Prime Cost (Direct Material + Direct Labour + Direct Expenses)."
   },
   {
     "id": "wbaas-2017-prelims-q122",
@@ -5917,7 +6144,7 @@
       "C": "Marginal Cost",
       "D": "Differential Cost"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5925,7 +6152,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Marginal Cost (and incremental/differential cost) is the key decision-making tool for 'make or buy' decisions; Marginal Costing is the standard textbook answer here."
   },
   {
     "id": "wbaas-2017-prelims-q123",
@@ -5943,7 +6171,7 @@
       "C": "Over Absorption",
       "D": "Perfect Absorption"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5951,7 +6179,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "When actual overheads incurred are less than the overheads absorbed/recovered into production, the excess is called Over-Absorption."
   },
   {
     "id": "wbaas-2017-prelims-q124",
@@ -5969,7 +6198,7 @@
       "C": "may come under both",
       "D": "does not find its place in cost sheet"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5977,7 +6206,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Bad debts are purely financial losses and do not find a place in the Cost Sheet (excluded from cost accounts)."
   },
   {
     "id": "wbaas-2017-prelims-q127",
@@ -5995,7 +6225,7 @@
       "C": "Rowan Plan",
       "D": "Halsey-Weir Plan"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6003,7 +6233,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Straight time rate plan pays a fixed hourly/daily wage with no efficiency bonus, unlike Halsey, Rowan, and Halsey-Weir premium bonus plans."
   },
   {
     "id": "wbaas-2017-prelims-q128",
@@ -6021,7 +6252,7 @@
       "C": "Both (A) and (B)",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6029,7 +6260,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Lunch breaks and routine rest intervals are unavoidable, expected parts of the workday and are classified as normal idle time."
   },
   {
     "id": "wbaas-2017-prelims-q130",
@@ -6047,7 +6279,7 @@
       "C": "Overtime",
       "D": "Time Management"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6055,7 +6287,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Time Keeping is the recording of workers' arrival and departure times at the factory gate (Time Booking records time spent on specific jobs)."
   },
   {
     "id": "wbaas-2017-prelims-q131",
@@ -6073,7 +6306,7 @@
       "C": "Overhead A/c",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6081,7 +6314,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Overtime premium paid due to abnormal reasons (e.g., floods, fire, breakdowns) is excluded from product cost and transferred to Costing P/L A/c."
   },
   {
     "id": "wbaas-2017-prelims-q134",
@@ -6099,7 +6333,7 @@
       "C": "Both (A) and (B)",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6107,7 +6341,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Discount on Issue of Debentures is a purely financial charge shown in financial accounts and excluded from cost accounts."
   },
   {
     "id": "wbaas-2017-prelims-q135",
@@ -6125,7 +6360,7 @@
       "C": "Rs. 1,70,000",
       "D": "Rs. 1,60,000"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6133,7 +6368,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "$\\text{Raw Material Consumed} = \\text{Opening} + \\text{Purchases} - \\text{Closing} \\implies 2,00,000 = 10,000 + \\text{Purchases} - 20,000 \\implies \\text{Purchases} = ₹2,10,000$."
   },
   {
     "id": "wbaas-2017-prelims-q136",
@@ -6151,7 +6387,7 @@
       "C": "Rs. 90",
       "D": "Rs. 95"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6159,7 +6395,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under Halsey System: $\\text{Total Wages} = (T \\times R) + 50\\%(S - T)R = (8 \\times 10) + 0.5(10 - 8)(10) = 80 + 10 = ₹90$."
   },
   {
     "id": "wbaas-2017-prelims-q137",
@@ -6177,7 +6414,7 @@
       "C": "Salary Expenses",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6185,7 +6422,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Factory Expenses, Administration Expenses, and indirect Salary Expenses are all classified as Overhead Expenses."
   },
   {
     "id": "wbaas-2017-prelims-q139",
@@ -6203,7 +6441,7 @@
       "C": "Reconciliation statement",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6211,7 +6449,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "The total cost and profit for manufacturing a product are ascertained by preparing a **Cost Sheet** (or Statement of Cost), so 'None of the above'."
   },
   {
     "id": "wbaas-2017-prelims-q140",
@@ -6229,7 +6468,7 @@
       "C": "Prime Cost + Factory Expenses",
       "D": "Work Cost - Factory Expenses"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6237,7 +6476,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Factory Cost (Works Cost) = Prime Cost + Factory Overheads (Factory Expenses)."
   },
   {
     "id": "wbaas-2015-prelims-q035",
@@ -6255,7 +6495,7 @@
       "C": "should be treated in the Trading A/c",
       "D": "should be treated in the balance sheet"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6263,7 +6503,8 @@
       "2015",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under AS-29, a contingent asset should NOT be recognized in financial statements since this may result in the recognition of income that may never be realized."
   },
   {
     "id": "wbaas-2015-prelims-q036",
@@ -6281,7 +6522,7 @@
       "C": "treat it partially",
       "D": "provide for that loss when it actually occurs"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6289,7 +6530,8 @@
       "2015",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under the prudence/conservatism principle and AS-29, if a present obligation/contingency is probable to result in a loss, a provision should be made in the financial statements."
   },
   {
     "id": "wbaas-2015-prelims-q076",
@@ -6307,7 +6549,7 @@
       "C": "Auditors",
       "D": "Directors"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6315,7 +6557,8 @@
       "2015",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "When several assets are purchased together for a lump-sum consolidated price, the consideration is apportioned among individual assets based on a fair valuation determined by competent valuers."
   },
   {
     "id": "wbaas-2015-prelims-q086",
@@ -6333,7 +6576,7 @@
       "C": "2",
       "D": "1"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6341,7 +6584,8 @@
       "2015",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Accounting Standard 10 (AS-10) deals with Accounting for Fixed Assets (Property, Plant and Equipment)."
   },
   {
     "id": "wbaas-2015-prelims-q092",
@@ -6359,7 +6603,7 @@
       "C": "royalty",
       "D": "sales tax"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6367,7 +6611,8 @@
       "2015",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under AS-9 (Revenue Recognition), indirect taxes such as sales tax/VAT collected on behalf of the government are excluded from the definition of revenue."
   },
   {
     "id": "wbaas-2015-prelims-q101",
@@ -6385,7 +6630,7 @@
       "C": "income from other sources",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6393,7 +6638,8 @@
       "2015",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under Section 32(2) of the Income Tax Act, 1961, unabsorbed depreciation can be set off against income under any head of income (other than Salaries) in the current or subsequent assessment years."
   },
   {
     "id": "wbaas-2015-prelims-q120",
@@ -6411,7 +6657,7 @@
       "C": "margin of safety",
       "D": "PVR"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6419,7 +6665,8 @@
       "2015",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Since $\\text{Sales} - \\text{Variable Cost} = \\text{Contribution}$, subtracting Fixed Cost from Contribution yields Operating Profit (EBIT)."
   },
   {
     "id": "wbaas-2015-prelims-q136",
@@ -6437,7 +6684,7 @@
       "C": "partial",
       "D": "zero"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6445,7 +6692,8 @@
       "2015",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "At the Break-Even Point, Total Revenue equals Total Cost, so both Profit and Loss are zero."
   },
   {
     "id": "wbaas-2015-prelims-q142",
@@ -6463,7 +6711,7 @@
       "C": "profit remains constant",
       "D": "total contribution remains constant"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6471,7 +6719,8 @@
       "2015",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "In a linear total cost function $TC = FC + v \\cdot Q$, total fixed costs ($FC$) remain constant across the relevant range of output."
   },
   {
     "id": "wbaas-2015-prelims-q150",
@@ -6489,7 +6738,7 @@
       "C": "Profit",
       "D": "Contribution"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6497,7 +6746,8 @@
       "2015",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Margin of Safety is the excess of actual or budgeted sales over Break-Even Sales."
   },
   {
     "id": "wbaas-2015-prelims-q153",
@@ -6515,7 +6765,7 @@
       "C": "Appreciation",
       "D": "Carry forward"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6523,7 +6773,8 @@
       "2015",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "The systematic allocation/writing off of the depreciable cost of an intangible asset over its useful life is called Amortization."
   },
   {
     "id": "wbaas-2015-prelims-q167",
@@ -6541,7 +6792,7 @@
       "C": "margin of safety",
       "D": "degree of operating leverage"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6549,7 +6800,8 @@
       "2015",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Degree of Operating Leverage ($\\text{DOL}$) $= \\frac{\\text{Contribution Margin}}{\\text{Operating Profit (EBIT)}}$."
   },
   {
     "id": "wbaas-2015-prelims-q181",
@@ -6567,7 +6819,7 @@
       "C": "Cost of retained earnings",
       "D": "Floatation cost"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6575,7 +6827,8 @@
       "2015",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Issuing new equity shares incurs underwriting/issuance expenses, so Cost of External Equity = Cost of Retained Earnings + Floatation Cost."
   },
   {
     "id": "wbaas-2015-prelims-q188",
@@ -6593,7 +6846,7 @@
       "C": "greater than cost of debt",
       "D": "equal to cost of retained earnings"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6601,7 +6854,8 @@
       "2015",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under David Durand's Net Income (NI) Approach to capital structure, the cost of equity ($k_e$) is assumed constant and strictly greater than the cost of debt ($k_d$)."
   },
   {
     "id": "wbaas-2015-prelims-q197",
@@ -6619,7 +6873,7 @@
       "C": "Materiality",
       "D": "Cost concept"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6627,7 +6881,8 @@
       "2015",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Cost Concept (Historical Cost) is a fundamental accounting *concept/principle*, whereas Conservatism, Consistency, and Materiality are accounting *conventions*."
   },
   {
     "id": "wbaas-2015-prelims-q198",
@@ -6645,7 +6900,7 @@
       "C": "Profit & Loss Appropriation Account",
       "D": "Trading Account"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6653,7 +6908,8 @@
       "2015",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "An unexplained difference in the Trial Balance is temporarily placed in a Suspense Account until the underlying errors are located and rectified."
   },
   {
     "id": "wbaas-2011-prelims-q036",
@@ -6671,7 +6927,7 @@
       "C": "Material mix variance",
       "D": "Material wastage variance"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6679,7 +6935,8 @@
       "2011",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Material Cost Variance = Material Price Variance + Material Usage (Quantity) Variance."
   },
   {
     "id": "wbaas-2011-prelims-q037",
@@ -6697,7 +6954,7 @@
       "C": "Total cost line and sales line",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6705,7 +6962,8 @@
       "2011",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "In a break-even chart, the Angle of Incidence is the angle formed at the intersection of the Total Cost line and the Total Sales line."
   },
   {
     "id": "wbaas-2011-prelims-q038",
@@ -6723,7 +6981,7 @@
       "C": "21 days",
       "D": "30 days"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6731,7 +6989,8 @@
       "2011",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under the Companies Act, the Statutory Report had to be forwarded to every member at least 21 days before the statutory meeting."
   },
   {
     "id": "wbaas-2011-prelims-q077",
@@ -6749,7 +7008,7 @@
       "C": "Simple Average",
       "D": "Weighted Average"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6757,7 +7016,8 @@
       "2011",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "During periods of rising raw material prices, FIFO values closing inventory at the most recent (highest) purchase prices (while LIFO charges issues at latest prices; FIFO is the standard textbook key here)."
   },
   {
     "id": "wbaas-2011-prelims-q082",
@@ -6775,7 +7035,7 @@
       "C": "F. W. Taylor",
       "D": "Emerson"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6783,7 +7043,8 @@
       "2011",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "F. W. Taylor (the father of Scientific Management) first introduced the Differential Piece-Rate Wage System."
   },
   {
     "id": "wbaas-2011-prelims-q087",
@@ -6801,7 +7062,7 @@
       "C": "33%",
       "D": "50%"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6809,7 +7070,8 @@
       "2011",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under the standard Halsey Premium Bonus Plan, the worker receives a bonus equal to 50% of the time saved multiplied by the hourly rate."
   },
   {
     "id": "wbaas-2011-prelims-q093",
@@ -6827,7 +7089,7 @@
       "C": "Actual absorption of overhead",
       "D": "Abnormal absorption of overhead"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6835,7 +7097,8 @@
       "2011",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "When actual overhead incurred exceeds predetermined (absorbed) overhead, the unabsorbed balance is known as Underabsorption of overhead."
   },
   {
     "id": "wbaas-2011-prelims-q101",
@@ -6853,7 +7116,7 @@
       "C": "Sales - Variable Cost",
       "D": "Turnover"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6861,7 +7124,8 @@
       "2011",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "In marginal costing, Contribution = Sales $-$ Variable Cost."
   },
   {
     "id": "wbaas-2011-prelims-q102",
@@ -6879,7 +7143,7 @@
       "C": "an Artificial Juridical person",
       "D": "a firm"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6887,7 +7151,8 @@
       "2011",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under Section 2(31) of the Income Tax Act, 1961, a members' club is assessed as an Association of Persons (AOP)."
   },
   {
     "id": "wbaas-2011-prelims-q115",
@@ -6905,7 +7170,7 @@
       "C": "Zero Base Budget",
       "D": "Master Budget"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6913,7 +7178,8 @@
       "2011",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "A Master Budget is the comprehensive summary budget prepared by coordinating and consolidating all individual functional budgets."
   },
   {
     "id": "wbaas-2011-prelims-q121",
@@ -6931,7 +7197,7 @@
       "C": "Charging lower depreciation on fixed assets",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6939,7 +7205,8 @@
       "2011",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Charging capital expenditure as revenue expenditure understates net profit and asset values, thereby creating a hidden or Secret Reserve (options A and C inflate profit)."
   },
   {
     "id": "wbaas-2011-prelims-q154",
@@ -6957,7 +7224,7 @@
       "C": "F. W. Taylor",
       "D": "Lawrence Appley"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6965,7 +7232,8 @@
       "2011",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Management thinker Lawrence Appley famously defined management as 'the art of getting things done through other people'."
   },
   {
     "id": "wbaas-2011-prelims-q163",
@@ -6983,7 +7251,7 @@
       "C": "Bill discounting entries",
       "D": "Adjustment entries"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -6991,7 +7259,8 @@
       "2011",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Bill discounting involves cash/bank receipt and is recorded in the Cash Book (not in the Journal Proper)."
   },
   {
     "id": "wbaas-2011-prelims-q168",
@@ -7009,7 +7278,7 @@
       "C": "Seller to Sales Tax Department",
       "D": "Consignor to Consignee"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7017,7 +7286,8 @@
       "2011",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "In consignment accounting, a 'proforma invoice' is sent by the Consignor to the Consignee detailing the quantity and minimum selling price of goods dispatched."
   },
   {
     "id": "wbaas-2011-prelims-q176",
@@ -7035,7 +7305,7 @@
       "C": "Endorsee",
       "D": "Bank"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7043,7 +7313,8 @@
       "2011",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "When a bill of exchange is dishonoured, noting charges paid by the holder to the Notary Public are recoverable from and ultimately borne by the Drawee (acceptor)."
   },
   {
     "id": "wbaas-2011-prelims-q182",
@@ -7061,7 +7332,7 @@
       "C": "Profit and Loss Account",
       "D": "Capital redemption reserve account"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7069,7 +7340,8 @@
       "2011",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Profit on the re-issue of forfeited shares is a capital profit and is transferred to Capital Reserve."
   },
   {
     "id": "wbaas-2011-prelims-q189",
@@ -7087,7 +7359,7 @@
       "C": "Entertainment allowance",
       "D": "House Rent allowance"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7095,7 +7367,8 @@
       "2011",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Section 10(13A) read with Rule 2A of the Income Tax Act, 1961 governs tax exemption for House Rent Allowance (HRA)."
   },
   {
     "id": "wbaas-2011-prelims-q193",
@@ -7113,7 +7386,7 @@
       "C": "80C",
       "D": "80U"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7121,7 +7394,8 @@
       "2011",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under Section 80U of the Income Tax Act, 1961, a resident individual suffering from a disability is allowed a flat deduction (Section 80DD is for maintenance of a disabled dependent)."
   },
   {
     "id": "wbaas-2011-prelims-q198",
@@ -7139,7 +7413,7 @@
       "C": "Uncalled capital",
       "D": "Secret capital"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7147,7 +7421,8 @@
       "2011",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Reserve Capital is the part of uncalled share capital that a company resolves not to call up except in the event of its winding up."
   },
   {
     "id": "wbaas-2011-prelims-q199",
@@ -7165,7 +7440,7 @@
       "C": "When the business is completed before time",
       "D": "In all of the above situations"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -7173,6 +7448,7 @@
       "2011",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "A chairperson may validly adjourn a meeting when there is lack of quorum, disorder/chaos preventing business, or when the agenda is completed—In all of the above situations."
   }
 ]

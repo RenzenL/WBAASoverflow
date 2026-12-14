@@ -1,0 +1,5402 @@
+[
+  {
+    "id": "wbaas-2018-prelims-q001",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 1,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Insert the correct preposition: I am sitting ___ a public examination.",
+    "options": {
+      "A": "in",
+      "B": "for",
+      "C": "on",
+      "D": "upon"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "The standard British/Indian English idiom is 'sit for an examination' (meaning to appear in/take an exam)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q002",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 2,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Insert the correct preposition: You can call me ___ 8 pm.",
+    "options": {
+      "A": "at",
+      "B": "from",
+      "C": "during",
+      "D": "for"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "Exact clock times take the preposition 'at': 'call me at 8 pm'."
+  },
+  {
+    "id": "wbaas-2018-prelims-q003",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 3,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Insert the correct preposition: The painting hangs ___ my bed at home.",
+    "options": {
+      "A": "above",
+      "B": "underneath",
+      "C": "among",
+      "D": "on"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "A painting on the wall higher than the bed hangs 'above' the bed."
+  },
+  {
+    "id": "wbaas-2018-prelims-q004",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 4,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Insert the correct preposition: The shop is ___ the police station and the bus stop.",
+    "options": {
+      "A": "on",
+      "B": "inside",
+      "C": "between",
+      "D": "among"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "'Between' is used for a position separating two distinct landmarks ('the police station and the bus stop')."
+  },
+  {
+    "id": "wbaas-2018-prelims-q005",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 5,
+    "subject": "English Composition",
+    "topic": "One-Word Substitution & Vocabulary",
+    "question_text": "Choose the correct alternative from the options provided to fill in the blank: A person who does a thing for pleasure and not as a professional is an ___.",
+    "options": {
+      "A": "amateur",
+      "B": "anarchist",
+      "C": "ambassador",
+      "D": "upstart"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "An 'amateur' is a person who engages in an activity for pleasure rather than as a paid professional."
+  },
+  {
+    "id": "wbaas-2018-prelims-q006",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 6,
+    "subject": "English Composition",
+    "topic": "One-Word Substitution & Vocabulary",
+    "question_text": "Choose the correct alternative from the options provided to fill in the blank: A person who leaves his own country and goes to live in another is an ___.",
+    "options": {
+      "A": "autocrat",
+      "B": "emigrant",
+      "C": "immigrant",
+      "D": "tourist"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "An 'emigrant' is a person who leaves their own country to settle permanently in another ('immigrant' is from the destination's perspective)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q007",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 7,
+    "subject": "English Composition",
+    "topic": "One-Word Substitution & Vocabulary",
+    "question_text": "Choose the correct alternative from the options provided to fill in the blank: Things which contain elements of opposite nature are ___.",
+    "options": {
+      "A": "contradictory",
+      "B": "belligerent",
+      "C": "illegal",
+      "D": "heterogeneous"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "Things containing elements of opposite/mutually inconsistent nature are 'contradictory' (or 'heterogeneous' for diverse elements, though 'contradictory' specifically denotes opposition)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q008",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 8,
+    "subject": "English Composition",
+    "topic": "One-Word Substitution & Vocabulary",
+    "question_text": "Choose the correct alternative from the options provided to fill in the blank: A person who borrows words and ideas from other writers and passes these as his own is a ___.",
+    "options": {
+      "A": "parasite",
+      "B": "plagiarist",
+      "C": "philanderer",
+      "D": "pedantic"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "A 'plagiarist' is someone who borrows or steals words and ideas from another writer and passes them off as their own."
+  },
+  {
+    "id": "wbaas-2018-prelims-q009",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 9,
+    "subject": "English Composition",
+    "topic": "Synonyms & Antonyms",
+    "question_text": "The word hallucination can be substituted by",
+    "options": {
+      "A": "mirth",
+      "B": "delusion",
+      "C": "dissonance",
+      "D": "glamour"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "'Hallucination' (a false sensory perception) is closest in meaning to 'delusion' (a false belief/perception)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q010",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 10,
+    "subject": "English Composition",
+    "topic": "Synonyms & Antonyms",
+    "question_text": "The antonym of extravagant is",
+    "options": {
+      "A": "economical",
+      "B": "repulsive",
+      "C": "courageous",
+      "D": "None of the above"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "'Extravagant' means spending recklessly; its exact antonym is 'economical' (thrifty/careful with money)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q011",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 11,
+    "subject": "English Composition",
+    "topic": "Synonyms & Antonyms",
+    "question_text": "A person or place that is secluded is",
+    "options": {
+      "A": "noisy",
+      "B": "large",
+      "C": "private",
+      "D": "unrestricted"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "'Secluded' means sheltered and away from other people, i.e., 'private'."
+  },
+  {
+    "id": "wbaas-2018-prelims-q012",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 12,
+    "subject": "English Composition",
+    "topic": "Synonyms & Antonyms",
+    "question_text": "Something that is inimical is",
+    "options": {
+      "A": "unfriendly",
+      "B": "significant",
+      "C": "festive",
+      "D": "untouched"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "'Inimical' means hostile, harmful, or 'unfriendly'."
+  },
+  {
+    "id": "wbaas-2018-prelims-q013",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 13,
+    "subject": "English Composition",
+    "topic": "Synonyms & Antonyms",
+    "question_text": "A synonym for illegal is",
+    "options": {
+      "A": "liberal",
+      "B": "restricted",
+      "C": "inevitable",
+      "D": "illicit"
+    },
+    "correct_option": "D",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "'Illicit' means forbidden by law, rules, or custom—a direct synonym of 'illegal'."
+  },
+  {
+    "id": "wbaas-2018-prelims-q014",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 14,
+    "subject": "English Composition",
+    "topic": "One-Word Substitution & Vocabulary",
+    "question_text": "A person who hates mankind is a",
+    "options": {
+      "A": "misogynist",
+      "B": "misanthropist",
+      "C": "misogamist",
+      "D": "misologist"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "A 'misanthropist' (misanthrope) is a person who dislikes or hates humankind."
+  },
+  {
+    "id": "wbaas-2018-prelims-q015",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 15,
+    "subject": "English Composition",
+    "topic": "Idioms & Phrases",
+    "question_text": "Mark the option that is closest to explaining the idiom/phrase used in the sentence: I could see through the motives of his action.",
+    "options": {
+      "A": "ignore",
+      "B": "detect the true nature",
+      "C": "persist with",
+      "D": "comply with"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "The phrasal verb 'see through' means to recognize or 'detect the true nature' behind someone's motives or deception."
+  },
+  {
+    "id": "wbaas-2018-prelims-q016",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 16,
+    "subject": "English Composition",
+    "topic": "Idioms & Phrases",
+    "question_text": "Mark the option that is closest to explaining the idiom/phrase used in the sentence: Ever since he joined the company, he gives himself airs.",
+    "options": {
+      "A": "boasts",
+      "B": "inhales",
+      "C": "exhales",
+      "D": "humiliates"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "The idiom 'give oneself airs' means to act pretentiously or 'boast' as if superior to others."
+  },
+  {
+    "id": "wbaas-2018-prelims-q017",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 17,
+    "subject": "English Composition",
+    "topic": "Idioms & Phrases",
+    "question_text": "Mark the option that is closest to explaining the idiom/phrase used in the sentence: The attempt to catch the criminal was only a wild goose chase.",
+    "options": {
+      "A": "timely action",
+      "B": "wise decision",
+      "C": "delayed action",
+      "D": "useless search"
+    },
+    "correct_option": "D",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "A 'wild goose chase' is a foolish, hopeless, or 'useless search' for something unattainable."
+  },
+  {
+    "id": "wbaas-2018-prelims-q018",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 18,
+    "subject": "English Composition",
+    "topic": "Idioms & Phrases",
+    "question_text": "Mark the option that is closest to explaining the idiom/phrase used in the sentence: Rules and laws need to be in black and white.",
+    "options": {
+      "A": "written down",
+      "B": "comprehensive",
+      "C": "contradictory",
+      "D": "applicable"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "The idiom 'in black and white' means formally 'written down' or printed in ink on paper."
+  },
+  {
+    "id": "wbaas-2018-prelims-q019",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 19,
+    "subject": "English Composition",
+    "topic": "Idioms & Phrases",
+    "question_text": "Mark the option that is closest to explaining the idiom/phrase used in the sentence: If the problem has to be solved, you must take the bull by the horns.",
+    "options": {
+      "A": "pull the bull's horns",
+      "B": "avoid the danger",
+      "C": "face the problem/danger directly",
+      "D": "arrange to trap the bull"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "To 'take the bull by the horns' means to 'face the problem/danger directly' and decisively."
+  },
+  {
+    "id": "wbaas-2018-prelims-q020",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 20,
+    "subject": "English Composition",
+    "topic": "Idioms & Phrases",
+    "question_text": "Mark the option that is closest to explaining the idiom/phrase used in the sentence: Students were told to buckle down this semester.",
+    "options": {
+      "A": "work seriously",
+      "B": "take it easy",
+      "C": "drop a subject",
+      "D": "sit in their places"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "The phrasal verb 'buckle down' means to tackle a task and 'work seriously' with full focus."
+  },
+  {
+    "id": "wbaas-2018-prelims-q021",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 21,
+    "subject": "English Composition",
+    "topic": "Idioms & Phrases",
+    "question_text": "Mark the option that is closest to explaining the idiom/phrase used in the sentence: He felt like a fish out of water among all those businessmen.",
+    "options": {
+      "A": "troubled",
+      "B": "stupid",
+      "C": "uncomfortable",
+      "D": "inferior"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "To feel 'like a fish out of water' means to feel awkward, out of place, and 'uncomfortable' in unfamiliar surroundings."
+  },
+  {
+    "id": "wbaas-2018-prelims-q022",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 22,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "Change the voice by choosing the best option: Everyone understands English. English ___ by everyone.",
+    "options": {
+      "A": "has been understood",
+      "B": "is being understood",
+      "C": "is understood",
+      "D": "was understood"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "Simple present active ('understands') converts to simple present passive: 'English is understood by everyone.'"
+  },
+  {
+    "id": "wbaas-2018-prelims-q023",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 23,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "Change the voice by choosing the best option: The professor told him not to talk in class. He ___ by the professor not to talk in class.",
+    "options": {
+      "A": "has been told",
+      "B": "was told",
+      "C": "was being told",
+      "D": "is being told"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "Simple past active ('told') converts to simple past passive: 'He was told by the professor not to talk in class.'"
+  },
+  {
+    "id": "wbaas-2018-prelims-q024",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 24,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "Change the voice by choosing the best option: This surprises me. I ___ by this.",
+    "options": {
+      "A": "am surprised",
+      "B": "will be surprised",
+      "C": "was surprised",
+      "D": "have been surprised"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "Simple present active ('surprises') converts to simple present passive: 'I am surprised by this.'"
+  },
+  {
+    "id": "wbaas-2018-prelims-q025",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 25,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "Change the voice by choosing the best option: I ___ to leave the room.",
+    "options": {
+      "A": "told",
+      "B": "have told",
+      "C": "was told",
+      "D": "am telling"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "Passive voice indicating the speaker received an instruction: 'I was told to leave the room.'"
+  },
+  {
+    "id": "wbaas-2018-prelims-q026",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 26,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "Change the voice by choosing the best option: People have to take care of their environment.",
+    "options": {
+      "A": "The environment needs to be taken care of.",
+      "B": "The environment needs people to take care of it.",
+      "C": "The environment need care.",
+      "D": "None of the above"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "'People have to take care of their environment' converts to passive voice as 'The environment needs to be taken care of.'"
+  },
+  {
+    "id": "wbaas-2018-prelims-q027",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 27,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Correct the sentence if necessary by replacing the underlined words: The little boy immediately imitates whatever his father was done.",
+    "options": {
+      "A": "did",
+      "B": "does",
+      "C": "had done",
+      "D": "will do"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "The main verb 'imitates' is in simple present (habitual action), so the subordinate verb should also be simple present: 'whatever his father does'."
+  },
+  {
+    "id": "wbaas-2018-prelims-q028",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 28,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Correct the sentence if necessary by replacing the underlined words: The man to who I sold the car was a friend.",
+    "options": {
+      "A": "whom I sold",
+      "B": "who I sell",
+      "C": "whom was sold",
+      "D": "whose is sell"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "After the preposition 'to', the objective pronoun 'whom' is required: 'The man to whom I sold the car...'"
+  },
+  {
+    "id": "wbaas-2018-prelims-q029",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 29,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Fill in the blank with an appropriate part of speech: The hotel was ___ comfortable.",
+    "options": {
+      "A": "enough",
+      "B": "such",
+      "C": "quiet",
+      "D": "quite"
+    },
+    "correct_option": "D",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "The adverb 'quite' (meaning fairly/very) modifies the adjective 'comfortable' ('quiet' means silent)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q030",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 30,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Fill in the blank with an appropriate part of speech: It is ___ to watch a spider as it spins its web.",
+    "options": {
+      "A": "fascinate",
+      "B": "fascinated",
+      "C": "fascinating",
+      "D": "fascination"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "The present participle adjective 'fascinating' describes the quality of the activity ('It is fascinating to watch...')."
+  },
+  {
+    "id": "wbaas-2018-prelims-q031",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 31,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Fill in the blank with an appropriate part of speech: Rina didn't arrive until after I ___.",
+    "options": {
+      "A": "had left",
+      "B": "am leaving",
+      "C": "am to leave",
+      "D": "have left"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "An action completed before another past event ('didn't arrive') uses the past perfect tense: 'after I had left'."
+  },
+  {
+    "id": "wbaas-2018-prelims-q032",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 32,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Fill in the blank with an appropriate part of speech: Everyone must try this soup, ___ you like vegetables or not!",
+    "options": {
+      "A": "if",
+      "B": "but",
+      "C": "whether",
+      "D": "yet"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "The correlative conjunction 'whether ... or not' introduces alternatives: 'whether you like vegetables or not!'"
+  },
+  {
+    "id": "wbaas-2018-prelims-q033",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 33,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "If this sentence is rewritten, select which would be the best option: The car belonging to Grandma and Grandpa is getting rusty.",
+    "options": {
+      "A": "The car of Grandma and Grandpa is getting rusty.",
+      "B": "Grandma's and Grandpa's car is getting rusty.",
+      "C": "Grandma and Grandpa's car is getting rusty.",
+      "D": "Grandma's car and Grandpa's car are getting rusty."
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "For joint possession of a single shared object (one car), the apostrophe-'s' is placed only on the second noun: 'Grandma and Grandpa's car is getting rusty.'"
+  },
+  {
+    "id": "wbaas-2018-prelims-q034",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 34,
+    "subject": "English Composition",
+    "topic": "Voice, Narration & Transformation",
+    "question_text": "If this sentence is rewritten, select which would be the best option: I think this pair of shoes is owned by Arun.",
+    "options": {
+      "A": "I think this pair of shoes is of Arun.",
+      "B": "I think this pair of shoes is Arun's.",
+      "C": "I think this pair of shoes is possessed by Arun.",
+      "D": "I think Arun's this pair of shoes."
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "Possessive noun 'Arun's' concisely expresses ownership: 'I think this pair of shoes is Arun's.'"
+  },
+  {
+    "id": "wbaas-2018-prelims-q035",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 35,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Choose the correct word to fill in the blank: A person is presumed innocent ___ he is proved guilty.",
+    "options": {
+      "A": "because",
+      "B": "after",
+      "C": "unless",
+      "D": "or"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "'Unless' (meaning 'except if / until') completes the legal maxim: 'A person is presumed innocent unless he is proved guilty.'"
+  },
+  {
+    "id": "wbaas-2018-prelims-q036",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 36,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Choose the correct word to fill in the blank: The winter is ___ this year than the last.",
+    "options": {
+      "A": "cold",
+      "B": "colder",
+      "C": "as cold",
+      "D": "coldest"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "Comparison between two winters ('than the last') requires the comparative adjective 'colder'."
+  },
+  {
+    "id": "wbaas-2018-prelims-q037",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 37,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Choose the correct word to fill in the blank: My friend has been living in Kolkata ___ the beginning of June.",
+    "options": {
+      "A": "since",
+      "B": "through",
+      "C": "during",
+      "D": "in"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "A specific starting point in time ('the beginning of June') with present perfect continuous takes 'since'."
+  },
+  {
+    "id": "wbaas-2018-prelims-q038",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 38,
+    "subject": "English Composition",
+    "topic": "Phrasal Verbs",
+    "question_text": "Choose the meaning nearest in this use of the phrasal verb: My sister's get-up was so fashionable!",
+    "options": {
+      "A": "waking up",
+      "B": "climbing up",
+      "C": "clothing",
+      "D": "ascent"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "As a noun, 'get-up' means one's outfit, attire, or 'clothing'."
+  },
+  {
+    "id": "wbaas-2018-prelims-q039",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 39,
+    "subject": "English Composition",
+    "topic": "Phrasal Verbs",
+    "question_text": "Choose the meaning nearest in this use of the phrasal verb: The painting was put up for sale.",
+    "options": {
+      "A": "offered",
+      "B": "hung above",
+      "C": "taken down",
+      "D": "given away"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "The phrasal verb 'put up for sale' means 'offered' for sale."
+  },
+  {
+    "id": "wbaas-2018-prelims-q040",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 40,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Identify the part of speech of the underlined word: The army marched steadily across the fields.",
+    "options": {
+      "A": "adjective",
+      "B": "adverb of place",
+      "C": "adverb of manner",
+      "D": "verb"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "'Steadily' describes *how* the army marched, making it an 'adverb of manner'."
+  },
+  {
+    "id": "wbaas-2018-prelims-q041",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 41,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Identify the part of speech of the underlined word: In front of the house, there is a large lawn.",
+    "options": {
+      "A": "adverb of place",
+      "B": "preposition",
+      "C": "adjective",
+      "D": "conjunction"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "'In front of' is a compound 'preposition' showing the spatial relationship between the lawn and the house."
+  },
+  {
+    "id": "wbaas-2018-prelims-q042",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 42,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Choose the correct sentence from the options given:",
+    "options": {
+      "A": "Our headmaster was invited appearing in a TV show about education.",
+      "B": "Our headmaster was invited to appear on a TV show about education.",
+      "C": "Our headmaster is invited after appearing on a TV show about education.",
+      "D": "Our headmaster in an invitation appeared on a TV show on education."
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "'Invited' takes an infinitive ('to appear'), and TV appearances take 'on' ('on a TV show about education')."
+  },
+  {
+    "id": "wbaas-2018-prelims-q043",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 43,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Choose the correct sentence from the options given:",
+    "options": {
+      "A": "He had insisted at changing his mind.",
+      "B": "He insisted by having changed his mind.",
+      "C": "He insisted on changing his mind.",
+      "D": "As he insisted his mind was changed."
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "The verb 'insist' takes the preposition 'on' followed by a gerund: 'He insisted on changing his mind.'"
+  },
+  {
+    "id": "wbaas-2018-prelims-q044",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 44,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Choose the correct sentence from the options given:",
+    "options": {
+      "A": "None of the guests was carrying a mobile.",
+      "B": "None of the guest's were carry the mobile.",
+      "C": "None of the guest's is carry mobile.",
+      "D": "None of the guest are carrying mobile."
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "'None of the guests' (plural noun, no apostrophe) with formal singular verb agreement: 'None of the guests was carrying a mobile.'"
+  },
+  {
+    "id": "wbaas-2018-prelims-q045",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 45,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Choose the correct sentence from the options given:",
+    "options": {
+      "A": "We are planning a trip to abroad.",
+      "B": "We are planning a trip to foreign.",
+      "C": "We are plan to be abroad.",
+      "D": "We are planning a trip abroad."
+    },
+    "correct_option": "D",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "'Abroad' is an adverb of place and does not take the preposition 'to': 'We are planning a trip abroad.'"
+  },
+  {
+    "id": "wbaas-2018-prelims-q046",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 46,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Choose the correct sentence from the options given:",
+    "options": {
+      "A": "Who is there? It is I.",
+      "B": "Who is there? It is me.",
+      "C": "Whose there? It is myself.",
+      "D": "Whom is there? It is I."
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "In formal grammar, the nominative pronoun 'I' follows the linking verb 'is': 'Who is there? It is I.'"
+  },
+  {
+    "id": "wbaas-2018-prelims-q047",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 47,
+    "subject": "English Composition",
+    "topic": "Grammar, Prepositions & Usage",
+    "question_text": "Choose the correct sentence from the options given:",
+    "options": {
+      "A": "The information what you gave me was incorrect.",
+      "B": "The informations given by you are incorrect.",
+      "C": "The information that you gave me was incorrect.",
+      "D": "The information you gave myself was incorrect."
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "'Information' is an uncountable singular noun (never 'informations'), and 'that' introduces the defining clause: 'The information that you gave me was incorrect.'"
+  },
+  {
+    "id": "wbaas-2018-prelims-q048",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 48,
+    "subject": "English Composition",
+    "topic": "Synonyms & Antonyms",
+    "question_text": "Pick the odd word out: Synonyms of 'fatigue' are",
+    "options": {
+      "A": "tiredness",
+      "B": "overtaxing",
+      "C": "exhaustion",
+      "D": "exhilaration"
+    },
+    "correct_option": "D",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "Tiredness, overtaxing, and exhaustion relate to 'fatigue', whereas 'exhilaration' (high energy/excitement) is the odd one out (antonym)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q049",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 49,
+    "subject": "English Composition",
+    "topic": "Synonyms & Antonyms",
+    "question_text": "Pick the odd word out: The antonym of 'zeal' is",
+    "options": {
+      "A": "apathy",
+      "B": "disinterest",
+      "C": "vigour",
+      "D": "coolness"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "Apathy, disinterest, and coolness are antonyms of 'zeal' (enthusiasm), whereas 'vigour' is a synonym (the odd one out)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q050",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 50,
+    "subject": "English Composition",
+    "topic": "One-Word Substitution & Vocabulary",
+    "question_text": "Substitute one word for 'one who does not care for art and literature'.",
+    "options": {
+      "A": "connoisseur",
+      "B": "aesthete",
+      "C": "philistine",
+      "D": "philogynist"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "english_composition"
+    ],
+    "explanation": "A 'philistine' is a person who is hostile or indifferent to culture, art, and literature."
+  },
+  {
+    "id": "wbaas-2018-prelims-q051",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 51,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Geography & Environment",
+    "question_text": "The deepest point in the Ocean is situated in the",
+    "options": {
+      "A": "Atlantic Ocean",
+      "B": "Indian Ocean",
+      "C": "Arctic Ocean",
+      "D": "Pacific Ocean"
+    },
+    "correct_option": "D",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "The deepest point in the world's oceans is Challenger Deep in the Mariana Trench, located in the Pacific Ocean."
+  },
+  {
+    "id": "wbaas-2018-prelims-q052",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 52,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Geography & Environment",
+    "question_text": "Taungup is a mountain corridor connecting India with",
+    "options": {
+      "A": "Afghanistan",
+      "B": "China",
+      "C": "Pakistan",
+      "D": "Myanmar"
+    },
+    "correct_option": "D",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "The Taungup Pass is a mountain corridor connecting India (Northeast/Manipur-Mizoram border region) with Myanmar."
+  },
+  {
+    "id": "wbaas-2018-prelims-q053",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 53,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Static GK & Science",
+    "question_text": "The first Nobel Prize was awarded in",
+    "options": {
+      "A": "1900",
+      "B": "1901",
+      "C": "1902",
+      "D": "1903"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "The first Nobel Prizes were awarded on 10 December 1901."
+  },
+  {
+    "id": "wbaas-2018-prelims-q054",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 54,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Static GK & Science",
+    "question_text": "Diabetes is caused by the malfunctioning of",
+    "options": {
+      "A": "Liver",
+      "B": "Pancreas",
+      "C": "Kidney",
+      "D": "Lungs"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "Diabetes mellitus is caused by insufficient insulin production/malfunctioning of the beta cells of the Pancreas."
+  },
+  {
+    "id": "wbaas-2018-prelims-q055",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 55,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Indian History",
+    "question_text": "Which one of the following English factories was occupied by the ruler of Bengal when the Company constructed fortifications at Calcutta?",
+    "options": {
+      "A": "Kasimbazar",
+      "B": "Surat",
+      "C": "Chandernagore",
+      "D": "Hugli"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "In 1756, Nawab Siraj-ud-Daulah first captured the British factory at Kasimbazar before marching on Fort William in Calcutta."
+  },
+  {
+    "id": "wbaas-2018-prelims-q056",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 56,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Indian Polity & Constitution",
+    "question_text": "In the Constitution of India promotion of international peace and security is included in the",
+    "options": {
+      "A": "Preamble to the Constitution",
+      "B": "Directive Principles of State Policy",
+      "C": "Fundamental Duties",
+      "D": "Ninth Schedule"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "Article 51 under the Directive Principles of State Policy (Part IV) directs the State to promote international peace and security."
+  },
+  {
+    "id": "wbaas-2018-prelims-q057",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 57,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Geography & Environment",
+    "question_text": "Which one of the following States has the maximum forest area in India?",
+    "options": {
+      "A": "U. P.",
+      "B": "Madhya Pradesh",
+      "C": "Jharkhand",
+      "D": "Bihar"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "Madhya Pradesh has the largest forest cover by area among all Indian states (India State of Forest Report)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q058",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 58,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Static GK & Science",
+    "question_text": "National Cadet Corps were established in",
+    "options": {
+      "A": "1848",
+      "B": "1901",
+      "C": "1958",
+      "D": "1948"
+    },
+    "correct_option": "D",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "The National Cadet Corps (NCC) was established in India on 16 July 1948 under the NCC Act, 1948."
+  },
+  {
+    "id": "wbaas-2018-prelims-q059",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 59,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Current Affairs",
+    "question_text": "What is India's rank in the 2018 World Press Freedom Index (WPFI)?",
+    "options": {
+      "A": "136th",
+      "B": "138th",
+      "C": "135th",
+      "D": "137th"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "India ranked 138th out of 180 countries in the 2018 World Press Freedom Index published by Reporters Without Borders."
+  },
+  {
+    "id": "wbaas-2018-prelims-q060",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 60,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Current Affairs",
+    "question_text": "What is India's GDP forecast for FY20, according to latest Asian Development Outlook (ADO) 2018?",
+    "options": {
+      "A": "8.3%",
+      "B": "7.6%",
+      "C": "7.5%",
+      "D": "8.4%"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "In the Asian Development Outlook (ADO) 2018, the ADB forecast India's GDP growth at 7.6% for FY20 (2019–20)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q061",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 61,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Current Affairs",
+    "question_text": "Which city is to host India's first-ever nationwide food archaeology conference \"Archaeo Broma\"?",
+    "options": {
+      "A": "Mumbai",
+      "B": "Kanpur",
+      "C": "Surat",
+      "D": "Chennai"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "Mumbai hosted India's first-ever nationwide food archaeology conference 'ArchaeoBroma' in 2018."
+  },
+  {
+    "id": "wbaas-2018-prelims-q062",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 62,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Current Affairs",
+    "question_text": "Who is the present United Nations Secretary General?",
+    "options": {
+      "A": "Ban Ki-moon",
+      "B": "Guterres",
+      "C": "Amina J. Mohammed",
+      "D": "Trygve Lie"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "António Guterres became the 9th Secretary-General of the United Nations on 1 January 2017."
+  },
+  {
+    "id": "wbaas-2018-prelims-q063",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 63,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Current Affairs",
+    "question_text": "India's largest floating solar power plant has opened in which state?",
+    "options": {
+      "A": "Kerala",
+      "B": "West Bengal",
+      "C": "Bihar",
+      "D": "Tamil Nadu"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "India's then-largest floating solar power plant (500 kW at Banasura Sagar Dam, Wayanad) was opened in Kerala in December 2017."
+  },
+  {
+    "id": "wbaas-2018-prelims-q064",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 64,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Current Affairs",
+    "question_text": "Who is the winner of the Wimbledon Championships in 2018 in the ladies division?",
+    "options": {
+      "A": "Angelique Kerber",
+      "B": "Serena Williams",
+      "C": "Sloane Stephens",
+      "D": "Simona Halep"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "Angelique Kerber defeated Serena Williams in straight sets to win the 2018 Wimbledon Ladies' Singles title."
+  },
+  {
+    "id": "wbaas-2018-prelims-q065",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 65,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Current Affairs",
+    "question_text": "Flipkart is launching its own smartphone. What is it called?",
+    "options": {
+      "A": "Capture",
+      "B": "Billion Capture",
+      "C": "Billion Capture+",
+      "D": "None of the above"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "Flipkart launched its own smartphone brand under the name 'Billion Capture+' in November 2017."
+  },
+  {
+    "id": "wbaas-2018-prelims-q066",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 66,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Current Affairs",
+    "question_text": "The Union Cabinet has approved India's Membership for which European Bank?",
+    "options": {
+      "A": "HSBC Bank",
+      "B": "Standard Chartered Bank",
+      "C": "European Bank for Reconstruction & Development (EBRD)",
+      "D": "European Bank for Infrastructure & Development (EBID)"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "In December 2017, the Union Cabinet approved India's membership in the European Bank for Reconstruction & Development (EBRD)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q067",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 67,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Indian History",
+    "question_text": "Women's position in the society in ancient India began to deteriorate since",
+    "options": {
+      "A": "the early Vedic period",
+      "B": "the later Vedic period",
+      "C": "the time of the Kushanas",
+      "D": "the Gupta period"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "Historians note that women's social status began to deteriorate during the Later Vedic period (compared to the relatively egalitarian Early Vedic period)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q068",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 68,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Indian History",
+    "question_text": "The earliest reference to the art of governance in ancient India is available in",
+    "options": {
+      "A": "Kautilya's Arthashastra",
+      "B": "Megasthenes' Indica",
+      "C": "Panini's Astadhyayi",
+      "D": "Patanjali's Mahabhasya"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "Kautilya's *Arthashastra* (Mauryan period) is the earliest comprehensive treatise on statecraft and the art of governance in ancient India."
+  },
+  {
+    "id": "wbaas-2018-prelims-q069",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 69,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Indian History",
+    "question_text": "Gold Coins were first issued in early India during the",
+    "options": {
+      "A": "Vedic period",
+      "B": "Mauryan age",
+      "C": "Kushana period",
+      "D": "Gupta period"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "Among the given options, the Kushana period (Vima Kadphises) is credited with issuing gold coins extensively in early India (note: Indo-Greeks issued the very first gold coins)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q070",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 70,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Indian History",
+    "question_text": "Mansabdari system refers to",
+    "options": {
+      "A": "a taxation system",
+      "B": "an educational system",
+      "C": "an administrative system",
+      "D": "a system in Warfare"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "Introduced by Akbar, the Mansabdari system was the core civil-military administrative system of the Mughal Empire."
+  },
+  {
+    "id": "wbaas-2018-prelims-q071",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 71,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Indian History",
+    "question_text": "The 'Jagirdari Crisis' emerged under the",
+    "options": {
+      "A": "Turks",
+      "B": "Mongols",
+      "C": "Mughals",
+      "D": "British"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "The 'Jagirdari Crisis' (shortage of *paibaqi* land for *jagirs*) emerged under the Mughals during the late reign of Aurangzeb."
+  },
+  {
+    "id": "wbaas-2018-prelims-q072",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 72,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Indian History",
+    "question_text": "The first mass movement launched by Gandhi was",
+    "options": {
+      "A": "the Champaran Satyagraha",
+      "B": "the Kheda Satyagraha",
+      "C": "Mill strike in Ahmedabad",
+      "D": "Rowlatt Satyagraha"
+    },
+    "correct_option": "D",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "The Rowlatt Satyagraha (1919) was Gandhi's first nationwide mass movement (Champaran, Kheda, and Ahmedabad were localized struggles)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q073",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 73,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Indian History",
+    "question_text": "The real reason behind Bengal Partition (1905) was to",
+    "options": {
+      "A": "create a separate administrative zone.",
+      "B": "separate the Muslim majority provinces.",
+      "C": "appease the Muslims of Eastern Bengal.",
+      "D": "undermine the growing Hindu-Muslim unity in Bengal."
+    },
+    "correct_option": "D",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "The underlying political motive behind Lord Curzon's Partition of Bengal (1905) was 'divide and rule'—to undermine growing nationalism and Hindu-Muslim unity in Bengal."
+  },
+  {
+    "id": "wbaas-2018-prelims-q074",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 74,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Indian History",
+    "question_text": "Who was credited with the title 'the iron man' of India?",
+    "options": {
+      "A": "Sardar Vallabhbhai Patel",
+      "B": "Jawaharlal Nehru",
+      "C": "Mahatma Gandhi",
+      "D": "Bal Gangadhar Tilak"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "Sardar Vallabhbhai Patel is known as the 'Iron Man of India' for unifying over 560 princely states."
+  },
+  {
+    "id": "wbaas-2018-prelims-q075",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 75,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Geography & Environment",
+    "question_text": "Bad-land topography is characteristic of the",
+    "options": {
+      "A": "Gulf of Kutch",
+      "B": "Sunderban delta",
+      "C": "Konkan Coast",
+      "D": "Chambal Valley"
+    },
+    "correct_option": "D",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "Bad-land topography (deep ravines and gullies formed by severe soil erosion) is the hallmark of the Chambal Valley."
+  },
+  {
+    "id": "wbaas-2018-prelims-q076",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 76,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Geography & Environment",
+    "question_text": "Bhabar belt is found in",
+    "options": {
+      "A": "Chotanagpur Plateau",
+      "B": "Himalayan Piedmont Zone",
+      "C": "Western Ghats",
+      "D": "Coastal Orissa"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "The Bhabar belt is a narrow, porous pebble-studded zone running along the foothills—the Himalayan Piedmont Zone."
+  },
+  {
+    "id": "wbaas-2018-prelims-q077",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 77,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Geography & Environment",
+    "question_text": "Nagaland mountains are becoming increasingly barren mountains, mainly due to",
+    "options": {
+      "A": "Insurgency",
+      "B": "Shifting Cultivation",
+      "C": "Urbanization",
+      "D": "Rapid Population growth"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "Shifting cultivation (*Jhum* cultivation) involving slash-and-burn agriculture is the primary cause of deforestation and barren slopes in Nagaland."
+  },
+  {
+    "id": "wbaas-2018-prelims-q078",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 78,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Geography & Environment",
+    "question_text": "The approximate length of the Coastline of India is",
+    "options": {
+      "A": "5500 km",
+      "B": "6000 km",
+      "C": "6500 km",
+      "D": "7000 km"
+    },
+    "correct_option": "D",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "India's total coastline including islands is 7,516.6 km (mainland ~6,100 km); 7,000 km is the closest rounded figure among the options."
+  },
+  {
+    "id": "wbaas-2018-prelims-q079",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 79,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Geography & Environment",
+    "question_text": "The Coast that belongs to Kerala is known as",
+    "options": {
+      "A": "Konkan Coast",
+      "B": "Malabar Coast",
+      "C": "Canara Coast",
+      "D": "Coromandel Coast"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "The southwestern coastal strip belonging to Kerala is known as the Malabar Coast."
+  },
+  {
+    "id": "wbaas-2018-prelims-q080",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 80,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Geography & Environment",
+    "question_text": "The longest river in South India is",
+    "options": {
+      "A": "Mahanadi",
+      "B": "Krishna",
+      "C": "Godavari",
+      "D": "Kaveri"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "The Godavari (1,465 km), also called 'Dakshin Ganga', is the longest river in South (Peninsular) India."
+  },
+  {
+    "id": "wbaas-2018-prelims-q081",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 81,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Geography & Environment",
+    "question_text": "Baku is the capital of",
+    "options": {
+      "A": "Azerbaijan",
+      "B": "Maldives",
+      "C": "Singapore",
+      "D": "Afghanistan"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "Baku is the capital and largest city of Azerbaijan."
+  },
+  {
+    "id": "wbaas-2018-prelims-q082",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 82,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Geography & Environment",
+    "question_text": "If it is 10.00 am IST, then what would be the local time of Shillong on $92^\\circ\\text{E}$ longitude?",
+    "options": {
+      "A": "9.38 am",
+      "B": "10.38 am",
+      "C": "10.22 am",
+      "D": "9.22 am"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "IST is based on $82.5^\\circ\\text{E}$. Shillong ($92^\\circ\\text{E}$) is $9.5^\\circ$ east of IST, so its local time is $9.5 \\times 4 = 38$ minutes ahead: 10:38 am."
+  },
+  {
+    "id": "wbaas-2018-prelims-q083",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 83,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "B : 16 :: D : ?",
+    "options": {
+      "A": "120",
+      "B": "150",
+      "C": "200",
+      "D": "256"
+    },
+    "correct_option": "D",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "logical_reasoning"
+    ],
+    "explanation": "Alphabet position raised to the 4th power: $B = 2 \\implies 2^4 = 16$; $D = 4 \\implies 4^4 = 256$."
+  },
+  {
+    "id": "wbaas-2018-prelims-q084",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 84,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "In a certain code, INACTIVE is written as VITCANIE. How is COMPUTER written in the same code?",
+    "options": {
+      "A": "PMOCRETU",
+      "B": "ETUPMOCR",
+      "C": "UTEPMOCR",
+      "D": "MOCPETUR"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "logical_reasoning"
+    ],
+    "explanation": "The first 7 letters are reversed while the last letter stays fixed: INACTIVE -> VITCANI + E; COMPUTER -> ETUPMOC + R = ETUPMOCR."
+  },
+  {
+    "id": "wbaas-2018-prelims-q085",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 85,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "A, B, C, D, E and F are sitting around a round table. A is between E and F, E is opposite to D and C is not in either of the neighbouring seats of E. Who is opposite to B?",
+    "options": {
+      "A": "C",
+      "B": "D",
+      "C": "F",
+      "D": "None of these"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "logical_reasoning"
+    ],
+    "explanation": "Seating clockwise: E, A, F, D, C, B (since E is opposite D, A is between E & F, and C is not next to E). Thus, F is opposite to B."
+  },
+  {
+    "id": "wbaas-2018-prelims-q086",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 86,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "A woman says, \"If you reverse my own age, the figures represent my husband's age. He is, of course, senior to me and the difference between our ages is one-eleventh of their sum\". The woman's age is",
+    "options": {
+      "A": "23 years",
+      "B": "34 years",
+      "C": "45 years",
+      "D": "60 years"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "logical_reasoning"
+    ],
+    "explanation": "Let woman's age be $10a+b$, husband's $10b+a$. $9(b-a) = \\frac{1}{11}[11(a+b)] \\implies 8b = 10a \\implies a=4, b=5$. Woman's age $= 45$ years (husband $= 54$)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q087",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 87,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "Find the missing number in the figure [Diagram with numbers 101, 43, 48, 34, 38, 35, 15, 56, 184, ?]:",
+    "options": {
+      "A": "127",
+      "B": "142",
+      "C": "158",
+      "D": "198"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": true,
+    "tags": [
+      "2018",
+      "prelims",
+      "logical_reasoning"
+    ],
+    "explanation": "Diagram-based number puzzle (Q87): sum/difference of outer numbers in the standard SSC grid puzzle yields 142 (requires visual verification of page 10 of `Preli-2018_2.pdf`)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q088",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 88,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "The six faces of a dice have been marked with alphabets A, B, C, D, E and F respectively. This dice is rolled down three times [Three dice positions shown: (i) A, B, C; (ii) D, C, E; (iii) F, E, B]. Find the alphabet opposite to A.",
+    "options": {
+      "A": "C",
+      "B": "D",
+      "C": "E",
+      "D": "F"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": true,
+    "tags": [
+      "2018",
+      "prelims",
+      "logical_reasoning"
+    ],
+    "explanation": "From the three dice views, B is adjacent to A, C, E, F (so B is opposite D); E is adjacent to B, C, D, F (so E is opposite A)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q089",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 89,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "Find the number of triangles in the figure [Geometric triangle counting diagram]:",
+    "options": {
+      "A": "22",
+      "B": "24",
+      "C": "26",
+      "D": "28"
+    },
+    "correct_option": "D",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": true,
+    "tags": [
+      "2018",
+      "prelims",
+      "logical_reasoning"
+    ],
+    "explanation": "Standard overlapping star/grid triangle-counting figure typically yields 28 triangles (flagged `has_diagram: true` for visual check on page 10 of `Preli-2018_2.pdf`)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q090",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 90,
+    "subject": "Logical Reasoning",
+    "topic": "Series, Puzzles & Reasoning",
+    "question_text": "If Tuesday falls on the fourth of the month, then which day will fall three days after the 24th?",
+    "options": {
+      "A": "Monday",
+      "B": "Tuesday",
+      "C": "Thursday",
+      "D": "Friday"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "logical_reasoning"
+    ],
+    "explanation": "4th is Tuesday $\\implies 4 + 21 = 25$th is Tuesday. Three days after the 24th is the 27th, which is Thursday."
+  },
+  {
+    "id": "wbaas-2018-prelims-q091",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 91,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Indian Polity & Constitution",
+    "question_text": "The solemn resolution in the Preamble of our Constitution is made in the name of",
+    "options": {
+      "A": "People of India",
+      "B": "Constituent assembly of free India",
+      "C": "Constitution of India",
+      "D": "Indian Independence Act, 1947"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "The Preamble begins with 'We, the People of India...', making the solemn resolution in the name of the People of India."
+  },
+  {
+    "id": "wbaas-2018-prelims-q092",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 92,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Indian Polity & Constitution",
+    "question_text": "The group of people in the State to constitute backward class to satisfy Article 15(4) is left to",
+    "options": {
+      "A": "the Court to determine.",
+      "B": "the Parliament to decide.",
+      "C": "the President of India to decide.",
+      "D": "the State to decide."
+    },
+    "correct_option": "D",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "Under Article 15(4), the State is empowered to identify and make special provisions for socially and educationally backward classes (subject to judicial review)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q093",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 93,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Indian Polity & Constitution",
+    "question_text": "In which of the following cases did the Supreme Court rule that the principle of sovereign immunity will not apply to a proceeding for award of compensation for violation of fundamental rights?",
+    "options": {
+      "A": "Bhim Singh Vs. St. of Punjab",
+      "B": "Kasturi Lal Vs. St. of U.P",
+      "C": "Rudal Shah Vs. St. of Bihar",
+      "D": "Nilabati Behera Vs. St. of Orissa"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "In *Rudal Sah vs. State of Bihar* (1983), the Supreme Court held that sovereign immunity does not bar awarding monetary compensation for violation of fundamental rights (reaffirmed in *Nilabati Behera*, 1993)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q094",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 94,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "Money Bills can be",
+    "options": {
+      "A": "invalid by Rajya Sabha.",
+      "B": "invalid by both the Houses.",
+      "C": "Rajya Sabha can reject the Money Bills.",
+      "D": "None of the above"
+    },
+    "correct_option": "D",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "auditing_public_finance"
+    ],
+    "explanation": "Rajya Sabha cannot reject, amend, or invalidate a Money Bill; it can only return it with recommendations within 14 days. Hence 'None of the above'."
+  },
+  {
+    "id": "wbaas-2018-prelims-q095",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 95,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "Provisions to financial bill is provided under",
+    "options": {
+      "A": "Article 110",
+      "B": "Article 115",
+      "C": "Article 117",
+      "D": "Article 119"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "auditing_public_finance"
+    ],
+    "explanation": "Article 117 of the Indian Constitution contains special provisions as to Financial Bills (Article 110 defines Money Bills)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q096",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 96,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Indian Polity & Constitution",
+    "question_text": "Finances are distributed between the Centre and the State on the basis of recommendation of",
+    "options": {
+      "A": "Planning Commission",
+      "B": "Public Accounts Committee",
+      "C": "Finance Commission",
+      "D": "National Development Council"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "Under Article 280, tax revenues and grants between the Centre and States are distributed on the recommendations of the Finance Commission."
+  },
+  {
+    "id": "wbaas-2018-prelims-q097",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 97,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Indian Polity & Constitution",
+    "question_text": "Under the Constitution 'Doctrine of Eclipse' applies only",
+    "options": {
+      "A": "to pre-constitutional laws.",
+      "B": "to the post constitutional laws in respect of citizens only.",
+      "C": "to the post constitutional laws in respect of States.",
+      "D": "to all laws pre-constitutional or post-constitutional."
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "In *Bhikaji Narain Dhakras vs. State of M.P.* (1955) and *Deep Chand* (1959), the Supreme Court held that the Doctrine of Eclipse applies only to pre-constitutional laws (Article 13(1))."
+  },
+  {
+    "id": "wbaas-2018-prelims-q098",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 98,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "Finance Commission consists of",
+    "options": {
+      "A": "five members",
+      "B": "four whole time members",
+      "C": "Chairman and four members",
+      "D": "A Chairman and three other members"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "auditing_public_finance"
+    ],
+    "explanation": "Under Article 280(1), the Finance Commission consists of a Chairman and four other members appointed by the President."
+  },
+  {
+    "id": "wbaas-2018-prelims-q099",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 99,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Indian Polity & Constitution",
+    "question_text": "Article 246 of Indian Constitution",
+    "options": {
+      "A": "deals with the Election Commission.",
+      "B": "deals with Parliament's exclusive powers to make laws with respect to matters in the union list.",
+      "C": "deals with Finance Commission.",
+      "D": "None of the above"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "Article 246 distributes legislative powers between Parliament and State Legislatures across the Union, State, and Concurrent Lists (specifically giving Parliament exclusive power over the Union List)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q100",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 100,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Indian Polity & Constitution",
+    "question_text": "Which of the following languages was not included by the 92nd Amendment Act, 2003?",
+    "options": {
+      "A": "Bodo",
+      "B": "Nepali",
+      "C": "Dogri",
+      "D": "Santhali"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "The 92nd Constitutional Amendment Act, 2003 added Bodo, Dogri, Maithili, and Santhali to the 8th Schedule (Nepali was added earlier by the 71st Amendment, 1992)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q101",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 101,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Indian Polity & Constitution",
+    "question_text": "The Orissa (Alteration of Name) Act, 2011 assented on 12th January, 2012 relates to",
+    "options": {
+      "A": "Constitutional Amendments",
+      "B": "Child rights",
+      "C": "Cooperative societies",
+      "D": "Right to education"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "The Orissa (Alteration of Name) Act, 2011 (renaming Orissa to Odisha) relates to Constitutional Amendments / First and Fourth Schedule modifications (note: the 96th Constitutional Amendment Act, 2011 changed 'Oriya' to 'Odia')."
+  },
+  {
+    "id": "wbaas-2018-prelims-q102",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 102,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Indian Polity & Constitution",
+    "question_text": "Which Article of the Indian Constitution provides power to the President to issue Ordinance?",
+    "options": {
+      "A": "Article 123",
+      "B": "Article 143",
+      "C": "Article 131",
+      "D": "Article 146"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "Article 123 of the Indian Constitution empowers the President to promulgate Ordinances when Parliament is not in session."
+  },
+  {
+    "id": "wbaas-2018-prelims-q103",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 103,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Indian Polity & Constitution",
+    "question_text": "Petitions to the Supreme Court under Article 32 are subject to the Rule of Res Judicata except",
+    "options": {
+      "A": "Quo Warranto",
+      "B": "Habeas Corpus",
+      "C": "Certiorari",
+      "D": "Prohibition"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "Petitions under Article 32 are generally subject to the rule of *Res Judicata*, except for the writ of *Habeas Corpus* (involving personal liberty)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q104",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 104,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "The Comptroller and Auditor General (CAG) is appointed by",
+    "options": {
+      "A": "The President",
+      "B": "The Council of Ministers",
+      "C": "The Prime Minister",
+      "D": "The Speaker of Lok Sabha"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "auditing_public_finance"
+    ],
+    "explanation": "Under Article 148(1), the Comptroller and Auditor General (CAG) of India is appointed by the President of India."
+  },
+  {
+    "id": "wbaas-2018-prelims-q105",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 105,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Indian Polity & Constitution",
+    "question_text": "The maximum duration of the zero hour in Lok Sabha can be",
+    "options": {
+      "A": "30 minutes",
+      "B": "One hour",
+      "C": "Two hours",
+      "D": "unspecified"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "Zero Hour in the Lok Sabha begins immediately after Question Hour (at 12 noon) and is conventionally limited to a maximum duration of one hour (though not formally codified in the Rules)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q106",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 106,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Indian Polity & Constitution",
+    "question_text": "Which Amendment Act of the Constitution inter-alia provided to the Constitution of an 'Administrative Tribunal' to deal with the disputes and grievances related to public services?",
+    "options": {
+      "A": "Thirty first Amendment Act, 1973",
+      "B": "Thirty second Amendment Act, 1974",
+      "C": "Thirty third Amendment Act, 1974",
+      "D": "None of the above"
+    },
+    "correct_option": "D",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "The 42nd Constitutional Amendment Act, 1976 inserted Part XIV-A (Articles 323A and 323B) providing for Administrative Tribunals—hence 'None of the above'."
+  },
+  {
+    "id": "wbaas-2018-prelims-q107",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 107,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Indian Polity & Constitution",
+    "question_text": "The Central Government gives grants in aid to the States out of the Consolidated fund of India on the basis of recommendation of the",
+    "options": {
+      "A": "Planning Commission",
+      "B": "Finance Commission",
+      "C": "Public Accounts Committee",
+      "D": "Estimates Committee"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "Under Article 280(3)(b), the Central Government gives grants-in-aid to States out of the Consolidated Fund of India based on the recommendations of the Finance Commission."
+  },
+  {
+    "id": "wbaas-2018-prelims-q108",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 108,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Indian Polity & Constitution",
+    "question_text": "Find statutory bodies among following:",
+    "options": {
+      "A": "NITI Aayog",
+      "B": "Controller of Certifying authorities",
+      "C": "Atomic energy regulation board",
+      "D": "None of the above"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "The Controller of Certifying Authorities (CCA) is a statutory body established under Section 17 of the Information Technology Act, 2000 (NITI Aayog and AERB are non-statutory)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q109",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 109,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "Who was the first Vice-Chairman of NITI Aayog?",
+    "options": {
+      "A": "Dr. Rajiv Kumar",
+      "B": "Arvind Panagariya",
+      "C": "Arundhati Bhattacharya",
+      "D": "Rajnish Kumar"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "auditing_public_finance"
+    ],
+    "explanation": "Economist Dr. Arvind Panagariya was appointed as the first Vice-Chairman of NITI Aayog in January 2015."
+  },
+  {
+    "id": "wbaas-2018-prelims-q110",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 110,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "A Finance Commission is set up every five years by the President under",
+    "options": {
+      "A": "Art 250 of the Constitution.",
+      "B": "Art 280 of the Constitution.",
+      "C": "Art 281 of the Constitution.",
+      "D": "Art 251 of the Constitution."
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "auditing_public_finance"
+    ],
+    "explanation": "Under Article 280 of the Constitution, the President constitutes a Finance Commission every five years (or earlier if necessary)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q111",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 111,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "The Finance Commission is a",
+    "options": {
+      "A": "Constitutional Body",
+      "B": "Regulatory Body",
+      "C": "Statutory Body",
+      "D": "Non Statutory Body"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "auditing_public_finance"
+    ],
+    "explanation": "The Finance Commission is a Constitutional Body provided for under Article 280 of the Constitution of India."
+  },
+  {
+    "id": "wbaas-2018-prelims-q112",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 112,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "The two full time members of the fifteenth Finance Commission include",
+    "options": {
+      "A": "Ramesh Chand and Ashok Lahiri",
+      "B": "Pinaki Chakraborty and Neelkanth Mishra",
+      "C": "Sajid Chinoy and Anoop Singh",
+      "D": "Shaktikanta Das and Anoop Singh"
+    },
+    "correct_option": "D",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "auditing_public_finance"
+    ],
+    "explanation": "When constituted in November 2017, Shaktikanta Das and Anoop Singh were the two full-time members of the 15th Finance Commission (Ashok Lahiri and Ramesh Chand were part-time)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q113",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 113,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Indian Polity & Constitution",
+    "question_text": "The Swaran Singh Committee recommended",
+    "options": {
+      "A": "The Constitution of State Level Election",
+      "B": "Panchayati Raj Reforms",
+      "C": "Inclusion of Fundamental Duties in Indian Constitution",
+      "D": "Interlinking of Himalayan and peninsular rivers"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "The Swaran Singh Committee (1976) recommended the inclusion of Fundamental Duties (Part IV-A, Article 51A) in the Indian Constitution."
+  },
+  {
+    "id": "wbaas-2018-prelims-q114",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 114,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Indian Polity & Constitution",
+    "question_text": "Who among the following quoted 'preamble' as Political Horoscope?",
+    "options": {
+      "A": "Thakurdas Bhargava",
+      "B": "N. A. Palkhivala",
+      "C": "K. M. Munshi",
+      "D": "Jawaharlal Nehru"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "K. M. Munshi (member of the Drafting Committee) famously described the Preamble as the 'Political Horoscope' of our sovereign democratic republic."
+  },
+  {
+    "id": "wbaas-2018-prelims-q115",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 115,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "In the Budget Session which among the following is known as 'guillotine'?",
+    "options": {
+      "A": "General discussion on Budget.",
+      "B": "The Speaker puts all the outstanding demands to vote.",
+      "C": "The opposition expresses desire to bring a cut motion.",
+      "D": "The Demand for grants are cut by Re 1."
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "auditing_public_finance"
+    ],
+    "explanation": "In the Budget Session, 'guillotine' refers to the Speaker putting all outstanding/undiscussed demands for grants to vote simultaneously at the end of the allotted time."
+  },
+  {
+    "id": "wbaas-2018-prelims-q116",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 116,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "Which of the following Government gets the stamp duty collected on promissory notes?",
+    "options": {
+      "A": "State Govt. 100%",
+      "B": "Central Govt. 100%",
+      "C": "State Govt. 50% and Central Govt. 50%",
+      "D": "State Govt. 25% and Central Govt. 75%"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "auditing_public_finance"
+    ],
+    "explanation": "Under Article 268 of the Constitution, stamp duties on bills of exchange and promissory notes are levied by the Union but collected and appropriated 100% by the State Governments."
+  },
+  {
+    "id": "wbaas-2018-prelims-q117",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 117,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "Who among the following is called the 'Guardian of the public purse' of India?",
+    "options": {
+      "A": "Comptroller and Auditor General",
+      "B": "Finance Minister",
+      "C": "Chairman of Public Accounts Committee",
+      "D": "Prime Minister"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "auditing_public_finance"
+    ],
+    "explanation": "The Comptroller and Auditor General (CAG) of India is called the 'Guardian of the Public Purse'."
+  },
+  {
+    "id": "wbaas-2018-prelims-q118",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 118,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "Who among the following is considered to be the custodian of the Nation's Finance?",
+    "options": {
+      "A": "Prime Minister",
+      "B": "Finance Minister",
+      "C": "Comptroller and Auditor General of India",
+      "D": "Reserve Bank of India"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "auditing_public_finance"
+    ],
+    "explanation": "The Comptroller and Auditor General of India (printed with a typo as 'Comptroller and Gov. General') is regarded as the custodian/guardian of the nation's finance (note: RBI is custodian of foreign exchange reserves)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q119",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 119,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Indian Polity & Constitution",
+    "question_text": "The National Land Acquisition, Resettlement and Rehabilitation Bill aims to substitute which among the following Acts?",
+    "options": {
+      "A": "Land Acquisition Act, 1896",
+      "B": "Land Acquisition Act, 1884",
+      "C": "Land Acquisition Act, 1894",
+      "D": "None of the above"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "The Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013 replaced the colonial Land Acquisition Act, 1894."
+  },
+  {
+    "id": "wbaas-2018-prelims-q120",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 120,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Indian Polity & Constitution",
+    "question_text": "Article 123 of the Indian Constitution provides for",
+    "options": {
+      "A": "The ordinance making power of the President.",
+      "B": "Advisory jurisdiction of the Supreme Court.",
+      "C": "Special status of Jammu and Kashmir.",
+      "D": "An Election Commission to hold free and fair elections in the country."
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "Article 123 of the Constitution provides for the ordinance-making power of the President of India."
+  },
+  {
+    "id": "wbaas-2018-prelims-q121",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 121,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Indian Polity & Constitution",
+    "question_text": "For which of the following bills, there is no constitutional provision for a joint sitting of both the houses of the Parliament to resolve a 'Deadlock'?",
+    "options": {
+      "A": "Ordinary Bill",
+      "B": "Money Bill",
+      "C": "Constitutional Amendment Bill",
+      "D": "Both (B) and (C)"
+    },
+    "correct_option": "D",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "Under Article 108, a joint sitting of both Houses to resolve a deadlock is available ONLY for Ordinary Bills and Financial Bills—NOT for Money Bills or Constitutional Amendment Bills. Hence Both (B) and (C)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q122",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 122,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Indian Polity & Constitution",
+    "question_text": "Which of the following writs literally means 'we command'?",
+    "options": {
+      "A": "Habeas Corpus",
+      "B": "Mandamus",
+      "C": "Quo Warranto",
+      "D": "Certiorari"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "The Latin writ 'Mandamus' literally means 'we command'."
+  },
+  {
+    "id": "wbaas-2018-prelims-q123",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 123,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "Which of the following are among the taxes levied exclusively by the Central Govt. and are mentioned in the Union List of the Seventh Schedule of the Constitution of India? (1) Corporation Tax (2) Taxes on advertisement in newspapers (3) Taxes on agricultural income (4) Taxes on consumption/sale of electricity",
+    "options": {
+      "A": "only 2",
+      "B": "only 4",
+      "C": "1 and 2",
+      "D": "3 and 4"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "auditing_public_finance"
+    ],
+    "explanation": "Corporation Tax (Entry 85) and Taxes on advertisements published in newspapers (Entry 92, later omitted by GST) are in the Union List, whereas agricultural income tax and electricity tax are in the State List. Hence 1 and 2."
+  },
+  {
+    "id": "wbaas-2018-prelims-q124",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 124,
+    "subject": "Auditing & Public Finance",
+    "topic": "C&AG, Finance Commission & Public Finance",
+    "question_text": "The premises of India's Finance Ministry are also known as",
+    "options": {
+      "A": "East Block",
+      "B": "West Block",
+      "C": "North Block",
+      "D": "South Block"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "auditing_public_finance"
+    ],
+    "explanation": "India's Ministry of Finance is located in North Block, Secretariat Building, New Delhi."
+  },
+  {
+    "id": "wbaas-2018-prelims-q125",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 125,
+    "subject": "General Studies & Current Affairs",
+    "topic": "Indian Polity & Constitution",
+    "question_text": "Who among the following will head the National Council for Senior Citizens?",
+    "options": {
+      "A": "Prime Minister",
+      "B": "Chairman of National Development Council",
+      "C": "Vice Chairman of NITI Aayog",
+      "D": "Minister of Social Justice and Empowerment"
+    },
+    "correct_option": "D",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "general_studies_current_affairs"
+    ],
+    "explanation": "The National Council for Senior Citizens (NCSrC) is chaired by the Union Minister of Social Justice and Empowerment."
+  },
+  {
+    "id": "wbaas-2018-prelims-q126",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 126,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Algebra, Series & Logarithms",
+    "question_text": "For real and positive observations:",
+    "options": {
+      "A": "$AM \\le HM \\le GM$",
+      "B": "$AM \\le GM \\le HM$",
+      "C": "$AM \\ge HM \\ge GM$",
+      "D": "$AM \\ge GM \\ge HM$"
+    },
+    "correct_option": "D",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ],
+    "explanation": "For any set of real and positive observations, the fundamental inequality between averages is $AM \\ge GM \\ge HM$."
+  },
+  {
+    "id": "wbaas-2018-prelims-q127",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 127,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "For a negatively skewed distribution:",
+    "options": {
+      "A": "$\\text{Median} \\ge \\text{Mode} \\ge \\text{Mean}$",
+      "B": "$\\text{Mean} \\le \\text{Median} \\le \\text{Mode}$",
+      "C": "$\\text{Mean} \\ge \\text{Median} \\ge \\text{Mode}$",
+      "D": "$\\text{Median} \\ge \\text{Mode} \\ge \\text{Mean}$"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ],
+    "explanation": "In a negatively (left) skewed distribution, the tail pulls the mean downward: $\\text{Mean} \\le \\text{Median} \\le \\text{Mode}$."
+  },
+  {
+    "id": "wbaas-2018-prelims-q128",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 128,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "For a distribution CV is 10%, Variance = 64 and coefficient of skewness = 1.5, the mode is",
+    "options": {
+      "A": "92",
+      "B": "88",
+      "C": "72",
+      "D": "68"
+    },
+    "correct_option": "D",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ],
+    "explanation": "$\\text{SD} = \\sqrt{64} = 8$. $\\text{CV} = \\frac{\\text{SD}}{\\text{Mean}} = 0.10 \\implies \\text{Mean} = 80$. $\\text{Sk} = \\frac{\\text{Mean} - \\text{Mode}}{\\text{SD}} = 1.5 \\implies 80 - \\text{Mode} = 12 \\implies \\text{Mode} = 68$."
+  },
+  {
+    "id": "wbaas-2018-prelims-q129",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 129,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "If $y = 5 - 3x$, then $r_{xy}$ is",
+    "options": {
+      "A": "1",
+      "B": "-1",
+      "C": "$-3/5$",
+      "D": "$-5/3$"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ],
+    "explanation": "$y = 5 - 3x$ is an exact linear relationship with a negative slope ($-3 < 0$), so the correlation coefficient $r_{xy} = -1$."
+  },
+  {
+    "id": "wbaas-2018-prelims-q130",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 130,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Algebra, Series & Logarithms",
+    "question_text": "Which of the following is true?",
+    "options": {
+      "A": "Variance must be positive but co-variance may be negative",
+      "B": "Variance and co-variance both may be negative",
+      "C": "Variance can be negative but co-variance must be positive",
+      "D": "Variance and co-variance both must be positive."
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ],
+    "explanation": "Variance is the mean of squared deviations and is always non-negative ($\\ge 0$), whereas covariance can be positive, negative, or zero."
+  },
+  {
+    "id": "wbaas-2018-prelims-q131",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 131,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "If $r_{xy} = 0.4$, $\\sigma_x = 5$ and $\\sigma_y = 10$, then $\\text{Cov}(x, y)$ is",
+    "options": {
+      "A": "0.2",
+      "B": "0.8",
+      "C": "20",
+      "D": "125"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ],
+    "explanation": "$\\text{Cov}(x, y) = r_{xy} \\cdot \\sigma_x \\cdot \\sigma_y = 0.4 \\times 5 \\times 10 = 20$."
+  },
+  {
+    "id": "wbaas-2018-prelims-q132",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 132,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "If two regression coefficients are $-0.3$ and $-2.7$, the correlation coefficient between $x$ and $y$ is",
+    "options": {
+      "A": "0.81",
+      "B": "0.9",
+      "C": "-0.81",
+      "D": "-0.9"
+    },
+    "correct_option": "D",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ],
+    "explanation": "$r = -\\sqrt{(-0.3)(-2.7)} = -\\sqrt{0.81} = -0.9$ (negative sign since both regression coefficients are negative)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q133",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 133,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "If $r_{xy} = 0.6$, $\\sigma_y = 10$ and $b_{xy} = 3$, then $\\sigma_x$ is",
+    "options": {
+      "A": "50",
+      "B": "18",
+      "C": "0.12",
+      "D": "2"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ],
+    "explanation": "Using $b_{xy} = r_{xy} \\frac{\\sigma_x}{\\sigma_y}$, we get $3 = 0.6 \\times \\frac{\\sigma_x}{10} \\implies \\sigma_x = \\frac{30}{0.6} = 50$."
+  },
+  {
+    "id": "wbaas-2018-prelims-q134",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 134,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "The price of petrol per litre in 2014 was Rs. 54 and in 2018 it is Rs. 90. The index number for 2018 with 2014 as base year is",
+    "options": {
+      "A": "66.67%",
+      "B": "166.67%",
+      "C": "166.67",
+      "D": "1.67"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ],
+    "explanation": "Price Relative Index $= \\frac{P_1}{P_0} \\times 100 = \\frac{90}{54} \\times 100 = 166.67$ (index numbers are expressed as pure numbers without the % sign)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q135",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 135,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "If Laspeyres' and Paasche's index numbers are 125 and 180 respectively, then Fisher's Ideal Index number is",
+    "options": {
+      "A": "152.5",
+      "B": "150",
+      "C": "155",
+      "D": "145"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ],
+    "explanation": "Fisher's Ideal Index $= \\sqrt{L \\times P} = \\sqrt{125 \\times 180} = \\sqrt{22500} = 150$."
+  },
+  {
+    "id": "wbaas-2018-prelims-q136",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 136,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "In time series analysis ratio-to-trend method is used to measure",
+    "options": {
+      "A": "Secular Trend",
+      "B": "Cyclical Fluctuations",
+      "C": "Seasonal Index",
+      "D": "Irregular Movements"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ],
+    "explanation": "In time series analysis, the Ratio-to-Trend method is used to isolate and measure Seasonal Variations / Seasonal Indices."
+  },
+  {
+    "id": "wbaas-2018-prelims-q137",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 137,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "Two dice are thrown. The probability of getting a total of 12 is",
+    "options": {
+      "A": "$1/6$",
+      "B": "$1/18$",
+      "C": "$1/36$",
+      "D": "$1/35$"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ],
+    "explanation": "The only outcome giving a sum of 12 on two dice is $(6, 6)$, so probability $= \\frac{1}{36}$."
+  },
+  {
+    "id": "wbaas-2018-prelims-q138",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 138,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "If a card is drawn from a pack, the probability of getting a Red or a King is",
+    "options": {
+      "A": "$63/221$",
+      "B": "$7/13$",
+      "C": "$15/26$",
+      "D": "$15/52$"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ],
+    "explanation": "A standard 52-card deck has 26 red cards (including 2 red kings) plus 2 black kings $= 28$ favourable cards. $P = \\frac{28}{52} = \\frac{7}{13}$."
+  },
+  {
+    "id": "wbaas-2018-prelims-q139",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 139,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "In a leap year the probability of getting a total of 54 Sundays is",
+    "options": {
+      "A": "$2/7$",
+      "B": "$1/7$",
+      "C": "1",
+      "D": "0"
+    },
+    "correct_option": "D",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ],
+    "explanation": "A leap year has 366 days $= 52$ weeks and 2 extra days, so it can have at most 53 Sundays. The probability of 54 Sundays is $0$."
+  },
+  {
+    "id": "wbaas-2018-prelims-q140",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 140,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "A speaks truth in 70% of cases and B speaks truth in 40% of cases. When they are giving independent statements about the same fact the probability that they contradict is",
+    "options": {
+      "A": "0.4",
+      "B": "0.6",
+      "C": "0.54",
+      "D": "0.46"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ],
+    "explanation": "They contradict if one tells the truth and the other lies: $P = (0.7)(0.6) + (0.3)(0.4) = 0.42 + 0.12 = 0.54$."
+  },
+  {
+    "id": "wbaas-2018-prelims-q141",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 141,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Commercial Math & Arithmetic",
+    "question_text": "Mr. B buys 9 oranges by a rupee and sells 6 oranges for a rupee. His percentage of profit on cost is",
+    "options": {
+      "A": "50",
+      "B": "33.33",
+      "C": "25",
+      "D": "20"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ],
+    "explanation": "CP of 1 orange $= \\frac{1}{9}$, SP $= \\frac{1}{6}$. Profit % on cost $= \\frac{1/6 - 1/9}{1/9} \\times 100 = \\frac{1/18}{1/9} \\times 100 = 50\\%$."
+  },
+  {
+    "id": "wbaas-2018-prelims-q142",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 142,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "A boat travels 23 meters a minute upstream in a river where the speed of the stream is 7 meters per minute. On the downstream the boat will travel in 10 minutes-",
+    "options": {
+      "A": "30 meters",
+      "B": "300 meters",
+      "C": "370 meters",
+      "D": "37 meters"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ],
+    "explanation": "Upstream speed $= 23$ m/min, stream $= 7$ m/min $\\implies$ still-water speed $= 30$ m/min $\\implies$ downstream speed $= 37$ m/min. Distance in 10 min $= 370$ meters."
+  },
+  {
+    "id": "wbaas-2018-prelims-q143",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 143,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "4 boys and 5 girls complete a work in 7 days. 5 boys and 3 girls complete the same work in 7 days. 2 boys and 3 girls can complete the work in",
+    "options": {
+      "A": "91 days",
+      "B": "7 days",
+      "C": "14 days",
+      "D": "13 days"
+    },
+    "correct_option": "D",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ],
+    "explanation": "$4b + 5g = 5b + 3g \\implies b = 2g$. Total work $= 7(8g + 5g) = 91g$. Rate of $2b + 3g = 7g$, so time $= \\frac{91g}{7g} = 13$ days."
+  },
+  {
+    "id": "wbaas-2018-prelims-q144",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 144,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "At 10 per cent rate of simple interest you earn total interest of Rs. 480 in two years. If you get compound interest at the same rate your total interest earnings in two years would be higher by",
+    "options": {
+      "A": "Rs. 48",
+      "B": "Rs. 24",
+      "C": "Rs. 504",
+      "D": "Rs. 4.8"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ],
+    "explanation": "2-year SI $= ₹480 \\implies$ 1-year SI $= ₹240$. For 2 years, $\\text{CI} - \\text{SI} = 10\\%$ of 1st year's interest $= 0.10 \\times 240 = ₹24$."
+  },
+  {
+    "id": "wbaas-2018-prelims-q145",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 145,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Commercial Math & Arithmetic",
+    "question_text": "A train of 80 meter length crosses a 70 meter long platform in 5 minutes. The train travels in an hour",
+    "options": {
+      "A": "1.8 KM",
+      "B": "9 KM",
+      "C": "150 meters",
+      "D": "750 meters"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ],
+    "explanation": "Total distance $= 80 + 70 = 150$ m in 5 minutes. In 1 hour (60 min), distance $= 150 \\times 12 = 1800$ m $= 1.8$ km."
+  },
+  {
+    "id": "wbaas-2018-prelims-q146",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 146,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Combinatorics, Binomial & Sets",
+    "question_text": "In a class of 8 students a committee of 3 students has to be formed. The number of ways the committee can be formed in the class keeping one particular student always selected is",
+    "options": {
+      "A": "55",
+      "B": "35",
+      "C": "28",
+      "D": "21"
+    },
+    "correct_option": "D",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ],
+    "explanation": "With 1 particular student fixed, we choose $3 - 1 = 2$ from the remaining $8 - 1 = 7$ students: $^7C_2 = 21$ ways."
+  },
+  {
+    "id": "wbaas-2018-prelims-q147",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 147,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Combinatorics, Binomial & Sets",
+    "question_text": "A teacher plans to take one or more of his class X students to District Library. In total 7 students are there in class X. The number of ways he can take them is",
+    "options": {
+      "A": "7",
+      "B": "127",
+      "C": "48",
+      "D": "63"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ],
+    "explanation": "Number of ways to select one or more students from 7 is $2^7 - 1 = 128 - 1 = 127$."
+  },
+  {
+    "id": "wbaas-2018-prelims-q148",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 148,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "In an examination 65% of the students passed in Bengali, 45% passed in English and 25% failed in both Bengali and English. Percentage of students passed in English but not in Bengali is",
+    "options": {
+      "A": "10",
+      "B": "75",
+      "C": "25",
+      "D": "35"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ],
+    "explanation": "Failed in both $= 25\\% \\implies$ passed in at least one $= 75\\%$. Passed in English but not Bengali $= 75\\% - 65\\% = 10\\%$."
+  },
+  {
+    "id": "wbaas-2018-prelims-q149",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 149,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Commercial Math & Arithmetic",
+    "question_text": "The value of a perpetual annuity of Rs. 600 a year at 5% p.a. is",
+    "options": {
+      "A": "Rs. 6000",
+      "B": "Rs. 9000",
+      "C": "Rs. 12000",
+      "D": "Rs. 15000"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ],
+    "explanation": "Present value of perpetual annuity $= \\frac{600}{0.05} = ₹12,000$."
+  },
+  {
+    "id": "wbaas-2018-prelims-q150",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 150,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Algebra, Series & Logarithms",
+    "question_text": "The sum of first 10 odd numbers starting from 13 is",
+    "options": {
+      "A": "220",
+      "B": "210",
+      "C": "230",
+      "D": "440"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ],
+    "explanation": "A.P. with $a = 13, d = 2, n = 10$: $S_{10} = \\frac{10}{2}[2(13) + 9(2)] = 5(44) = 220$."
+  },
+  {
+    "id": "wbaas-2018-prelims-q151",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 151,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Algebra, Series & Logarithms",
+    "question_text": "A person's daily earnings is in G.P. series as Re. 1 on the first day, Rs. 3 on the second day, Rs. 9 on the third day and so on. His total earnings in first 6 days is",
+    "options": {
+      "A": "729",
+      "B": "364",
+      "C": "243",
+      "D": "121"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ],
+    "explanation": "G.P. with $a = 1, r = 3, n = 6$: $S_6 = \\frac{1(3^6 - 1)}{3 - 1} = \\frac{728}{2} = ₹364$."
+  },
+  {
+    "id": "wbaas-2018-prelims-q152",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 152,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "Monthly Wages in 2008 was Rs. 2000 and in 2018 it is Rs. 3,500, while Cost of Living Index in 2008 was 800 and in 2018 it is 1,500. The change in real wages in 2018 from 2008 is",
+    "options": {
+      "A": "Rs. 16.67",
+      "B": "Rs. -333.33",
+      "C": "Rs. 583.33",
+      "D": "Rs. -16.67"
+    },
+    "correct_option": "D",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ],
+    "explanation": "Real wage 2008 $= \\frac{2000}{800} \\times 100 = ₹250$; Real wage 2018 $= \\frac{3500}{1500} \\times 100 = ₹233.33$. Change $= 233.33 - 250 = -₹16.67$."
+  },
+  {
+    "id": "wbaas-2018-prelims-q153",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 153,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "From which diagram median can be calculated?",
+    "options": {
+      "A": "Ogive",
+      "B": "Line diagram",
+      "C": "Histogram",
+      "D": "Bar diagram"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ],
+    "explanation": "Median (and quartiles/percentiles) can be determined graphically from a cumulative frequency curve called an Ogive."
+  },
+  {
+    "id": "wbaas-2018-prelims-q154",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 154,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "The arithmetic mean of $4, x-3, 10, x+2$ and $14$ is $9$. Then $x = ?$",
+    "options": {
+      "A": "8",
+      "B": "9",
+      "C": "10",
+      "D": "11"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ],
+    "explanation": "$\\frac{4 + (x - 3) + 10 + (x + 2) + 14}{5} = 9 \\implies 2x + 27 = 45 \\implies 2x = 18 \\implies x = 9$."
+  },
+  {
+    "id": "wbaas-2018-prelims-q155",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 155,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "The AM and GM of two numbers are 25 and 15 respectively. The HM of the two numbers is",
+    "options": {
+      "A": "20",
+      "B": "10",
+      "C": "9",
+      "D": "8"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ],
+    "explanation": "For two positive numbers, $GM^2 = AM \\times HM \\implies 15^2 = 25 \\times HM \\implies HM = \\frac{225}{25} = 9$."
+  },
+  {
+    "id": "wbaas-2018-prelims-q156",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 156,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Combinatorics, Binomial & Sets",
+    "question_text": "9 persons meet and shake hands. Total number of handshakes in the meeting is",
+    "options": {
+      "A": "18",
+      "B": "27",
+      "C": "36",
+      "D": "45"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ],
+    "explanation": "Each pair of persons shakes hands once: $^9C_2 = \\frac{9 \\times 8}{2} = 36$ handshakes."
+  },
+  {
+    "id": "wbaas-2018-prelims-q157",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 157,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Statistics & Probability",
+    "question_text": "How many words, each containing 2 vowels and 3 consonants can be formed with the letters of \"Dynamite\"?",
+    "options": {
+      "A": "30",
+      "B": "150",
+      "C": "360",
+      "D": "3600"
+    },
+    "correct_option": "D",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ],
+    "explanation": "'DYNAMITE' has 3 vowels (A, I, E) and 5 consonants (D, Y, N, M, T). Ways $= {}^3C_2 \\times {}^5C_3 \\times 5! = 3 \\times 10 \\times 120 = 3600$."
+  },
+  {
+    "id": "wbaas-2018-prelims-q158",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 158,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Combinatorics, Binomial & Sets",
+    "question_text": "The 6th term in the expansion of $(x + 1/x)^{10}$ is",
+    "options": {
+      "A": "120",
+      "B": "210",
+      "C": "252",
+      "D": "45"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ],
+    "explanation": "6th term $T_{5+1} = {}^{10}C_5 \\cdot x^5 \\cdot (1/x)^5 = {}^{10}C_5 = 252$."
+  },
+  {
+    "id": "wbaas-2018-prelims-q159",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 159,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Combinatorics, Binomial & Sets",
+    "question_text": "If the coefficient of $x^8$ in the expansion of $(1 + x^2)^n$ is 5, the value of $n$ is",
+    "options": {
+      "A": "5",
+      "B": "6",
+      "C": "7",
+      "D": "8"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ],
+    "explanation": "The $x^8 = (x^2)^4$ term in $(1 + x^2)^n$ has coefficient $^nC_4$. Setting $^nC_4 = 5$ gives $n = 5$."
+  },
+  {
+    "id": "wbaas-2018-prelims-q160",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 160,
+    "subject": "Business Mathematics & Statistics",
+    "topic": "Algebra, Series & Logarithms",
+    "question_text": "If value of $\\log_2 5 = a$, then $\\log_8 125 =$",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "$a$",
+      "D": "0"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "business_mathematics_statistics"
+    ],
+    "explanation": "$\\log_8 125 = \\log_{2^3}(5^3) = \\frac{3}{3}\\log_2 5 = \\log_2 5 = a$."
+  },
+  {
+    "id": "wbaas-2018-prelims-q161",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 161,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "Special purpose financial statements are prepared by",
+    "options": {
+      "A": "Management Accountant",
+      "B": "Cost Accountant",
+      "C": "Financial Accountant",
+      "D": "Both of (A) and (C)"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "Special-purpose financial/internal reports tailored for managerial decision-making are prepared by the Management Accountant (financial accountants prepare general-purpose statements)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q162",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 162,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "Which is the accounting concept that requires the practice of crediting closing stock in the trading account?",
+    "options": {
+      "A": "Going concern",
+      "B": "Cost",
+      "C": "Realisation",
+      "D": "Matching"
+    },
+    "correct_option": "D",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "Crediting closing stock in the Trading Account removes unsold inventory cost from current-period COGS so expenses match the revenue of the same period (Matching Concept)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q163",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 163,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "The policy of 'anticipate no profit and provide for all possible losses' arises due to convention of",
+    "options": {
+      "A": "Consistency",
+      "B": "Disclosure",
+      "C": "Matching",
+      "D": "Conservatism"
+    },
+    "correct_option": "D",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "'Anticipate no profit and provide for all possible losses' is the core rule of the Convention of Conservatism (Prudence)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q164",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 164,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "Assets are usually shown in the Balance Sheet at",
+    "options": {
+      "A": "unexpired cost.",
+      "B": "replacement cost.",
+      "C": "revalued cost.",
+      "D": "net-realisable cost."
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "Under the Going Concern and Historical Cost concepts, depreciable fixed assets are shown in the Balance Sheet at their unexpired (unamortized) historical cost."
+  },
+  {
+    "id": "wbaas-2018-prelims-q165",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 165,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "Which one of the following arrangements represents the Order of Liquidity?",
+    "options": {
+      "A": "Cash, Bills Receivables, Stock, Debtors",
+      "B": "Bills Receivables, Debtors, Cash, Stock",
+      "C": "Cash, Bills Receivables, Debtors, Stock",
+      "D": "Cash, Debtors, Bills Receivables, Stock"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "Order of liquidity arranges assets from most liquid to least liquid: Cash, Bills Receivables, Debtors, Stock."
+  },
+  {
+    "id": "wbaas-2018-prelims-q166",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 166,
+    "subject": "Accounting & Financial Management",
+    "topic": "Corporate Accounting & Finance",
+    "question_text": "The Networth of a Limited Company is equal to",
+    "options": {
+      "A": "Current Assets minus Current Liabilities.",
+      "B": "Fixed Assets minus Long term Liabilities.",
+      "C": "Fixed Assets minus Current Liabilities.",
+      "D": "The total of Shareholders/Proprietors funds."
+    },
+    "correct_option": "D",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "Net Worth of a company equals Total Assets minus Total Outside Liabilities, which is equal to the total of Shareholders'/Proprietors' funds."
+  },
+  {
+    "id": "wbaas-2018-prelims-q167",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 167,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "Journal proper is used to record",
+    "options": {
+      "A": "All purchases of goods.",
+      "B": "All sales of goods.",
+      "C": "All business expenses paid in cash.",
+      "D": "All adjusting and rectification entries."
+    },
+    "correct_option": "D",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "Journal Proper is used to record all opening, closing, adjusting, and rectification entries that do not belong in other subsidiary books."
+  },
+  {
+    "id": "wbaas-2018-prelims-q168",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 168,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "Which one of the following satisfies the accounting equation?",
+    "options": {
+      "A": "Assets + Liabilities = Owner's Equity",
+      "B": "Owner's Equity + Liabilities = Assets",
+      "C": "Assets = Owner's Equity",
+      "D": "Liabilities = Owner's Equity"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "The fundamental accounting equation is $\\text{Assets} = \\text{Liabilities} + \\text{Owner's Equity}$."
+  },
+  {
+    "id": "wbaas-2018-prelims-q169",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 169,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "Which one of the following errors is an error of principle?",
+    "options": {
+      "A": "Debiting repairs account instead of furniture account.",
+      "B": "Sale of Rs. 200 entered in the books as Rs. 2,000.",
+      "C": "Cash sale of 300 wrongly entered in sales book.",
+      "D": "Purchase Transaction entered in purchases return book."
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "Debiting Repairs A/c (revenue expense) instead of Furniture A/c (capital asset) violates the distinction between capital and revenue expenditure—an Error of Principle."
+  },
+  {
+    "id": "wbaas-2018-prelims-q170",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 170,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "Goods worth Rs. 200 returned by Mohan were taken into stock, but no entry was passed, is an error of",
+    "options": {
+      "A": "Commission",
+      "B": "Principle",
+      "C": "Omission",
+      "D": "Compensatory"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "Failing to record a transaction completely in the books of account is an Error of Omission."
+  },
+  {
+    "id": "wbaas-2018-prelims-q171",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 171,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "The ascertainment of value of stocks from accounting records is known as",
+    "options": {
+      "A": "continuous stock taking.",
+      "B": "periodic inventory.",
+      "C": "perpetual inventory.",
+      "D": "scientific inventory."
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "Perpetual inventory is the continuous ascertainment of stock balances directly from accounting/stores records after every receipt and issue."
+  },
+  {
+    "id": "wbaas-2018-prelims-q172",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 172,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "Amount paid for acquiring goodwill is",
+    "options": {
+      "A": "revenue expenditure.",
+      "B": "deferred revenue expenditure.",
+      "C": "capital expenditure.",
+      "D": "deferred capital expenditure."
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "Amount paid for acquiring goodwill (an intangible fixed asset providing long-term benefit) is a Capital Expenditure."
+  },
+  {
+    "id": "wbaas-2018-prelims-q173",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 173,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "Stock of stationery on 1.1.2018 Rs. 300; Creditors for stationery on 31.12.2018 Rs. 200; Payment for stationery during 2018 Rs. 1,400; Opening balance of creditors for stationery Rs. 300; Stock of stationery on 31.12.2018 Rs. 200. The amount to be charged to income and expenditure account on account of stationery is",
+    "options": {
+      "A": "Rs. 1,600",
+      "B": "Rs. 1,700",
+      "C": "Rs. 1,400",
+      "D": "Rs. 1,500"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "Purchases $= \\text{Payment } (1400) + \\text{Closing Creditors } (200) - \\text{Opening Creditors } (300) = ₹1,300$. Stationery consumed $= \\text{Opening Stock } (300) + 1,300 - \\text{Closing Stock } (200) = ₹1,400$."
+  },
+  {
+    "id": "wbaas-2018-prelims-q174",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 174,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "The relationship between the consignor and consignee is that of",
+    "options": {
+      "A": "Principal and Agent",
+      "B": "Seller and Buyer",
+      "C": "Creditors and Debtors",
+      "D": "Bailor and Bailee"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "In a consignment business, the consignor sends goods to be sold on their behalf by the consignee, establishing a Principal and Agent relationship."
+  },
+  {
+    "id": "wbaas-2018-prelims-q175",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 175,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "'Account Sales' indicates",
+    "options": {
+      "A": "the net amount due by consignee to consignor.",
+      "B": "the net amount due by consignor to consignee by way of commission.",
+      "C": "the net sales effected by consignee.",
+      "D": "None of the above"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "'Account Sales' is a periodic statement sent by the consignee to the consignor detailing gross sales, expenses, commission, advances, and the net amount due to the consignor."
+  },
+  {
+    "id": "wbaas-2018-prelims-q176",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 176,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "The increase in the value of fixed assets is ignored in the measurement of income because",
+    "options": {
+      "A": "it is not realised.",
+      "B": "it is subjective.",
+      "C": "it is imaginary.",
+      "D": "of the scope for manipulation."
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "Under the Realisation Concept, unrealized appreciation in the market value of fixed assets is ignored in income measurement because it is not yet realised."
+  },
+  {
+    "id": "wbaas-2018-prelims-q177",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 177,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "Which one of the following does not require provision for depreciation?",
+    "options": {
+      "A": "Leased assets",
+      "B": "Live stock",
+      "C": "Loose tools",
+      "D": "Land"
+    },
+    "correct_option": "D",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "Freehold Land has an indefinite useful life and does not depreciate, so it does not require a provision for depreciation."
+  },
+  {
+    "id": "wbaas-2018-prelims-q178",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 178,
+    "subject": "Accounting & Financial Management",
+    "topic": "Corporate Accounting & Finance",
+    "question_text": "Profits prior to the incorporation are an example of",
+    "options": {
+      "A": "Capital Reserve",
+      "B": "Secret Reserve",
+      "C": "Revenue Reserve",
+      "D": "Statutory Reserve"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "Profits earned prior to the incorporation of a company are capital profits and are transferred to Capital Reserve."
+  },
+  {
+    "id": "wbaas-2018-prelims-q179",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 179,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "With the Opening Stock at Rs. 13,500, Purchases at Rs. 82,500, Sales at Rs. 1,20,000 and Stock Salvaged at Rs. 1,260, the rate of gross profit being 50% on cost, the stock destroyed in fire will be",
+    "options": {
+      "A": "Rs. 14,740",
+      "B": "Rs. 24,740",
+      "C": "Rs. 36,000",
+      "D": "Rs. 40,000"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "GP of 50% on cost $= \\frac{1}{3}$ on sales $\\implies \\text{COGS} = 1,20,000 \\times \\frac{2}{3} = ₹80,000$. Closing stock on date of fire $= 13,500 + 82,500 - 80,000 = ₹16,000$. Stock destroyed $= 16,000 - 1,260 = ₹14,740$."
+  },
+  {
+    "id": "wbaas-2018-prelims-q180",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 180,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "Average clause in a Loss of Profits Policy protects the",
+    "options": {
+      "A": "Insured",
+      "B": "Insurer",
+      "C": "Workers",
+      "D": "Tax authorities"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "The Average Clause in an insurance policy protects the Insurer against under-insurance by restricting the claim proportionately."
+  },
+  {
+    "id": "wbaas-2018-prelims-q181",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 181,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "Provision for unrealised profit with respect to stocks when transfers are effected at transfer price is to be charged to",
+    "options": {
+      "A": "Departmental Trading Account",
+      "B": "Departmental Profit and Loss Account",
+      "C": "Either (A) or (B)",
+      "D": "General Profit and Loss Account"
+    },
+    "correct_option": "D",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "Unrealised profit on inter-departmental stock transfers (stock reserve) is charged to the General Profit and Loss Account of the enterprise."
+  },
+  {
+    "id": "wbaas-2018-prelims-q182",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 182,
+    "subject": "Accounting & Financial Management",
+    "topic": "Financial Accounting",
+    "question_text": "Stocks are valued at the lower of cost or NRV. Cost in this context includes",
+    "options": {
+      "A": "duties and tariff charges.",
+      "B": "transport costs.",
+      "C": "a fair proportion of factory overheads.",
+      "D": "a fair proportion of selling and administrative overheads."
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "Under AS-2, cost of inventory includes purchase costs (duties/transport) AND a systematic allocation of production/factory overheads (excluding selling & admin overheads). All of A, B, C are included, with C being the key costing/AS-2 distinction vs D."
+  },
+  {
+    "id": "wbaas-2018-prelims-q183",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 183,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "Advantages of ABC analysis include the following except:",
+    "options": {
+      "A": "Low stock turnover.",
+      "B": "Reduction in carrying costs.",
+      "C": "Optimum investment.",
+      "D": "Stricter control on high value items."
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "ABC analysis aims to improve inventory efficiency and increase (not lower) stock turnover while reducing carrying costs and tightening control on high-value 'A' items."
+  },
+  {
+    "id": "wbaas-2018-prelims-q184",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 184,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "If time allowed for a job is 10 hours, time taken for the job is 8 hours and rate of pay is Rs. 2 per hour, the bonus payable to the worker is",
+    "options": {
+      "A": "Rs. 1.20",
+      "B": "Rs. 2.00",
+      "C": "Rs. 3.20",
+      "D": "None of the above"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "Time saved $= 10 - 8 = 2$ hours. Under the standard Halsey Plan (50% bonus), Bonus $= 50\\% \\times 2 \\times ₹2 = ₹2.00$ (under Rowan Plan it would be $\\frac{2}{10} \\times 8 \\times 2 = ₹3.20$)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q185",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 185,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "Fringe benefits are those for which direct efforts of the workers are not necessary and may include the following except:",
+    "options": {
+      "A": "Holiday pay",
+      "B": "Production bonus",
+      "C": "Attendance bonus",
+      "D": "Employer's contribution to P.F."
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "Production bonus is directly tied to a worker's output/effort, so it is a direct wage incentive rather than a fringe benefit."
+  },
+  {
+    "id": "wbaas-2018-prelims-q186",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 186,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "Activity-based costing was developed by",
+    "options": {
+      "A": "Kaplan and Cooper in 1987",
+      "B": "Modigliani and Miller",
+      "C": "Choi and Muller",
+      "D": "None of the above"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "Activity-Based Costing (ABC) was developed and popularized by Robert S. Kaplan and Robin Cooper in 1987."
+  },
+  {
+    "id": "wbaas-2018-prelims-q187",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 187,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "Material lost in stores due to fire is",
+    "options": {
+      "A": "a part of normal loss and hence part of cost.",
+      "B": "capitalized.",
+      "C": "a part of abnormal loss and hence excluded from cost.",
+      "D": "transferred to the next period."
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "Material lost in stores due to fire is an unexpected, avoidable loss—treated as an abnormal loss and excluded from cost (charged to Costing P&L)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q188",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 188,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "Reconciliation of cost and financial accounts is necessary due to",
+    "options": {
+      "A": "adoption of different bases of stock valuation.",
+      "B": "under/over-absorption of overheads.",
+      "C": "items included in one set of accounts but not in the other.",
+      "D": "All of the above"
+    },
+    "correct_option": "D",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "Reconciliation between cost and financial accounts is required due to different stock valuation bases, under/over-absorption of overheads, and purely financial/costing items."
+  },
+  {
+    "id": "wbaas-2018-prelims-q189",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 189,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "The following information are available in respect of a contract which has sufficiently progressed: Value of work certified Rs. 1,59,000; Cost of work to date Rs. 1,24,500; Cost of uncertified work Rs. 4,500. If retention is 10%, $2/3$ of realised profit to be transferred to profit and loss account is",
+    "options": {
+      "A": "Rs. 23,400",
+      "B": "Rs. 26,000",
+      "C": "Rs. 25,200",
+      "D": "Rs. 25,800"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "Cost of certified work $= 1,24,500 - 4,500 = ₹1,20,000$. Notional Profit $= 1,59,000 - 1,20,000 = ₹39,000$. With 10% retention (90% cash received), Profit to P&L $= \\frac{2}{3} \\times 39,000 \\times 90\\% = ₹23,400$."
+  },
+  {
+    "id": "wbaas-2018-prelims-q190",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 190,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "From the industries listed below, choose the one most likely to use process costing in accounting for production costs:",
+    "options": {
+      "A": "Road builder",
+      "B": "Electrical contractor",
+      "C": "Automobile repair shop",
+      "D": "Newspaper publisher"
+    },
+    "correct_option": "D",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "Newspaper publishing produces mass, continuous, homogeneous units through standardized sequential stages, making Process Costing applicable (the others use contract/job costing)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q191",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 191,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "In contrast to joint-products, by-products",
+    "options": {
+      "A": "have relatively significant sales value.",
+      "B": "are separately identifiable prior to the split-off point.",
+      "C": "have relatively minor sales value.",
+      "D": "require processing beyond the split-off point."
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "Unlike joint products, by-products emerge incidentally from the same process and have relatively minor sales value."
+  },
+  {
+    "id": "wbaas-2018-prelims-q192",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 192,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "Service costing is applicable to the following except",
+    "options": {
+      "A": "Transport companies",
+      "B": "Assembly shop",
+      "C": "Hospital",
+      "D": "Canteen"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "Service (Operating) costing applies to service industries like transport, hospitals, and canteens—not to an Assembly shop (which uses batch/job/process manufacturing costing)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q193",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 193,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "Which of the following is the correct definition of the Break-even point? The point at which",
+    "options": {
+      "A": "total profit equals total costs.",
+      "B": "total contribution equals total fixed costs.",
+      "C": "total contribution equals total overheads.",
+      "D": "total variable costs equals total revenue."
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "At the Break-Even Point (zero profit, zero loss), Total Contribution equals Total Fixed Costs."
+  },
+  {
+    "id": "wbaas-2018-prelims-q194",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 194,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "In a shutdown decision, one has to consider",
+    "options": {
+      "A": "contribution.",
+      "B": "identifiable fixed cost, if any.",
+      "C": "impact of shutdown on other products, if any.",
+      "D": "All of the above"
+    },
+    "correct_option": "D",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "A shutdown decision must evaluate lost contribution, avoidable/identifiable fixed costs, and any spillover impact on other products—All of the above."
+  },
+  {
+    "id": "wbaas-2018-prelims-q195",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 195,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "A principal budget factor is",
+    "options": {
+      "A": "the highest value item of cost.",
+      "B": "a factor common to all budget centres.",
+      "C": "a factor which limits the activities of an undertaking.",
+      "D": "a factor controllable by the manager of the budget centre."
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "A principal budget factor (key/limiting factor) is the constraint that limits the volume of activities of an undertaking (e.g., sales demand, machine hours, raw material)."
+  },
+  {
+    "id": "wbaas-2018-prelims-q196",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 196,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "G Ltd. manufactured polo-necked sweaters for sale to high-street retailers. Sales for January 2017 are budgeted at 72000 units. Closing stock at the end of December was 5000 units and it is budgeted that 8000 units will be in stock at the end of January. What is the budgeted number of units to be produced?",
+    "options": {
+      "A": "69000",
+      "B": "72000",
+      "C": "75000",
+      "D": "80000"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "Budgeted Production $= \\text{Budgeted Sales } (72,000) + \\text{Closing Stock } (8,000) - \\text{Opening Stock } (5,000) = 75,000$ units."
+  },
+  {
+    "id": "wbaas-2018-prelims-q197",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 197,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "A standard which can be attained under the most favourable working conditions is called",
+    "options": {
+      "A": "ideal standard",
+      "B": "attainable standard",
+      "C": "current standard",
+      "D": "basic standard"
+    },
+    "correct_option": "A",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "An Ideal Standard is a theoretical benchmark attainable only under the most favourable, perfect operating conditions with zero wastage or downtime."
+  },
+  {
+    "id": "wbaas-2018-prelims-q198",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 198,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "State which of the following are characteristics of job costing? (i) Homogeneous products. (ii) Customer-driven products. (iii) Complete production possible within a single accounting period.",
+    "options": {
+      "A": "(i) and (ii) only",
+      "B": "(ii) and (iii) only",
+      "C": "(i) and (iii) only",
+      "D": "All of the above"
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "Job costing applies to customized, customer-driven products (ii) typically completed within a single accounting period (iii)—NOT homogeneous mass products (i). Hence (ii) and (iii) only."
+  },
+  {
+    "id": "wbaas-2018-prelims-q199",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 199,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "Which of the following does not match? (Item of cost -> Basis of cost allocation)",
+    "options": {
+      "A": "Power -> H.P. of Machine.",
+      "B": "Supervision -> Value of Material consumed.",
+      "C": "Insurance of building -> Area occupied.",
+      "D": "Time keeping -> Number of employees."
+    },
+    "correct_option": "B",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "Supervision cost is allocated based on the *number of workers/employees* or time spent—not on the value of material consumed."
+  },
+  {
+    "id": "wbaas-2018-prelims-q200",
+    "exam": "WB Audit & Accounts Service",
+    "year": 2018,
+    "paper": "Prelims",
+    "series": "A",
+    "question_number": 200,
+    "subject": "Accounting & Financial Management",
+    "topic": "Cost & Management Accounting",
+    "question_text": "Which of the following is not a cost implication of labour turnover?",
+    "options": {
+      "A": "Training",
+      "B": "Recruiting",
+      "C": "Ageing labour force",
+      "D": "Damage to machine"
+    },
+    "correct_option": "C",
+    "marks": 1,
+    "negative_marks": 0.333,
+    "has_diagram": false,
+    "tags": [
+      "2018",
+      "prelims",
+      "accounting_financial_management"
+    ],
+    "explanation": "Training, recruiting, and machine damage by new hires are direct costs of labour turnover, whereas an 'Ageing labour force' is not a cost implication of labour turnover."
+  }
+]

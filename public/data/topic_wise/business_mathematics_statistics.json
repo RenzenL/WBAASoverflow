@@ -15,7 +15,7 @@
       "C": "$\\begin{bmatrix} 5 & 5 \\\\ 5 & 10 \\end{bmatrix}$",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -23,7 +23,8 @@
       "2022",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$A^2 = \\begin{bmatrix}1&2\\\\3&1\\end{bmatrix}\\begin{bmatrix}1&2\\\\3&1\\end{bmatrix} = \\begin{bmatrix}1+6 & 2+2\\\\3+3 & 6+1\\end{bmatrix} = \\begin{bmatrix}7&4\\\\6&7\\end{bmatrix}$."
   },
   {
     "id": "wbaas-2022-prelims-q012",
@@ -41,7 +42,7 @@
       "C": "45 tons",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -49,7 +50,8 @@
       "2022",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Deseasonalised value $= \\frac{\\text{Actual value}}{\\text{Seasonal index}} \\times 100 = \\frac{60}{120} \\times 100 = 50$ tons."
   },
   {
     "id": "wbaas-2022-prelims-q015",
@@ -67,7 +69,7 @@
       "C": "₹70,000",
       "D": "₹80,000"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -75,7 +77,8 @@
       "2022",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Present value of a perpetual annuity $= \\frac{A}{i} = \\frac{4000}{0.05} = ₹80,000$."
   },
   {
     "id": "wbaas-2022-prelims-q018",
@@ -93,7 +96,7 @@
       "C": "$\\pm 1$",
       "D": "0"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -101,7 +104,8 @@
       "2022",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "If both regression lines coincide, there is a perfect linear correlation, meaning $r = +1$ or $r = -1$ ($\\pm 1$)."
   },
   {
     "id": "wbaas-2022-prelims-q021",
@@ -119,7 +123,7 @@
       "C": "7th",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -127,7 +131,8 @@
       "2022",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Here $a = 3, r = 3$. $a r^{n-1} = 3^n = 2187 = 3^7 \\implies n = 7$th term."
   },
   {
     "id": "wbaas-2022-prelims-q026",
@@ -145,7 +150,7 @@
       "C": "7",
       "D": "9"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -153,7 +158,8 @@
       "2022",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "A perfect square must have digital root 1, 4, 7, or 9 and last two digits divisible by 4. For $5414a6$, sum of digits is $20+a$; only $a=7$ gives digital root 9 and $76$ divisible by 4 (note: likely a print typo for $541696 = 736^2$)."
   },
   {
     "id": "wbaas-2022-prelims-q051",
@@ -171,7 +177,7 @@
       "C": "-10",
       "D": "-20"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -179,7 +185,8 @@
       "2022",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "For a $2\\times2$ matrix, $|kB| = k^2|B| = 2^2(2\\times3 - 1\\times1) = 4 \\times 5 = 20$."
   },
   {
     "id": "wbaas-2022-prelims-q055",
@@ -197,7 +204,7 @@
       "C": "16",
       "D": "$\\pm 16$"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -205,7 +212,8 @@
       "2022",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Variance $= \\mu_2' - (\\mu_1')^2 = 17 - 1^2 = 16$, so Standard Deviation $= \\sqrt{16} = 4$ (SD is always non-negative)."
   },
   {
     "id": "wbaas-2022-prelims-q065",
@@ -223,7 +231,7 @@
       "C": "25",
       "D": "16"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -231,7 +239,8 @@
       "2022",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$\\sigma_x = \\frac{\\text{Cov}(x,y)}{r \\cdot \\sigma_y} = \\frac{10}{0.4 \\times 5} = 5$, so $\\text{Variance}(x) = 5^2 = 25$."
   },
   {
     "id": "wbaas-2022-prelims-q068",
@@ -249,7 +258,7 @@
       "C": "14",
       "D": "16"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -257,7 +266,8 @@
       "2022",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Sum $= 3x + 12 = 15 \\times 5 = 75 \\implies x = 21$. The numbers are $7, 10, 16, 18, 24$, so the median is $16$."
   },
   {
     "id": "wbaas-2022-prelims-q071",
@@ -275,7 +285,7 @@
       "C": "2068",
       "D": "2070"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -283,7 +293,8 @@
       "2022",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Since $45^2 = 2025$ and $46^2 = 2116$, there are 45 perfect squares below 2068. Thus $2068 - 45 = 2023$, making 2068 the 2023rd term."
   },
   {
     "id": "wbaas-2022-prelims-q072",
@@ -301,7 +312,7 @@
       "C": "2",
       "D": "4"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -309,7 +320,8 @@
       "2022",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Using $^nP_r = r! \\cdot {}^nC_r$, we get $r! = \\frac{336}{56} = 6 = 3! \\implies r = 3$."
   },
   {
     "id": "wbaas-2022-prelims-q074",
@@ -327,7 +339,7 @@
       "C": "Both (A) and (B)",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -335,7 +347,8 @@
       "2022",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "In statistics, a variable is a quantitative, measurable characteristic that varies from unit to unit (non-measurable ones are attributes)."
   },
   {
     "id": "wbaas-2022-prelims-q077",
@@ -353,7 +366,7 @@
       "C": "2",
       "D": "$\\sqrt{2}$"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -361,7 +374,8 @@
       "2022",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "In a Poisson distribution, $\\text{Variance} = \\text{Mean} = 4$, so $\\text{SD} = \\sqrt{4} = 2$."
   },
   {
     "id": "wbaas-2022-prelims-q083",
@@ -379,7 +393,7 @@
       "C": "Edgeworth-Marshall's index number.",
       "D": "Fisher's index number."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -387,7 +401,8 @@
       "2022",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Fisher's Ideal Index Number satisfies both the Time Reversal Test and the Factor Reversal Test."
   },
   {
     "id": "wbaas-2022-prelims-q091",
@@ -405,7 +420,7 @@
       "C": "3 : 2",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -413,7 +428,8 @@
       "2022",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$A:B = 3:4$ and $B:C = 2:3 = 4:6$, so $A:C = 3:6 = 1:2$."
   },
   {
     "id": "wbaas-2022-prelims-q106",
@@ -431,7 +447,7 @@
       "C": "$(A - B) \\cup C$",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -439,7 +455,8 @@
       "2022",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "By De Morgan's Law for set difference, $A - (B \\cup C) = (A - B) \\cap (A - C)$."
   },
   {
     "id": "wbaas-2022-prelims-q111",
@@ -457,7 +474,7 @@
       "C": "-6",
       "D": "$\\pm 6$"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -465,7 +482,8 @@
       "2022",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Geometric Mean $= (2 \\times 9 \\times 12)^{1/3} = (216)^{1/3} = 6$."
   },
   {
     "id": "wbaas-2022-prelims-q112",
@@ -483,7 +501,7 @@
       "C": "4",
       "D": "3"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -491,7 +509,8 @@
       "2022",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "For $1,2,3,4,5,6,7$ ($n=7$), $Q_1 = 2$ and $Q_3 = 6$, so Quartile Deviation $= \\frac{Q_3 - Q_1}{2} = \\frac{6 - 2}{2} = 2$."
   },
   {
     "id": "wbaas-2022-prelims-q117",
@@ -509,7 +528,7 @@
       "C": "0.44",
       "D": "0.6"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -517,7 +536,8 @@
       "2022",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "For independent events, $P(A \\cup B) = P(A) + P(B) - P(A)P(B) = 0.2 + 0.3 - (0.2)(0.3) = 0.44$."
   },
   {
     "id": "wbaas-2022-prelims-q124",
@@ -535,7 +555,7 @@
       "C": "256",
       "D": "127"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -543,7 +563,8 @@
       "2022",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "The sum of binomial coefficients in $(a+x)^n$ is $2^n$; for $n=7$, $2^7 = 128$."
   },
   {
     "id": "wbaas-2022-prelims-q132",
@@ -561,7 +582,7 @@
       "C": "6",
       "D": "$\\pm 6$"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -569,7 +590,8 @@
       "2022",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Standard deviation is independent of origin but affected by scale: $\\text{SD}(5 - 3x) = |-3| \\cdot \\text{SD}(x) = 3 \\times 2 = 6$."
   },
   {
     "id": "wbaas-2022-prelims-q134",
@@ -587,7 +609,7 @@
       "C": "100",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -595,7 +617,8 @@
       "2022",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Number of ways $= {}^5C_2 \\times {}^5C_3 = 10 \\times 10 = 100$."
   },
   {
     "id": "wbaas-2022-prelims-q140",
@@ -613,7 +636,7 @@
       "C": "25",
       "D": "32"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -621,7 +644,8 @@
       "2022",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "With replacement, the number of ordered samples of size $n$ from population $N$ is $N^n = 5^2 = 25$."
   },
   {
     "id": "wbaas-2022-prelims-q144",
@@ -639,7 +663,7 @@
       "C": "$\\phi$",
       "D": "$\\{\\phi\\}$"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -647,7 +671,8 @@
       "2022",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "The power set of the empty set $\\phi$ contains $2^0 = 1$ element, which is the empty set itself: $\\{\\phi\\}$."
   },
   {
     "id": "wbaas-2022-prelims-q145",
@@ -665,7 +690,7 @@
       "C": "$\\frac{160}{27x}$",
       "D": "$\\frac{160}{27}$"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -673,7 +698,8 @@
       "2022",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "4th term $T_{3+1} = {}^6C_3 \\left(\\frac{x}{3}\\right)^3 \\left(\\frac{2}{x}\\right)^3 = 20 \\times \\frac{8}{27} = \\frac{160}{27}$."
   },
   {
     "id": "wbaas-2022-prelims-q155",
@@ -691,7 +717,7 @@
       "C": "0.5",
       "D": "-0.5"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -699,7 +725,8 @@
       "2022",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Karl Pearson's coefficient of skewness $= \\frac{\\text{Mean} - \\text{Mode}}{\\text{SD}} = \\frac{25 - 22}{6} = 0.5$."
   },
   {
     "id": "wbaas-2022-prelims-q162",
@@ -717,7 +744,7 @@
       "C": "Declining birth rates and declining death rates",
       "D": "Declining birth rates and low death rates and population is steady"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -725,7 +752,8 @@
       "2022",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Stage 4 (Low Stationary Stage) of the Demographic Transition Model is characterized by low/declining birth rates, low death rates, and a steady population."
   },
   {
     "id": "wbaas-2022-prelims-q163",
@@ -743,7 +771,7 @@
       "C": "-8",
       "D": "12"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -751,7 +779,8 @@
       "2022",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$y = x^2 - 2x - 3 \\implies \\frac{dy}{dx} = 2x - 2$. At $x = 0$, the slope is $2(0) - 2 = -2$."
   },
   {
     "id": "wbaas-2022-prelims-q168",
@@ -769,7 +798,7 @@
       "C": "12",
       "D": "24"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -777,7 +806,8 @@
       "2022",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Mean Deviation about mean $= \\frac{\\sum |x_i - \\bar{x}|}{n} = \\frac{10 + 15 + 19 + 2 + 14}{5} = \\frac{60}{5} = 12$."
   },
   {
     "id": "wbaas-2022-prelims-q175",
@@ -795,7 +825,7 @@
       "C": "independent.",
       "D": "equally likely."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -803,7 +833,8 @@
       "2022",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "If $P(A \\cup B) = P(A) + P(B)$, then $P(A \\cap B) = 0$, meaning A and B are mutually exclusive events."
   },
   {
     "id": "wbaas-2022-prelims-q176",
@@ -821,7 +852,7 @@
       "C": "$\\frac{1}{2}$",
       "D": "$\\frac{1}{5}$"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -829,7 +860,8 @@
       "2022",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$\\log_{25} x = -\\frac{1}{2} \\implies x = 25^{-1/2} = \\frac{1}{\\sqrt{25}} = \\frac{1}{5}$."
   },
   {
     "id": "wbaas-2022-prelims-q178",
@@ -847,7 +879,7 @@
       "C": "0 and 1",
       "D": "0 and -1"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -855,7 +887,8 @@
       "2022",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$x(x + 1) = x \\implies x^2 + x = x \\implies x^2 = 0 \\implies x = 0$ only."
   },
   {
     "id": "wbaas-2022-prelims-q182",
@@ -873,7 +906,7 @@
       "C": "52,800",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -881,7 +914,8 @@
       "2022",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$P(1 + 0.10)^2 = 60,500 \\implies P = \\frac{60,500}{1.21} = 50,000$."
   },
   {
     "id": "wbaas-2022-prelims-q189",
@@ -899,7 +933,7 @@
       "C": "-0.16",
       "D": "0.16"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -907,7 +941,8 @@
       "2022",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "By symmetry of the standard normal distribution, $\\Phi(-z) = 1 - \\Phi(z) = 1 - 0.84 = 0.16$."
   },
   {
     "id": "wbaas-2022-prelims-q200",
@@ -925,7 +960,7 @@
       "C": "12",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -933,7 +968,8 @@
       "2022",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$S_p = p^2 + p \\implies T_3 = S_3 - S_2 = (3^2 + 3) - (2^2 + 2) = 12 - 6 = 6$."
   },
   {
     "id": "wbaas-2021-prelims-q068",
@@ -951,7 +987,7 @@
       "C": "Standard deviation",
       "D": "Range"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -959,7 +995,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Median is a measure of central tendency, whereas Variance, Standard Deviation, and Range are measures of variability (dispersion)."
   },
   {
     "id": "wbaas-2021-prelims-q069",
@@ -977,7 +1014,7 @@
       "C": "0.80",
       "D": "1"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -985,7 +1022,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$P(AB) = P(A) \\times P(B/A) = 0.25 \\times 0.15 = 0.0375$."
   },
   {
     "id": "wbaas-2021-prelims-q080",
@@ -1003,7 +1041,7 @@
       "C": "$AB + C$",
       "D": "$A \\times B + A \\times C$"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1011,7 +1049,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "By the distributive law of sets, $A \\cup (B \\cap C) = (A \\cup B) \\cap (A \\cup C)$ (note: option B has a print typo swapping $\\cup$/$\\cap$, which is the intended distributive form in this paper)."
   },
   {
     "id": "wbaas-2021-prelims-q083",
@@ -1029,7 +1068,7 @@
       "C": "rectangular",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1037,7 +1076,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "By definition, a matrix is a rectangular array of numbers arranged in rows and columns."
   },
   {
     "id": "wbaas-2021-prelims-q100",
@@ -1055,7 +1095,7 @@
       "C": "$PRT / 100$",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1063,7 +1103,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Simple Interest is calculated by the standard formula $I = \\frac{PRT}{100}$."
   },
   {
     "id": "wbaas-2021-prelims-q103",
@@ -1081,7 +1122,7 @@
       "C": "7",
       "D": "8"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1089,7 +1130,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$\\frac{2}{x} = \\frac{3}{9} = \\frac{1}{3} \\implies x = 6$."
   },
   {
     "id": "wbaas-2021-prelims-q117",
@@ -1107,7 +1149,7 @@
       "C": "$A \\cup B$",
       "D": "$A$"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1115,7 +1157,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "By the Double Complement Law of set theory, $(U^C)^C = U$."
   },
   {
     "id": "wbaas-2021-prelims-q131",
@@ -1133,7 +1176,7 @@
       "C": "Rs. 1004",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1141,7 +1184,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "After 8% profit: $1000 \\times 1.08 = 1080$. After 8% loss on earned amount: $1080 \\times 0.92 = ₹993.60$."
   },
   {
     "id": "wbaas-2021-prelims-q132",
@@ -1159,7 +1203,7 @@
       "C": "inverse",
       "D": "subsets"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1167,7 +1211,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "The Power set $P(A)$ of a set $A$ is the set of all subsets of $A$."
   },
   {
     "id": "wbaas-2021-prelims-q135",
@@ -1185,7 +1230,7 @@
       "C": "Rs. 1107",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1193,7 +1238,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$\\text{CI} = 750\\left[(1.12)^8 - 1\\right] = 750(2.47596 - 1) \\approx ₹1,106.97 \\approx ₹1,107$."
   },
   {
     "id": "wbaas-2021-prelims-q142",
@@ -1211,7 +1257,7 @@
       "C": "Diagonal",
       "D": "Square"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1219,7 +1265,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "A matrix with an equal number of rows and columns ($m = n$) is called a Square matrix."
   },
   {
     "id": "wbaas-2021-prelims-q144",
@@ -1237,7 +1284,7 @@
       "C": "0",
       "D": "-13"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1245,7 +1292,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$0x + 8 = 5 \\implies 8 = 5$, which is a contradiction; hence no solution exists (can never be determined)."
   },
   {
     "id": "wbaas-2021-prelims-q151",
@@ -1263,7 +1311,7 @@
       "C": "$N \\to 0, P \\to 0$",
       "D": "$N \\to \\infty, P \\to \\infty$"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1271,7 +1319,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Poisson distribution is the limiting case of Binomial distribution when the number of trials $N \\to \\infty$ and probability of success $P \\to 0$ (with $NP = \\lambda$ finite)."
   },
   {
     "id": "wbaas-2021-prelims-q152",
@@ -1289,7 +1338,7 @@
       "C": "0.80",
       "D": "1"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1297,7 +1346,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$P(AB) = P(A) \\times P(B/A) = 0.25 \\times 0.20 = 0.0500$."
   },
   {
     "id": "wbaas-2021-prelims-q154",
@@ -1315,7 +1365,7 @@
       "C": "diagonal",
       "D": "Both (A) and (C)"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1323,7 +1373,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "An Identity matrix ($I_n$) has equal rows and columns (square) and all off-diagonal elements zero (diagonal), so Both (A) and (C)."
   },
   {
     "id": "wbaas-2021-prelims-q167",
@@ -1341,7 +1392,7 @@
       "C": "-1 to +1",
       "D": "1 to $n$"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1349,7 +1400,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "A Standard Normal Variable $Z \\sim N(0, 1)$ is continuous over the entire real line, from $-\\infty$ to $+\\infty$."
   },
   {
     "id": "wbaas-2021-prelims-q177",
@@ -1367,7 +1419,7 @@
       "C": "$n(A \\subset B)$",
       "D": "$n(A = B)$"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1375,7 +1427,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "By the Principle of Inclusion-Exclusion, $n(A) + n(B) - n(A \\cap B) = n(A \\cup B)$."
   },
   {
     "id": "wbaas-2021-prelims-q183",
@@ -1393,7 +1446,7 @@
       "C": "23",
       "D": "37"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1401,7 +1454,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Since 15 divides both 45 ($15\\times3$) and 105 ($15\\times7$), the H.C.F. of 15, 45, and 105 is 15."
   },
   {
     "id": "wbaas-2021-prelims-q186",
@@ -1419,7 +1473,7 @@
       "C": "1023",
       "D": "1123"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1427,7 +1481,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "If original students $= x$, then $1.30x = 1200 \\implies x = \\frac{1200}{1.30} \\approx 923$."
   },
   {
     "id": "wbaas-2021-prelims-q195",
@@ -1445,7 +1500,7 @@
       "C": "Testing of hypothesis",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1453,7 +1508,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Rejecting a true null hypothesis ($H_0$) is called a Type I error (false positive, probability $\\alpha$)."
   },
   {
     "id": "wbaas-2021-prelims-q196",
@@ -1471,7 +1527,7 @@
       "C": "amount of annuity.",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1479,7 +1535,8 @@
       "2021",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "The formula $FV = C \\times \\frac{(1+i)^n - 1}{i}$ calculates the future value of an ordinary annuity."
   },
   {
     "id": "wbaas-2020-prelims-q053",
@@ -1497,7 +1554,7 @@
       "C": "a long poem.",
       "D": "the written grammar."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1505,7 +1562,8 @@
       "2020",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "In Sanskrit, 'Shruti' literally means 'that which has been heard' (referring to the Vedas)."
   },
   {
     "id": "wbaas-2020-prelims-q128",
@@ -1523,7 +1581,7 @@
       "C": "188",
       "D": "190"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1531,7 +1589,8 @@
       "2020",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Ways $= {}^4C_2\\cdot{}^6C_3 + {}^4C_3\\cdot{}^6C_2 + {}^4C_4\\cdot{}^6C_1 = (6\\times20) + (4\\times15) + (1\\times6) = 120 + 60 + 6 = 186$."
   },
   {
     "id": "wbaas-2020-prelims-q129",
@@ -1549,7 +1608,7 @@
       "C": "$\\frac{1}{9}$",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1557,7 +1616,8 @@
       "2020",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$\\log_{1/2} x = \\frac{1}{3} \\implies x = (1/2)^{1/3} = \\frac{1}{\\sqrt[3]{2}}$, which is none of the given options."
   },
   {
     "id": "wbaas-2020-prelims-q132",
@@ -1575,7 +1635,7 @@
       "C": "6",
       "D": "-2"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1583,7 +1643,8 @@
       "2020",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Karl Pearson's coefficient of skewness $= \\frac{3(\\text{Mean} - \\text{Median})}{\\text{SD}} = \\frac{3(20 - 16)}{2} = 6$."
   },
   {
     "id": "wbaas-2020-prelims-q133",
@@ -1601,7 +1662,7 @@
       "C": "$\\frac{3}{4}$",
       "D": "$\\frac{11}{27}$"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1609,7 +1670,8 @@
       "2020",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$P(A/B) = \\frac{P(A \\cap B)}{P(B)} = \\frac{2/9}{4/7} = \\frac{14}{36} = \\frac{7}{18}$."
   },
   {
     "id": "wbaas-2020-prelims-q134",
@@ -1627,7 +1689,7 @@
       "C": "$E = \\Delta - 1$",
       "D": "$E = \\Delta$"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1635,7 +1697,8 @@
       "2020",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "In finite differences/interpolation, the shift operator $E$ and forward difference operator $\\Delta$ are related by $E = 1 + \\Delta$."
   },
   {
     "id": "wbaas-2020-prelims-q136",
@@ -1653,7 +1716,7 @@
       "C": "₹1081.80",
       "D": "₹84"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1661,7 +1724,8 @@
       "2020",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$P = \\frac{80 \\times 100}{4 \\times 2} = ₹1,000$. Compound Interest $= 1000\\left[(1.04)^2 - 1\\right] = 1000(0.0816) = ₹81.60$."
   },
   {
     "id": "wbaas-2020-prelims-q137",
@@ -1679,7 +1743,7 @@
       "C": "7",
       "D": "64"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1687,7 +1751,8 @@
       "2020",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Each of the 4 letters can be posted in any of the 3 boxes: $3^4 = 81$ ways."
   },
   {
     "id": "wbaas-2020-prelims-q142",
@@ -1705,7 +1770,7 @@
       "C": "1",
       "D": "5"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1713,7 +1778,8 @@
       "2020",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Both regression lines intersect at $(\\bar{x}, \\bar{y})$. Solving $3x - 2y = 5$ and $2x - y = 4$ gives $3x - 2(2x-4) = 5 \\implies \\bar{x} = 3$."
   },
   {
     "id": "wbaas-2020-prelims-q145",
@@ -1731,7 +1797,7 @@
       "C": "12.08",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1739,7 +1805,8 @@
       "2020",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "The first raw moment about $x = 0$ ($\\mu_1'$) is by definition the arithmetic mean of the distribution, so Mean $= 12.08$."
   },
   {
     "id": "wbaas-2020-prelims-q152",
@@ -1757,7 +1824,7 @@
       "C": "₹2500",
       "D": "₹1000"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1765,7 +1832,8 @@
       "2020",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Present value of perpetual annuity $= \\frac{50}{0.05} = ₹1,000$."
   },
   {
     "id": "wbaas-2020-prelims-q154",
@@ -1783,7 +1851,7 @@
       "C": "wholesale price index number.",
       "D": "composite index number."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1791,7 +1859,8 @@
       "2020",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Consumer Price Index (CPI) measures retail price changes for households and is also known as the Cost of Living Index."
   },
   {
     "id": "wbaas-2020-prelims-q155",
@@ -1809,7 +1878,7 @@
       "C": "nominal",
       "D": "equal"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1817,7 +1886,8 @@
       "2020",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "By definition, an annuity assumes a series of equal periodic payments made at regular intervals."
   },
   {
     "id": "wbaas-2020-prelims-q159",
@@ -1835,7 +1905,7 @@
       "C": "cyclical functions",
       "D": "inegular movement B-19 ACP/20"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1843,7 +1913,8 @@
       "2020",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Heat strokes occur predictably during the summer season every year, representing a Seasonal Variation in time series."
   },
   {
     "id": "wbaas-2020-prelims-q160",
@@ -1861,7 +1932,7 @@
       "C": "32",
       "D": "44"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1869,7 +1940,8 @@
       "2020",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$T_3 + T_9 = (a+2d) + (a+8d) = 2a + 10d = 8$. Thus $S_{11} = \\frac{11}{2}(2a + 10d) = \\frac{11}{2} \\times 8 = 44$."
   },
   {
     "id": "wbaas-2020-prelims-q161",
@@ -1887,7 +1959,7 @@
       "C": "28",
       "D": "6"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1895,7 +1967,8 @@
       "2020",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$^{15}C_r = {}^{15}C_{r+3} \\implies r + (r + 3) = 15 \\implies r = 6$. Hence $^8C_6 = {}^8C_2 = 28$."
   },
   {
     "id": "wbaas-2020-prelims-q162",
@@ -1913,7 +1986,7 @@
       "C": "8",
       "D": "7"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1921,7 +1994,8 @@
       "2020",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "General term has $x^{15-r} \\cdot x^{-2r} = x^{15-3r}$. Setting $15 - 3r = 0 \\implies r = 5$, which is the $(r+1) = 6$th term."
   },
   {
     "id": "wbaas-2020-prelims-q165",
@@ -1939,7 +2013,7 @@
       "C": "720",
       "D": "320"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1947,7 +2021,8 @@
       "2020",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Fixing R at the start and N at the end leaves 6 distinct letters (T, I, A, G, L, E), which can be arranged in $6! = 720$ ways."
   },
   {
     "id": "wbaas-2020-prelims-q166",
@@ -1965,7 +2040,7 @@
       "C": "trend is parabolic.",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1973,7 +2048,8 @@
       "2020",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "The Moving Average method accurately isolates a linear trend (for non-linear trends it introduces curvature bias)."
   },
   {
     "id": "wbaas-2020-prelims-q174",
@@ -1991,7 +2067,7 @@
       "C": "$\\frac{8}{13}$",
       "D": "$\\frac{5}{18}$"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1999,7 +2075,8 @@
       "2020",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "By De Morgan's Law, $P(A^c \\cup B^c) = P((A \\cap B)^c) = 1 - P(A \\cap B) = 1 - \\frac{5}{13} = \\frac{8}{13}$."
   },
   {
     "id": "wbaas-2020-prelims-q177",
@@ -2017,7 +2094,7 @@
       "C": "0",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2025,7 +2102,8 @@
       "2020",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "If two attributes A and B are completely independent, Yule's coefficient of association $Q = 0$."
   },
   {
     "id": "wbaas-2020-prelims-q181",
@@ -2043,7 +2121,7 @@
       "C": "25",
       "D": "50"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2051,7 +2129,8 @@
       "2020",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$\\frac{1}{2}(2x + 5) = x + 2.5$. Adding a constant does not change standard deviation, so $\\text{SD} = \\sqrt{25} = 5$."
   },
   {
     "id": "wbaas-2020-prelims-q186",
@@ -2069,7 +2148,7 @@
       "C": "10",
       "D": "4"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2077,7 +2156,8 @@
       "2020",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "A set with $n = 4$ elements has $2^4 = 16$ subsets."
   },
   {
     "id": "wbaas-2020-prelims-q187",
@@ -2095,7 +2175,7 @@
       "C": "10",
       "D": "0"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2103,7 +2183,8 @@
       "2020",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$\\log 11 + \\log \\frac{1}{11} = \\log\\left(11 \\times \\frac{1}{11}\\right) = \\log 1 = 0$."
   },
   {
     "id": "wbaas-2020-prelims-q188",
@@ -2121,7 +2202,7 @@
       "C": "255",
       "D": "45"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2129,7 +2210,8 @@
       "2020",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "With base period index $= 100$, a 55% increase gives an index number of $100 + 55 = 155$."
   },
   {
     "id": "wbaas-2020-prelims-q190",
@@ -2147,7 +2229,7 @@
       "C": "0",
       "D": "9"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2155,7 +2237,8 @@
       "2020",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$\\log_3 a = 2 \\implies a = 3^2 = 9 \\implies 3a = 27$. Thus $\\log_{27}(3) = \\frac{1}{3}$."
   },
   {
     "id": "wbaas-2020-prelims-q191",
@@ -2173,7 +2256,7 @@
       "C": "7",
       "D": "49"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2181,7 +2264,8 @@
       "2020",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "If $\\log_b 343 = 3$, then $b^3 = 343 = 7^3 \\implies b = 7$."
   },
   {
     "id": "wbaas-2020-prelims-q192",
@@ -2199,7 +2283,7 @@
       "C": "9 years",
       "D": "10 years"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2207,7 +2291,8 @@
       "2020",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$400 \\times \\frac{(1.03)^n - 1}{0.03} = 4064 \\implies (1.03)^n = 1.3048 \\implies n = \\frac{\\log 1.3048}{\\log 1.03} = \\frac{0.11554}{0.01284} = 9$ years."
   },
   {
     "id": "wbaas-2020-prelims-q193",
@@ -2225,7 +2310,7 @@
       "C": "6.0",
       "D": "5.8"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2233,7 +2318,8 @@
       "2020",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Sum of 11 numbers $= 11 \\times 7 = 77$. After deleting 13, remaining sum $= 64$, so new mean $= \\frac{64}{10} = 6.4$."
   },
   {
     "id": "wbaas-2020-prelims-q198",
@@ -2251,7 +2337,7 @@
       "C": "5,050",
       "D": "5,000"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2259,7 +2345,8 @@
       "2020",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Numbers divisible by 5 but not 2 are $5, 15, 25, \\dots, 995$ (an A.P. with $n = 100$). Sum $= \\frac{100}{2}(5 + 995) = 50,000$."
   },
   {
     "id": "wbaas-2020-prelims-q199",
@@ -2277,7 +2364,7 @@
       "C": "$\\frac{6}{8}$",
       "D": "$\\frac{5}{38}$"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2285,7 +2372,8 @@
       "2020",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Favourable pairs for sum 8: $(2,6), (3,5), (4,4), (5,3), (6,2)$ — 5 outcomes out of 36, so $P = \\frac{5}{36}$."
   },
   {
     "id": "wbaas-2019-prelims-q070",
@@ -2303,7 +2391,7 @@
       "C": "1",
       "D": "4"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2311,7 +2399,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Dividing $13294$ by $97$: $13294 = 97 \\times 137 + 5$. Thus, $5$ must be subtracted to make it exactly divisible by $97$."
   },
   {
     "id": "wbaas-2019-prelims-q094",
@@ -2329,7 +2418,7 @@
       "C": "15 years",
       "D": "12 years"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2337,7 +2426,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Let Shivani's age be $S$ and mother's be $M$. $M - 5 = 3(S - 5) \\implies M = 3S - 10$. Also $M + 5 = 2(S + 5) \\implies 3S - 5 = 2S + 10 \\implies S = 15$ years."
   },
   {
     "id": "wbaas-2019-prelims-q104",
@@ -2355,7 +2445,7 @@
       "C": "18",
       "D": "20"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2363,7 +2453,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Let $\\text{HCF} = h$, then $\\text{LCM} = 5h$. Since $\\text{HCF} \\times \\text{LCM} = \\text{Product}$, $5h^2 = 720 \\implies h^2 = 144 \\implies h = 12$."
   },
   {
     "id": "wbaas-2019-prelims-q117",
@@ -2381,7 +2472,7 @@
       "C": "15, 35",
       "D": "20, 25"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2389,7 +2480,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Let boys $= b$ and girls $= 50 - b$. $2.60b + 1.80(50 - b) = 118 \\implies 0.80b = 28 \\implies b = 35$, so girls $= 15$."
   },
   {
     "id": "wbaas-2019-prelims-q126",
@@ -2407,7 +2499,7 @@
       "C": "3",
       "D": "2"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2415,7 +2507,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Using $\\log_a(a^k) = k$, we get $\\log_3(3^3) = 3$."
   },
   {
     "id": "wbaas-2019-prelims-q127",
@@ -2433,7 +2526,7 @@
       "C": "1 / Cost of living index",
       "D": "(Cost of living index) $\\times$ Actual income"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2441,7 +2534,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Real Income $= \\frac{\\text{Actual (Money) Income}}{\\text{Cost of Living Index}} (\\times 100)$, adjusting nominal income for inflation."
   },
   {
     "id": "wbaas-2019-prelims-q128",
@@ -2459,7 +2553,7 @@
       "C": "125",
       "D": "225"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2467,7 +2561,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Each of the 3 distinct prizes can be given to any of the 5 students independently: $5^3 = 125$ ways."
   },
   {
     "id": "wbaas-2019-prelims-q129",
@@ -2485,7 +2580,7 @@
       "C": "15",
       "D": "10"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2493,7 +2588,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Number of diagonals in an $n$-sided polygon $= \\frac{n(n-3)}{2}$. For a hexagon ($n = 6$), $\\frac{6 \\times 3}{2} = 9$."
   },
   {
     "id": "wbaas-2019-prelims-q130",
@@ -2511,7 +2607,7 @@
       "C": "-0.6",
       "D": "-0.8"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2519,7 +2615,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$r = -\\sqrt{b_{xy} \\cdot b_{yx}} = -\\sqrt{(-0.8)(-0.45)} = -\\sqrt{0.36} = -0.6$ (negative sign since both regression coefficients are negative)."
   },
   {
     "id": "wbaas-2019-prelims-q131",
@@ -2537,7 +2634,7 @@
       "C": "0",
       "D": "0.5"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2545,7 +2642,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Correlation coefficient is invariant under change of origin and positive change of scale ($3 > 0, 2 > 0$), so $r(u, v) = r(x, y) = 0.5$."
   },
   {
     "id": "wbaas-2019-prelims-q132",
@@ -2563,7 +2661,7 @@
       "C": "45",
       "D": "22"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2571,7 +2669,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Ways to invite 4 or more out of 6 friends $= {}^6C_4 + {}^6C_5 + {}^6C_6 = 15 + 6 + 1 = 22$."
   },
   {
     "id": "wbaas-2019-prelims-q133",
@@ -2589,7 +2688,7 @@
       "C": "4",
       "D": "36"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2597,7 +2696,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Using $n(M \\cup P) = n(M) + n(P) - n(M \\cap P)$: $20 = 12 + n(P) - 4 \\implies n(P) = 12$."
   },
   {
     "id": "wbaas-2019-prelims-q134",
@@ -2615,7 +2715,7 @@
       "C": "1 : 1",
       "D": "8 : 15"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2623,7 +2723,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Expenditure = Price $\\times$ Quantity. Ratio $= (2 \\times 5) : (3 \\times 4) = 10 : 12 = 5 : 6$."
   },
   {
     "id": "wbaas-2019-prelims-q135",
@@ -2641,7 +2742,7 @@
       "C": "360",
       "D": "288"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2649,7 +2750,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Units digit must be odd ($\\{1, 5, 7\\}$: 3 choices). First digit cannot be 0 or the units digit (4 choices). Remaining 4 digits fill middle places in $4! = 24$ ways. Total $= 3 \\times 4 \\times 24 = 288$."
   },
   {
     "id": "wbaas-2019-prelims-q136",
@@ -2667,7 +2769,7 @@
       "C": "1",
       "D": "$\\frac{1}{3}$"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2675,7 +2777,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$\\log_b(c^{1/2}) \\cdot \\log_a(b^3) \\cdot \\log_c(a^{2/3}) = \\frac{1}{2} \\cdot 3 \\cdot \\frac{2}{3} \\cdot \\frac{\\log c}{\\log b} \\cdot \\frac{\\log b}{\\log a} \\cdot \\frac{\\log a}{\\log c} = 1$."
   },
   {
     "id": "wbaas-2019-prelims-q137",
@@ -2693,7 +2796,7 @@
       "C": "Rs. 2325.03",
       "D": "Rs. 2104.90"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2701,7 +2804,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Annual sinking fund instalment $A = \\frac{FV \\cdot i}{(1+i)^n - 1} = \\frac{1,00,000 \\times 0.04}{(1.04)^{25} - 1} = \\frac{4000}{2.6658 - 1} \\approx ₹2,400.96$."
   },
   {
     "id": "wbaas-2019-prelims-q138",
@@ -2719,7 +2823,7 @@
       "C": "7",
       "D": "5"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2727,7 +2831,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$^{20}C_r = {}^{20}C_{r+4} \\implies r + (r + 4) = 20 \\implies 2r = 16 \\implies r = 8$."
   },
   {
     "id": "wbaas-2019-prelims-q139",
@@ -2745,7 +2850,7 @@
       "C": "Rs. 1,200",
       "D": "Rs. 15,000"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2753,7 +2858,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Since CPI doubled from 100 to 200, expected salary to maintain the same standard of living $= 7,500 \\times \\frac{200}{100} = ₹15,000$."
   },
   {
     "id": "wbaas-2019-prelims-q140",
@@ -2771,7 +2877,7 @@
       "C": "7.1 years",
       "D": "12 years"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2779,7 +2885,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "At 10% p.a. compounded half-yearly (5% per half-year), $(1.05)^{2t} = 2 \\implies 2t = \\frac{\\ln 2}{\\ln 1.05} \\approx 14.21 \\implies t \\approx 7.1$ years."
   },
   {
     "id": "wbaas-2019-prelims-q141",
@@ -2797,7 +2904,7 @@
       "C": "$\\sqrt{\\frac{\\sum p_n q_0}{\\sum p_0 q_0} \\times \\frac{\\sum p_n q_n}{\\sum p_0 q_n}} \\times 100$",
       "D": "$\\frac{\\sum p_n (q_0 + q_n)}{\\sum p_0 (q_0 + q_n)} \\times 100$"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2805,7 +2912,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Laspeyres Price Index uses base-year quantities ($q_0$) as weights: $P_{0n}^L = \\frac{\\sum p_n q_0}{\\sum p_0 q_0} \\times 100$."
   },
   {
     "id": "wbaas-2019-prelims-q142",
@@ -2823,7 +2931,7 @@
       "C": "$\\{1, 2, 3\\}$",
       "D": "$\\{1, 3, 5\\}$"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2831,7 +2939,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$A^c = \\{3, 4, 5\\}$ and $B^c = \\{1, 2, 4, 5\\}$, so $A^c \\cap B^c = \\{4, 5\\}$."
   },
   {
     "id": "wbaas-2019-prelims-q143",
@@ -2849,7 +2958,7 @@
       "C": "47",
       "D": "66"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2857,7 +2966,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Having already chosen the first 3 mandatory questions, the student must choose $5 - 3 = 2$ from the remaining $8 - 3 = 5$ questions: $^5C_2 = 10$ choices."
   },
   {
     "id": "wbaas-2019-prelims-q144",
@@ -2875,7 +2985,7 @@
       "C": "Rs. 4985",
       "D": "Rs. 5200"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2883,7 +2993,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$FV = 300 \\times \\frac{(1.03)^{15} - 1}{0.03} = 300 \\times \\frac{1.558 - 1}{0.03} = 300 \\times \\frac{0.558}{0.03} = ₹5,580$."
   },
   {
     "id": "wbaas-2019-prelims-q145",
@@ -2901,7 +3012,7 @@
       "C": "$(A \\cap B) - A$",
       "D": "$A \\cap (A \\cup B)$"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2909,7 +3020,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Every element of $A \\cap B$ is already in $A$, so removing $A$ leaves the empty (null) set: $(A \\cap B) - A = \\phi$."
   },
   {
     "id": "wbaas-2019-prelims-q146",
@@ -2927,7 +3039,7 @@
       "C": "$xyz = 1$",
       "D": "$yz = x^2$"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2935,7 +3047,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Let $\\frac{\\log x}{1} = \\frac{\\log y}{2} = \\frac{\\log z}{3} = k$. Then $\\log x + \\log z = 4k = 2(2k) = 2\\log y \\implies \\log(xz) = \\log(y^2) \\implies xz = y^2$."
   },
   {
     "id": "wbaas-2019-prelims-q147",
@@ -2953,7 +3066,7 @@
       "C": "$\\frac{15}{2}$",
       "D": "3"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2961,7 +3074,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "In A.P., $2(6x - 2) = (8x + 4) + (2x + 7) \\implies 12x - 4 = 10x + 11 \\implies 2x = 15 \\implies x = \\frac{15}{2}$."
   },
   {
     "id": "wbaas-2019-prelims-q148",
@@ -2979,7 +3093,7 @@
       "C": "72",
       "D": "63"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2987,7 +3101,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Total ways to draw 3 from 9 balls $= {}^9C_3 = 84$. Ways with no red balls (all from 6 non-red) $= {}^6C_3 = 20$. At least one red $= 84 - 20 = 64$."
   },
   {
     "id": "wbaas-2019-prelims-q149",
@@ -3005,7 +3120,7 @@
       "C": "0",
       "D": "$\\frac{1}{256}$"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3013,7 +3128,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Sum to infinity of G.P. with $a = 1, r = \\frac{1}{2}$ is $S_\\infty = \\frac{a}{1 - r} = \\frac{1}{1 - 1/2} = 2$."
   },
   {
     "id": "wbaas-2019-prelims-q150",
@@ -3031,7 +3147,7 @@
       "C": "$A = B$",
       "D": "$A \\in B$"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3039,7 +3155,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Since $A$ is always a subset of itself ($A \\subseteq A$), $A$ is an element of its own power set $B = P(A)$, i.e., $A \\in B$."
   },
   {
     "id": "wbaas-2019-prelims-q151",
@@ -3057,7 +3174,7 @@
       "C": "435",
       "D": "294"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3065,7 +3182,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Cost of Living Index $= \\frac{\\sum I W}{\\sum W} = \\frac{525(40) + 325(16) + 240(15) + 180(20) + 200(9)}{100} = \\frac{35,200}{100} = 352$."
   },
   {
     "id": "wbaas-2019-prelims-q152",
@@ -3083,7 +3201,7 @@
       "C": "10",
       "D": "6"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3091,7 +3209,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Terms are $2^4, 2^3, \\dots, 2^{-5}$. Number of terms $= 4 - (-5) + 1 = 10$."
   },
   {
     "id": "wbaas-2019-prelims-q153",
@@ -3109,7 +3228,7 @@
       "C": "35 years",
       "D": "50 years"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3117,7 +3236,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Let ages be $7k$ and $2k$. $\\frac{7k+10}{2k+10} = \\frac{9}{4} \\implies 28k + 40 = 18k + 90 \\implies k = 5$. Father's present age $= 7 \\times 5 = 35$ years."
   },
   {
     "id": "wbaas-2019-prelims-q154",
@@ -3135,7 +3255,7 @@
       "C": "9",
       "D": "8"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3143,7 +3263,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "A set with $n = 3$ elements has $2^3 = 8$ elements in its power set."
   },
   {
     "id": "wbaas-2019-prelims-q155",
@@ -3161,7 +3282,7 @@
       "C": "8",
       "D": "12"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3169,7 +3290,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$\\log_4 x + \\log_8 x = \\frac{1}{2}\\log_2 x + \\frac{1}{3}\\log_2 x = \\frac{5}{6}\\log_2 x = \\frac{5}{3} \\implies \\log_2 x = 2 \\implies x = 4$."
   },
   {
     "id": "wbaas-2019-prelims-q156",
@@ -3187,7 +3309,7 @@
       "C": "$\\frac{x + 2}{2}$",
       "D": "$x + 2$"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3195,7 +3317,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$\\log_{100} 700 = \\frac{\\log_{10}(7 \\times 100)}{\\log_{10} 100} = \\frac{\\log_{10} 7 + 2}{2} = \\frac{x + 2}{2}$."
   },
   {
     "id": "wbaas-2019-prelims-q157",
@@ -3213,7 +3336,7 @@
       "C": "0.632",
       "D": "0.742"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3221,7 +3344,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Spearman's rank correlation $\\rho = 1 - \\frac{6\\sum D^2}{N(N^2 - 1)} = 1 - \\frac{6 \\times 30}{10 \\times 99} = 1 - \\frac{180}{990} = \\frac{9}{11} \\approx 0.818$."
   },
   {
     "id": "wbaas-2019-prelims-q158",
@@ -3239,7 +3363,7 @@
       "C": "8 : 5",
       "D": "9 : 2"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3247,7 +3371,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "In the same time, dog covers $3$ dog-leaps $= 3 \\times 3 = 9$ hare-leaps while hare covers $5$ hare-leaps; speed ratio $= 9 : 5$."
   },
   {
     "id": "wbaas-2019-prelims-q159",
@@ -3265,7 +3390,7 @@
       "C": "$a^3$",
       "D": "$a^{1/3}$"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3273,7 +3398,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$\\log_{\\sqrt{2}} x = a \\implies 2\\log_2 x = a$. Since $2\\sqrt{2} = 2^{3/2}$, $\\log_{2\\sqrt{2}} x = \\frac{2}{3}\\log_2 x = \\frac{a}{3}$."
   },
   {
     "id": "wbaas-2019-prelims-q160",
@@ -3291,7 +3417,7 @@
       "C": "30 Lts",
       "D": "50 Lts"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3299,7 +3425,8 @@
       "2019",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "In 60 L (2:1), Milk = 40 L, Water = 20 L. To make Milk:Water = 1:2, Water must be $2 \\times 40 = 80$ L, so $80 - 20 = 60$ L of water must be added."
   },
   {
     "id": "wbaas-2018-prelims-q126",
@@ -3317,7 +3444,7 @@
       "C": "$AM \\ge HM \\ge GM$",
       "D": "$AM \\ge GM \\ge HM$"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3325,7 +3452,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "For any set of real and positive observations, the fundamental inequality between averages is $AM \\ge GM \\ge HM$."
   },
   {
     "id": "wbaas-2018-prelims-q127",
@@ -3343,7 +3471,7 @@
       "C": "$\\text{Mean} \\ge \\text{Median} \\ge \\text{Mode}$",
       "D": "$\\text{Median} \\ge \\text{Mode} \\ge \\text{Mean}$"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3351,7 +3479,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "In a negatively (left) skewed distribution, the tail pulls the mean downward: $\\text{Mean} \\le \\text{Median} \\le \\text{Mode}$."
   },
   {
     "id": "wbaas-2018-prelims-q128",
@@ -3369,7 +3498,7 @@
       "C": "72",
       "D": "68"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3377,7 +3506,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$\\text{SD} = \\sqrt{64} = 8$. $\\text{CV} = \\frac{\\text{SD}}{\\text{Mean}} = 0.10 \\implies \\text{Mean} = 80$. $\\text{Sk} = \\frac{\\text{Mean} - \\text{Mode}}{\\text{SD}} = 1.5 \\implies 80 - \\text{Mode} = 12 \\implies \\text{Mode} = 68$."
   },
   {
     "id": "wbaas-2018-prelims-q129",
@@ -3395,7 +3525,7 @@
       "C": "$-3/5$",
       "D": "$-5/3$"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3403,7 +3533,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$y = 5 - 3x$ is an exact linear relationship with a negative slope ($-3 < 0$), so the correlation coefficient $r_{xy} = -1$."
   },
   {
     "id": "wbaas-2018-prelims-q130",
@@ -3421,7 +3552,7 @@
       "C": "Variance can be negative but co-variance must be positive",
       "D": "Variance and co-variance both must be positive."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3429,7 +3560,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Variance is the mean of squared deviations and is always non-negative ($\\ge 0$), whereas covariance can be positive, negative, or zero."
   },
   {
     "id": "wbaas-2018-prelims-q131",
@@ -3447,7 +3579,7 @@
       "C": "20",
       "D": "125"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3455,7 +3587,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$\\text{Cov}(x, y) = r_{xy} \\cdot \\sigma_x \\cdot \\sigma_y = 0.4 \\times 5 \\times 10 = 20$."
   },
   {
     "id": "wbaas-2018-prelims-q132",
@@ -3473,7 +3606,7 @@
       "C": "-0.81",
       "D": "-0.9"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3481,7 +3614,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$r = -\\sqrt{(-0.3)(-2.7)} = -\\sqrt{0.81} = -0.9$ (negative sign since both regression coefficients are negative)."
   },
   {
     "id": "wbaas-2018-prelims-q133",
@@ -3499,7 +3633,7 @@
       "C": "0.12",
       "D": "2"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3507,7 +3641,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Using $b_{xy} = r_{xy} \\frac{\\sigma_x}{\\sigma_y}$, we get $3 = 0.6 \\times \\frac{\\sigma_x}{10} \\implies \\sigma_x = \\frac{30}{0.6} = 50$."
   },
   {
     "id": "wbaas-2018-prelims-q134",
@@ -3525,7 +3660,7 @@
       "C": "166.67",
       "D": "1.67"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3533,7 +3668,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Price Relative Index $= \\frac{P_1}{P_0} \\times 100 = \\frac{90}{54} \\times 100 = 166.67$ (index numbers are expressed as pure numbers without the % sign)."
   },
   {
     "id": "wbaas-2018-prelims-q135",
@@ -3551,7 +3687,7 @@
       "C": "155",
       "D": "145"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3559,7 +3695,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Fisher's Ideal Index $= \\sqrt{L \\times P} = \\sqrt{125 \\times 180} = \\sqrt{22500} = 150$."
   },
   {
     "id": "wbaas-2018-prelims-q136",
@@ -3577,7 +3714,7 @@
       "C": "Seasonal Index",
       "D": "Irregular Movements"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3585,7 +3722,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "In time series analysis, the Ratio-to-Trend method is used to isolate and measure Seasonal Variations / Seasonal Indices."
   },
   {
     "id": "wbaas-2018-prelims-q137",
@@ -3603,7 +3741,7 @@
       "C": "$1/36$",
       "D": "$1/35$"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3611,7 +3749,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "The only outcome giving a sum of 12 on two dice is $(6, 6)$, so probability $= \\frac{1}{36}$."
   },
   {
     "id": "wbaas-2018-prelims-q138",
@@ -3629,7 +3768,7 @@
       "C": "$15/26$",
       "D": "$15/52$"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3637,7 +3776,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "A standard 52-card deck has 26 red cards (including 2 red kings) plus 2 black kings $= 28$ favourable cards. $P = \\frac{28}{52} = \\frac{7}{13}$."
   },
   {
     "id": "wbaas-2018-prelims-q139",
@@ -3655,7 +3795,7 @@
       "C": "1",
       "D": "0"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3663,7 +3803,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "A leap year has 366 days $= 52$ weeks and 2 extra days, so it can have at most 53 Sundays. The probability of 54 Sundays is $0$."
   },
   {
     "id": "wbaas-2018-prelims-q140",
@@ -3681,7 +3822,7 @@
       "C": "0.54",
       "D": "0.46"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3689,7 +3830,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "They contradict if one tells the truth and the other lies: $P = (0.7)(0.6) + (0.3)(0.4) = 0.42 + 0.12 = 0.54$."
   },
   {
     "id": "wbaas-2018-prelims-q141",
@@ -3707,7 +3849,7 @@
       "C": "25",
       "D": "20"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3715,7 +3857,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "CP of 1 orange $= \\frac{1}{9}$, SP $= \\frac{1}{6}$. Profit % on cost $= \\frac{1/6 - 1/9}{1/9} \\times 100 = \\frac{1/18}{1/9} \\times 100 = 50\\%$."
   },
   {
     "id": "wbaas-2018-prelims-q142",
@@ -3733,7 +3876,7 @@
       "C": "370 meters",
       "D": "37 meters"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3741,7 +3884,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Upstream speed $= 23$ m/min, stream $= 7$ m/min $\\implies$ still-water speed $= 30$ m/min $\\implies$ downstream speed $= 37$ m/min. Distance in 10 min $= 370$ meters."
   },
   {
     "id": "wbaas-2018-prelims-q143",
@@ -3759,7 +3903,7 @@
       "C": "14 days",
       "D": "13 days"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3767,7 +3911,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$4b + 5g = 5b + 3g \\implies b = 2g$. Total work $= 7(8g + 5g) = 91g$. Rate of $2b + 3g = 7g$, so time $= \\frac{91g}{7g} = 13$ days."
   },
   {
     "id": "wbaas-2018-prelims-q144",
@@ -3785,7 +3930,7 @@
       "C": "Rs. 504",
       "D": "Rs. 4.8"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3793,7 +3938,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "2-year SI $= ₹480 \\implies$ 1-year SI $= ₹240$. For 2 years, $\\text{CI} - \\text{SI} = 10\\%$ of 1st year's interest $= 0.10 \\times 240 = ₹24$."
   },
   {
     "id": "wbaas-2018-prelims-q145",
@@ -3811,7 +3957,7 @@
       "C": "150 meters",
       "D": "750 meters"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3819,7 +3965,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Total distance $= 80 + 70 = 150$ m in 5 minutes. In 1 hour (60 min), distance $= 150 \\times 12 = 1800$ m $= 1.8$ km."
   },
   {
     "id": "wbaas-2018-prelims-q146",
@@ -3837,7 +3984,7 @@
       "C": "28",
       "D": "21"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3845,7 +3992,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "With 1 particular student fixed, we choose $3 - 1 = 2$ from the remaining $8 - 1 = 7$ students: $^7C_2 = 21$ ways."
   },
   {
     "id": "wbaas-2018-prelims-q147",
@@ -3863,7 +4011,7 @@
       "C": "48",
       "D": "63"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3871,7 +4019,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Number of ways to select one or more students from 7 is $2^7 - 1 = 128 - 1 = 127$."
   },
   {
     "id": "wbaas-2018-prelims-q148",
@@ -3889,7 +4038,7 @@
       "C": "25",
       "D": "35"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3897,7 +4046,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Failed in both $= 25\\% \\implies$ passed in at least one $= 75\\%$. Passed in English but not Bengali $= 75\\% - 65\\% = 10\\%$."
   },
   {
     "id": "wbaas-2018-prelims-q149",
@@ -3915,7 +4065,7 @@
       "C": "Rs. 12000",
       "D": "Rs. 15000"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3923,7 +4073,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Present value of perpetual annuity $= \\frac{600}{0.05} = ₹12,000$."
   },
   {
     "id": "wbaas-2018-prelims-q150",
@@ -3941,7 +4092,7 @@
       "C": "230",
       "D": "440"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3949,7 +4100,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "A.P. with $a = 13, d = 2, n = 10$: $S_{10} = \\frac{10}{2}[2(13) + 9(2)] = 5(44) = 220$."
   },
   {
     "id": "wbaas-2018-prelims-q151",
@@ -3967,7 +4119,7 @@
       "C": "243",
       "D": "121"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3975,7 +4127,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "G.P. with $a = 1, r = 3, n = 6$: $S_6 = \\frac{1(3^6 - 1)}{3 - 1} = \\frac{728}{2} = ₹364$."
   },
   {
     "id": "wbaas-2018-prelims-q152",
@@ -3993,7 +4146,7 @@
       "C": "Rs. 583.33",
       "D": "Rs. -16.67"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4001,7 +4154,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Real wage 2008 $= \\frac{2000}{800} \\times 100 = ₹250$; Real wage 2018 $= \\frac{3500}{1500} \\times 100 = ₹233.33$. Change $= 233.33 - 250 = -₹16.67$."
   },
   {
     "id": "wbaas-2018-prelims-q153",
@@ -4019,7 +4173,7 @@
       "C": "Histogram",
       "D": "Bar diagram"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4027,7 +4181,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Median (and quartiles/percentiles) can be determined graphically from a cumulative frequency curve called an Ogive."
   },
   {
     "id": "wbaas-2018-prelims-q154",
@@ -4045,7 +4200,7 @@
       "C": "10",
       "D": "11"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4053,7 +4208,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$\\frac{4 + (x - 3) + 10 + (x + 2) + 14}{5} = 9 \\implies 2x + 27 = 45 \\implies 2x = 18 \\implies x = 9$."
   },
   {
     "id": "wbaas-2018-prelims-q155",
@@ -4071,7 +4227,7 @@
       "C": "9",
       "D": "8"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4079,7 +4235,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "For two positive numbers, $GM^2 = AM \\times HM \\implies 15^2 = 25 \\times HM \\implies HM = \\frac{225}{25} = 9$."
   },
   {
     "id": "wbaas-2018-prelims-q156",
@@ -4097,7 +4254,7 @@
       "C": "36",
       "D": "45"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4105,7 +4262,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Each pair of persons shakes hands once: $^9C_2 = \\frac{9 \\times 8}{2} = 36$ handshakes."
   },
   {
     "id": "wbaas-2018-prelims-q157",
@@ -4123,7 +4281,7 @@
       "C": "360",
       "D": "3600"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4131,7 +4289,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "'DYNAMITE' has 3 vowels (A, I, E) and 5 consonants (D, Y, N, M, T). Ways $= {}^3C_2 \\times {}^5C_3 \\times 5! = 3 \\times 10 \\times 120 = 3600$."
   },
   {
     "id": "wbaas-2018-prelims-q158",
@@ -4149,7 +4308,7 @@
       "C": "252",
       "D": "45"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4157,7 +4316,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "6th term $T_{5+1} = {}^{10}C_5 \\cdot x^5 \\cdot (1/x)^5 = {}^{10}C_5 = 252$."
   },
   {
     "id": "wbaas-2018-prelims-q159",
@@ -4175,7 +4335,7 @@
       "C": "7",
       "D": "8"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4183,7 +4343,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "The $x^8 = (x^2)^4$ term in $(1 + x^2)^n$ has coefficient $^nC_4$. Setting $^nC_4 = 5$ gives $n = 5$."
   },
   {
     "id": "wbaas-2018-prelims-q160",
@@ -4201,7 +4362,7 @@
       "C": "$a$",
       "D": "0"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4209,7 +4370,8 @@
       "2018",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$\\log_8 125 = \\log_{2^3}(5^3) = \\frac{3}{3}\\log_2 5 = \\log_2 5 = a$."
   },
   {
     "id": "wbaas-2017-prelims-q051",
@@ -4227,7 +4389,7 @@
       "C": "10th",
       "D": "9th"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4235,7 +4397,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Here $a = 18, r = -\\frac{2}{3}$. $18\\left(-\\frac{2}{3}\\right)^{n-1} = \\frac{512}{729} \\implies \\left(-\\frac{2}{3}\\right)^{n-1} = \\frac{256}{6561} = \\left(-\\frac{2}{3}\\right)^8 \\implies n = 9$th term."
   },
   {
     "id": "wbaas-2017-prelims-q052",
@@ -4253,7 +4416,7 @@
       "C": "16",
       "D": "8"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4261,7 +4424,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Mean proportion between $\\frac{1}{2}$ and $128$ is $\\sqrt{\\frac{1}{2} \\times 128} = \\sqrt{64} = 8$."
   },
   {
     "id": "wbaas-2017-prelims-q053",
@@ -4279,7 +4443,7 @@
       "C": "16",
       "D": "17"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4287,7 +4451,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Number of trailing zeros in $70!$ equals the highest power of 5 dividing $70!$: $\\lfloor 70/5 \\rfloor + \\lfloor 70/25 \\rfloor = 14 + 2 = 16$."
   },
   {
     "id": "wbaas-2017-prelims-q054",
@@ -4305,7 +4470,7 @@
       "C": "3",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4313,7 +4478,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Third proportion $c$ of $a = 6\\frac{1}{4} = \\frac{25}{4}$ and $b = 5$ is $c = \\frac{b^2}{a} = \\frac{25}{25/4} = 4$."
   },
   {
     "id": "wbaas-2017-prelims-q055",
@@ -4331,7 +4497,7 @@
       "C": "$3a$",
       "D": "$2a$"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4339,7 +4505,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "With common difference $k$: $a + (a+k) + 5(a+2k) - 5(a+3k) + (a+4k) = 3a + (1+10-15+4)k = 3a$."
   },
   {
     "id": "wbaas-2017-prelims-q056",
@@ -4357,7 +4524,7 @@
       "C": "$n(A - B) = n(B - A)$",
       "D": "$n(A - B) = n(B) - n(A \\cap B)$"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4365,7 +4532,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Elements in $A - B$ are those in $A$ excluding the overlap $A \\cap B$, so $n(A - B) = n(A) - n(A \\cap B)$."
   },
   {
     "id": "wbaas-2017-prelims-q057",
@@ -4383,7 +4551,7 @@
       "C": "4",
       "D": "3"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4391,7 +4559,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$^{16}C_r = {}^{16}C_{2r+1} \\implies r + (2r + 1) = 16 \\implies 3r = 15 \\implies r = 5$."
   },
   {
     "id": "wbaas-2017-prelims-q058",
@@ -4409,7 +4578,7 @@
       "C": "40",
       "D": "30"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4417,7 +4586,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Factorizing $24 = 2^3 \\times 3^1$. Distributing three 2s among $(x,y,z)$ gives ${}^{3+2}C_2 = 10$ ways and one 3 gives ${}^{1+2}C_2 = 3$ ways. Total ordered positive integer triples $= 10 \\times 3 = 30$."
   },
   {
     "id": "wbaas-2017-prelims-q059",
@@ -4435,7 +4605,7 @@
       "C": "$A_1 \\cup A_2 \\cup A_3 \\subset B_1 \\cup B_2 \\cup B_3$",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4443,7 +4613,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Disjointifying $A_1, A_2, A_3$ into $B_1 = A_1$, $B_2 = A_2 - A_1$, $B_3 = A_3 - (A_1 \\cup A_2)$ preserves the total union: $A_1 \\cup A_2 \\cup A_3 = B_1 \\cup B_2 \\cup B_3$."
   },
   {
     "id": "wbaas-2017-prelims-q060",
@@ -4461,7 +4632,7 @@
       "C": "Rs. 6,000",
       "D": "Rs. 6,600"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4469,7 +4640,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "An endowment fund is a perpetuity: $\\text{Amount} = \\frac{600}{0.10} = ₹6,000$."
   },
   {
     "id": "wbaas-2017-prelims-q061",
@@ -4487,7 +4659,7 @@
       "C": "Algebraic Sum",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4495,7 +4667,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Standard deviation is independent of change of origin (adding/subtracting a constant) but changes proportionately with a change of Scale (multiplying/dividing)."
   },
   {
     "id": "wbaas-2017-prelims-q062",
@@ -4513,7 +4686,7 @@
       "C": "Median",
       "D": "Upper quartile"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4521,7 +4694,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "A fundamental property of the Median is that the sum of absolute deviations $\\sum |x_i - a|$ is minimized when $a = \\text{Median}$."
   },
   {
     "id": "wbaas-2017-prelims-q063",
@@ -4539,7 +4713,7 @@
       "C": "$\\frac{n}{2}$",
       "D": "$(n+1)/2$"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4547,7 +4721,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Sum of first $n$ natural numbers is $\\frac{n(n+1)}{2}$, so their mean is $\\bar{X} = \\frac{n+1}{2}$."
   },
   {
     "id": "wbaas-2017-prelims-q064",
@@ -4565,7 +4740,7 @@
       "C": "-25",
       "D": "35"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4573,7 +4748,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "The algebraic sum of deviations from the arithmetic mean is always zero: $\\sum(X - \\bar{X}) = 0$. Since $\\sum(X - 25) = 0$, $\\bar{X} = 25$."
   },
   {
     "id": "wbaas-2017-prelims-q065",
@@ -4591,7 +4767,7 @@
       "C": "greater than or equal to simple interest.",
       "D": "greater than simple interest."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4599,7 +4775,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "For positive interest rates and number of conversion periods $\\ge 2$, interest earns interest, so Compound Interest is strictly greater than Simple Interest."
   },
   {
     "id": "wbaas-2017-prelims-q066",
@@ -4617,7 +4794,7 @@
       "C": "Simple Annuity",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4625,7 +4802,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "An annuity whose payments are made at the end of each period is called an Ordinary Annuity (also called Immediate Annuity in some older Indian texts, though 'Ordinary Annuity' is the standard distinction vs Annuity Due)."
   },
   {
     "id": "wbaas-2017-prelims-q067",
@@ -4643,7 +4821,7 @@
       "C": "$9\\frac{5}{8}\\%$",
       "D": "$9\\frac{7}{8}\\%$"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4651,7 +4829,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Let CP $= 100$, MP $= 125$. After $12.5\\%$ discount, SP $= 125 \\times 0.875 = 109.375$. Profit $= 9.375\\% = 9\\frac{3}{8}\\%$."
   },
   {
     "id": "wbaas-2017-prelims-q068",
@@ -4669,7 +4848,7 @@
       "C": "Rs. 268",
       "D": "Rs. 269"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4677,7 +4856,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "After a $22.5\\%$ discount, the buyer pays $77.5\\%$: $\\text{Original Price} = \\frac{207.70}{0.775} = ₹268$."
   },
   {
     "id": "wbaas-2017-prelims-q069",
@@ -4695,7 +4875,7 @@
       "C": "31.6%",
       "D": "30.6%"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4703,7 +4883,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Single equivalent discount $= 1 - (0.80 \\times 0.90 \\times 0.95) = 1 - 0.684 = 0.316 = 31.6\\%$."
   },
   {
     "id": "wbaas-2017-prelims-q070",
@@ -4721,7 +4902,7 @@
       "C": "7%",
       "D": "7.5%"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4729,7 +4910,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$1200(1 + r)^2 = 1348.32 \\implies (1 + r)^2 = 1.1236 \\implies 1 + r = 1.06 \\implies r = 6\\%$."
   },
   {
     "id": "wbaas-2017-prelims-q083",
@@ -4747,7 +4929,7 @@
       "C": "Quartile deviation",
       "D": "Coefficient of variation"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4755,7 +4937,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Quartile Deviation depends only on $Q_1$ and $Q_3$ (positional measures), so it can be computed even for distributions with open-end classes."
   },
   {
     "id": "wbaas-2017-prelims-q086",
@@ -4773,7 +4956,7 @@
       "C": "less than one.",
       "D": "equal to minus one."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4781,7 +4964,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Since $b_{xy} \\cdot b_{yx} = r^2 \\le 1$, if one regression coefficient is greater than $1$, the other must be less than $1$."
   },
   {
     "id": "wbaas-2017-prelims-q087",
@@ -4799,7 +4983,7 @@
       "C": "Zero",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4807,7 +4991,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Points lying in the 1st ($+x, +y$) and 3rd ($-x, -y$) quadrants relative to the means indicate that $x$ and $y$ move in the same direction—Positive correlation."
   },
   {
     "id": "wbaas-2017-prelims-q089",
@@ -4825,7 +5010,7 @@
       "C": "25",
       "D": "-1"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4833,7 +5018,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "For independent random variables, $\\text{Var}(2X + Y) = 2^2\\text{Var}(X) + \\text{Var}(Y) = 4(4) + 9 = 25$."
   },
   {
     "id": "wbaas-2017-prelims-q090",
@@ -4851,7 +5037,7 @@
       "C": "25",
       "D": "5"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4859,7 +5045,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$\\frac{2X + 5}{2} = X + 2.5$. Standard deviation is unaffected by adding a constant, so $\\text{S.D.} = \\sqrt{25} = 5$."
   },
   {
     "id": "wbaas-2017-prelims-q091",
@@ -4877,7 +5064,7 @@
       "C": "$P_{01} = \\sqrt{\\frac{\\sum p_1 q_0}{\\sum p_0 q_0} \\times \\frac{\\sum p_1 q_1}{\\sum p_0 q_1}}$",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4885,7 +5072,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Fisher's Ideal Index Formula $P_{01} = \\sqrt{\\frac{\\sum p_1 q_0}{\\sum p_0 q_0} \\times \\frac{\\sum p_1 q_1}{\\sum p_0 q_1}}$ satisfies the Time Reversal Test ($P_{01} \\times P_{10} = 1$)."
   },
   {
     "id": "wbaas-2017-prelims-q092",
@@ -4903,7 +5091,7 @@
       "C": "$\\frac{p_n}{p_0} \\times 100$",
       "D": "$\\frac{\\sum p_n q_n}{\\sum p_0 q_0} \\times 100$"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4911,7 +5099,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Chain indices use link relatives comparing each period's price to the immediately preceding period: $\\frac{p_n}{p_{n-1}} \\times 100$."
   },
   {
     "id": "wbaas-2017-prelims-q093",
@@ -4929,7 +5118,7 @@
       "C": "Price index number",
       "D": "Simple index number"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4937,7 +5126,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "The Price Index Number (e.g., CPI, WPI) is the most commonly used index number in economics and statistics."
   },
   {
     "id": "wbaas-2017-prelims-q094",
@@ -4955,7 +5145,7 @@
       "C": "Constant",
       "D": "Zero"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4963,7 +5153,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "In the Chain Base Method, each year uses the immediately preceding year as its base, so the base period is Not Fixed."
   },
   {
     "id": "wbaas-2017-prelims-q095",
@@ -4981,7 +5172,7 @@
       "C": "Rs. 29,277.15",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4989,7 +5180,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Present Value $= 50,000 \\times (1.1)^{-10} = 50,000 \\times 0.385543 = ₹19,277.15$."
   },
   {
     "id": "wbaas-2017-prelims-q096",
@@ -5007,7 +5199,7 @@
       "C": "3",
       "D": "6"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5015,7 +5207,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "The exponent is an infinite G.P.: $\\frac{1}{3} + \\frac{1}{9} + \\frac{1}{27} + \\dots = \\frac{1/3}{1 - 1/3} = \\frac{1}{2}$. Thus $9^{1/2} = 3$."
   },
   {
     "id": "wbaas-2017-prelims-q097",
@@ -5033,7 +5226,7 @@
       "C": "1260",
       "D": "2560"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5041,7 +5234,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "'CONSTANT' has 8 letters with N repeated twice, T repeated twice, and 2 vowels (O, A). Treating [OA] as 1 unit gives 7 units: $\\frac{7!}{2!2!} \\times 2! = \\frac{5040}{2} = 2520$."
   },
   {
     "id": "wbaas-2017-prelims-q098",
@@ -5059,7 +5253,7 @@
       "C": "0",
       "D": "1"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5067,7 +5261,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$2 + \\log_{10}(0.01) = 2 + \\log_{10}(10^{-2}) = 2 - 2 = 0$."
   },
   {
     "id": "wbaas-2017-prelims-q099",
@@ -5085,7 +5280,7 @@
       "C": "512",
       "D": "520"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5093,7 +5288,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Number of ways to invite one or more of 9 friends $= 2^9 - 1 = 512 - 1 = 511$."
   },
   {
     "id": "wbaas-2017-prelims-q100",
@@ -5111,7 +5307,7 @@
       "C": "3",
       "D": "$\\frac{1}{3}$"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5119,7 +5315,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Let $a, y, z, b$ be in G.P. with ratio $r$: $y=ar, z=ar^2, b=ar^3$. Then $y^3+z^3 = a^3r^3(1+r^3) = (ar\\cdot ar^2)(a+ar^3) = yz(a+b) = yz(2x)$. Thus $\\frac{y^3+z^3}{xyz} = 2$."
   },
   {
     "id": "wbaas-2017-prelims-q171",
@@ -5137,7 +5334,7 @@
       "C": "$x^x$",
       "D": "1"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5145,7 +5342,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$k_x = \\frac{1}{x} \\implies k_{k_x} = \\frac{1}{1/x} = x \\implies k_{k_{k_x}} = k_x = \\frac{1}{x}$."
   },
   {
     "id": "wbaas-2017-prelims-q172",
@@ -5163,7 +5361,7 @@
       "C": "1",
       "D": "0"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5171,7 +5369,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$\\alpha = \\frac{9 + 15}{2} = 12$ and $\\beta = 6^2 = 36$, so $\\frac{\\beta}{\\alpha} = \\frac{36}{12} = 3$."
   },
   {
     "id": "wbaas-2017-prelims-q176",
@@ -5189,7 +5388,7 @@
       "C": "3",
       "D": "4"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5197,7 +5396,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$5n = 2n^2 - 3 \\implies 2n^2 - 5n - 3 = 0 \\implies (2n + 1)(n - 3) = 0$. Since $n$ is a whole number, $n = 3$."
   },
   {
     "id": "wbaas-2017-prelims-q184",
@@ -5215,7 +5415,7 @@
       "C": "-1",
       "D": "2"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5223,7 +5423,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$2 * 5 = 5 - 2 = 3$. Then $x * 3 = 3 - x = 4 \\implies x = -1$."
   },
   {
     "id": "wbaas-2015-prelims-q078",
@@ -5241,7 +5442,7 @@
       "C": "$20\\frac{5}{18}$",
       "D": "$20\\frac{1}{9}$"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5249,7 +5450,8 @@
       "2015",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$5\\frac{2}{3} \\times 3\\frac{1}{6} + 2\\frac{1}{3} = \\frac{17}{3} \\times \\frac{19}{6} + \\frac{7}{3} = \\frac{323}{18} + \\frac{42}{18} = \\frac{365}{18} = 20\\frac{5}{18}$."
   },
   {
     "id": "wbaas-2015-prelims-q093",
@@ -5267,7 +5469,7 @@
       "C": "9999",
       "D": "9989"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5275,7 +5477,8 @@
       "2015",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Dividing $9999$ by $7$ gives a remainder of $3$ ($9999 = 7 \\times 1428 + 3$), so the greatest 4-digit number divisible by $7$ is $9999 - 3 = 9996$."
   },
   {
     "id": "wbaas-2015-prelims-q112",
@@ -5293,7 +5496,7 @@
       "C": "20",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5301,7 +5504,8 @@
       "2015",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Substituting the operators: $16 \\div 4 - 5 \\times 8 + 2 = 4 - 40 + 2 = -34$, which is none of the listed numbers—hence 'None of the above'."
   },
   {
     "id": "wbaas-2011-prelims-q149",
@@ -5319,7 +5523,7 @@
       "C": "41",
       "D": "51"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5327,6 +5531,7 @@
       "2011",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$\\frac{3}{4} \\times 116 = 87$ and $\\frac{4}{5} \\times 45 = 36$. Difference $= 87 - 36 = 51$."
   }
 ]

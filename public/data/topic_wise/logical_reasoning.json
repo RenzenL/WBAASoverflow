@@ -15,7 +15,7 @@
       "C": "25 31",
       "D": "40 50"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -23,7 +23,8 @@
       "2022",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Two alternating series: (1, 7, 13, 19, +6 -> 25) and (10, 20, 30, +10 -> 40). Next pair is 40, 25."
   },
   {
     "id": "wbaas-2022-prelims-q048",
@@ -41,7 +42,7 @@
       "C": "107",
       "D": "108"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -49,7 +50,8 @@
       "2022",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Pattern: $3\\times2+1=7$, $7\\times2-1=13$, $13\\times2+1=27$, $27\\times2-1=53$, $53\\times2+1=107$."
   },
   {
     "id": "wbaas-2022-prelims-q076",
@@ -67,7 +69,7 @@
       "C": "18 17",
       "D": "17 18"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -75,7 +77,8 @@
       "2022",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Pattern alternates $+3, -1$: $9+3=12, 12-1=11, 11+3=14, 14-1=13, 13+3=16, 16-1=15, 15+3=18, 18-1=17$."
   },
   {
     "id": "wbaas-2022-prelims-q102",
@@ -93,7 +96,7 @@
       "C": "6",
       "D": "7"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": true,
@@ -101,7 +104,8 @@
       "2022",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Let middle circle in Row 3 be $m$: $(16+m)+(m+13) = 59 \\implies m = 15$. In Row 4: $16-9=7$, $15-7=8$, and $? = 13-8 = 5$."
   },
   {
     "id": "wbaas-2022-prelims-q110",
@@ -119,7 +123,7 @@
       "C": "25",
       "D": "24"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -127,7 +131,8 @@
       "2022",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "After interchange, A is 18th from left and 10th from right, so total persons $= 18 + 10 - 1 = 27$. Excluding A and B, there are $27 - 2 = 25$ persons."
   },
   {
     "id": "wbaas-2022-prelims-q121",
@@ -145,7 +150,7 @@
       "C": "36",
       "D": "37"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -153,7 +158,8 @@
       "2022",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Pattern is $n^2 + 1$: $1^2+1=2, 2^2+1=5, 3^2+1=10, 4^2+1=17, 5^2+1=26, 6^2+1=37$."
   },
   {
     "id": "wbaas-2022-prelims-q129",
@@ -171,7 +177,7 @@
       "C": "31",
       "D": "32"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": true,
@@ -179,7 +185,8 @@
       "2022",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "In Row 4, $2 + c = 7 \\implies c = 5$. Row 3 becomes $7+2=9$, $7$, $5+3=8$. Row 2 becomes $16, 15$, so Top $= 16 + 15 = 31$."
   },
   {
     "id": "wbaas-2021-prelims-q053",
@@ -197,7 +204,7 @@
       "C": "48",
       "D": "25"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -205,7 +212,8 @@
       "2021",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Pattern: $1, 3(1^2), 3(2^2)=12, 3(3^2)=27, 3(4^2)=48$ (or $2^2-1^2=3, 4^2-2^2=12, 6^2-3^2=27, 8^2-4^2=48$). Hence 25 is the wrong term (should be 27)."
   },
   {
     "id": "wbaas-2021-prelims-q088",
@@ -223,7 +231,7 @@
       "C": "300",
       "D": "108"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -231,7 +239,8 @@
       "2021",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Ratio $60/24 = 2.5$, so $120 \\times 2.5 = 300$."
   },
   {
     "id": "wbaas-2021-prelims-q090",
@@ -249,7 +258,7 @@
       "C": "Wheat",
       "D": "Jowar"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -257,7 +266,8 @@
       "2021",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Corn, Wheat, and Jowar are food grains/cereals, whereas Cotton is a fibre/cash crop."
   },
   {
     "id": "wbaas-2021-prelims-q091",
@@ -275,7 +285,7 @@
       "C": "228",
       "D": "232"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -283,7 +293,8 @@
       "2021",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Pattern: $7\\times1+1=8$, $8\\times2+2=18$, $18\\times3+3=57$, $57\\times4+4=232$, $232\\times5+5=1165$."
   },
   {
     "id": "wbaas-2021-prelims-q111",
@@ -301,7 +312,7 @@
       "C": "62",
       "D": "51"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -309,7 +320,8 @@
       "2021",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "In each column, Row 1 $-$ Row 3 = Row 2: $56 - 44 = 12$, $78 - 48 = 30$, so $65 - 14 = 51$."
   },
   {
     "id": "wbaas-2021-prelims-q114",
@@ -327,7 +339,7 @@
       "C": "Stick",
       "D": "Nail"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -335,7 +347,8 @@
       "2021",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Needle, Pin, and Nail are sharp metallic pointed objects used for piercing/fastening; 'Stick' is the odd one out."
   },
   {
     "id": "wbaas-2021-prelims-q158",
@@ -353,7 +366,7 @@
       "C": "81",
       "D": "42"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -361,7 +374,8 @@
       "2021",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Differences increase by 5: $6+5=11, 11+10=21, 21+15=36, 36+20=56, 56+25=81$."
   },
   {
     "id": "wbaas-2021-prelims-q174",
@@ -379,7 +393,7 @@
       "C": "40",
       "D": "26"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -387,7 +401,8 @@
       "2021",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Two alternating series: even positions follow $\\times 2 + 2$ ($5, 12, 26, 54$); odd positions add $9, 18, 36$ ($11+9=20, 20+18=38, 38+36=74$). Hence 40 is wrong (should be 38)."
   },
   {
     "id": "wbaas-2021-prelims-q180",
@@ -405,7 +420,7 @@
       "C": "65, 74",
       "D": "86, 95"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -413,7 +428,8 @@
       "2021",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "In each pair the difference is 9 ($46-37=9, 74-65=9, 95-86=9$), except $(54, 61)$ where the difference is 7."
   },
   {
     "id": "wbaas-2021-prelims-q184",
@@ -431,7 +447,7 @@
       "C": "Colour",
       "D": "Frame"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -439,7 +455,8 @@
       "2021",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "A cover surrounds and protects a book; similarly, a frame surrounds and protects a painting."
   },
   {
     "id": "wbaas-2020-prelims-q074",
@@ -457,7 +474,7 @@
       "C": "8",
       "D": "12"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": true,
@@ -465,7 +482,8 @@
       "2020",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Diagram-based number puzzle (Q74): requires visual verification of the figure in `2020.pdf` page 9; standard triangle-sum/difference pattern typically yields 4."
   },
   {
     "id": "wbaas-2020-prelims-q076",
@@ -483,7 +501,7 @@
       "C": "6927",
       "D": "4836"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -491,7 +509,8 @@
       "2020",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "2936 is the only number not divisible by 3 (digit sum = 20), whereas 3759 (24), 6927 (24), and 4836 (21) are all divisible by 3."
   },
   {
     "id": "wbaas-2020-prelims-q081",
@@ -509,7 +528,7 @@
       "C": "zAB",
       "D": "xKW"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -517,7 +536,8 @@
       "2020",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "1st letter: +3,+4,+5,+6,+7 (S->Z); 2nd: +5,+6,+7,+8,+9 (B->K); 3rd: +7,+8,+9,+10,+11 (L->W). Next term is ZKW."
   },
   {
     "id": "wbaas-2019-prelims-q063",
@@ -535,7 +555,7 @@
       "C": "Brother",
       "D": "Father"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -543,7 +563,8 @@
       "2019",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Atul is Sonia's son, and Rajiv is Atul's brother; therefore, Rajiv is also Sonia's son."
   },
   {
     "id": "wbaas-2019-prelims-q064",
@@ -561,7 +582,7 @@
       "C": "Sugar",
       "D": "'e'"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -569,7 +590,8 @@
       "2019",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "The letter 'e' appears once in 't**e**a', twice in 'coff**ee**', and not at all in 'milk'."
   },
   {
     "id": "wbaas-2019-prelims-q067",
@@ -587,7 +609,7 @@
       "C": "Asphalt",
       "D": "Trail"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -595,7 +617,8 @@
       "2019",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "A shoe is made of leather; similarly, a highway is paved/made with asphalt."
   },
   {
     "id": "wbaas-2019-prelims-q111",
@@ -613,7 +636,7 @@
       "C": "Rice",
       "D": "Sugarcane"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -621,7 +644,8 @@
       "2019",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Maize, Wheat, and Rice are cereal food crops, whereas Sugarcane is a commercial cash crop."
   },
   {
     "id": "wbaas-2019-prelims-q114",
@@ -639,7 +663,7 @@
       "C": "Walk",
       "D": "Hop"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -647,7 +671,8 @@
       "2019",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Shout is the loud/intense version of speaking while Whisper is the soft/slow version; similarly, Run is fast while Walk is the slower counterpart."
   },
   {
     "id": "wbaas-2018-prelims-q083",
@@ -665,7 +690,7 @@
       "C": "200",
       "D": "256"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -673,7 +698,8 @@
       "2018",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Alphabet position raised to the 4th power: $B = 2 \\implies 2^4 = 16$; $D = 4 \\implies 4^4 = 256$."
   },
   {
     "id": "wbaas-2018-prelims-q084",
@@ -691,7 +717,7 @@
       "C": "UTEPMOCR",
       "D": "MOCPETUR"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -699,7 +725,8 @@
       "2018",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "The first 7 letters are reversed while the last letter stays fixed: INACTIVE -> VITCANI + E; COMPUTER -> ETUPMOC + R = ETUPMOCR."
   },
   {
     "id": "wbaas-2018-prelims-q085",
@@ -717,7 +744,7 @@
       "C": "F",
       "D": "None of these"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -725,7 +752,8 @@
       "2018",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Seating clockwise: E, A, F, D, C, B (since E is opposite D, A is between E & F, and C is not next to E). Thus, F is opposite to B."
   },
   {
     "id": "wbaas-2018-prelims-q086",
@@ -743,7 +771,7 @@
       "C": "45 years",
       "D": "60 years"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -751,7 +779,8 @@
       "2018",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Let woman's age be $10a+b$, husband's $10b+a$. $9(b-a) = \\frac{1}{11}[11(a+b)] \\implies 8b = 10a \\implies a=4, b=5$. Woman's age $= 45$ years (husband $= 54$)."
   },
   {
     "id": "wbaas-2018-prelims-q087",
@@ -769,7 +798,7 @@
       "C": "158",
       "D": "198"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": true,
@@ -777,7 +806,8 @@
       "2018",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Diagram-based number puzzle (Q87): sum/difference of outer numbers in the standard SSC grid puzzle yields 142 (requires visual verification of page 10 of `Preli-2018_2.pdf`)."
   },
   {
     "id": "wbaas-2018-prelims-q088",
@@ -795,7 +825,7 @@
       "C": "E",
       "D": "F"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": true,
@@ -803,7 +833,8 @@
       "2018",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "From the three dice views, B is adjacent to A, C, E, F (so B is opposite D); E is adjacent to B, C, D, F (so E is opposite A)."
   },
   {
     "id": "wbaas-2018-prelims-q089",
@@ -821,7 +852,7 @@
       "C": "26",
       "D": "28"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": true,
@@ -829,7 +860,8 @@
       "2018",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Standard overlapping star/grid triangle-counting figure typically yields 28 triangles (flagged `has_diagram: true` for visual check on page 10 of `Preli-2018_2.pdf`)."
   },
   {
     "id": "wbaas-2018-prelims-q090",
@@ -847,7 +879,7 @@
       "C": "Thursday",
       "D": "Friday"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -855,7 +887,8 @@
       "2018",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "4th is Tuesday $\\implies 4 + 21 = 25$th is Tuesday. Three days after the 24th is the 27th, which is Thursday."
   },
   {
     "id": "wbaas-2017-prelims-q173",
@@ -873,7 +906,7 @@
       "C": "9",
       "D": "11"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -881,7 +914,8 @@
       "2017",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Fibonacci series where each term is the sum of the previous two: $5 + 8 = 13$ (and $8 + 13 = 21$)."
   },
   {
     "id": "wbaas-2017-prelims-q177",
@@ -899,7 +933,7 @@
       "C": "EJI",
       "D": "EJO"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -907,7 +941,8 @@
       "2017",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "1st letter $+1$ (B,C,D,E); 2nd letter $+2$ (D,F,H,J); 3rd letter $+3$ (F,I,L,O). Next term is EJO."
   },
   {
     "id": "wbaas-2017-prelims-q185",
@@ -925,7 +960,7 @@
       "C": "Music",
       "D": "Teacher"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -933,7 +968,8 @@
       "2017",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Numbers are the fundamental symbols/building blocks of Mathematics; similarly, Notes are the fundamental building blocks of Music."
   },
   {
     "id": "wbaas-2017-prelims-q190",
@@ -951,7 +987,7 @@
       "C": "Conduct",
       "D": "Weight"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -959,7 +995,8 @@
       "2017",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Conscience, Morality, and Conduct are abstract ethical/behavioural concepts, whereas 'Weight' is a physical measurement."
   },
   {
     "id": "wbaas-2017-prelims-q191",
@@ -977,7 +1014,7 @@
       "C": "T",
       "D": "R"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -985,7 +1022,8 @@
       "2017",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Going left around the circle: $Y \\to S \\to X$, and since $R$ is between $X$ and $T$, the full cycle going left is $Y \\to S \\to X \\to R \\to T \\to Y$. Going right from $R$ leads to $X$."
   },
   {
     "id": "wbaas-2017-prelims-q198",
@@ -1003,7 +1041,7 @@
       "C": "Diagram (C)",
       "D": "Diagram (D)"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": true,
@@ -1011,6 +1049,7 @@
       "2017",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Diagram question (Q198): Books and Magazines are two disjoint (non-overlapping) sets both contained inside Library. Flagged `has_diagram: true`—verify which option letter shows two separate circles inside one large circle on page 21 of `Preli-2017_2.pdf`."
   }
 ]

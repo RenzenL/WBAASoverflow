@@ -15,7 +15,7 @@
       "C": "eligible",
       "D": "illegal"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -23,7 +23,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Eligible' means having the right or qualifications—fit to be chosen."
   },
   {
     "id": "wbaas-2017-prelims-q002",
@@ -41,7 +42,7 @@
       "C": "Omnipresent",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -49,7 +50,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Omnipotent' means all-powerful ('Omniscient' = all-knowing; 'Omnipresent' = present everywhere)."
   },
   {
     "id": "wbaas-2017-prelims-q003",
@@ -67,7 +69,7 @@
       "C": "Vegetarian",
       "D": "Non-vegetarian"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -75,7 +77,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Animals that feed on grass and plants are called 'Herbivorous'."
   },
   {
     "id": "wbaas-2017-prelims-q004",
@@ -93,7 +96,7 @@
       "C": "effeminate",
       "D": "delicate"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -101,7 +104,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Effeminate' describes a man having manners, habits, or characteristics more typical of a woman."
   },
   {
     "id": "wbaas-2017-prelims-q005",
@@ -119,7 +123,7 @@
       "C": "Monologue",
       "D": "Epilogue"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -127,7 +131,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "An 'Epilogue' is the concluding section or speech at the end of a literary work ('Prologue' is the introduction)."
   },
   {
     "id": "wbaas-2017-prelims-q006",
@@ -145,7 +150,7 @@
       "C": "It is time for the bell to ring.",
       "D": "It is time for the bell to be rung."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -153,7 +158,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The infinitive structure 'It is time to + verb + object' converts to passive as 'It is time for + object + to be + past participle': 'It is time for the bell to be rung.'"
   },
   {
     "id": "wbaas-2017-prelims-q007",
@@ -171,7 +177,7 @@
       "C": "You were requested to help me.",
       "D": "You have been requested to help me."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -179,7 +185,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Polite imperative 'Please help me' converts to passive voice as 'You are requested to help me.'"
   },
   {
     "id": "wbaas-2017-prelims-q008",
@@ -197,7 +204,7 @@
       "C": "Why has time been wasted by you?",
       "D": "Why is time being wasted by you?"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -205,7 +212,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Simple present active interrogative ('Why do you waste time?') converts to simple present passive: 'Why is time wasted by you?'"
   },
   {
     "id": "wbaas-2017-prelims-q009",
@@ -223,7 +231,7 @@
       "C": "She begged that I not go away.",
       "D": "She begged me not to go away."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -231,7 +239,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The polite plea 'Please don't go away' converts to indirect speech using 'begged/requested' + 'not to': 'She begged me not to go away.'"
   },
   {
     "id": "wbaas-2017-prelims-q010",
@@ -249,7 +258,7 @@
       "C": "He said that he did not know the way and asked me if I did.",
       "D": "He asked me if I knew the way which he did not."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -257,7 +266,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Direct speech with a negative statement and a question converts to: 'He said that he did not know the way and asked me if I did.'"
   },
   {
     "id": "wbaas-2017-prelims-q011",
@@ -275,7 +285,7 @@
       "C": "The spectators encouraged Ranjan saying that he played well.",
       "D": "The spectators applauded Ranjan, saying that he played well."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -283,7 +293,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Exclamations of praise like 'Bravo!' convert to indirect speech using 'applauded ... saying that': 'The spectators applauded Ranjan, saying that he played well.'"
   },
   {
     "id": "wbaas-2017-prelims-q012",
@@ -301,7 +312,7 @@
       "C": "Soveraign",
       "D": "Soverain"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -309,7 +320,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The correct spelling is 'Sovereign'."
   },
   {
     "id": "wbaas-2017-prelims-q013",
@@ -327,7 +339,7 @@
       "C": "Conseive",
       "D": "Consieve"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -335,7 +347,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The correct spelling is 'Conceive' (following the rule 'i before e except after c')."
   },
   {
     "id": "wbaas-2017-prelims-q014",
@@ -353,7 +366,7 @@
       "C": "Buquette",
       "D": "Bouquet"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -361,7 +374,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The correct spelling is 'Bouquet'."
   },
   {
     "id": "wbaas-2017-prelims-q015",
@@ -379,7 +393,7 @@
       "C": "Stagnant",
       "D": "Stagnent"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -387,7 +401,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The correct spelling is 'Stagnant'."
   },
   {
     "id": "wbaas-2017-prelims-q016",
@@ -405,7 +420,7 @@
       "C": "died",
       "D": "expressed"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -413,7 +428,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'give up the ghost' means to die (or stop working)."
   },
   {
     "id": "wbaas-2017-prelims-q017",
@@ -431,7 +447,7 @@
       "C": "to judge",
       "D": "to see intently"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -439,7 +455,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'mind your eye' means to be careful, watchful, or cautious."
   },
   {
     "id": "wbaas-2017-prelims-q018",
@@ -457,7 +474,7 @@
       "C": "pretended to be a fish wife",
       "D": "was quarrelsome"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -465,7 +482,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "To behave 'like a fishwife' means to shout loudly, coarsely, or abusively."
   },
   {
     "id": "wbaas-2017-prelims-q019",
@@ -483,7 +501,7 @@
       "C": "with the flesh removed",
       "D": "the naked truth"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -491,7 +509,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'the bare bones' means the essential facts or the main point stripped of details."
   },
   {
     "id": "wbaas-2017-prelims-q020",
@@ -509,7 +528,7 @@
       "C": "to steal",
       "D": "to outshine somebody"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -517,7 +536,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'to steal a march (on someone)' means to gain an advantage over or outshine somebody quietly/unexpectedly."
   },
   {
     "id": "wbaas-2017-prelims-q021",
@@ -535,7 +555,7 @@
       "C": "bloody fights",
       "D": "quarrels"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -543,7 +563,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'bad blood' means lingering ill-feeling, hostility, or resentment between two parties."
   },
   {
     "id": "wbaas-2017-prelims-q022",
@@ -561,7 +582,7 @@
       "C": "be uncommunicative",
       "D": "be choosy"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -569,7 +590,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A 'cool customer' is someone who stays calm, composed, and not easily excited or flustered."
   },
   {
     "id": "wbaas-2017-prelims-q023",
@@ -587,7 +609,7 @@
       "C": "to resort to wrong tactics",
       "D": "to give a challenge"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -595,7 +617,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'to throw down the glove (gauntlet)' means to issue or give a challenge."
   },
   {
     "id": "wbaas-2017-prelims-q024",
@@ -613,7 +636,7 @@
       "C": "Miraculous touch",
       "D": "A powerful backer"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -621,7 +644,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Having 'the Midas touch' means having the uncanny ability to succeed (or make money) in all projects one undertakes."
   },
   {
     "id": "wbaas-2017-prelims-q025",
@@ -639,7 +663,7 @@
       "C": "to eat a good pie",
       "D": "to have to apologise"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -647,7 +671,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'to eat humble pie' means to make a humble apology and accept humiliation after being proved wrong."
   },
   {
     "id": "wbaas-2017-prelims-q026",
@@ -665,7 +690,7 @@
       "C": "Frightening",
       "D": "Unnatural"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -673,7 +698,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Weird' means strange, eerie, or 'Unnatural'."
   },
   {
     "id": "wbaas-2017-prelims-q027",
@@ -691,7 +717,7 @@
       "C": "Training",
       "D": "Desire"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -699,7 +725,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A 'penchant' is a strong habitual liking, inclination, or taste for something."
   },
   {
     "id": "wbaas-2017-prelims-q028",
@@ -717,7 +744,7 @@
       "C": "secret",
       "D": "not open to the public"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -725,7 +752,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The legal Latin phrase 'in camera' means held in private chambers—not open to the public."
   },
   {
     "id": "wbaas-2017-prelims-q029",
@@ -743,7 +771,7 @@
       "C": "prevented him from doing freely what he had planned to do",
       "D": "prevented the free style"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -751,7 +779,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "To 'cramp someone's style' means to restrict or prevent them from acting freely as they had planned."
   },
   {
     "id": "wbaas-2017-prelims-q030",
@@ -769,7 +798,7 @@
       "C": "to convince",
       "D": "to influence"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -777,7 +806,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The phrasal verb 'put across' means to communicate or convey ideas clearly to an audience."
   },
   {
     "id": "wbaas-2017-prelims-q031",
@@ -795,7 +825,7 @@
       "C": "by",
       "D": "at"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -803,7 +833,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Prior' is always followed by the preposition 'to': 'Prior to that, he was a clerk.'"
   },
   {
     "id": "wbaas-2017-prelims-q032",
@@ -821,7 +852,7 @@
       "C": "on",
       "D": "in"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -829,7 +860,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The verb 'muse' (reflect deeply) takes the preposition 'on' (or 'over'): 'mused long on life's changes'."
   },
   {
     "id": "wbaas-2017-prelims-q033",
@@ -847,7 +879,7 @@
       "C": "upon",
       "D": "to"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -855,7 +887,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Lean to' (or 'lean toward') means to incline in favour of an opinion: 'He leaned to my opinion.'"
   },
   {
     "id": "wbaas-2017-prelims-q034",
@@ -873,7 +906,7 @@
       "C": "with",
       "D": "against"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -881,7 +914,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The verb 'triumph' takes the preposition 'over': 'He triumphs over the troubles.'"
   },
   {
     "id": "wbaas-2017-prelims-q035",
@@ -899,7 +933,7 @@
       "C": "by",
       "D": "on"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -907,7 +941,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Deal in' is used for trading in commodities/goods ('He deals in rice'), whereas 'deal with' is used for people or problems."
   },
   {
     "id": "wbaas-2017-prelims-q036",
@@ -925,7 +960,7 @@
       "C": "with",
       "D": "to"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -933,7 +968,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Consist in' means 'lies in / has its essence in': 'True happiness consists in contentment.' ('consist of' means composed of)."
   },
   {
     "id": "wbaas-2017-prelims-q037",
@@ -951,7 +987,7 @@
       "C": "about",
       "D": "after"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -959,7 +995,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'ask a favour/loan of someone' takes the preposition 'of': 'He asked a loan of me.'"
   },
   {
     "id": "wbaas-2017-prelims-q038",
@@ -977,7 +1014,7 @@
       "C": "in",
       "D": "at"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -985,7 +1022,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The standard idiomatic phrase is 'in the wrong' (mistaken or at fault): 'I admit being in the wrong.'"
   },
   {
     "id": "wbaas-2017-prelims-q039",
@@ -1003,7 +1041,7 @@
       "C": "for",
       "D": "to"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1011,7 +1049,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The standard idiom is 'jump to a conclusion' (make a hasty judgment)."
   },
   {
     "id": "wbaas-2017-prelims-q040",
@@ -1029,7 +1068,7 @@
       "C": "on",
       "D": "off"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1037,7 +1076,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The phrasal verb 'bear out' means to confirm or corroborate: 'His report bears out the story.'"
   },
   {
     "id": "wbaas-2017-prelims-q041",
@@ -1055,7 +1095,7 @@
       "C": "well received",
       "D": "tedious"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1063,7 +1103,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "Eliciting 'thunderous applause' shows that her acceptance speech was 'well received'."
   },
   {
     "id": "wbaas-2017-prelims-q042",
@@ -1081,7 +1122,7 @@
       "C": "stingy",
       "D": "generous"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1089,7 +1130,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Although' signals a contrast between appearing 'miserly' and his charity contributions showing he is 'generous'."
   },
   {
     "id": "wbaas-2017-prelims-q043",
@@ -1107,7 +1149,7 @@
       "C": "essential",
       "D": "impervious"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1115,7 +1157,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Tangential' means only slightly connected or peripheral—fitting minor characters in a complicated plot."
   },
   {
     "id": "wbaas-2017-prelims-q044",
@@ -1133,7 +1176,7 @@
       "C": "antipathy toward",
       "D": "concurrence with"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1141,7 +1184,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Antipathy toward' (strong opposition/aversion) explains why the Secretary of State had no choice but to resign."
   },
   {
     "id": "wbaas-2017-prelims-q045",
@@ -1159,7 +1203,7 @@
       "C": "losing",
       "D": "aligning"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1167,7 +1211,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Atrophy' means to waste away, thereby 'losing' both its strength and ability to function."
   },
   {
     "id": "wbaas-2017-prelims-q046",
@@ -1185,7 +1230,7 @@
       "C": "inconsistent",
       "D": "irregular"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1193,7 +1238,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Steady' means consistent, regular, and firm; its opposite among the choices is 'inconsistent' (or 'irregular'/'uneven', with 'inconsistent' best contrasting steadfastness)."
   },
   {
     "id": "wbaas-2017-prelims-q047",
@@ -1211,7 +1257,7 @@
       "C": "beneficial",
       "D": "injurious"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1219,7 +1265,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Detrimental' means tending to cause harm; its exact antonym is 'beneficial'."
   },
   {
     "id": "wbaas-2017-prelims-q048",
@@ -1237,7 +1284,7 @@
       "C": "impressed",
       "D": "elated"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1245,7 +1292,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Dejected' means sad and depressed; its exact opposite is 'elated' (ecstatically happy)."
   },
   {
     "id": "wbaas-2017-prelims-q049",
@@ -1263,7 +1311,7 @@
       "C": "imperative",
       "D": "irritating"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1271,7 +1319,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Mandatory' means compulsory/required by rule; its exact opposite is 'optional'."
   },
   {
     "id": "wbaas-2017-prelims-q050",
@@ -1289,7 +1338,7 @@
       "C": "importance",
       "D": "urgency"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1297,7 +1346,8 @@
       "2017",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Futility' means pointlessness or uselessness; its direct antonym is 'usefulness'."
   },
   {
     "id": "wbaas-2017-prelims-q051",
@@ -1315,7 +1365,7 @@
       "C": "10th",
       "D": "9th"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1323,7 +1373,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Here $a = 18, r = -\\frac{2}{3}$. $18\\left(-\\frac{2}{3}\\right)^{n-1} = \\frac{512}{729} \\implies \\left(-\\frac{2}{3}\\right)^{n-1} = \\frac{256}{6561} = \\left(-\\frac{2}{3}\\right)^8 \\implies n = 9$th term."
   },
   {
     "id": "wbaas-2017-prelims-q052",
@@ -1341,7 +1392,7 @@
       "C": "16",
       "D": "8"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1349,7 +1400,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Mean proportion between $\\frac{1}{2}$ and $128$ is $\\sqrt{\\frac{1}{2} \\times 128} = \\sqrt{64} = 8$."
   },
   {
     "id": "wbaas-2017-prelims-q053",
@@ -1367,7 +1419,7 @@
       "C": "16",
       "D": "17"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1375,7 +1427,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Number of trailing zeros in $70!$ equals the highest power of 5 dividing $70!$: $\\lfloor 70/5 \\rfloor + \\lfloor 70/25 \\rfloor = 14 + 2 = 16$."
   },
   {
     "id": "wbaas-2017-prelims-q054",
@@ -1393,7 +1446,7 @@
       "C": "3",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1401,7 +1454,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Third proportion $c$ of $a = 6\\frac{1}{4} = \\frac{25}{4}$ and $b = 5$ is $c = \\frac{b^2}{a} = \\frac{25}{25/4} = 4$."
   },
   {
     "id": "wbaas-2017-prelims-q055",
@@ -1419,7 +1473,7 @@
       "C": "$3a$",
       "D": "$2a$"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1427,7 +1481,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "With common difference $k$: $a + (a+k) + 5(a+2k) - 5(a+3k) + (a+4k) = 3a + (1+10-15+4)k = 3a$."
   },
   {
     "id": "wbaas-2017-prelims-q056",
@@ -1445,7 +1500,7 @@
       "C": "$n(A - B) = n(B - A)$",
       "D": "$n(A - B) = n(B) - n(A \\cap B)$"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1453,7 +1508,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Elements in $A - B$ are those in $A$ excluding the overlap $A \\cap B$, so $n(A - B) = n(A) - n(A \\cap B)$."
   },
   {
     "id": "wbaas-2017-prelims-q057",
@@ -1471,7 +1527,7 @@
       "C": "4",
       "D": "3"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1479,7 +1535,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$^{16}C_r = {}^{16}C_{2r+1} \\implies r + (2r + 1) = 16 \\implies 3r = 15 \\implies r = 5$."
   },
   {
     "id": "wbaas-2017-prelims-q058",
@@ -1497,7 +1554,7 @@
       "C": "40",
       "D": "30"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1505,7 +1562,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Factorizing $24 = 2^3 \\times 3^1$. Distributing three 2s among $(x,y,z)$ gives ${}^{3+2}C_2 = 10$ ways and one 3 gives ${}^{1+2}C_2 = 3$ ways. Total ordered positive integer triples $= 10 \\times 3 = 30$."
   },
   {
     "id": "wbaas-2017-prelims-q059",
@@ -1523,7 +1581,7 @@
       "C": "$A_1 \\cup A_2 \\cup A_3 \\subset B_1 \\cup B_2 \\cup B_3$",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1531,7 +1589,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Disjointifying $A_1, A_2, A_3$ into $B_1 = A_1$, $B_2 = A_2 - A_1$, $B_3 = A_3 - (A_1 \\cup A_2)$ preserves the total union: $A_1 \\cup A_2 \\cup A_3 = B_1 \\cup B_2 \\cup B_3$."
   },
   {
     "id": "wbaas-2017-prelims-q060",
@@ -1549,7 +1608,7 @@
       "C": "Rs. 6,000",
       "D": "Rs. 6,600"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1557,7 +1616,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "An endowment fund is a perpetuity: $\\text{Amount} = \\frac{600}{0.10} = ₹6,000$."
   },
   {
     "id": "wbaas-2017-prelims-q061",
@@ -1575,7 +1635,7 @@
       "C": "Algebraic Sum",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1583,7 +1643,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Standard deviation is independent of change of origin (adding/subtracting a constant) but changes proportionately with a change of Scale (multiplying/dividing)."
   },
   {
     "id": "wbaas-2017-prelims-q062",
@@ -1601,7 +1662,7 @@
       "C": "Median",
       "D": "Upper quartile"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1609,7 +1670,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "A fundamental property of the Median is that the sum of absolute deviations $\\sum |x_i - a|$ is minimized when $a = \\text{Median}$."
   },
   {
     "id": "wbaas-2017-prelims-q063",
@@ -1627,7 +1689,7 @@
       "C": "$\\frac{n}{2}$",
       "D": "$(n+1)/2$"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1635,7 +1697,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Sum of first $n$ natural numbers is $\\frac{n(n+1)}{2}$, so their mean is $\\bar{X} = \\frac{n+1}{2}$."
   },
   {
     "id": "wbaas-2017-prelims-q064",
@@ -1653,7 +1716,7 @@
       "C": "-25",
       "D": "35"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1661,7 +1724,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "The algebraic sum of deviations from the arithmetic mean is always zero: $\\sum(X - \\bar{X}) = 0$. Since $\\sum(X - 25) = 0$, $\\bar{X} = 25$."
   },
   {
     "id": "wbaas-2017-prelims-q065",
@@ -1679,7 +1743,7 @@
       "C": "greater than or equal to simple interest.",
       "D": "greater than simple interest."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1687,7 +1751,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "For positive interest rates and number of conversion periods $\\ge 2$, interest earns interest, so Compound Interest is strictly greater than Simple Interest."
   },
   {
     "id": "wbaas-2017-prelims-q066",
@@ -1705,7 +1770,7 @@
       "C": "Simple Annuity",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1713,7 +1778,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "An annuity whose payments are made at the end of each period is called an Ordinary Annuity (also called Immediate Annuity in some older Indian texts, though 'Ordinary Annuity' is the standard distinction vs Annuity Due)."
   },
   {
     "id": "wbaas-2017-prelims-q067",
@@ -1731,7 +1797,7 @@
       "C": "$9\\frac{5}{8}\\%$",
       "D": "$9\\frac{7}{8}\\%$"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1739,7 +1805,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Let CP $= 100$, MP $= 125$. After $12.5\\%$ discount, SP $= 125 \\times 0.875 = 109.375$. Profit $= 9.375\\% = 9\\frac{3}{8}\\%$."
   },
   {
     "id": "wbaas-2017-prelims-q068",
@@ -1757,7 +1824,7 @@
       "C": "Rs. 268",
       "D": "Rs. 269"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1765,7 +1832,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "After a $22.5\\%$ discount, the buyer pays $77.5\\%$: $\\text{Original Price} = \\frac{207.70}{0.775} = ₹268$."
   },
   {
     "id": "wbaas-2017-prelims-q069",
@@ -1783,7 +1851,7 @@
       "C": "31.6%",
       "D": "30.6%"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1791,7 +1859,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Single equivalent discount $= 1 - (0.80 \\times 0.90 \\times 0.95) = 1 - 0.684 = 0.316 = 31.6\\%$."
   },
   {
     "id": "wbaas-2017-prelims-q070",
@@ -1809,7 +1878,7 @@
       "C": "7%",
       "D": "7.5%"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1817,7 +1886,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$1200(1 + r)^2 = 1348.32 \\implies (1 + r)^2 = 1.1236 \\implies 1 + r = 1.06 \\implies r = 6\\%$."
   },
   {
     "id": "wbaas-2017-prelims-q071",
@@ -1835,7 +1905,7 @@
       "C": "Transaction",
       "D": "Ledger Posting"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1843,7 +1913,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "The process of transferring journal/day-book entries into their respective ledger accounts is called Ledger Posting."
   },
   {
     "id": "wbaas-2017-prelims-q072",
@@ -1861,7 +1932,7 @@
       "C": "Suppliers Account and Purchase Account",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1869,7 +1940,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Overcasting (totalling error) in the Purchases Journal affects only the total posted to the Purchase Account—individual Suppliers' Accounts are posted line-by-line and remain unaffected."
   },
   {
     "id": "wbaas-2017-prelims-q073",
@@ -1887,7 +1959,7 @@
       "C": "Purchase A/c and Suppliers A/c",
       "D": "Cash A/c"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1895,7 +1967,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Complete omission of a credit purchase affects both the Purchase A/c (understated) and the Supplier's A/c (understated)."
   },
   {
     "id": "wbaas-2017-prelims-q074",
@@ -1913,7 +1986,7 @@
       "C": "Cash and Gagan's Account",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1921,7 +1994,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Cash A/c is properly credited from the Cash Book; posting to the wrong side of Gagan's account is a one-sided ledger posting error affecting only Gagan's Account."
   },
   {
     "id": "wbaas-2017-prelims-q075",
@@ -1939,7 +2013,7 @@
       "C": "Revenue Receipts",
       "D": "Capital Receipts"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1947,7 +2021,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "A donation received for a specific purpose (e.g., building fund) is a Capital Receipt (and shown as a specific fund/liability on the Balance Sheet)."
   },
   {
     "id": "wbaas-2017-prelims-q076",
@@ -1965,7 +2040,7 @@
       "C": "Rs. 10,000",
       "D": "Rs. 1,00,000"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1973,7 +2048,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Preliminary expenses written off is a non-fund/non-cash charge added back to Net Profit: $\\text{Funds from Operations} = 90,000 + 10,000 = ₹1,00,000$."
   },
   {
     "id": "wbaas-2017-prelims-q077",
@@ -1991,7 +2067,7 @@
       "C": "Stock",
       "D": "Prepaid Insurance"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1999,7 +2075,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Long-term Loan is a non-current liability, whereas Debtors, Stock, and Prepaid Insurance are Current Assets."
   },
   {
     "id": "wbaas-2017-prelims-q078",
@@ -2017,7 +2094,7 @@
       "C": "Deferred Revenue Expenditure",
       "D": "Contingent Expenditure"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2025,7 +2102,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Heavy advertising expenditure whose benefit extends over multiple accounting years (3 years) is treated as Deferred Revenue Expenditure."
   },
   {
     "id": "wbaas-2017-prelims-q079",
@@ -2043,7 +2121,7 @@
       "C": "1 : 3",
       "D": "3 : 9"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2051,7 +2129,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Old shares: $X = \\frac{4}{7} = \\frac{8}{14}, Y = \\frac{3}{7} = \\frac{6}{14}$. New shares: $X = \\frac{7}{14}, Y = \\frac{4}{14}$. Sacrifices: $X = \\frac{1}{14}, Y = \\frac{2}{14} \\implies 1 : 2$."
   },
   {
     "id": "wbaas-2017-prelims-q080",
@@ -2069,7 +2148,7 @@
       "C": "Current Asset / Current Liability",
       "D": "Net Profit / Net Sales"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2077,7 +2156,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Debt-Equity Ratio $= \\frac{\\text{Long Term Debt}}{\\text{Equity Capital (Shareholders' Funds)}}$."
   },
   {
     "id": "wbaas-2017-prelims-q081",
@@ -2095,7 +2175,7 @@
       "C": "Machinery A/c",
       "D": "Profit and Loss A/c"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2103,7 +2183,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Wages paid for erecting/installing new machinery are capital expenditure and must be debited to Machinery A/c."
   },
   {
     "id": "wbaas-2017-prelims-q082",
@@ -2121,7 +2202,7 @@
       "C": "Turnover Ratio",
       "D": "Operating Ratio"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2129,7 +2210,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Gross Profit Ratio ($\\frac{\\text{GP}}{\\text{Net Sales}} \\times 100$) is a Profitability Ratio."
   },
   {
     "id": "wbaas-2017-prelims-q083",
@@ -2147,7 +2229,7 @@
       "C": "Quartile deviation",
       "D": "Coefficient of variation"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2155,7 +2237,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Quartile Deviation depends only on $Q_1$ and $Q_3$ (positional measures), so it can be computed even for distributions with open-end classes."
   },
   {
     "id": "wbaas-2017-prelims-q084",
@@ -2173,7 +2256,7 @@
       "C": "Non-operating Expenses",
       "D": "Current Assets"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2181,7 +2264,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Dividends declared are an appropriation of net profit and are shown in the Profit and Loss Appropriation Account."
   },
   {
     "id": "wbaas-2017-prelims-q085",
@@ -2199,7 +2283,7 @@
       "C": "no effect on Current Ratio",
       "D": "increase Debtors Turnover"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2207,7 +2291,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Collecting cash from debtors decreases Debtors and increases Cash by the exact same amount—leaving total Current Assets and the Current Ratio unchanged."
   },
   {
     "id": "wbaas-2017-prelims-q086",
@@ -2225,7 +2310,7 @@
       "C": "less than one.",
       "D": "equal to minus one."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2233,7 +2318,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Since $b_{xy} \\cdot b_{yx} = r^2 \\le 1$, if one regression coefficient is greater than $1$, the other must be less than $1$."
   },
   {
     "id": "wbaas-2017-prelims-q087",
@@ -2251,7 +2337,7 @@
       "C": "Zero",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2259,7 +2345,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Points lying in the 1st ($+x, +y$) and 3rd ($-x, -y$) quadrants relative to the means indicate that $x$ and $y$ move in the same direction—Positive correlation."
   },
   {
     "id": "wbaas-2017-prelims-q088",
@@ -2277,7 +2364,7 @@
       "C": "1 : 1",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2285,7 +2372,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "The standard/ideal benchmark for the Acid Test (Quick) Ratio is $1 : 1$."
   },
   {
     "id": "wbaas-2017-prelims-q089",
@@ -2303,7 +2391,7 @@
       "C": "25",
       "D": "-1"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2311,7 +2399,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "For independent random variables, $\\text{Var}(2X + Y) = 2^2\\text{Var}(X) + \\text{Var}(Y) = 4(4) + 9 = 25$."
   },
   {
     "id": "wbaas-2017-prelims-q090",
@@ -2329,7 +2418,7 @@
       "C": "25",
       "D": "5"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2337,7 +2426,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$\\frac{2X + 5}{2} = X + 2.5$. Standard deviation is unaffected by adding a constant, so $\\text{S.D.} = \\sqrt{25} = 5$."
   },
   {
     "id": "wbaas-2017-prelims-q091",
@@ -2355,7 +2445,7 @@
       "C": "$P_{01} = \\sqrt{\\frac{\\sum p_1 q_0}{\\sum p_0 q_0} \\times \\frac{\\sum p_1 q_1}{\\sum p_0 q_1}}$",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2363,7 +2453,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Fisher's Ideal Index Formula $P_{01} = \\sqrt{\\frac{\\sum p_1 q_0}{\\sum p_0 q_0} \\times \\frac{\\sum p_1 q_1}{\\sum p_0 q_1}}$ satisfies the Time Reversal Test ($P_{01} \\times P_{10} = 1$)."
   },
   {
     "id": "wbaas-2017-prelims-q092",
@@ -2381,7 +2472,7 @@
       "C": "$\\frac{p_n}{p_0} \\times 100$",
       "D": "$\\frac{\\sum p_n q_n}{\\sum p_0 q_0} \\times 100$"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2389,7 +2480,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Chain indices use link relatives comparing each period's price to the immediately preceding period: $\\frac{p_n}{p_{n-1}} \\times 100$."
   },
   {
     "id": "wbaas-2017-prelims-q093",
@@ -2407,7 +2499,7 @@
       "C": "Price index number",
       "D": "Simple index number"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2415,7 +2507,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "The Price Index Number (e.g., CPI, WPI) is the most commonly used index number in economics and statistics."
   },
   {
     "id": "wbaas-2017-prelims-q094",
@@ -2433,7 +2526,7 @@
       "C": "Constant",
       "D": "Zero"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2441,7 +2534,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "In the Chain Base Method, each year uses the immediately preceding year as its base, so the base period is Not Fixed."
   },
   {
     "id": "wbaas-2017-prelims-q095",
@@ -2459,7 +2553,7 @@
       "C": "Rs. 29,277.15",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2467,7 +2561,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Present Value $= 50,000 \\times (1.1)^{-10} = 50,000 \\times 0.385543 = ₹19,277.15$."
   },
   {
     "id": "wbaas-2017-prelims-q096",
@@ -2485,7 +2580,7 @@
       "C": "3",
       "D": "6"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2493,7 +2588,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "The exponent is an infinite G.P.: $\\frac{1}{3} + \\frac{1}{9} + \\frac{1}{27} + \\dots = \\frac{1/3}{1 - 1/3} = \\frac{1}{2}$. Thus $9^{1/2} = 3$."
   },
   {
     "id": "wbaas-2017-prelims-q097",
@@ -2511,7 +2607,7 @@
       "C": "1260",
       "D": "2560"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2519,7 +2615,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "'CONSTANT' has 8 letters with N repeated twice, T repeated twice, and 2 vowels (O, A). Treating [OA] as 1 unit gives 7 units: $\\frac{7!}{2!2!} \\times 2! = \\frac{5040}{2} = 2520$."
   },
   {
     "id": "wbaas-2017-prelims-q098",
@@ -2537,7 +2634,7 @@
       "C": "0",
       "D": "1"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2545,7 +2642,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$2 + \\log_{10}(0.01) = 2 + \\log_{10}(10^{-2}) = 2 - 2 = 0$."
   },
   {
     "id": "wbaas-2017-prelims-q099",
@@ -2563,7 +2661,7 @@
       "C": "512",
       "D": "520"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2571,7 +2669,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Number of ways to invite one or more of 9 friends $= 2^9 - 1 = 512 - 1 = 511$."
   },
   {
     "id": "wbaas-2017-prelims-q100",
@@ -2589,7 +2688,7 @@
       "C": "3",
       "D": "$\\frac{1}{3}$"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2597,7 +2696,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Let $a, y, z, b$ be in G.P. with ratio $r$: $y=ar, z=ar^2, b=ar^3$. Then $y^3+z^3 = a^3r^3(1+r^3) = (ar\\cdot ar^2)(a+ar^3) = yz(a+b) = yz(2x)$. Thus $\\frac{y^3+z^3}{xyz} = 2$."
   },
   {
     "id": "wbaas-2017-prelims-q101",
@@ -2615,7 +2715,7 @@
       "C": "Meenakshi temple - Pallavas",
       "D": "Mahabalipuram - Rashtrakutas"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2623,7 +2723,8 @@
       "2017",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Khajuraho group of temples (Madhya Pradesh) was built by the Chandella dynasty (c. 950–1050 CE)."
   },
   {
     "id": "wbaas-2017-prelims-q102",
@@ -2641,7 +2742,7 @@
       "C": "hold the rails parallel.",
       "D": "reduce pressure exerted by the train."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2649,7 +2750,8 @@
       "2017",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Broad wooden/concrete sleepers increase the surface area of contact with the ballast, reducing the pressure ($P = F/A$) exerted by the train on the ground."
   },
   {
     "id": "wbaas-2017-prelims-q103",
@@ -2667,7 +2769,7 @@
       "C": "Oxides of mineral elements",
       "D": "Water"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2675,7 +2777,8 @@
       "2017",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "During the light-dependent reactions of photosynthesis (photolysis), the released oxygen ($\\text{O}_2$) comes from the splitting of Water ($\\text{H}_2\\text{O}$) molecules."
   },
   {
     "id": "wbaas-2017-prelims-q104",
@@ -2693,7 +2796,7 @@
       "C": "carnivores and herbivores of an area.",
       "D": "producers, consumers and decomposers in a particular locality."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2701,7 +2804,8 @@
       "2017",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "An ecosystem consists of a biological (living/biotic) community interacting with its physical (abiotic) environment."
   },
   {
     "id": "wbaas-2017-prelims-q105",
@@ -2719,7 +2823,7 @@
       "C": "1882",
       "D": "1890"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2727,7 +2831,8 @@
       "2017",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Bankim Chandra Chattopadhyay published his famous Bengali novel *Anandamath* (featuring *Vande Mataram*) in 1882."
   },
   {
     "id": "wbaas-2017-prelims-q106",
@@ -2745,7 +2850,7 @@
       "C": "Reserve A/c",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2753,7 +2858,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "In the direct adjusting entry for depreciation, Depreciation A/c is debited and the respective Asset A/c is credited."
   },
   {
     "id": "wbaas-2017-prelims-q107",
@@ -2771,7 +2877,7 @@
       "C": "Cost or Market Value, whichever is lower",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2779,7 +2885,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under AS-2 and the convention of conservatism, closing stock is valued at Cost Price or Net Realizable (Market) Value, whichever is lower."
   },
   {
     "id": "wbaas-2017-prelims-q108",
@@ -2797,7 +2904,7 @@
       "C": "Intangible Assets",
       "D": "Investments"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2805,7 +2912,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Assets that are expected to be converted into cash or consumed within one year (or one operating cycle) are Current Assets."
   },
   {
     "id": "wbaas-2017-prelims-q109",
@@ -2823,7 +2931,7 @@
       "C": "Intangible Assets",
       "D": "Investments"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2831,7 +2939,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Patents, Copyrights, and Trademarks lack physical substance and are classified as Intangible Assets."
   },
   {
     "id": "wbaas-2017-prelims-q110",
@@ -2849,7 +2958,7 @@
       "C": "Nominal A/c's",
       "D": "Suspense A/c's"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2857,7 +2966,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Nominal Accounts record all expenses, losses, incomes, and gains (Rule: Debit all expenses/losses, Credit all incomes/gains)."
   },
   {
     "id": "wbaas-2017-prelims-q111",
@@ -2875,7 +2985,7 @@
       "C": "4 times",
       "D": "$1\\frac{1}{2}$ times"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2883,7 +2993,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under Section 59 of the Factories Act, 1948, overtime wages are normally paid at twice (2 times) the ordinary rate of wages."
   },
   {
     "id": "wbaas-2017-prelims-q112",
@@ -2901,7 +3012,7 @@
       "C": "Semi-variable",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2909,7 +3020,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Consumable stores (lubricants, cotton waste, small supplies) vary directly with production volume and are treated as Variable expenses."
   },
   {
     "id": "wbaas-2017-prelims-q113",
@@ -2927,7 +3039,7 @@
       "C": "fixed for any level of output",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2935,7 +3047,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Variable overhead changes in total in direct proportion to output, which means it remains fixed (constant) per unit."
   },
   {
     "id": "wbaas-2017-prelims-q114",
@@ -2953,7 +3066,7 @@
       "C": "Overtime wages",
       "D": "Car facilities"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2961,7 +3074,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Overtime wages are paid directly for extra hours worked, whereas recreational facilities, subsidised food, and car facilities are Fringe Benefits."
   },
   {
     "id": "wbaas-2017-prelims-q115",
@@ -2979,7 +3093,7 @@
       "C": "rise of an other worldly outlook",
       "D": "consolidation of caste"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2987,7 +3101,8 @@
       "2017",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Historians note that the most enduring socio-structural impact of Vedic culture on Indian history was the consolidation of the varna/caste system."
   },
   {
     "id": "wbaas-2017-prelims-q116",
@@ -3005,7 +3120,7 @@
       "C": "Increase Market",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3013,7 +3128,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Profit can be increased by raising the selling price, reducing costs, or expanding sales volume/market share—All of the above."
   },
   {
     "id": "wbaas-2017-prelims-q117",
@@ -3031,7 +3147,7 @@
       "C": "Maulana Abul Kalam Azad",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3039,7 +3155,8 @@
       "2017",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Maulana Abul Kalam Azad joined the Interim Government (1946–47) as Education Minister in January 1947 (Syama Prasad Mukherjee joined the first post-independence cabinet in Aug 1947)."
   },
   {
     "id": "wbaas-2017-prelims-q118",
@@ -3057,7 +3174,7 @@
       "C": "Wavell Plan",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3065,7 +3182,8 @@
       "2017",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "In the Delhi Proposals (December 1927), coinciding with the appointment of the Simon Commission, Jinnah and a section of the Muslim League agreed to give up separate electorates for joint electorates subject to four conditions."
   },
   {
     "id": "wbaas-2017-prelims-q119",
@@ -3083,7 +3201,7 @@
       "C": "Vouching",
       "D": "Integrated Accounts"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3091,7 +3209,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "When separate Cost and Financial Books are maintained (non-integrated system), their profit figures often differ, giving rise to the need for Reconciliation."
   },
   {
     "id": "wbaas-2017-prelims-q120",
@@ -3109,7 +3228,7 @@
       "C": "Sher Shah Suri",
       "D": "Akbar"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3117,7 +3236,8 @@
       "2017",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Babur was the first to effectively use gunpowder artillery and cannons in warfare in medieval India at the First Battle of Panipat (1526)."
   },
   {
     "id": "wbaas-2017-prelims-q121",
@@ -3135,7 +3255,7 @@
       "C": "Prime Cost",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3143,7 +3263,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "In a Cost Sheet, Raw Materials consumed are the primary component of Prime Cost (Direct Material + Direct Labour + Direct Expenses)."
   },
   {
     "id": "wbaas-2017-prelims-q122",
@@ -3161,7 +3282,7 @@
       "C": "Marginal Cost",
       "D": "Differential Cost"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3169,7 +3290,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Marginal Cost (and incremental/differential cost) is the key decision-making tool for 'make or buy' decisions; Marginal Costing is the standard textbook answer here."
   },
   {
     "id": "wbaas-2017-prelims-q123",
@@ -3187,7 +3309,7 @@
       "C": "Over Absorption",
       "D": "Perfect Absorption"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3195,7 +3317,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "When actual overheads incurred are less than the overheads absorbed/recovered into production, the excess is called Over-Absorption."
   },
   {
     "id": "wbaas-2017-prelims-q124",
@@ -3213,7 +3336,7 @@
       "C": "may come under both",
       "D": "does not find its place in cost sheet"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3221,7 +3344,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Bad debts are purely financial losses and do not find a place in the Cost Sheet (excluded from cost accounts)."
   },
   {
     "id": "wbaas-2017-prelims-q125",
@@ -3239,7 +3363,7 @@
       "C": "demand Swaraj.",
       "D": "protest against the Rowlatt Act."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3247,7 +3371,8 @@
       "2017",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "On 13th April 1919, people gathered at Jallianwala Bagh primarily to peacefully protest against the arrest of popular local leaders Dr. Saifuddin Kitchlew and Dr. Satyapal (and the Rowlatt Act)."
   },
   {
     "id": "wbaas-2017-prelims-q126",
@@ -3265,7 +3390,7 @@
       "C": "R. C. Dutt",
       "D": "Madan Mohan Malaviya"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3273,7 +3398,8 @@
       "2017",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Romesh Chunder Dutt (author of *The Economic History of India*, alongside Dadabhai Naoroji) is remembered as a pioneer of economic nationalism in India."
   },
   {
     "id": "wbaas-2017-prelims-q127",
@@ -3291,7 +3417,7 @@
       "C": "Rowan Plan",
       "D": "Halsey-Weir Plan"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3299,7 +3425,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Straight time rate plan pays a fixed hourly/daily wage with no efficiency bonus, unlike Halsey, Rowan, and Halsey-Weir premium bonus plans."
   },
   {
     "id": "wbaas-2017-prelims-q128",
@@ -3317,7 +3444,7 @@
       "C": "Both (A) and (B)",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3325,7 +3452,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Lunch breaks and routine rest intervals are unavoidable, expected parts of the workday and are classified as normal idle time."
   },
   {
     "id": "wbaas-2017-prelims-q129",
@@ -3343,7 +3471,7 @@
       "C": "There were differences and indiscipline within the Congress and so the time was not ripe for a mass movement.",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3351,7 +3479,8 @@
       "2017",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Gandhi launched Individual Satyagraha in October 1940 (with Vinoba Bhave as first satyagrahi) to assert the right to free speech and disprove the British claim that India wholeheartedly supported the war effort."
   },
   {
     "id": "wbaas-2017-prelims-q130",
@@ -3369,7 +3498,7 @@
       "C": "Overtime",
       "D": "Time Management"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3377,7 +3506,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Time Keeping is the recording of workers' arrival and departure times at the factory gate (Time Booking records time spent on specific jobs)."
   },
   {
     "id": "wbaas-2017-prelims-q131",
@@ -3395,7 +3525,7 @@
       "C": "Overhead A/c",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3403,7 +3533,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Overtime premium paid due to abnormal reasons (e.g., floods, fire, breakdowns) is excluded from product cost and transferred to Costing P/L A/c."
   },
   {
     "id": "wbaas-2017-prelims-q132",
@@ -3421,7 +3552,7 @@
       "C": "mercury is available in pure form.",
       "D": "mercury has high density and low vapour pressure."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3429,7 +3560,8 @@
       "2017",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Mercury is preferred in barometers because its very high density keeps the column compact (~76 cm vs ~10.3 m for water) and its low vapour pressure ensures accuracy."
   },
   {
     "id": "wbaas-2017-prelims-q133",
@@ -3447,7 +3579,7 @@
       "C": "Newton",
       "D": "Copernicus"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3455,7 +3587,8 @@
       "2017",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Sir Isaac Newton propounded the Universal Law of Gravitation in his *Principia* (1687)."
   },
   {
     "id": "wbaas-2017-prelims-q134",
@@ -3473,7 +3606,7 @@
       "C": "Both (A) and (B)",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3481,7 +3614,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Discount on Issue of Debentures is a purely financial charge shown in financial accounts and excluded from cost accounts."
   },
   {
     "id": "wbaas-2017-prelims-q135",
@@ -3499,7 +3633,7 @@
       "C": "Rs. 1,70,000",
       "D": "Rs. 1,60,000"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3507,7 +3641,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "$\\text{Raw Material Consumed} = \\text{Opening} + \\text{Purchases} - \\text{Closing} \\implies 2,00,000 = 10,000 + \\text{Purchases} - 20,000 \\implies \\text{Purchases} = ₹2,10,000$."
   },
   {
     "id": "wbaas-2017-prelims-q136",
@@ -3525,7 +3660,7 @@
       "C": "Rs. 90",
       "D": "Rs. 95"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3533,7 +3668,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under Halsey System: $\\text{Total Wages} = (T \\times R) + 50\\%(S - T)R = (8 \\times 10) + 0.5(10 - 8)(10) = 80 + 10 = ₹90$."
   },
   {
     "id": "wbaas-2017-prelims-q137",
@@ -3551,7 +3687,7 @@
       "C": "Salary Expenses",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3559,7 +3695,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Factory Expenses, Administration Expenses, and indirect Salary Expenses are all classified as Overhead Expenses."
   },
   {
     "id": "wbaas-2017-prelims-q138",
@@ -3577,7 +3714,7 @@
       "C": "Rajputs",
       "D": "Gurkhas"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3585,7 +3722,8 @@
       "2017",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Marathas offered the most sustained and formidable military resistance to British expansion in India across three Anglo-Maratha Wars (1775–1818)."
   },
   {
     "id": "wbaas-2017-prelims-q139",
@@ -3603,7 +3741,7 @@
       "C": "Reconciliation statement",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3611,7 +3749,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "The total cost and profit for manufacturing a product are ascertained by preparing a **Cost Sheet** (or Statement of Cost), so 'None of the above'."
   },
   {
     "id": "wbaas-2017-prelims-q140",
@@ -3629,7 +3768,7 @@
       "C": "Prime Cost + Factory Expenses",
       "D": "Work Cost - Factory Expenses"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3637,7 +3776,8 @@
       "2017",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Factory Cost (Works Cost) = Prime Cost + Factory Overheads (Factory Expenses)."
   },
   {
     "id": "wbaas-2017-prelims-q141",
@@ -3655,7 +3795,7 @@
       "C": "The state can impose tax by legislation.",
       "D": "Tax can be imposed by state subject to the consent of the Governor."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3663,7 +3803,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 285 of the Constitution of India, the property of the Union is exempt from all taxes imposed by a State (save as Parliament may otherwise provide)."
   },
   {
     "id": "wbaas-2017-prelims-q142",
@@ -3681,7 +3822,7 @@
       "C": "Ram Subhag Singh",
       "D": "Jyoti Basu"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3689,7 +3830,8 @@
       "2017",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Dr. Ram Subhag Singh (Congress-O) became the first officially recognised Leader of the Opposition in the Lok Sabha in 1969."
   },
   {
     "id": "wbaas-2017-prelims-q143",
@@ -3707,7 +3849,7 @@
       "C": "by virtue of a statute passed in joint sitting of Parliament.",
       "D": "is subject to the approval of The High Court of the State."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3715,7 +3857,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Article 289 of the Constitution governs the exemption of State property/income from Union taxation and the exception (Art. 289(2)) allowing Parliament to tax State commercial/trade operations."
   },
   {
     "id": "wbaas-2017-prelims-q144",
@@ -3733,7 +3876,7 @@
       "C": "By resolution of Constitutional Assembly",
       "D": "42nd Amendment of the Constitution of India"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3741,7 +3884,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The constitutional scheme of distribution of revenue sources between the Centre and the States is largely modeled on the Government of India Act, 1935."
   },
   {
     "id": "wbaas-2017-prelims-q145",
@@ -3759,7 +3903,7 @@
       "C": "Automobile",
       "D": "Telecommunication"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3767,7 +3911,8 @@
       "2017",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Between April 2000 and September 2016, the Services Sector received the highest cumulative share of FDI inflows into India."
   },
   {
     "id": "wbaas-2017-prelims-q146",
@@ -3785,7 +3930,7 @@
       "C": "October 2, 2015",
       "D": "August 13, 2014"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3793,7 +3938,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Union Cabinet formally abolished the Planning Commission on August 13, 2014 (later replaced by NITI Aayog on January 1, 2015)."
   },
   {
     "id": "wbaas-2017-prelims-q147",
@@ -3811,7 +3957,7 @@
       "C": "was introduced by Parliament of India.",
       "D": "is derived from Indian Independence Act."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3819,7 +3965,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The doctrine of immunity of instrumentalities—that a State cannot tax federal/Union property—was first propounded by the US Supreme Court in *McCulloch v. Maryland* (1819)."
   },
   {
     "id": "wbaas-2017-prelims-q148",
@@ -3837,7 +3984,7 @@
       "C": "To increase the time period for filing claims in case of personal injury from 10 to 20 years.",
       "D": "To enable the victims to file tort claims."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3845,7 +3992,8 @@
       "2017",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Civil Liability for Nuclear Damage Act, 2010 establishes strict, no-fault liability on nuclear operators for damages resulting from a nuclear incident."
   },
   {
     "id": "wbaas-2017-prelims-q149",
@@ -3863,7 +4011,7 @@
       "C": "July 6, 2015",
       "D": "January 14, 2010"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3871,7 +4019,8 @@
       "2017",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The India–France Civil Nuclear Cooperation Agreement (signed in September 2008) formally came into force on January 14, 2010."
   },
   {
     "id": "wbaas-2017-prelims-q150",
@@ -3889,7 +4038,7 @@
       "C": "France",
       "D": "Britain"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3897,7 +4046,8 @@
       "2017",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The USA launched the world's first nuclear-powered spacecraft (Transit 4A with SNAP-3B RTG in 1961, and SNAP-10A fission reactor in 1965)."
   },
   {
     "id": "wbaas-2017-prelims-q151",
@@ -3915,7 +4065,7 @@
       "C": "controlled.",
       "D": "None of the above."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3923,7 +4073,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "In Indian constitutional/tax law, a licence fee is regulatory when the underlying activity needs to be regulated or controlled in the public interest."
   },
   {
     "id": "wbaas-2017-prelims-q152",
@@ -3941,7 +4092,7 @@
       "C": "violation of fiscal statute.",
       "D": "violation of specific tax legislation."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3949,7 +4100,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Article 265 ('no tax without authority of law') is in Part XII, not Part III (Fundamental Rights), so its violation is a violation of an ordinary constitutional right (enforceable under Art. 226, not directly Art. 32)."
   },
   {
     "id": "wbaas-2017-prelims-q153",
@@ -3967,7 +4119,7 @@
       "C": "tax",
       "D": "all fees except court fees"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3975,7 +4127,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The legal maxim *Quid Pro Quo* (something in return / correlation to services rendered) distinguishes a 'fee' from a 'tax'."
   },
   {
     "id": "wbaas-2017-prelims-q154",
@@ -3993,7 +4146,7 @@
       "C": "is not correct in the Indian context.",
       "D": "is incorrect proposition of law."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4001,7 +4154,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Supreme Court rulings (judge-made law) have held that nothing in Article 265 prohibits the legislature from imposing a tax twice (double taxation) if done expressly by valid law."
   },
   {
     "id": "wbaas-2017-prelims-q155",
@@ -4019,7 +4173,7 @@
       "C": "Concurrent list",
       "D": "State list"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4027,7 +4181,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under the Seventh Schedule of the Constitution, taxing powers are divided between the Union List and State List—the Concurrent List contains no general tax entries (only fees)."
   },
   {
     "id": "wbaas-2017-prelims-q156",
@@ -4045,7 +4200,7 @@
       "C": "Mumbai",
       "D": "Paradeep"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4053,7 +4208,8 @@
       "2017",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Paradeep (Odisha) is a major port on the *east* coast (Bay of Bengal), whereas Kochi, New Mangalore, and Mumbai are on the west coast."
   },
   {
     "id": "wbaas-2017-prelims-q157",
@@ -4071,7 +4227,7 @@
       "C": "February 20, 2010",
       "D": "January 20, 2009"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4079,7 +4235,8 @@
       "2017",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Nalanda University Bill, 2010 was passed by the Rajya Sabha on August 21 and adopted by the Lok Sabha on August 26, 2010."
   },
   {
     "id": "wbaas-2017-prelims-q158",
@@ -4097,7 +4254,7 @@
       "C": "S. Mukherjee",
       "D": "General M. Rajendra Singh"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4105,7 +4262,8 @@
       "2017",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Field Marshal Sam Hormusji Framji Jamshedji (S.H.F.J.) Manekshaw became India's first Field Marshal in January 1973."
   },
   {
     "id": "wbaas-2017-prelims-q159",
@@ -4123,7 +4281,7 @@
       "C": "China, Russia, North Korea are now engaged in making nuclear weapons with capacity to strike promptly.",
       "D": "World is witnessing Nuclear race and Nuclear deterrence on an unprecedented scale."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4131,7 +4289,8 @@
       "2017",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Despite policy debates, nuclear proliferation and deterrence dynamics continue globally on an unprecedented scale (also note US did not formally adopt an unconditional NFU policy)."
   },
   {
     "id": "wbaas-2017-prelims-q160",
@@ -4149,7 +4308,7 @@
       "C": "Quasi Judicial Body",
       "D": "Non Statutory Body"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4157,7 +4316,8 @@
       "2017",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "NITI Aayog was created by an executive resolution of the Union Cabinet, making it a Non-Constitutional and Non-Statutory Body."
   },
   {
     "id": "wbaas-2017-prelims-q161",
@@ -4175,7 +4335,7 @@
       "C": "by virtue of resolution of Inter State Council.",
       "D": "by virtue of Art. 287 of the Constitution of India."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4183,7 +4343,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Article 287 of the Constitution prohibits a State from imposing tax on the consumption or sale of electricity consumed by or sold to the Government of India."
   },
   {
     "id": "wbaas-2017-prelims-q162",
@@ -4201,7 +4362,7 @@
       "C": "Presidency College",
       "D": "Rajabazar Science College"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4209,7 +4370,8 @@
       "2017",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Professor P. C. Mahalanobis first founded the Indian Statistical Institute (ISI) on 17 December 1931 in the Statistical Laboratory at Presidency College, Kolkata."
   },
   {
     "id": "wbaas-2017-prelims-q163",
@@ -4227,7 +4389,7 @@
       "C": "The Chairman and two other members",
       "D": "The Chairman and four other members"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4235,7 +4397,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 280(1), the Finance Commission consists of a Chairman and four other members."
   },
   {
     "id": "wbaas-2017-prelims-q164",
@@ -4253,7 +4416,7 @@
       "C": "Jawaharlal Nehru",
       "D": "M. A. Jinnah"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4261,7 +4424,8 @@
       "2017",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Following the Bardoli Satyagraha (1928), the women of Bardoli gave Vallabhbhai Patel the title 'Sardar' (conferred/popularised through Mahatma Gandhi)."
   },
   {
     "id": "wbaas-2017-prelims-q165",
@@ -4279,7 +4443,7 @@
       "C": "United Nations Development Programme",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4287,7 +4451,8 @@
       "2017",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Global Competitiveness Report is published annually by the World Economic Forum (WEF)."
   },
   {
     "id": "wbaas-2017-prelims-q166",
@@ -4305,7 +4470,7 @@
       "C": "the Government of India remained the paramount power to intervene in the affairs of the princely states.",
       "D": "the Congress remained silent."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4313,7 +4478,8 @@
       "2017",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The All-India Federation proposed under the Government of India Act, 1935 never came into operation because the princely states refused to accede (the Crown retained paramountcy)."
   },
   {
     "id": "wbaas-2017-prelims-q167",
@@ -4331,7 +4497,7 @@
       "C": "1990",
       "D": "2000"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4339,7 +4505,8 @@
       "2017",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The UN Conference on Environment and Development ('Earth Summit') was held in Rio de Janeiro, Brazil in June 1992."
   },
   {
     "id": "wbaas-2017-prelims-q168",
@@ -4357,7 +4524,7 @@
       "C": "1953",
       "D": "1950"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4365,7 +4532,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Finance Commission (Miscellaneous Provisions) Act—determining member qualifications and procedures—was enacted by Parliament in 1951."
   },
   {
     "id": "wbaas-2017-prelims-q169",
@@ -4383,7 +4551,7 @@
       "C": "Ministry of Tourism and Culture",
       "D": "Ministry of Human Resource Development"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4391,7 +4559,8 @@
       "2017",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Swachh Bharat Abhiyan was officially launched on October 2, 2014 by Prime Minister Narendra Modi (Prime Minister's Office; implemented by MoUD & MDWS)."
   },
   {
     "id": "wbaas-2017-prelims-q170",
@@ -4409,7 +4578,7 @@
       "C": "Asoka Mehta",
       "D": "Yusuf Meherally"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4417,7 +4586,8 @@
       "2017",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Jawaharlal Nehru (and Subhas Chandra Bose) sympathised with socialist ideals but never formally joined the Congress Socialist Party (1934)."
   },
   {
     "id": "wbaas-2017-prelims-q171",
@@ -4435,7 +4605,7 @@
       "C": "$x^x$",
       "D": "1"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4443,7 +4613,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$k_x = \\frac{1}{x} \\implies k_{k_x} = \\frac{1}{1/x} = x \\implies k_{k_{k_x}} = k_x = \\frac{1}{x}$."
   },
   {
     "id": "wbaas-2017-prelims-q172",
@@ -4461,7 +4632,7 @@
       "C": "1",
       "D": "0"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4469,7 +4640,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$\\alpha = \\frac{9 + 15}{2} = 12$ and $\\beta = 6^2 = 36$, so $\\frac{\\beta}{\\alpha} = \\frac{36}{12} = 3$."
   },
   {
     "id": "wbaas-2017-prelims-q173",
@@ -4487,7 +4659,7 @@
       "C": "9",
       "D": "11"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4495,7 +4667,8 @@
       "2017",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Fibonacci series where each term is the sum of the previous two: $5 + 8 = 13$ (and $8 + 13 = 21$)."
   },
   {
     "id": "wbaas-2017-prelims-q174",
@@ -4513,7 +4686,7 @@
       "C": "actually there is no such scheme in the Constitution of India.",
       "D": "a clear tendency towards centralisation."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4521,7 +4694,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Major elastic revenue sources (income tax, customs, corporate tax) are assigned to the Union while expenditure responsibilities fall heavily on States, showing a clear tendency towards centralisation."
   },
   {
     "id": "wbaas-2017-prelims-q175",
@@ -4539,7 +4713,7 @@
       "C": "Power in respect of the employees of Legislature.",
       "D": "Power in respect of the expenditure on the Disaster Management."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4547,7 +4721,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The 73rd Constitutional Amendment Act, 1992 added Article 243I (and amended Art. 280(3)(bb)) vesting the Finance Commission with recommending measures to augment State funds for Panchayats."
   },
   {
     "id": "wbaas-2017-prelims-q176",
@@ -4565,7 +4740,7 @@
       "C": "3",
       "D": "4"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4573,7 +4748,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$5n = 2n^2 - 3 \\implies 2n^2 - 5n - 3 = 0 \\implies (2n + 1)(n - 3) = 0$. Since $n$ is a whole number, $n = 3$."
   },
   {
     "id": "wbaas-2017-prelims-q177",
@@ -4591,7 +4767,7 @@
       "C": "EJI",
       "D": "EJO"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4599,7 +4775,8 @@
       "2017",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "1st letter $+1$ (B,C,D,E); 2nd letter $+2$ (D,F,H,J); 3rd letter $+3$ (F,I,L,O). Next term is EJO."
   },
   {
     "id": "wbaas-2017-prelims-q178",
@@ -4617,7 +4794,7 @@
       "C": "The Finance Minister of India",
       "D": "The Speaker of the House of the People"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4625,7 +4802,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 110(4), the Speaker of the House of the People (Lok Sabha) endorses/signs the certificate declaring a Bill to be a Money Bill."
   },
   {
     "id": "wbaas-2017-prelims-q179",
@@ -4643,7 +4821,7 @@
       "C": "a prescription of Indian Finance Act, 1961.",
       "D": "subject to approval of the leader of the opposition."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4651,7 +4829,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 110(1)(a), the imposition, abolition, remission, alteration, or regulation of any tax is a valid ground for a Money Bill—hence a correct statement."
   },
   {
     "id": "wbaas-2017-prelims-q180",
@@ -4669,7 +4848,7 @@
       "C": "either House",
       "D": "Rajya Sabha with prior approval from Lok Sabha"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4677,7 +4856,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 109(1), a Money Bill can be introduced/initiated ONLY in the Lok Sabha."
   },
   {
     "id": "wbaas-2017-prelims-q181",
@@ -4695,7 +4875,7 @@
       "C": "may be stopped.",
       "D": "subject to special legislation."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4703,7 +4883,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 360(4)(b), during a Financial Emergency, the President may direct the reduction of salaries and allowances of all or any class of Union servants, including Supreme Court and High Court Judges."
   },
   {
     "id": "wbaas-2017-prelims-q182",
@@ -4721,7 +4902,7 @@
       "C": "The Finance Minister of India.",
       "D": "The Finance Minister of India with consent from State Legislatures."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4729,7 +4910,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 360(1), a Financial Emergency can be proclaimed by the President of India."
   },
   {
     "id": "wbaas-2017-prelims-q183",
@@ -4747,7 +4929,7 @@
       "C": "The Reserve Bank of India",
       "D": "The Parliament with approval of the states."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4755,7 +4937,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 267(1), Parliament may by law establish the Contingency Fund of India (enacted in 1950)."
   },
   {
     "id": "wbaas-2017-prelims-q184",
@@ -4773,7 +4956,7 @@
       "C": "-1",
       "D": "2"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4781,7 +4964,8 @@
       "2017",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$2 * 5 = 5 - 2 = 3$. Then $x * 3 = 3 - x = 4 \\implies x = -1$."
   },
   {
     "id": "wbaas-2017-prelims-q185",
@@ -4799,7 +4983,7 @@
       "C": "Music",
       "D": "Teacher"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4807,7 +4991,8 @@
       "2017",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Numbers are the fundamental symbols/building blocks of Mathematics; similarly, Notes are the fundamental building blocks of Music."
   },
   {
     "id": "wbaas-2017-prelims-q186",
@@ -4825,7 +5010,7 @@
       "C": "Council of State",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4833,7 +5018,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "An Appropriation Bill (Article 114) is a Money Bill and can be introduced only in the House of the People (Lok Sabha)."
   },
   {
     "id": "wbaas-2017-prelims-q187",
@@ -4851,7 +5037,7 @@
       "C": "determined by the President of India.",
       "D": "similar to that of a Supreme Court Judge."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4859,7 +5045,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 280(2), Parliament may by law determine the qualifications required for appointment as members of the Finance Commission."
   },
   {
     "id": "wbaas-2017-prelims-q188",
@@ -4877,7 +5064,7 @@
       "C": "The Comptroller and Auditor General of India.",
       "D": "The Finance Minister."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4885,7 +5072,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The House of the People (Lok Sabha) holds the dominant and decisive role in passing Money Bills."
   },
   {
     "id": "wbaas-2017-prelims-q189",
@@ -4903,7 +5091,7 @@
       "C": "The Parliament of India.",
       "D": "The Comptroller and Auditor General of India."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4911,7 +5099,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 280(3)(b), the Finance Commission recommends the principles governing grants-in-aid of State revenues out of the Consolidated Fund of India."
   },
   {
     "id": "wbaas-2017-prelims-q190",
@@ -4929,7 +5118,7 @@
       "C": "Conduct",
       "D": "Weight"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4937,7 +5126,8 @@
       "2017",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Conscience, Morality, and Conduct are abstract ethical/behavioural concepts, whereas 'Weight' is a physical measurement."
   },
   {
     "id": "wbaas-2017-prelims-q191",
@@ -4955,7 +5145,7 @@
       "C": "T",
       "D": "R"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4963,7 +5153,8 @@
       "2017",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Going left around the circle: $Y \\to S \\to X$, and since $R$ is between $X$ and $T$, the full cycle going left is $Y \\to S \\to X \\to R \\to T \\to Y$. Going right from $R$ leads to $X$."
   },
   {
     "id": "wbaas-2017-prelims-q192",
@@ -4981,7 +5172,7 @@
       "C": "The President of India",
       "D": "The Prime Minister of India"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4989,7 +5180,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 112(1), the President of India causes the Annual Financial Statement (Budget) to be laid before both Houses of Parliament."
   },
   {
     "id": "wbaas-2017-prelims-q193",
@@ -5007,7 +5199,7 @@
       "C": "an amendment of the Constitution is mandatory.",
       "D": "the President of India in consultation with the Prime Minister of India can do it."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5015,7 +5207,8 @@
       "2017",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Under Article 125(1), salaries of Supreme Court Judges (including the CJI) are determined by Parliament by law (legislation in Parliament)."
   },
   {
     "id": "wbaas-2017-prelims-q194",
@@ -5033,7 +5226,7 @@
       "C": "a power enjoyed subject to approval of States.",
       "D": "a power enjoyed subject to approval of the Reserve Bank of India."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5041,7 +5234,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 292, the Union executive's power to borrow upon the security of the Consolidated Fund of India is subject to such limits, if any, as may be fixed by Parliament by law (hence a limited/regulable power)."
   },
   {
     "id": "wbaas-2017-prelims-q195",
@@ -5059,7 +5253,7 @@
       "C": "the Prime Minister of India",
       "D": "the Governor of Reserve Bank of India"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5067,7 +5261,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 151(1), the CAG submits audit reports relating to the accounts of the Union to the President of India."
   },
   {
     "id": "wbaas-2017-prelims-q196",
@@ -5085,7 +5280,7 @@
       "C": "Uttar Pradesh & Kashmir",
       "D": "Kerala & Tamil Nadu"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5093,7 +5288,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The 7th Constitutional Amendment Act, 1956 inserted Article 290A providing annual payments for maintaining Hindu temples and shrines from the Consolidated Funds of Kerala and Tamil Nadu (Madras)."
   },
   {
     "id": "wbaas-2017-prelims-q197",
@@ -5111,7 +5307,7 @@
       "C": "122nd Amendment of the Constitution of India.",
       "D": "124th Amendment of the Constitution of India."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5119,7 +5315,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "GST was introduced in Parliament as the 122nd Constitutional Amendment Bill, 2014 (subsequently enacted as the 101st Constitutional Amendment Act, 2016)."
   },
   {
     "id": "wbaas-2017-prelims-q198",
@@ -5137,7 +5334,7 @@
       "C": "Diagram (C)",
       "D": "Diagram (D)"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": true,
@@ -5145,7 +5342,8 @@
       "2017",
       "prelims",
       "logical_reasoning"
-    ]
+    ],
+    "explanation": "Diagram question (Q198): Books and Magazines are two disjoint (non-overlapping) sets both contained inside Library. Flagged `has_diagram: true`—verify which option letter shows two separate circles inside one large circle on page 21 of `Preli-2017_2.pdf`."
   },
   {
     "id": "wbaas-2017-prelims-q199",
@@ -5163,7 +5361,7 @@
       "C": "abolished the office of Governor General of India.",
       "D": "repealed Privy purse sums of Rulers."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5171,7 +5369,8 @@
       "2017",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The 26th Constitutional Amendment Act, 1971 abolished/repealed the Privy Purses and special privileges of the former rulers of princely states."
   },
   {
     "id": "wbaas-2017-prelims-q200",
@@ -5189,7 +5388,7 @@
       "C": "the Finance Minister of India.",
       "D": "the Governor of the Reserve Bank of India."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5197,6 +5396,7 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 110(3), the decision of the Speaker of the Lok Sabha on whether a Bill is a Money Bill is final."
   }
 ]

@@ -1,0 +1,1002 @@
+{
+  "wbaas-2022-prelims-q001": {
+    "question_number": 1,
+    "correct_option": "A",
+    "explanation": "Using $b_{xy} = r \\frac{\\sigma_x}{\\sigma_y}$, we get $0.75 = r \\times \\frac{5}{4} \\implies r = 0.6$."
+  },
+  "wbaas-2022-prelims-q002": {
+    "question_number": 2,
+    "correct_option": "B",
+    "explanation": "'Not always easy' affirmatively means 'often difficult' (not 'always difficult')."
+  },
+  "wbaas-2022-prelims-q003": {
+    "question_number": 3,
+    "correct_option": "D",
+    "explanation": "'Dissuade' (discourage from doing) and 'persuade' (convince to do) are exact antonyms."
+  },
+  "wbaas-2022-prelims-q004": {
+    "question_number": 4,
+    "correct_option": "C",
+    "explanation": "Under Article 280 of the Constitution, the Finance Commission consists of a Chairman and four other members appointed by the President."
+  },
+  "wbaas-2022-prelims-q005": {
+    "question_number": 5,
+    "correct_option": "A",
+    "explanation": "An affirmative statement is transformed into a rhetorical interrogative using a negative question: 'Don't we bleed when we are pricked?'"
+  },
+  "wbaas-2022-prelims-q006": {
+    "question_number": 6,
+    "correct_option": "D",
+    "explanation": "Under Section 63 of the Companies Act, 2013, bonus shares can be issued out of free reserves built out of genuine profits, securities premium account, or CRR—never out of revaluation reserves."
+  },
+  "wbaas-2022-prelims-q007": {
+    "question_number": 7,
+    "correct_option": "C",
+    "explanation": "Article 280 of the Indian Constitution provides for the establishment of the Finance Commission by the President."
+  },
+  "wbaas-2022-prelims-q008": {
+    "question_number": 8,
+    "correct_option": "B",
+    "explanation": "Collecting bills receivable converts one current asset (B/R) into another (Cash) by the same amount, leaving total current assets and current ratio unchanged."
+  },
+  "wbaas-2022-prelims-q009": {
+    "question_number": 9,
+    "correct_option": "B",
+    "explanation": "$A^2 = \\begin{bmatrix}1&2\\\\3&1\\end{bmatrix}\\begin{bmatrix}1&2\\\\3&1\\end{bmatrix} = \\begin{bmatrix}1+6 & 2+2\\\\3+3 & 6+1\\end{bmatrix} = \\begin{bmatrix}7&4\\\\6&7\\end{bmatrix}$."
+  },
+  "wbaas-2022-prelims-q010": {
+    "question_number": 10,
+    "correct_option": "B",
+    "explanation": "The standard idiomatic expression is 'in the lap of nature'."
+  },
+  "wbaas-2022-prelims-q011": {
+    "question_number": 11,
+    "correct_option": "B",
+    "explanation": "The 15th Finance Commission recommended a 41% share of the divisible pool of central taxes for the States (1% adjusted for the newly formed UTs of J&K and Ladakh)."
+  },
+  "wbaas-2022-prelims-q012": {
+    "question_number": 12,
+    "correct_option": "B",
+    "explanation": "Deseasonalised value $= \\frac{\\text{Actual value}}{\\text{Seasonal index}} \\times 100 = \\frac{60}{120} \\times 100 = 50$ tons."
+  },
+  "wbaas-2022-prelims-q013": {
+    "question_number": 13,
+    "correct_option": "D",
+    "explanation": "Affirmative sentences starting with 'Everybody' are transformed into interrogative form using 'Who does not...'."
+  },
+  "wbaas-2022-prelims-q014": {
+    "question_number": 14,
+    "correct_option": "B",
+    "explanation": "Passive 'was not built' (simple past) converts to active voice as 'They did not build Rome in a day.'"
+  },
+  "wbaas-2022-prelims-q015": {
+    "question_number": 15,
+    "correct_option": "D",
+    "explanation": "Present value of a perpetual annuity $= \\frac{A}{i} = \\frac{4000}{0.05} = ₹80,000$."
+  },
+  "wbaas-2022-prelims-q016": {
+    "question_number": 16,
+    "correct_option": "C",
+    "explanation": "Goa became the first 'Har Ghar Jal' certified state in India by providing 100% functional household tap connections (FHTCs) in rural areas."
+  },
+  "wbaas-2022-prelims-q017": {
+    "question_number": 17,
+    "correct_option": "D",
+    "explanation": "The double-entry system ensures arithmetical accuracy via trial balance, reduces fraud, and provides complete financial information to users."
+  },
+  "wbaas-2022-prelims-q018": {
+    "question_number": 18,
+    "correct_option": "C",
+    "explanation": "If both regression lines coincide, there is a perfect linear correlation, meaning $r = +1$ or $r = -1$ ($\\pm 1$)."
+  },
+  "wbaas-2022-prelims-q019": {
+    "question_number": 19,
+    "correct_option": "B",
+    "explanation": "The logical sentence order is R-Q-P-S: 'Isaac Newton is credited with discovering the law of gravity.'"
+  },
+  "wbaas-2022-prelims-q020": {
+    "question_number": 20,
+    "correct_option": "C",
+    "explanation": "'Exude' means to discharge or ooze slowly through pores or small openings."
+  },
+  "wbaas-2022-prelims-q021": {
+    "question_number": 21,
+    "correct_option": "C",
+    "explanation": "Here $a = 3, r = 3$. $a r^{n-1} = 3^n = 2187 = 3^7 \\implies n = 7$th term."
+  },
+  "wbaas-2022-prelims-q022": {
+    "question_number": 22,
+    "correct_option": "B",
+    "explanation": "'Many a' is always followed by a singular noun and a singular verb ('blushes')."
+  },
+  "wbaas-2022-prelims-q023": {
+    "question_number": 23,
+    "correct_option": "C",
+    "explanation": "In March 2023, the IMF Executive Board approved a $15.6 billion Extended Fund Facility (EFF) support package for Ukraine."
+  },
+  "wbaas-2022-prelims-q024": {
+    "question_number": 24,
+    "correct_option": "C",
+    "explanation": "Section 24 of the C&AG's (DPC) Act, 1971 empowers the C&AG to dispense with detailed audit of any accounts or transactions."
+  },
+  "wbaas-2022-prelims-q025": {
+    "question_number": 25,
+    "correct_option": "A",
+    "explanation": "In passive voice, 'her' becomes subject 'she', which takes 'Will' in interrogative future tense: 'Will she be helped by us?'"
+  },
+  "wbaas-2022-prelims-q026": {
+    "question_number": 26,
+    "correct_option": "C",
+    "explanation": "A perfect square must have digital root 1, 4, 7, or 9 and last two digits divisible by 4. For $5414a6$, sum of digits is $20+a$; only $a=7$ gives digital root 9 and $76$ divisible by 4 (note: likely a print typo for $541696 = 736^2$)."
+  },
+  "wbaas-2022-prelims-q027": {
+    "question_number": 27,
+    "correct_option": "D",
+    "explanation": "Article 149 of the Indian Constitution deals with the Duties and Powers of the Comptroller and Auditor-General of India."
+  },
+  "wbaas-2022-prelims-q028": {
+    "question_number": 28,
+    "correct_option": "B",
+    "explanation": "Prarthana Samaj was founded in Bombay in 1867 by Dr. Atmaram Pandurang."
+  },
+  "wbaas-2022-prelims-q029": {
+    "question_number": 29,
+    "correct_option": "A",
+    "explanation": "When two subjects are joined by 'with', the verb agrees with the first subject ('The father' -> singular 'was sleeping')."
+  },
+  "wbaas-2022-prelims-q030": {
+    "question_number": 30,
+    "correct_option": "C",
+    "explanation": "Subjunctive mood after 'I wish' uses 'were'; 'so that we could do a few things together' is grammatically and idiomatically correct."
+  },
+  "wbaas-2022-prelims-q031": {
+    "question_number": 31,
+    "correct_option": "B",
+    "explanation": "Two alternating series: (1, 7, 13, 19, +6 -> 25) and (10, 20, 30, +10 -> 40). Next pair is 40, 25."
+  },
+  "wbaas-2022-prelims-q032": {
+    "question_number": 32,
+    "correct_option": "A",
+    "explanation": "P/V Ratio $= \\frac{\\text{Sales} - \\text{Variable Cost}}{\\text{Sales}}$, which improves by increasing selling price or reducing variable cost."
+  },
+  "wbaas-2022-prelims-q033": {
+    "question_number": 33,
+    "correct_option": "C",
+    "explanation": "In marginal costing, costs are segregated into fixed (period) and variable (product) components."
+  },
+  "wbaas-2022-prelims-q034": {
+    "question_number": 34,
+    "correct_option": "C",
+    "explanation": "Under Article 266(1), all revenues received by the Union Government by way of taxes and other receipts are credited to the Consolidated Fund of India."
+  },
+  "wbaas-2022-prelims-q035": {
+    "question_number": 35,
+    "correct_option": "D",
+    "explanation": "Shareholders' investment (shareholders' funds) includes equity and preference share capital plus all reserves and surplus/appropriations."
+  },
+  "wbaas-2022-prelims-q036": {
+    "question_number": 36,
+    "correct_option": "D",
+    "explanation": "The 15th Finance Commission recommended that States increase their health spending to more than 8% of their budget by 2022."
+  },
+  "wbaas-2022-prelims-q037": {
+    "question_number": 37,
+    "correct_option": "C",
+    "explanation": "Contribution margin (Sales minus Variable Cost) is also known as Marginal Income."
+  },
+  "wbaas-2022-prelims-q038": {
+    "question_number": 38,
+    "correct_option": "C",
+    "explanation": "'India's Struggle for Independence' was authored by historian Bipan Chandra (along with Mridula Mukherjee, Aditya Mukherjee, et al.)."
+  },
+  "wbaas-2022-prelims-q039": {
+    "question_number": 39,
+    "correct_option": "C",
+    "explanation": "External equity represents total outside liabilities (long-term debt like debentures plus current liabilities)."
+  },
+  "wbaas-2022-prelims-q040": {
+    "question_number": 40,
+    "correct_option": "A",
+    "explanation": "The idiom 'ins and outs' means all the intricate details of a matter."
+  },
+  "wbaas-2022-prelims-q041": {
+    "question_number": 41,
+    "correct_option": "D",
+    "explanation": "Gomia in Bokaro district, Jharkhand, is famous for India's largest explosives factory (Indian Explosives Limited)."
+  },
+  "wbaas-2022-prelims-q042": {
+    "question_number": 42,
+    "correct_option": "B",
+    "explanation": "Sisir Kumar Ghosh founded the Indian League (1875), whereas Indian Association (1876) was founded by Surendranath Banerjee and Ananda Mohan Bose."
+  },
+  "wbaas-2022-prelims-q043": {
+    "question_number": 43,
+    "correct_option": "D",
+    "explanation": "Solvency Ratio $= \\frac{\\text{Total Outside Liabilities}}{\\text{Total Assets}} = \\frac{2,50,000 + 2,50,000}{6,00,000 + 4,00,000} = \\frac{5,00,000}{10,00,000} = 50\\%$."
+  },
+  "wbaas-2022-prelims-q044": {
+    "question_number": 44,
+    "correct_option": "D",
+    "explanation": "Under Article 281, the President causes the Finance Commission report to be laid before each House of Parliament, after which it enters the public domain."
+  },
+  "wbaas-2022-prelims-q045": {
+    "question_number": 45,
+    "correct_option": "A",
+    "explanation": "The primary objective of charging depreciation is to match asset cost with revenue to ascertain the true profit or loss of the business."
+  },
+  "wbaas-2022-prelims-q046": {
+    "question_number": 46,
+    "correct_option": "A",
+    "explanation": "Lord Dufferin, Viceroy of India (1884–1888), famously dismissed the Indian National Congress as representing only a 'microscopic minority'."
+  },
+  "wbaas-2022-prelims-q047": {
+    "question_number": 47,
+    "correct_option": "C",
+    "explanation": "Under Article 148(1), the CAG can be removed only by the President in like manner and on the like grounds as a Judge of the Supreme Court (address by both Houses of Parliament)."
+  },
+  "wbaas-2022-prelims-q048": {
+    "question_number": 48,
+    "correct_option": "C",
+    "explanation": "Pattern: $3\\times2+1=7$, $7\\times2-1=13$, $13\\times2+1=27$, $27\\times2-1=53$, $53\\times2+1=107$."
+  },
+  "wbaas-2022-prelims-q049": {
+    "question_number": 49,
+    "correct_option": "B",
+    "explanation": "Mizoram became the first Indian state to grant 'Industry' status to the sports sector in May 2020."
+  },
+  "wbaas-2022-prelims-q050": {
+    "question_number": 50,
+    "correct_option": "B",
+    "explanation": "'None but' in a negative sentence is replaced by 'Only' in an affirmative sentence: 'Only the brave deserves the fair.'"
+  },
+  "wbaas-2022-prelims-q051": {
+    "question_number": 51,
+    "correct_option": "B",
+    "explanation": "For a $2\\times2$ matrix, $|kB| = k^2|B| = 2^2(2\\times3 - 1\\times1) = 4 \\times 5 = 20$."
+  },
+  "wbaas-2022-prelims-q052": {
+    "question_number": 52,
+    "correct_option": "A",
+    "explanation": "The 'Grand Innovation Challenge' was launched by NITI Aayog under the Atal Innovation Mission (AIM)."
+  },
+  "wbaas-2022-prelims-q053": {
+    "question_number": 53,
+    "correct_option": "D",
+    "explanation": "'Never neglects' affirmatively means 'always minds': 'He always minds his lessons.'"
+  },
+  "wbaas-2022-prelims-q054": {
+    "question_number": 54,
+    "correct_option": "B",
+    "explanation": "Germany took over the G7 Presidency from the UK in January 2022."
+  },
+  "wbaas-2022-prelims-q055": {
+    "question_number": 55,
+    "correct_option": "A",
+    "explanation": "Variance $= \\mu_2' - (\\mu_1')^2 = 17 - 1^2 = 16$, so Standard Deviation $= \\sqrt{16} = 4$ (SD is always non-negative)."
+  },
+  "wbaas-2022-prelims-q056": {
+    "question_number": 56,
+    "correct_option": "A",
+    "explanation": "Dividends declared are an appropriation of profit and are therefore shown in the Profit and Loss Appropriation Account."
+  },
+  "wbaas-2022-prelims-q057": {
+    "question_number": 57,
+    "correct_option": "B",
+    "explanation": "The phrasal verb 'put off' means to postpone."
+  },
+  "wbaas-2022-prelims-q058": {
+    "question_number": 58,
+    "correct_option": "B",
+    "explanation": "Under the cash basis of accounting, transactions are recorded only when cash is actually received or paid."
+  },
+  "wbaas-2022-prelims-q059": {
+    "question_number": 59,
+    "correct_option": "C",
+    "explanation": "SATH-E (Sustainable Action for Transforming Human Capital in Education) is NITI Aayog's flagship project for school education governance transformation."
+  },
+  "wbaas-2022-prelims-q060": {
+    "question_number": 60,
+    "correct_option": "A",
+    "explanation": "'Every rose has a thorn' converts to a negative sentence without changing meaning as 'There is no rose without a thorn.'"
+  },
+  "wbaas-2022-prelims-q061": {
+    "question_number": 61,
+    "correct_option": "C",
+    "explanation": "Section 23 of the C&AG's (DPC) Act, 1971 empowers the C&AG to make Regulations on Audit and Accounts."
+  },
+  "wbaas-2022-prelims-q062": {
+    "question_number": 62,
+    "correct_option": "C",
+    "explanation": "Superlative 'one of the most precious' can be changed to positive ('Very few... as precious as') or comparative ('more precious than most other'). Both (A) and (B) are correct."
+  },
+  "wbaas-2022-prelims-q063": {
+    "question_number": 63,
+    "correct_option": "C",
+    "explanation": "Net profit divided by paid-up equity share capital gives the rate of return on equity share capital (EPS divides by *number* of shares)."
+  },
+  "wbaas-2022-prelims-q064": {
+    "question_number": 64,
+    "correct_option": "A",
+    "explanation": "'Why I am an Atheist' is a famous essay written by revolutionary freedom fighter Bhagat Singh in 1930 while in Lahore Central Jail."
+  },
+  "wbaas-2022-prelims-q065": {
+    "question_number": 65,
+    "correct_option": "C",
+    "explanation": "$\\sigma_x = \\frac{\\text{Cov}(x,y)}{r \\cdot \\sigma_y} = \\frac{10}{0.4 \\times 5} = 5$, so $\\text{Variance}(x) = 5^2 = 25$."
+  },
+  "wbaas-2022-prelims-q066": {
+    "question_number": 66,
+    "correct_option": "D",
+    "explanation": "The convention of consistency states that accounting policies and practices should remain uniform from one accounting period to another."
+  },
+  "wbaas-2022-prelims-q067": {
+    "question_number": 67,
+    "correct_option": "B",
+    "explanation": "Expenditure that enhances the revenue-earning capacity of an asset or business is treated as Capital Expenditure."
+  },
+  "wbaas-2022-prelims-q068": {
+    "question_number": 68,
+    "correct_option": "D",
+    "explanation": "Sum $= 3x + 12 = 15 \\times 5 = 75 \\implies x = 21$. The numbers are $7, 10, 16, 18, 24$, so the median is $16$."
+  },
+  "wbaas-2022-prelims-q069": {
+    "question_number": 69,
+    "correct_option": "C",
+    "explanation": "Lord Dalhousie annexed Punjab in 1849 following the Second Anglo-Sikh War."
+  },
+  "wbaas-2022-prelims-q070": {
+    "question_number": 70,
+    "correct_option": "D",
+    "explanation": "A negative rhetorical question in present simple ('Isn't...') converts to an affirmative statement in present simple: 'Mt. Everest is the highest mountain peak in the universe.'"
+  },
+  "wbaas-2022-prelims-q071": {
+    "question_number": 71,
+    "correct_option": "C",
+    "explanation": "Since $45^2 = 2025$ and $46^2 = 2116$, there are 45 perfect squares below 2068. Thus $2068 - 45 = 2023$, making 2068 the 2023rd term."
+  },
+  "wbaas-2022-prelims-q072": {
+    "question_number": 72,
+    "correct_option": "B",
+    "explanation": "Using $^nP_r = r! \\cdot {}^nC_r$, we get $r! = \\frac{336}{56} = 6 = 3! \\implies r = 3$."
+  },
+  "wbaas-2022-prelims-q073": {
+    "question_number": 73,
+    "correct_option": "D",
+    "explanation": "NITI Aayog drafted model acts/reforms covering agricultural land leasing, agricultural marketing (APLM), and crop insurance/disaster relief."
+  },
+  "wbaas-2022-prelims-q074": {
+    "question_number": 74,
+    "correct_option": "A",
+    "explanation": "In statistics, a variable is a quantitative, measurable characteristic that varies from unit to unit (non-measurable ones are attributes)."
+  },
+  "wbaas-2022-prelims-q075": {
+    "question_number": 75,
+    "correct_option": "D",
+    "explanation": "Return on Total Assets (ROA) = Net income before interest and preference dividend (EBIT or Net Profit + Interest) divided by Total Assets."
+  },
+  "wbaas-2022-prelims-q076": {
+    "question_number": 76,
+    "correct_option": "C",
+    "explanation": "Pattern alternates $+3, -1$: $9+3=12, 12-1=11, 11+3=14, 14-1=13, 13+3=16, 16-1=15, 15+3=18, 18-1=17$."
+  },
+  "wbaas-2022-prelims-q077": {
+    "question_number": 77,
+    "correct_option": "C",
+    "explanation": "In a Poisson distribution, $\\text{Variance} = \\text{Mean} = 4$, so $\\text{SD} = \\sqrt{4} = 2$."
+  },
+  "wbaas-2022-prelims-q078": {
+    "question_number": 78,
+    "correct_option": "C",
+    "explanation": "NITI Aayog signed an MoU with the Government of Andhra Pradesh to develop an online dashboard for the 115 Aspirational (most backward) Districts."
+  },
+  "wbaas-2022-prelims-q079": {
+    "question_number": 79,
+    "correct_option": "C",
+    "explanation": "Section 13 of the C&AG's (DPC) Act, 1971 authorizes the C&AG to audit all transactions relating to Contingency Funds and Public Accounts."
+  },
+  "wbaas-2022-prelims-q080": {
+    "question_number": 80,
+    "correct_option": "C",
+    "explanation": "Air India (as a statutory/government corporation prior to privatization) was fully audited by the CAG, unlike RBI, SBI, and LIC which are audited by private auditors."
+  },
+  "wbaas-2022-prelims-q081": {
+    "question_number": 81,
+    "correct_option": "A",
+    "explanation": "The Tana Bhagat Movement among the Oraons of Chota Nagpur was started in 1914 by Jatra Bhagat."
+  },
+  "wbaas-2022-prelims-q082": {
+    "question_number": 82,
+    "correct_option": "C",
+    "explanation": "Under Article 148(1), the Comptroller and Auditor General of India is appointed by the President of India."
+  },
+  "wbaas-2022-prelims-q083": {
+    "question_number": 83,
+    "correct_option": "D",
+    "explanation": "Fisher's Ideal Index Number satisfies both the Time Reversal Test and the Factor Reversal Test."
+  },
+  "wbaas-2022-prelims-q084": {
+    "question_number": 84,
+    "correct_option": "B",
+    "explanation": "An increase in long-term liabilities (such as issuing debentures or raising a long-term loan) brings in funds and is a source of funds."
+  },
+  "wbaas-2022-prelims-q085": {
+    "question_number": 85,
+    "correct_option": "A",
+    "explanation": "According to the 2011 Census, Arunachal Pradesh had the lowest population density in India at 17 persons per sq. km."
+  },
+  "wbaas-2022-prelims-q086": {
+    "question_number": 86,
+    "correct_option": "B",
+    "explanation": "Calls-in-arrears (unpaid calls) are shown as a deduction from called-up share capital on the liabilities side of the Balance Sheet."
+  },
+  "wbaas-2022-prelims-q087": {
+    "question_number": 87,
+    "correct_option": "D",
+    "explanation": "The phrasal verb 'come round' means to recover consciousness or recover from illness."
+  },
+  "wbaas-2022-prelims-q088": {
+    "question_number": 88,
+    "correct_option": "A",
+    "explanation": "Return on Investment (ROI) / Return on Capital Employed = Net Profit before interest, tax & dividend (EBIT) / Capital Employed."
+  },
+  "wbaas-2022-prelims-q089": {
+    "question_number": 89,
+    "correct_option": "C",
+    "explanation": "The phrasal verb 'put up with' means to tolerate or endure."
+  },
+  "wbaas-2022-prelims-q090": {
+    "question_number": 90,
+    "correct_option": "B",
+    "explanation": "'Condone' means to forgive, overlook, or pardon an offense."
+  },
+  "wbaas-2022-prelims-q091": {
+    "question_number": 91,
+    "correct_option": "A",
+    "explanation": "$A:B = 3:4$ and $B:C = 2:3 = 4:6$, so $A:C = 3:6 = 1:2$."
+  },
+  "wbaas-2022-prelims-q092": {
+    "question_number": 92,
+    "correct_option": "D",
+    "explanation": "'Go through' means to read; since the sentence uses 'Have you...' (present perfect), the past participle 'gone through' is required."
+  },
+  "wbaas-2022-prelims-q093": {
+    "question_number": 93,
+    "correct_option": "C",
+    "explanation": "The Comptroller and Auditor-General's (Duties, Powers and Conditions of Service) Act was passed in 1971."
+  },
+  "wbaas-2022-prelims-q094": {
+    "question_number": 94,
+    "correct_option": "C",
+    "explanation": "The 15th Finance Commission Report (2021–26) is organised into four volumes."
+  },
+  "wbaas-2022-prelims-q095": {
+    "question_number": 95,
+    "correct_option": "C",
+    "explanation": "SETU under NITI Aayog stands for Self Employment and Talent Utilisation."
+  },
+  "wbaas-2022-prelims-q096": {
+    "question_number": 96,
+    "correct_option": "D",
+    "explanation": "Superlative 'one of the easiest' changes to comparative degree as 'easier than most other subjects'."
+  },
+  "wbaas-2022-prelims-q097": {
+    "question_number": 97,
+    "correct_option": "C",
+    "explanation": "During the Salt Satyagraha in Andhra (1930), district-level military-style camps called 'sibirams' were set up as headquarters."
+  },
+  "wbaas-2022-prelims-q098": {
+    "question_number": 98,
+    "correct_option": "C",
+    "explanation": "Indirect 'whether I was going to my aunt's house' converts to direct question: 'He asked me, \"Are you going to your aunt's house?\"'"
+  },
+  "wbaas-2022-prelims-q099": {
+    "question_number": 99,
+    "correct_option": "D",
+    "explanation": "Life insurance premium of the proprietor is a personal expense, treated as 'drawings' and deducted from the capital account."
+  },
+  "wbaas-2022-prelims-q100": {
+    "question_number": 100,
+    "correct_option": "C",
+    "explanation": "Both 'It is known to me that the work was done by him' and 'That the work was done by him is known to me' are valid passive transformations."
+  },
+  "wbaas-2022-prelims-q101": {
+    "question_number": 101,
+    "correct_option": "A",
+    "explanation": "'Turn up' means to arrive; after 'have already' (present perfect), the past participle 'turned up' is required."
+  },
+  "wbaas-2022-prelims-q102": {
+    "question_number": 102,
+    "correct_option": "B",
+    "explanation": "Let middle circle in Row 3 be $m$: $(16+m)+(m+13) = 59 \\implies m = 15$. In Row 4: $16-9=7$, $15-7=8$, and $? = 13-8 = 5$."
+  },
+  "wbaas-2022-prelims-q103": {
+    "question_number": 103,
+    "correct_option": "C",
+    "explanation": "Valuing inventory at cost or market price whichever is lower follows the convention of Conservatism (prudence)."
+  },
+  "wbaas-2022-prelims-q104": {
+    "question_number": 104,
+    "correct_option": "D",
+    "explanation": "The phrasal verb 'give in' means to surrender or yield ('gives in' for singular subject 'The brave')."
+  },
+  "wbaas-2022-prelims-q105": {
+    "question_number": 105,
+    "correct_option": "B",
+    "explanation": "Issuing additional equity shares increases the denominator (equity capital) without immediately increasing net profit, causing Return on Equity (ROE) to decrease."
+  },
+  "wbaas-2022-prelims-q106": {
+    "question_number": 106,
+    "correct_option": "B",
+    "explanation": "By De Morgan's Law for set difference, $A - (B \\cup C) = (A - B) \\cap (A - C)$."
+  },
+  "wbaas-2022-prelims-q107": {
+    "question_number": 107,
+    "correct_option": "B",
+    "explanation": "Return on Investment (ROI) evaluates profitability relative to the capital/shareholders' investment employed in the business."
+  },
+  "wbaas-2022-prelims-q108": {
+    "question_number": 108,
+    "correct_option": "B",
+    "explanation": "The idiom 'by and by' means soon or before long."
+  },
+  "wbaas-2022-prelims-q109": {
+    "question_number": 109,
+    "correct_option": "A",
+    "explanation": "'The French' refers to the people of France (plural), so it takes the plural verb 'are'."
+  },
+  "wbaas-2022-prelims-q110": {
+    "question_number": 110,
+    "correct_option": "C",
+    "explanation": "After interchange, A is 18th from left and 10th from right, so total persons $= 18 + 10 - 1 = 27$. Excluding A and B, there are $27 - 2 = 25$ persons."
+  },
+  "wbaas-2022-prelims-q111": {
+    "question_number": 111,
+    "correct_option": "B",
+    "explanation": "Geometric Mean $= (2 \\times 9 \\times 12)^{1/3} = (216)^{1/3} = 6$."
+  },
+  "wbaas-2022-prelims-q112": {
+    "question_number": 112,
+    "correct_option": "B",
+    "explanation": "For $1,2,3,4,5,6,7$ ($n=7$), $Q_1 = 2$ and $Q_3 = 6$, so Quartile Deviation $= \\frac{Q_3 - Q_1}{2} = \\frac{6 - 2}{2} = 2$."
+  },
+  "wbaas-2022-prelims-q113": {
+    "question_number": 113,
+    "correct_option": "A",
+    "explanation": "Interest Coverage Ratio measures a company's long-term solvency / ability to meet long-term interest obligations (unlike Current Ratio, which tests short-term liquidity)."
+  },
+  "wbaas-2022-prelims-q114": {
+    "question_number": 114,
+    "correct_option": "B",
+    "explanation": "Numbers increase by 1 ($2, 3, 4, 5, 6$) and the subscript cycles across B, C, D: $B_2CD, BC_3D, BCD_4, B_5CD, BC_6D$."
+  },
+  "wbaas-2022-prelims-q115": {
+    "question_number": 115,
+    "correct_option": "C",
+    "explanation": "It has one dependent adverbial clause ('Although there is a heatwave') and one independent clause ('I will still go to school'), making it a complex sentence."
+  },
+  "wbaas-2022-prelims-q116": {
+    "question_number": 116,
+    "correct_option": "B",
+    "explanation": "The singular subject 'The man' (ignoring the prepositional phrase 'with the roses') takes the singular verb 'looks'."
+  },
+  "wbaas-2022-prelims-q117": {
+    "question_number": 117,
+    "correct_option": "C",
+    "explanation": "For independent events, $P(A \\cup B) = P(A) + P(B) - P(A)P(B) = 0.2 + 0.3 - (0.2)(0.3) = 0.44$."
+  },
+  "wbaas-2022-prelims-q118": {
+    "question_number": 118,
+    "correct_option": "B",
+    "explanation": "The Nazca Lines, a UNESCO World Heritage Site of ancient geoglyphs, are located in southern Peru."
+  },
+  "wbaas-2022-prelims-q119": {
+    "question_number": 119,
+    "correct_option": "A",
+    "explanation": "Bad debts given outside the Trial Balance as an adjustment are recorded by debiting Bad Debts A/c and crediting Sundry Debtors A/c."
+  },
+  "wbaas-2022-prelims-q120": {
+    "question_number": 120,
+    "correct_option": "C",
+    "explanation": "The conjunction 'lest' is always followed by 'should' (and never 'not', since 'lest' is already negative): 'lest you should get late.'"
+  },
+  "wbaas-2022-prelims-q121": {
+    "question_number": 121,
+    "correct_option": "D",
+    "explanation": "Pattern is $n^2 + 1$: $1^2+1=2, 2^2+1=5, 3^2+1=10, 4^2+1=17, 5^2+1=26, 6^2+1=37$."
+  },
+  "wbaas-2022-prelims-q122": {
+    "question_number": 122,
+    "correct_option": "B",
+    "explanation": "Positive 'as ferocious as' converts to comparative as 'A tiger is not more ferocious than he (is).' (Nominative pronoun 'he' is grammatically standard)."
+  },
+  "wbaas-2022-prelims-q123": {
+    "question_number": 123,
+    "correct_option": "A",
+    "explanation": "The phrasal verb 'turn down' means to reject an offer or request."
+  },
+  "wbaas-2022-prelims-q124": {
+    "question_number": 124,
+    "correct_option": "B",
+    "explanation": "The sum of binomial coefficients in $(a+x)^n$ is $2^n$; for $n=7$, $2^7 = 128$."
+  },
+  "wbaas-2022-prelims-q125": {
+    "question_number": 125,
+    "correct_option": "D",
+    "explanation": "The idiom 'at one's wit's end' means completely perplexed or not knowing what to do."
+  },
+  "wbaas-2022-prelims-q126": {
+    "question_number": 126,
+    "correct_option": "B",
+    "explanation": "Goods withdrawn by the proprietor for personal use (drawings) are always recorded at cost price, as no profit can be earned from oneself."
+  },
+  "wbaas-2022-prelims-q127": {
+    "question_number": 127,
+    "correct_option": "C",
+    "explanation": "Eravikulam National Park (ENP) in Kerala established a fernarium with 52 varieties of ferns in April 2023."
+  },
+  "wbaas-2022-prelims-q128": {
+    "question_number": 128,
+    "correct_option": "A",
+    "explanation": "Under the accrual basis of accounting, revenues and expenses are recorded as and when they occur/are earned or incurred, regardless of cash flow."
+  },
+  "wbaas-2022-prelims-q129": {
+    "question_number": 129,
+    "correct_option": "C",
+    "explanation": "In Row 4, $2 + c = 7 \\implies c = 5$. Row 3 becomes $7+2=9$, $7$, $5+3=8$. Row 2 becomes $16, 15$, so Top $= 16 + 15 = 31$."
+  },
+  "wbaas-2022-prelims-q130": {
+    "question_number": 130,
+    "correct_option": "C",
+    "explanation": "Begum Hazrat Mahal led the 1857 Revolt in Lucknow (Awadh), not Rohilkhand (which was led by Khan Bahadur Khan)."
+  },
+  "wbaas-2022-prelims-q131": {
+    "question_number": 131,
+    "correct_option": "A",
+    "explanation": "Among the given options, 'He is at least as competent as any other man' best captures the positive degree sense of 'one of the most competent men'."
+  },
+  "wbaas-2022-prelims-q132": {
+    "question_number": 132,
+    "correct_option": "C",
+    "explanation": "Standard deviation is independent of origin but affected by scale: $\\text{SD}(5 - 3x) = |-3| \\cdot \\text{SD}(x) = 3 \\times 2 = 6$."
+  },
+  "wbaas-2022-prelims-q133": {
+    "question_number": 133,
+    "correct_option": "A",
+    "explanation": "Mount Kilimanjaro, Africa's highest peak, is located in northeastern Tanzania."
+  },
+  "wbaas-2022-prelims-q134": {
+    "question_number": 134,
+    "correct_option": "C",
+    "explanation": "Number of ways $= {}^5C_2 \\times {}^5C_3 = 10 \\times 10 = 100$."
+  },
+  "wbaas-2022-prelims-q135": {
+    "question_number": 135,
+    "correct_option": "A",
+    "explanation": "Under C&AG's Auditing Standards, audits are broadly categorised into Financial Audit, Compliance Audit, and Performance Audit."
+  },
+  "wbaas-2022-prelims-q136": {
+    "question_number": 136,
+    "correct_option": "A",
+    "explanation": "The Arakan Yoma and Pegu Yoma mountain ranges are located in Myanmar."
+  },
+  "wbaas-2022-prelims-q137": {
+    "question_number": 137,
+    "correct_option": "D",
+    "explanation": "The final report of the 15th Finance Commission covers the five-year award period from 2021–22 to 2025–26 (2021 to 2026)."
+  },
+  "wbaas-2022-prelims-q138": {
+    "question_number": 138,
+    "correct_option": "A",
+    "explanation": "Bills of exchange (Bills Receivable) are short-term negotiable instruments shown under Current Assets."
+  },
+  "wbaas-2022-prelims-q139": {
+    "question_number": 139,
+    "correct_option": "B",
+    "explanation": "Uttarakhand became the first state in India to deploy Quick Deployment Antenna (QDA) technology for disaster management."
+  },
+  "wbaas-2022-prelims-q140": {
+    "question_number": 140,
+    "correct_option": "C",
+    "explanation": "With replacement, the number of ordered samples of size $n$ from population $N$ is $N^n = 5^2 = 25$."
+  },
+  "wbaas-2022-prelims-q141": {
+    "question_number": 141,
+    "correct_option": "C",
+    "explanation": "Selective felling of only mature trees allows natural regeneration and sustainable forest conservation."
+  },
+  "wbaas-2022-prelims-q142": {
+    "question_number": 142,
+    "correct_option": "D",
+    "explanation": "Capital reserve is created out of capital profits and is not freely available for distribution as cash dividend."
+  },
+  "wbaas-2022-prelims-q143": {
+    "question_number": 143,
+    "correct_option": "D",
+    "explanation": "The phrasal verb 'set in' means to begin (especially of a season or weather)."
+  },
+  "wbaas-2022-prelims-q144": {
+    "question_number": 144,
+    "correct_option": "D",
+    "explanation": "The power set of the empty set $\\phi$ contains $2^0 = 1$ element, which is the empty set itself: $\\{\\phi\\}$."
+  },
+  "wbaas-2022-prelims-q145": {
+    "question_number": 145,
+    "correct_option": "D",
+    "explanation": "4th term $T_{3+1} = {}^6C_3 \\left(\\frac{x}{3}\\right)^3 \\left(\\frac{2}{x}\\right)^3 = 20 \\times \\frac{8}{27} = \\frac{160}{27}$."
+  },
+  "wbaas-2022-prelims-q146": {
+    "question_number": 146,
+    "correct_option": "D",
+    "explanation": "Dual Aspect Concept underpins the Balance Sheet equation (Assets = Liabilities + Capital), whereas Accounting Period, Accrual, and Matching directly govern the P&L Account."
+  },
+  "wbaas-2022-prelims-q147": {
+    "question_number": 147,
+    "correct_option": "A",
+    "explanation": "Price-Earnings (P/E) Ratio = Market Price per Equity Share / Earnings per Share (EPS)."
+  },
+  "wbaas-2022-prelims-q148": {
+    "question_number": 148,
+    "correct_option": "D",
+    "explanation": "The CAG does not conduct a detailed audit of secret service expenditure; it accepts a certificate from the competent administrative authority."
+  },
+  "wbaas-2022-prelims-q149": {
+    "question_number": 149,
+    "correct_option": "A",
+    "explanation": "Repetition of the initial consonant sound 's' ('She sells sea shells on the sea shore') is Alliteration."
+  },
+  "wbaas-2022-prelims-q150": {
+    "question_number": 150,
+    "correct_option": "C",
+    "explanation": "Under Section 55/69 of the Companies Act, 2013, Capital Redemption Reserve (CRR) can be utilized only for issuing fully paid-up bonus shares."
+  },
+  "wbaas-2022-prelims-q151": {
+    "question_number": 151,
+    "correct_option": "A",
+    "explanation": "'Must be' expresses strong present logical certainty ('There must be something wrong with the cooker today')."
+  },
+  "wbaas-2022-prelims-q152": {
+    "question_number": 152,
+    "correct_option": "D",
+    "explanation": "The Governing Council of NITI Aayog includes all State Chief Ministers, CMs of Delhi & Puducherry, and Lt. Governors of all other UTs including Andaman & Nicobar."
+  },
+  "wbaas-2022-prelims-q153": {
+    "question_number": 153,
+    "correct_option": "B",
+    "explanation": "NGO-DARPAN is the portal maintained by NITI Aayog that serves as a repository of Voluntary Organisations (VOs) and NGOs."
+  },
+  "wbaas-2022-prelims-q154": {
+    "question_number": 154,
+    "correct_option": "B",
+    "explanation": "The Prime Minister of India serves as the ex-officio Chairman of NITI Aayog."
+  },
+  "wbaas-2022-prelims-q155": {
+    "question_number": 155,
+    "correct_option": "C",
+    "explanation": "Karl Pearson's coefficient of skewness $= \\frac{\\text{Mean} - \\text{Mode}}{\\text{SD}} = \\frac{25 - 22}{6} = 0.5$."
+  },
+  "wbaas-2022-prelims-q156": {
+    "question_number": 156,
+    "correct_option": "C",
+    "explanation": "Section 18 of the C&AG's (DPC) Act, 1971 grants the C&AG authority to inspect any office of accounts under the control of the Union or a State."
+  },
+  "wbaas-2022-prelims-q157": {
+    "question_number": 157,
+    "correct_option": "A",
+    "explanation": "'Last' modifies the verb 'came' (telling in what order/manner he came), so it functions as an Adverb."
+  },
+  "wbaas-2022-prelims-q158": {
+    "question_number": 158,
+    "correct_option": "B",
+    "explanation": "Both passive clauses ('cannot be cured' and 'must be endured') convert to active voice with the implied subject 'We': 'We must endure what we cannot cure.'"
+  },
+  "wbaas-2022-prelims-q159": {
+    "question_number": 159,
+    "correct_option": "B",
+    "explanation": "Profit on reissue of forfeited shares is a capital profit and is transferred to Capital Reserve."
+  },
+  "wbaas-2022-prelims-q160": {
+    "question_number": 160,
+    "correct_option": "D",
+    "explanation": "The idiom 'in no time' means very quickly or almost immediately."
+  },
+  "wbaas-2022-prelims-q161": {
+    "question_number": 161,
+    "correct_option": "D",
+    "explanation": "'News' is an uncountable singular noun, so passive past tense requires 'was brought'."
+  },
+  "wbaas-2022-prelims-q162": {
+    "question_number": 162,
+    "correct_option": "D",
+    "explanation": "Stage 4 (Low Stationary Stage) of the Demographic Transition Model is characterized by low/declining birth rates, low death rates, and a steady population."
+  },
+  "wbaas-2022-prelims-q163": {
+    "question_number": 163,
+    "correct_option": "B",
+    "explanation": "$y = x^2 - 2x - 3 \\implies \\frac{dy}{dx} = 2x - 2$. At $x = 0$, the slope is $2(0) - 2 = -2$."
+  },
+  "wbaas-2022-prelims-q164": {
+    "question_number": 164,
+    "correct_option": "A",
+    "explanation": "The Italian Institute of Technology (IIT) in Italy developed the 'iFeel-You' smart bracelet to help maintain social distancing during COVID-19."
+  },
+  "wbaas-2022-prelims-q165": {
+    "question_number": 165,
+    "correct_option": "C",
+    "explanation": "The accounting equation (Assets = Liabilities + Capital) reflects the Business Entity Concept (and Dual Aspect), treating owner's capital as a distinct claim on the entity's assets."
+  },
+  "wbaas-2022-prelims-q166": {
+    "question_number": 166,
+    "correct_option": "C",
+    "explanation": "In Absorption Costing, both fixed and variable factory overheads are absorbed into product cost and included in inventory valuation."
+  },
+  "wbaas-2022-prelims-q167": {
+    "question_number": 167,
+    "correct_option": "A",
+    "explanation": "Margin of Safety = Actual (or Budgeted) Sales $-$ Break-Even Sales."
+  },
+  "wbaas-2022-prelims-q168": {
+    "question_number": 168,
+    "correct_option": "C",
+    "explanation": "Mean Deviation about mean $= \\frac{\\sum |x_i - \\bar{x}|}{n} = \\frac{10 + 15 + 19 + 2 + 14}{5} = \\frac{60}{5} = 12$."
+  },
+  "wbaas-2022-prelims-q169": {
+    "question_number": 169,
+    "correct_option": "A",
+    "explanation": "Article 148 of the Constitution of India provides for an independent office of the Comptroller and Auditor General of India (CAG)."
+  },
+  "wbaas-2022-prelims-q170": {
+    "question_number": 170,
+    "correct_option": "B",
+    "explanation": "Sir Thomas Munro (Governor of Madras) is associated with the introduction of the Ryotwari Settlement in 1820."
+  },
+  "wbaas-2022-prelims-q171": {
+    "question_number": 171,
+    "correct_option": "C",
+    "explanation": "The 15th Finance Commission Report (2021–26) is titled 'Finance Commission in COVID Times'."
+  },
+  "wbaas-2022-prelims-q172": {
+    "question_number": 172,
+    "correct_option": "D",
+    "explanation": "'Complement' means to enhance or go well with something ('compliment' means to praise)."
+  },
+  "wbaas-2022-prelims-q173": {
+    "question_number": 173,
+    "correct_option": "D",
+    "explanation": "The Regulations on Audit and Accounts apply to IA&AD officers/staff, all Union/State/UT Ministries & Departments, and all bodies/authorities under C&AG's audit jurisdiction."
+  },
+  "wbaas-2022-prelims-q174": {
+    "question_number": 174,
+    "correct_option": "C",
+    "explanation": "Heavy advertisement expenditure whose benefit is expected to last for multiple years (e.g., 3 years) is treated as Deferred Revenue Expenditure."
+  },
+  "wbaas-2022-prelims-q175": {
+    "question_number": 175,
+    "correct_option": "A",
+    "explanation": "If $P(A \\cup B) = P(A) + P(B)$, then $P(A \\cap B) = 0$, meaning A and B are mutually exclusive events."
+  },
+  "wbaas-2022-prelims-q176": {
+    "question_number": 176,
+    "correct_option": "D",
+    "explanation": "$\\log_{25} x = -\\frac{1}{2} \\implies x = 25^{-1/2} = \\frac{1}{\\sqrt{25}} = \\frac{1}{5}$."
+  },
+  "wbaas-2022-prelims-q177": {
+    "question_number": 177,
+    "correct_option": "B",
+    "explanation": "The Public Accounts Committee (PAC) of Parliament examines the annual audit reports submitted by the CAG."
+  },
+  "wbaas-2022-prelims-q178": {
+    "question_number": 178,
+    "correct_option": "A",
+    "explanation": "$x(x + 1) = x \\implies x^2 + x = x \\implies x^2 = 0 \\implies x = 0$ only."
+  },
+  "wbaas-2022-prelims-q179": {
+    "question_number": 179,
+    "correct_option": "C",
+    "explanation": "Under Article 280(3), the Finance Commission recommends both (I) distribution of net tax proceeds and (II) principles governing grants-in-aid out of the Consolidated Fund of India."
+  },
+  "wbaas-2022-prelims-q180": {
+    "question_number": 180,
+    "correct_option": "A",
+    "explanation": "The three participating states in NITI Aayog's flagship SATH-E programme were Madhya Pradesh, Odisha, and Jharkhand (not Telangana)."
+  },
+  "wbaas-2022-prelims-q181": {
+    "question_number": 181,
+    "correct_option": "D",
+    "explanation": "Gandak is a left-bank tributary of the Ganga, whereas Dibang, Dihang, and Lohit are tributaries/headstreams of the Brahmaputra."
+  },
+  "wbaas-2022-prelims-q182": {
+    "question_number": 182,
+    "correct_option": "B",
+    "explanation": "$P(1 + 0.10)^2 = 60,500 \\implies P = \\frac{60,500}{1.21} = 50,000$."
+  },
+  "wbaas-2022-prelims-q183": {
+    "question_number": 183,
+    "correct_option": "A",
+    "explanation": "When Current Ratio $> 1$ (here $2:1$), an equal increase in both numerator and denominator reduces the ratio (e.g., $\\frac{2+1}{1+1} = 1.5 < 2$)."
+  },
+  "wbaas-2022-prelims-q184": {
+    "question_number": 184,
+    "correct_option": "A",
+    "explanation": "The 15th Finance Commission recommended State and National Disaster Management Funds (SDRMF/NDRMF), performance/sector-specific grants, and rural/urban local body grants—not District Disaster Management Funds."
+  },
+  "wbaas-2022-prelims-q185": {
+    "question_number": 185,
+    "correct_option": "C",
+    "explanation": "Wages paid for the erection/installation of plant and machinery are capitalized as part of the asset's cost (Capital Expenditure), not revenue expenditure."
+  },
+  "wbaas-2022-prelims-q186": {
+    "question_number": 186,
+    "correct_option": "B",
+    "explanation": "Thoothukudi (Tuticorin) in Tamil Nadu is situated along the Coromandel Coast (southeastern coast of India)."
+  },
+  "wbaas-2022-prelims-q187": {
+    "question_number": 187,
+    "correct_option": "D",
+    "explanation": "Jewar Airport (Noida International Airport) is located in Gautam Buddha Nagar district, Uttar Pradesh."
+  },
+  "wbaas-2022-prelims-q188": {
+    "question_number": 188,
+    "correct_option": "A",
+    "explanation": "In a purpose clause with 'so that' in the present tense, the modal 'may' is used: 'We eat so that we may live.'"
+  },
+  "wbaas-2022-prelims-q189": {
+    "question_number": 189,
+    "correct_option": "D",
+    "explanation": "By symmetry of the standard normal distribution, $\\Phi(-z) = 1 - \\Phi(z) = 1 - 0.84 = 0.16$."
+  },
+  "wbaas-2022-prelims-q190": {
+    "question_number": 190,
+    "correct_option": "A",
+    "explanation": "Arunachal Pradesh, being the easternmost state of India, is known as the 'Land of the Rising Sun'."
+  },
+  "wbaas-2022-prelims-q191": {
+    "question_number": 191,
+    "correct_option": "D",
+    "explanation": "Superlative 'the greatest of all' converts to positive degree using 'There is no ... so great as ...': 'There is no mystery so great as misery.'"
+  },
+  "wbaas-2022-prelims-q192": {
+    "question_number": 192,
+    "correct_option": "A",
+    "explanation": "The correct preposition for birds flying in the sky is 'in' ('fly high in the sky')."
+  },
+  "wbaas-2022-prelims-q193": {
+    "question_number": 193,
+    "correct_option": "B",
+    "explanation": "Selling inventory on credit converts inventory (excluded from quick assets) into Accounts Receivable (included in quick assets), increasing the Quick Ratio."
+  },
+  "wbaas-2022-prelims-q194": {
+    "question_number": 194,
+    "correct_option": "C",
+    "explanation": "For independent variables, $\\text{Var}(3x+2y) = 9\\text{Var}(x) + 4\\text{Var}(y) = 9(25) + 4(16) = 289$, so $\\text{SD} = \\sqrt{289} = 17$."
+  },
+  "wbaas-2022-prelims-q195": {
+    "question_number": 195,
+    "correct_option": "A",
+    "explanation": "Gujarat has the longest coastline among all Indian states (approx. 1,600 km)."
+  },
+  "wbaas-2022-prelims-q196": {
+    "question_number": 196,
+    "correct_option": "A",
+    "explanation": "Khadar refers to the newer, fertile lowland alluvial soil deposited annually by river floods (while Bhangar is older upland alluvium)."
+  },
+  "wbaas-2022-prelims-q197": {
+    "question_number": 197,
+    "correct_option": "A",
+    "explanation": "'It never rains but pours' affirmatively means 'It always pours when it rains.'"
+  },
+  "wbaas-2022-prelims-q198": {
+    "question_number": 198,
+    "correct_option": "D",
+    "explanation": "Under Article 149 of the Constitution, the C&AG audits and reports on accounts of the Union, States, and any other authority or body as prescribed by Parliament by law."
+  },
+  "wbaas-2022-prelims-q199": {
+    "question_number": 199,
+    "correct_option": "A",
+    "explanation": "The phrasal verb 'come off' means to take place or be held (as planned)."
+  },
+  "wbaas-2022-prelims-q200": {
+    "question_number": 200,
+    "correct_option": "B",
+    "explanation": "$S_p = p^2 + p \\implies T_3 = S_3 - S_2 = (3^2 + 3) - (2^2 + 2) = 12 - 6 = 6$."
+  }
+}

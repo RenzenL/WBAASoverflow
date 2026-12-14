@@ -26,6 +26,7 @@ export interface TestMeta {
   year: number;
   series: string;
   questions: number;
+  keyed_questions?: number;
   duration_minutes: number;
   full_marks: number;
   negative_marking: number;
@@ -34,6 +35,7 @@ export interface TestMeta {
 
 export interface SubjectMeta {
   total: number;
+  keyed_questions?: number;
   file: string;
   topics: Record<string, number>;
 }
@@ -41,6 +43,7 @@ export interface SubjectMeta {
 export interface Manifest {
   exam: string;
   total_questions: number;
+  keyed_questions?: number;
   tests: TestMeta[];
   subjects: Record<string, SubjectMeta>;
 }

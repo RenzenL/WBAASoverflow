@@ -15,7 +15,7 @@
       "C": "Chairman and four other members appointed by the President",
       "D": "Ten elected members of the Lok Sabha"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -23,7 +23,8 @@
       "2022",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 280 of the Constitution, the Finance Commission consists of a Chairman and four other members appointed by the President."
   },
   {
     "id": "wbaas-2022-prelims-q007",
@@ -41,7 +42,7 @@
       "C": "Article 280",
       "D": "Article 282"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -49,7 +50,8 @@
       "2022",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Article 280 of the Indian Constitution provides for the establishment of the Finance Commission by the President."
   },
   {
     "id": "wbaas-2022-prelims-q011",
@@ -67,7 +69,7 @@
       "C": "42",
       "D": "43"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -75,7 +77,8 @@
       "2022",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The 15th Finance Commission recommended a 41% share of the divisible pool of central taxes for the States (1% adjusted for the newly formed UTs of J&K and Ladakh)."
   },
   {
     "id": "wbaas-2022-prelims-q024",
@@ -93,7 +96,7 @@
       "C": "Section 24",
       "D": "Section 25"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -101,7 +104,8 @@
       "2022",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Section 24 of the C&AG's (DPC) Act, 1971 empowers the C&AG to dispense with detailed audit of any accounts or transactions."
   },
   {
     "id": "wbaas-2022-prelims-q027",
@@ -119,7 +123,7 @@
       "C": "Article 151",
       "D": "Article 149"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -127,7 +131,8 @@
       "2022",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Article 149 of the Indian Constitution deals with the Duties and Powers of the Comptroller and Auditor-General of India."
   },
   {
     "id": "wbaas-2022-prelims-q036",
@@ -145,7 +150,7 @@
       "C": "9",
       "D": "8"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -153,7 +158,8 @@
       "2022",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The 15th Finance Commission recommended that States increase their health spending to more than 8% of their budget by 2022."
   },
   {
     "id": "wbaas-2022-prelims-q044",
@@ -171,7 +177,7 @@
       "C": "After it is presented to Prime Minister",
       "D": "After the report is tabled in the Parliament"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -179,7 +185,8 @@
       "2022",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 281, the President causes the Finance Commission report to be laid before each House of Parliament, after which it enters the public domain."
   },
   {
     "id": "wbaas-2022-prelims-q047",
@@ -197,7 +204,7 @@
       "C": "President of India after an address in both Houses of Parliament.",
       "D": "President on the advice of Chief Justice of India."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -205,7 +212,8 @@
       "2022",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 148(1), the CAG can be removed only by the President in like manner and on the like grounds as a Judge of the Supreme Court (address by both Houses of Parliament)."
   },
   {
     "id": "wbaas-2022-prelims-q052",
@@ -223,7 +231,7 @@
       "C": "PMO",
       "D": "Atal Innovation Programme"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -231,7 +239,8 @@
       "2022",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The 'Grand Innovation Challenge' was launched by NITI Aayog under the Atal Innovation Mission (AIM)."
   },
   {
     "id": "wbaas-2022-prelims-q059",
@@ -249,7 +258,7 @@
       "C": "SATH-E Project",
       "D": "UDAN"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -257,7 +266,8 @@
       "2022",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "SATH-E (Sustainable Action for Transforming Human Capital in Education) is NITI Aayog's flagship project for school education governance transformation."
   },
   {
     "id": "wbaas-2022-prelims-q061",
@@ -275,7 +285,7 @@
       "C": "Section 23",
       "D": "Section 24"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -283,7 +293,8 @@
       "2022",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Section 23 of the C&AG's (DPC) Act, 1971 empowers the C&AG to make Regulations on Audit and Accounts."
   },
   {
     "id": "wbaas-2022-prelims-q073",
@@ -301,7 +312,7 @@
       "C": "Crop Insurance and disaster relief",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -309,7 +320,8 @@
       "2022",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "NITI Aayog drafted model acts/reforms covering agricultural land leasing, agricultural marketing (APLM), and crop insurance/disaster relief."
   },
   {
     "id": "wbaas-2022-prelims-q078",
@@ -327,7 +339,7 @@
       "C": "Andhra Pradesh",
       "D": "Karnataka"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -335,7 +347,8 @@
       "2022",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "NITI Aayog signed an MoU with the Government of Andhra Pradesh to develop an online dashboard for the 115 Aspirational (most backward) Districts."
   },
   {
     "id": "wbaas-2022-prelims-q079",
@@ -353,7 +366,7 @@
       "C": "Section 13",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -361,7 +374,8 @@
       "2022",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Section 13 of the C&AG's (DPC) Act, 1971 authorizes the C&AG to audit all transactions relating to Contingency Funds and Public Accounts."
   },
   {
     "id": "wbaas-2022-prelims-q080",
@@ -379,7 +393,7 @@
       "C": "Air India",
       "D": "State Bank of India"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -387,7 +401,8 @@
       "2022",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Air India (as a statutory/government corporation prior to privatization) was fully audited by the CAG, unlike RBI, SBI, and LIC which are audited by private auditors."
   },
   {
     "id": "wbaas-2022-prelims-q082",
@@ -405,7 +420,7 @@
       "C": "President of India",
       "D": "Parliament"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -413,7 +428,8 @@
       "2022",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 148(1), the Comptroller and Auditor General of India is appointed by the President of India."
   },
   {
     "id": "wbaas-2022-prelims-q093",
@@ -431,7 +447,7 @@
       "C": "1971",
       "D": "1978"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -439,7 +455,8 @@
       "2022",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Comptroller and Auditor-General's (Duties, Powers and Conditions of Service) Act was passed in 1971."
   },
   {
     "id": "wbaas-2022-prelims-q094",
@@ -457,7 +474,7 @@
       "C": "four volumes",
       "D": "five volumes"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -465,7 +482,8 @@
       "2022",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The 15th Finance Commission Report (2021–26) is organised into four volumes."
   },
   {
     "id": "wbaas-2022-prelims-q095",
@@ -483,7 +501,7 @@
       "C": "Self Employment and Talent Utilisation",
       "D": "Self Empowerment and Talent Utilisation"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -491,7 +509,8 @@
       "2022",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "SETU under NITI Aayog stands for Self Employment and Talent Utilisation."
   },
   {
     "id": "wbaas-2022-prelims-q135",
@@ -509,7 +528,7 @@
       "C": "Receipt audit, Expenditure audit and Grant audit.",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -517,7 +536,8 @@
       "2022",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under C&AG's Auditing Standards, audits are broadly categorised into Financial Audit, Compliance Audit, and Performance Audit."
   },
   {
     "id": "wbaas-2022-prelims-q137",
@@ -535,7 +555,7 @@
       "C": "2021 to 2025",
       "D": "2021 to 2026"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -543,7 +563,8 @@
       "2022",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The final report of the 15th Finance Commission covers the five-year award period from 2021–22 to 2025–26 (2021 to 2026)."
   },
   {
     "id": "wbaas-2022-prelims-q148",
@@ -561,7 +582,7 @@
       "C": "Audit transactions of the Center and State Governments related to debts",
       "D": "Conduct audit of secret service expenditure"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -569,7 +590,8 @@
       "2022",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The CAG does not conduct a detailed audit of secret service expenditure; it accepts a certificate from the competent administrative authority."
   },
   {
     "id": "wbaas-2022-prelims-q152",
@@ -587,7 +609,7 @@
       "C": "Lieutenant Governor of Andaman and Nicobar Island",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -595,7 +617,8 @@
       "2022",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Governing Council of NITI Aayog includes all State Chief Ministers, CMs of Delhi & Puducherry, and Lt. Governors of all other UTs including Andaman & Nicobar."
   },
   {
     "id": "wbaas-2022-prelims-q153",
@@ -613,7 +636,7 @@
       "C": "Digi Locker",
       "D": "India Gov. Portal"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -621,7 +644,8 @@
       "2022",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "NGO-DARPAN is the portal maintained by NITI Aayog that serves as a repository of Voluntary Organisations (VOs) and NGOs."
   },
   {
     "id": "wbaas-2022-prelims-q154",
@@ -639,7 +663,7 @@
       "C": "Finance Minister of India",
       "D": "Planning Minister of India"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -647,7 +671,8 @@
       "2022",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Prime Minister of India serves as the ex-officio Chairman of NITI Aayog."
   },
   {
     "id": "wbaas-2022-prelims-q156",
@@ -665,7 +690,7 @@
       "C": "Section 18",
       "D": "Section 19"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -673,7 +698,8 @@
       "2022",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Section 18 of the C&AG's (DPC) Act, 1971 grants the C&AG authority to inspect any office of accounts under the control of the Union or a State."
   },
   {
     "id": "wbaas-2022-prelims-q169",
@@ -691,7 +717,7 @@
       "C": "Article 266",
       "D": "Article 248"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -699,7 +725,8 @@
       "2022",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Article 148 of the Constitution of India provides for an independent office of the Comptroller and Auditor General of India (CAG)."
   },
   {
     "id": "wbaas-2022-prelims-q171",
@@ -717,7 +744,7 @@
       "C": "Finance Commission in COVID Times",
       "D": "Finance Commission in Pandemic"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -725,7 +752,8 @@
       "2022",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The 15th Finance Commission Report (2021–26) is titled 'Finance Commission in COVID Times'."
   },
   {
     "id": "wbaas-2022-prelims-q173",
@@ -743,7 +771,7 @@
       "C": "bodies, Authorities and Enterprises to which the audit or accounts jurisdiction of the C&AG of India extend.",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -751,7 +779,8 @@
       "2022",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Regulations on Audit and Accounts apply to IA&AD officers/staff, all Union/State/UT Ministries & Departments, and all bodies/authorities under C&AG's audit jurisdiction."
   },
   {
     "id": "wbaas-2022-prelims-q177",
@@ -769,7 +798,7 @@
       "C": "Joint Select Committee",
       "D": "Rules Committee"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -777,7 +806,8 @@
       "2022",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Public Accounts Committee (PAC) of Parliament examines the annual audit reports submitted by the CAG."
   },
   {
     "id": "wbaas-2022-prelims-q179",
@@ -795,7 +825,7 @@
       "C": "Both (I) and (II)",
       "D": "Neither (I) nor (II)"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -803,7 +833,8 @@
       "2022",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 280(3), the Finance Commission recommends both (I) distribution of net tax proceeds and (II) principles governing grants-in-aid out of the Consolidated Fund of India."
   },
   {
     "id": "wbaas-2022-prelims-q180",
@@ -821,7 +852,7 @@
       "C": "Odisha",
       "D": "Jharkhand"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -829,7 +860,8 @@
       "2022",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The three participating states in NITI Aayog's flagship SATH-E programme were Madhya Pradesh, Odisha, and Jharkhand (not Telangana)."
   },
   {
     "id": "wbaas-2022-prelims-q184",
@@ -847,7 +879,7 @@
       "C": "1 and 3 only",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -855,7 +887,8 @@
       "2022",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The 15th Finance Commission recommended State and National Disaster Management Funds (SDRMF/NDRMF), performance/sector-specific grants, and rural/urban local body grants—not District Disaster Management Funds."
   },
   {
     "id": "wbaas-2022-prelims-q198",
@@ -873,7 +906,7 @@
       "C": "Government of Union Territory having legislative assembly.",
       "D": "Union and of the States of any other authority or body as may be prescribed by or under any law made by Parliament."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -881,7 +914,8 @@
       "2022",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 149 of the Constitution, the C&AG audits and reports on accounts of the Union, States, and any other authority or body as prescribed by Parliament by law."
   },
   {
     "id": "wbaas-2021-prelims-q051",
@@ -899,7 +933,7 @@
       "C": "Attorney-General of India",
       "D": "Comptroller and Auditor General of India"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -907,7 +941,8 @@
       "2021",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Comptroller and Auditor General (CAG) of India is regarded as the guardian of the public purse."
   },
   {
     "id": "wbaas-2021-prelims-q061",
@@ -925,7 +960,7 @@
       "C": "Article 38",
       "D": "Article 18"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -933,7 +968,8 @@
       "2021",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Article 148 of the Constitution of India provides for the office of the Comptroller and Auditor General of India."
   },
   {
     "id": "wbaas-2021-prelims-q084",
@@ -951,7 +987,7 @@
       "C": "Article 32",
       "D": "Article 12"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -959,7 +995,8 @@
       "2021",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Article 110 of the Constitution of India defines and deals with Money Bills."
   },
   {
     "id": "wbaas-2021-prelims-q096",
@@ -977,7 +1014,7 @@
       "C": "Article 360",
       "D": "Article 145"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -985,7 +1022,8 @@
       "2021",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Article 360 empowers the President of India to proclaim a Financial Emergency."
   },
   {
     "id": "wbaas-2021-prelims-q129",
@@ -1003,7 +1041,7 @@
       "C": "the Planning Commission",
       "D": "the President"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1011,7 +1049,8 @@
       "2021",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 148(1), the Comptroller and Auditor General of India is appointed by the President of India."
   },
   {
     "id": "wbaas-2021-prelims-q143",
@@ -1029,7 +1068,7 @@
       "C": "the Parliament",
       "D": "the President"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1037,7 +1076,8 @@
       "2021",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The CAG audits government accounts to ensure that expenditure conforms to the appropriations and laws made by Parliament (or State Legislature)."
   },
   {
     "id": "wbaas-2021-prelims-q182",
@@ -1055,7 +1095,7 @@
       "C": "Both (A) and (B)",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1063,7 +1103,8 @@
       "2021",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under the Seventh Schedule of the Constitution, States have exclusive jurisdiction to levy taxes enumerated in the State List (List II)."
   },
   {
     "id": "wbaas-2021-prelims-q192",
@@ -1081,7 +1122,7 @@
       "C": "The President",
       "D": "The Chief Justice of India"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1089,7 +1130,8 @@
       "2021",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Parliament exercises supreme financial control over the revenue, expenditure, and appropriation of the Government of India."
   },
   {
     "id": "wbaas-2021-prelims-q193",
@@ -1107,7 +1149,7 @@
       "C": "the Rajya Sabha",
       "D": "the Supreme Court"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1115,7 +1157,8 @@
       "2021",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 109, the Lok Sabha has exclusive and final authority over Money Bills (Rajya Sabha can only recommend changes within 14 days)."
   },
   {
     "id": "wbaas-2021-prelims-q199",
@@ -1133,7 +1176,7 @@
       "C": "imposition or abolition of Taxes and borrowing of money by business sectors.",
       "D": "imposition or abolition of Taxes, matters pertaining to borrowing of money by the Government, custody and maintenance of consolidated funds etc."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1141,7 +1184,8 @@
       "2021",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 110, Money Bills deal with imposition/abolition of taxes, government borrowing, and custody/maintenance of the Consolidated and Contingency Funds."
   },
   {
     "id": "wbaas-2020-prelims-q091",
@@ -1159,7 +1203,7 @@
       "C": "Recommendations on distribution of tax revenues between the Union and the States and amongst the States themselves",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1167,7 +1211,8 @@
       "2020",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 280, the core function of the Finance Commission is to make recommendations on the distribution of tax revenues between the Union and States and amongst States."
   },
   {
     "id": "wbaas-2020-prelims-q093",
@@ -1185,7 +1230,7 @@
       "C": "Both (i) and (ii)",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1193,7 +1238,8 @@
       "2020",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Rajya Sabha cannot amend or reject a Money Bill (only recommend changes), while the Speaker of Lok Sabha certifies whether a bill is a Money Bill. Hence only (ii) is correct."
   },
   {
     "id": "wbaas-2020-prelims-q094",
@@ -1211,7 +1257,7 @@
       "C": "Both (i) and (ii)",
       "D": "Neither (i) nor (ii)"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1219,7 +1265,8 @@
       "2020",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Statement (i) correctly defines a Budget; statement (ii) is wrong because it is Article 112 (not 111) that mandates the Annual Financial Statement. Hence only (i) is correct."
   },
   {
     "id": "wbaas-2020-prelims-q095",
@@ -1237,7 +1284,7 @@
       "C": "(ii), (iii) and (iv)",
       "D": "(i) to (iv)"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1245,7 +1292,8 @@
       "2020",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under the Regulations on Audit and Accounts, audit may be conducted in the Audit office, auditable entity's office, site of records, or any place decided by audit—all (i) to (iv)."
   },
   {
     "id": "wbaas-2020-prelims-q096",
@@ -1263,7 +1311,7 @@
       "C": "(i), (ii) and (iii)",
       "D": "(i), (ii), (iii) and (iv) Please Tlrrn Over"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1271,7 +1319,8 @@
       "2020",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "C&AG's Auditing Standards comprise all four parts: Basic Postulates, General Standards, Field Standards, and Reporting Standards."
   },
   {
     "id": "wbaas-2020-prelims-q097",
@@ -1289,7 +1338,7 @@
       "C": "Chairman, and four other members appointed by the President",
       "D": "Ten elected members of the Lok Sabha"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1297,7 +1346,8 @@
       "2020",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 280(1), the Finance Commission consists of a Chairman and four other members appointed by the President."
   },
   {
     "id": "wbaas-2020-prelims-q098",
@@ -1315,7 +1365,7 @@
       "C": "Section 23",
       "D": "Section 24"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1323,7 +1373,8 @@
       "2020",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Section 23 of the C&AG's (DPC) Act, 1971 confers power on the C&AG to make Regulations on Audit and Accounts."
   },
   {
     "id": "wbaas-2020-prelims-q100",
@@ -1341,7 +1392,7 @@
       "C": "Article 265",
       "D": "None of the above B-t2"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1349,7 +1400,8 @@
       "2020",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The word 'Budget' is NOT mentioned anywhere in the Constitution of India (Article 112 uses the term 'Annual Financial Statement')."
   },
   {
     "id": "wbaas-2020-prelims-q101",
@@ -1367,7 +1419,7 @@
       "C": "Chief Justice of the Supreme Court",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1375,7 +1427,8 @@
       "2020",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Vice-Chairman of NITI Aayog is appointed by the Prime Minister of India."
   },
   {
     "id": "wbaas-2020-prelims-q102",
@@ -1393,7 +1446,7 @@
       "C": "All the appointments are made by the hesident of lndia.",
       "D": "All the members have to be from Indian Economic Service or Indian Statistical Service."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1401,7 +1454,8 @@
       "2020",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Members of the Finance Commission do NOT have to be from IES or ISS; their qualifications (High Court judge, finance/accounts expert, economist, etc.) are determined by Parliament."
   },
   {
     "id": "wbaas-2020-prelims-q103",
@@ -1419,7 +1473,7 @@
       "C": "Section 13",
       "D": "Section 14"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1427,7 +1481,8 @@
       "2020",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Section 18 of the C&AG's (DPC) Act, 1971 grants the C&AG authority to inspect any office of accounts under the control of the Union or a State."
   },
   {
     "id": "wbaas-2020-prelims-q104",
@@ -1445,7 +1500,7 @@
       "C": "14 May.2Ol4",
       "D": "1 July 2015"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1453,7 +1508,8 @@
       "2020",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "NITI Aayog was established on 1 January 2015, replacing the Planning Commission."
   },
   {
     "id": "wbaas-2020-prelims-q105",
@@ -1471,7 +1527,7 @@
       "C": "19s0",
       "D": "1868 \\"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1479,7 +1535,8 @@
       "2020",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The first formal budget in India was introduced on 7 April 1860 by James Wilson (Finance Member of the Viceroy's Council)."
   },
   {
     "id": "wbaas-2020-prelims-q106",
@@ -1497,7 +1554,7 @@
       "C": "a Non-Government Organisation",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1505,7 +1562,8 @@
       "2020",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under the C&AG's (DPC) Act, 1971 and Regulations, 'Body' includes a Co-operative Society, a Society/Club, and a Non-Government Organisation."
   },
   {
     "id": "wbaas-2020-prelims-q107",
@@ -1523,7 +1581,7 @@
       "C": "1960",
       "D": "1961"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1531,7 +1589,8 @@
       "2020",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The First Finance Commission of India was constituted in November 1951 under the chairmanship of K.C. Neogy."
   },
   {
     "id": "wbaas-2020-prelims-q108",
@@ -1549,7 +1608,7 @@
       "C": "Lieutenant Governor of Andaman & Nicobar Island",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1557,7 +1616,8 @@
       "2020",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Governing Council of NITI Aayog comprises all State Chief Ministers, CMs of Delhi and Puducherry, and Lt. Governors of all other UTs including Andaman & Nicobar."
   },
   {
     "id": "wbaas-2020-prelims-q109",
@@ -1575,7 +1635,7 @@
       "C": "To give final approval to the Five Year Plans of India",
       "D": "To create a knowledge, innovation and entrepreneurial support system"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1583,7 +1643,8 @@
       "2020",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Giving final approval to Five Year Plans was a function of the National Development Council (NDC); NITI Aayog does not formulate or approve Five Year Plans."
   },
   {
     "id": "wbaas-2020-prelims-q110",
@@ -1601,7 +1662,7 @@
       "C": "(i), (ii) and (iii)",
       "D": "(i), (ii) and (iv) B-13 ACP/20"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1609,7 +1670,8 @@
       "2020",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "C&AG's Auditing Standards apply to the Individual Auditor and the Audit Department (IA&AD), not to the auditee organisation."
   },
   {
     "id": "wbaas-2020-prelims-q111",
@@ -1627,7 +1689,7 @@
       "C": "Both I and2",
       "D": "Neither 1 nor 2"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1635,7 +1697,8 @@
       "2020",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Statement 1 is incorrect (both regular and caretaker governments can use either); Statement 2 is correct: a vote-on-account deals only with expenditure, while an interim budget covers both receipts and expenditure."
   },
   {
     "id": "wbaas-2020-prelims-q112",
@@ -1653,7 +1716,7 @@
       "C": "Self Employment and Talent Utilisation",
       "D": "Self Empowerment and Talent Utilisation"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1661,7 +1724,8 @@
       "2020",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "SETU under NITI Aayog stands for Self Employment and Talent Utilisation."
   },
   {
     "id": "wbaas-2020-prelims-q113",
@@ -1679,7 +1743,7 @@
       "C": "Article 280",
       "D": "Article 284"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1687,7 +1751,8 @@
       "2020",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Article 280 of the Indian Constitution provides for the constitution of a Finance Commission."
   },
   {
     "id": "wbaas-2020-prelims-q114",
@@ -1705,7 +1770,7 @@
       "C": "Finance Commission in COVID Times",
       "D": "Finance Commission in Pandemic"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1713,7 +1778,8 @@
       "2020",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The 15th Finance Commission Report (2021–26) is titled 'Finance Commission in COVID Times'."
   },
   {
     "id": "wbaas-2020-prelims-q115",
@@ -1731,7 +1797,7 @@
       "C": "Both I and2",
       "D": "Neither I nor 2"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1739,7 +1805,8 @@
       "2020",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 280(3), the Finance Commission recommends both (1) distribution of net tax proceeds and (2) principles governing grants-in-aid out of the Consolidated Fund of India."
   },
   {
     "id": "wbaas-2020-prelims-q116",
@@ -1757,7 +1824,7 @@
       "C": "Both (i) and (ii)",
       "D": "(i), (ii) and (iii)"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1765,7 +1832,8 @@
       "2020",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "All three statements (i), (ii), and (iii) accurately describe the Annual Financial Statement (Budget) under Article 112 and the three government funds."
   },
   {
     "id": "wbaas-2020-prelims-q117",
@@ -1783,7 +1851,7 @@
       "C": "National Initiative for Developing and Harnessing Innovations",
       "D": "National Invite for Development and Harnessing Innovations"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1791,7 +1859,8 @@
       "2020",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "NIDHI stands for National Initiative for Developing and Harnessing Innovations (launched by DST / linked with innovation ecosystem)."
   },
   {
     "id": "wbaas-2020-prelims-q118",
@@ -1809,7 +1878,7 @@
       "C": "Article 266",
       "D": "Article 248"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1817,7 +1886,8 @@
       "2020",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Article 148 of the Constitution of India provides for the independent post of Comptroller and Auditor General of India (CAG)."
   },
   {
     "id": "wbaas-2020-prelims-q119",
@@ -1835,7 +1905,7 @@
       "C": "Government of Union Territory having lrgislative Assembly",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1843,7 +1913,8 @@
       "2020",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 149 and the DPC Act, the C&AG audits and reports on the accounts of the Union Government, each State Government, and Union Territories having a Legislative Assembly."
   },
   {
     "id": "wbaas-2020-prelims-q121",
@@ -1861,7 +1932,7 @@
       "C": "1 only",
       "D": "2 and 4"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1869,7 +1940,8 @@
       "2020",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Statements 1 and 2 are correct (Finance Commission recommends revenue distribution and is appointed every 5th year by the President); it neither raises revenue nor borrows money."
   },
   {
     "id": "wbaas-2020-prelims-q122",
@@ -1887,7 +1959,7 @@
       "C": "To audit a report on all Trading Manufacturing, Profit and Loss accounts.",
       "D": "To audit and report on all expenditure from the Contingency Funds and Public Accounts."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1895,7 +1967,8 @@
       "2020",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Controlling the receipt and issue of public money (Comptroller role) is NOT performed by the Indian CAG in practice—unlike the UK CAG, India's CAG primarily audits expenditure after it is incurred."
   },
   {
     "id": "wbaas-2020-prelims-q123",
@@ -1913,7 +1986,7 @@
       "C": "2021to2025",
       "D": "2021to2026"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1921,7 +1994,8 @@
       "2020",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The final report recommendations of the 15th Finance Commission are applicable for the 5-year period from 2021–22 to 2025–26 (2021 to 2026)."
   },
   {
     "id": "wbaas-2020-prelims-q124",
@@ -1939,7 +2013,7 @@
       "C": "Section 14",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1947,7 +2021,8 @@
       "2020",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Section 13 of the C&AG's (DPC) Act, 1971 authorises the C&AG to audit all transactions relating to Contingency Funds and Public Accounts."
   },
   {
     "id": "wbaas-2020-prelims-q125",
@@ -1965,7 +2040,7 @@
       "C": "Section 24",
       "D": "Section 25 B-15 ACP/20"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1973,7 +2048,8 @@
       "2020",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Section 24 of the C&AG's (DPC) Act, 1971 confers the power to dispense with detailed audit of any accounts or transactions."
   },
   {
     "id": "wbaas-2020-prelims-q156",
@@ -1991,7 +2067,7 @@
       "C": "formulating a budget without making reference to previous plans and achievements.",
       "D": "how much is to be added with or deleted from the previous budget figures."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1999,7 +2075,8 @@
       "2020",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Zero-Base Budgeting (ZBB) requires every expense to be justified from scratch (zero base) without relying on previous budgets or historical figures."
   },
   {
     "id": "wbaas-2019-prelims-q051",
@@ -2017,7 +2094,7 @@
       "C": "July",
       "D": "September"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2025,7 +2102,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "NITI Aayog was formed on 1st January, 2015 via a Union Cabinet resolution."
   },
   {
     "id": "wbaas-2019-prelims-q053",
@@ -2043,7 +2121,7 @@
       "C": "370",
       "D": "360"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2051,7 +2129,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Article 360 of the Constitution of India provides for the declaration of a Financial Emergency."
   },
   {
     "id": "wbaas-2019-prelims-q056",
@@ -2069,7 +2148,7 @@
       "C": "281 of the Constitution",
       "D": "251 of the Constitution"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2077,7 +2156,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 280 of the Constitution, the President constitutes a Finance Commission every five years."
   },
   {
     "id": "wbaas-2019-prelims-q058",
@@ -2095,7 +2175,7 @@
       "C": "Keynes",
       "D": "Chelmsford"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2103,7 +2183,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Reserve Bank of India (RBI) was established in 1935 on the recommendation of the Hilton Young Commission (Royal Commission on Indian Currency and Finance, 1926)."
   },
   {
     "id": "wbaas-2019-prelims-q060",
@@ -2121,7 +2202,7 @@
       "C": "South Block",
       "D": "North Block"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2129,7 +2210,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Ministry of Finance of India is housed in North Block, Secretariat Building, New Delhi."
   },
   {
     "id": "wbaas-2019-prelims-q061",
@@ -2147,7 +2229,7 @@
       "C": "1960",
       "D": "1965"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2155,7 +2237,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The First Finance Commission of India was constituted in November 1951 (headed by K.C. Neogy)."
   },
   {
     "id": "wbaas-2019-prelims-q066",
@@ -2173,7 +2256,7 @@
       "C": "The Opposition expresses desire to bring a cut motion.",
       "D": "The Demand for grants are cut by Rs. 1."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2181,7 +2264,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "In parliamentary budget procedure, 'guillotine' refers to the Speaker putting all remaining undiscussed demands for grants to vote at once on the last allotted day."
   },
   {
     "id": "wbaas-2019-prelims-q068",
@@ -2199,7 +2283,7 @@
       "C": "Non-Statutory Body",
       "D": "Regulatory Body"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2207,7 +2291,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Finance Commission is a Constitutional Body established under Article 280 of the Constitution of India."
   },
   {
     "id": "wbaas-2019-prelims-q075",
@@ -2225,7 +2310,7 @@
       "C": "Amitabh Kant",
       "D": "Narendra Modi"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2233,7 +2318,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Amitabh Kant served as the CEO of NITI Aayog in April 2019 (Rajiv Kumar was Vice-Chairman)."
   },
   {
     "id": "wbaas-2019-prelims-q076",
@@ -2251,7 +2337,7 @@
       "C": "Prime Minister",
       "D": "Speaker"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2259,7 +2345,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 148(1), the Comptroller and Auditor General of India is appointed by the President of India."
   },
   {
     "id": "wbaas-2019-prelims-q089",
@@ -2277,7 +2364,7 @@
       "C": "Wealth Tax",
       "D": "Excise duty"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2285,7 +2372,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Wealth Tax is a direct tax (levied directly on net wealth of individuals/entities), whereas VAT, GST, and Excise Duty are indirect taxes."
   },
   {
     "id": "wbaas-2019-prelims-q095",
@@ -2303,7 +2391,7 @@
       "C": "35 members",
       "D": "38 members"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2311,7 +2399,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Estimates Committee of Parliament consists of 30 members, all drawn exclusively from the Lok Sabha."
   },
   {
     "id": "wbaas-2019-prelims-q096",
@@ -2329,7 +2418,7 @@
       "C": "Non-Banking Financial Corporation",
       "D": "Net Banking Financial Corporation"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2337,7 +2426,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "NBFC stands for Non-Banking Financial Company."
   },
   {
     "id": "wbaas-2019-prelims-q109",
@@ -2355,7 +2445,7 @@
       "C": "Governor",
       "D": "Finance Minister"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2363,7 +2453,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 202 of the Constitution, the Governor causes the Annual Financial Statement (State Budget) to be laid before the State Legislature (presented in practice by the Finance Minister)."
   },
   {
     "id": "wbaas-2019-prelims-q112",
@@ -2381,7 +2472,7 @@
       "C": "Sajid Chinoy and Anoop Singh",
       "D": "Shaktikanta Das and Anoop Singh"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2389,7 +2480,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "At the constitution of the 15th Finance Commission (Nov 2017), Shaktikanta Das and Anoop Singh were appointed as the two full-time members (Ashok Lahiri and Ramesh Chand were part-time)."
   },
   {
     "id": "wbaas-2019-prelims-q118",
@@ -2407,7 +2499,7 @@
       "C": "Speaker",
       "D": "President"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2415,7 +2507,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 110(3), the Speaker of the Lok Sabha has the final authority to certify whether a Bill is a Money Bill or not."
   },
   {
     "id": "wbaas-2019-prelims-q120",
@@ -2433,7 +2526,7 @@
       "C": "Reserve Bank of India",
       "D": "Finance Commission"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2441,7 +2534,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Section 22 of the RBI Act, 1934, the Reserve Bank of India (RBI) has the sole right to issue/print currency notes (except ₹1 notes, issued by the Ministry of Finance)."
   },
   {
     "id": "wbaas-2019-prelims-q121",
@@ -2459,7 +2553,7 @@
       "C": "July, 2018",
       "D": "July, 2015"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2467,7 +2561,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Goods and Services Tax (GST) in India was implemented from 1st July, 2017."
   },
   {
     "id": "wbaas-2019-prelims-q123",
@@ -2485,7 +2580,7 @@
       "C": "the Public Undertakings Committee",
       "D": "the Joint Committee"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2493,7 +2588,8 @@
       "2019",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Public Accounts Committee (PAC) of Parliament examines the Appropriation Accounts and Finance Accounts of the Central Government along with the CAG report."
   },
   {
     "id": "wbaas-2018-prelims-q094",
@@ -2511,7 +2607,7 @@
       "C": "Rajya Sabha can reject the Money Bills.",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2519,7 +2615,8 @@
       "2018",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Rajya Sabha cannot reject, amend, or invalidate a Money Bill; it can only return it with recommendations within 14 days. Hence 'None of the above'."
   },
   {
     "id": "wbaas-2018-prelims-q095",
@@ -2537,7 +2634,7 @@
       "C": "Article 117",
       "D": "Article 119"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2545,7 +2642,8 @@
       "2018",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Article 117 of the Indian Constitution contains special provisions as to Financial Bills (Article 110 defines Money Bills)."
   },
   {
     "id": "wbaas-2018-prelims-q098",
@@ -2563,7 +2661,7 @@
       "C": "Chairman and four members",
       "D": "A Chairman and three other members"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2571,7 +2669,8 @@
       "2018",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 280(1), the Finance Commission consists of a Chairman and four other members appointed by the President."
   },
   {
     "id": "wbaas-2018-prelims-q104",
@@ -2589,7 +2688,7 @@
       "C": "The Prime Minister",
       "D": "The Speaker of Lok Sabha"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2597,7 +2696,8 @@
       "2018",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 148(1), the Comptroller and Auditor General (CAG) of India is appointed by the President of India."
   },
   {
     "id": "wbaas-2018-prelims-q109",
@@ -2615,7 +2715,7 @@
       "C": "Arundhati Bhattacharya",
       "D": "Rajnish Kumar"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2623,7 +2723,8 @@
       "2018",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Economist Dr. Arvind Panagariya was appointed as the first Vice-Chairman of NITI Aayog in January 2015."
   },
   {
     "id": "wbaas-2018-prelims-q110",
@@ -2641,7 +2742,7 @@
       "C": "Art 281 of the Constitution.",
       "D": "Art 251 of the Constitution."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2649,7 +2750,8 @@
       "2018",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 280 of the Constitution, the President constitutes a Finance Commission every five years (or earlier if necessary)."
   },
   {
     "id": "wbaas-2018-prelims-q111",
@@ -2667,7 +2769,7 @@
       "C": "Statutory Body",
       "D": "Non Statutory Body"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2675,7 +2777,8 @@
       "2018",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Finance Commission is a Constitutional Body provided for under Article 280 of the Constitution of India."
   },
   {
     "id": "wbaas-2018-prelims-q112",
@@ -2693,7 +2796,7 @@
       "C": "Sajid Chinoy and Anoop Singh",
       "D": "Shaktikanta Das and Anoop Singh"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2701,7 +2804,8 @@
       "2018",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "When constituted in November 2017, Shaktikanta Das and Anoop Singh were the two full-time members of the 15th Finance Commission (Ashok Lahiri and Ramesh Chand were part-time)."
   },
   {
     "id": "wbaas-2018-prelims-q115",
@@ -2719,7 +2823,7 @@
       "C": "The opposition expresses desire to bring a cut motion.",
       "D": "The Demand for grants are cut by Re 1."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2727,7 +2831,8 @@
       "2018",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "In the Budget Session, 'guillotine' refers to the Speaker putting all outstanding/undiscussed demands for grants to vote simultaneously at the end of the allotted time."
   },
   {
     "id": "wbaas-2018-prelims-q116",
@@ -2745,7 +2850,7 @@
       "C": "State Govt. 50% and Central Govt. 50%",
       "D": "State Govt. 25% and Central Govt. 75%"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2753,7 +2858,8 @@
       "2018",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 268 of the Constitution, stamp duties on bills of exchange and promissory notes are levied by the Union but collected and appropriated 100% by the State Governments."
   },
   {
     "id": "wbaas-2018-prelims-q117",
@@ -2771,7 +2877,7 @@
       "C": "Chairman of Public Accounts Committee",
       "D": "Prime Minister"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2779,7 +2885,8 @@
       "2018",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Comptroller and Auditor General (CAG) of India is called the 'Guardian of the Public Purse'."
   },
   {
     "id": "wbaas-2018-prelims-q118",
@@ -2797,7 +2904,7 @@
       "C": "Comptroller and Auditor General of India",
       "D": "Reserve Bank of India"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2805,7 +2912,8 @@
       "2018",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Comptroller and Auditor General of India (printed with a typo as 'Comptroller and Gov. General') is regarded as the custodian/guardian of the nation's finance (note: RBI is custodian of foreign exchange reserves)."
   },
   {
     "id": "wbaas-2018-prelims-q123",
@@ -2823,7 +2931,7 @@
       "C": "1 and 2",
       "D": "3 and 4"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2831,7 +2939,8 @@
       "2018",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Corporation Tax (Entry 85) and Taxes on advertisements published in newspapers (Entry 92, later omitted by GST) are in the Union List, whereas agricultural income tax and electricity tax are in the State List. Hence 1 and 2."
   },
   {
     "id": "wbaas-2018-prelims-q124",
@@ -2849,7 +2958,7 @@
       "C": "North Block",
       "D": "South Block"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2857,7 +2966,8 @@
       "2018",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "India's Ministry of Finance is located in North Block, Secretariat Building, New Delhi."
   },
   {
     "id": "wbaas-2017-prelims-q141",
@@ -2875,7 +2985,7 @@
       "C": "The state can impose tax by legislation.",
       "D": "Tax can be imposed by state subject to the consent of the Governor."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2883,7 +2993,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 285 of the Constitution of India, the property of the Union is exempt from all taxes imposed by a State (save as Parliament may otherwise provide)."
   },
   {
     "id": "wbaas-2017-prelims-q143",
@@ -2901,7 +3012,7 @@
       "C": "by virtue of a statute passed in joint sitting of Parliament.",
       "D": "is subject to the approval of The High Court of the State."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2909,7 +3020,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Article 289 of the Constitution governs the exemption of State property/income from Union taxation and the exception (Art. 289(2)) allowing Parliament to tax State commercial/trade operations."
   },
   {
     "id": "wbaas-2017-prelims-q144",
@@ -2927,7 +3039,7 @@
       "C": "By resolution of Constitutional Assembly",
       "D": "42nd Amendment of the Constitution of India"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2935,7 +3047,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The constitutional scheme of distribution of revenue sources between the Centre and the States is largely modeled on the Government of India Act, 1935."
   },
   {
     "id": "wbaas-2017-prelims-q146",
@@ -2953,7 +3066,7 @@
       "C": "October 2, 2015",
       "D": "August 13, 2014"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2961,7 +3074,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Union Cabinet formally abolished the Planning Commission on August 13, 2014 (later replaced by NITI Aayog on January 1, 2015)."
   },
   {
     "id": "wbaas-2017-prelims-q147",
@@ -2979,7 +3093,7 @@
       "C": "was introduced by Parliament of India.",
       "D": "is derived from Indian Independence Act."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2987,7 +3101,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The doctrine of immunity of instrumentalities—that a State cannot tax federal/Union property—was first propounded by the US Supreme Court in *McCulloch v. Maryland* (1819)."
   },
   {
     "id": "wbaas-2017-prelims-q151",
@@ -3005,7 +3120,7 @@
       "C": "controlled.",
       "D": "None of the above."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3013,7 +3128,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "In Indian constitutional/tax law, a licence fee is regulatory when the underlying activity needs to be regulated or controlled in the public interest."
   },
   {
     "id": "wbaas-2017-prelims-q152",
@@ -3031,7 +3147,7 @@
       "C": "violation of fiscal statute.",
       "D": "violation of specific tax legislation."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3039,7 +3155,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Article 265 ('no tax without authority of law') is in Part XII, not Part III (Fundamental Rights), so its violation is a violation of an ordinary constitutional right (enforceable under Art. 226, not directly Art. 32)."
   },
   {
     "id": "wbaas-2017-prelims-q153",
@@ -3057,7 +3174,7 @@
       "C": "tax",
       "D": "all fees except court fees"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3065,7 +3182,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The legal maxim *Quid Pro Quo* (something in return / correlation to services rendered) distinguishes a 'fee' from a 'tax'."
   },
   {
     "id": "wbaas-2017-prelims-q154",
@@ -3083,7 +3201,7 @@
       "C": "is not correct in the Indian context.",
       "D": "is incorrect proposition of law."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3091,7 +3209,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Supreme Court rulings (judge-made law) have held that nothing in Article 265 prohibits the legislature from imposing a tax twice (double taxation) if done expressly by valid law."
   },
   {
     "id": "wbaas-2017-prelims-q155",
@@ -3109,7 +3228,7 @@
       "C": "Concurrent list",
       "D": "State list"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3117,7 +3236,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under the Seventh Schedule of the Constitution, taxing powers are divided between the Union List and State List—the Concurrent List contains no general tax entries (only fees)."
   },
   {
     "id": "wbaas-2017-prelims-q161",
@@ -3135,7 +3255,7 @@
       "C": "by virtue of resolution of Inter State Council.",
       "D": "by virtue of Art. 287 of the Constitution of India."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3143,7 +3263,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Article 287 of the Constitution prohibits a State from imposing tax on the consumption or sale of electricity consumed by or sold to the Government of India."
   },
   {
     "id": "wbaas-2017-prelims-q163",
@@ -3161,7 +3282,7 @@
       "C": "The Chairman and two other members",
       "D": "The Chairman and four other members"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3169,7 +3290,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 280(1), the Finance Commission consists of a Chairman and four other members."
   },
   {
     "id": "wbaas-2017-prelims-q168",
@@ -3187,7 +3309,7 @@
       "C": "1953",
       "D": "1950"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3195,7 +3317,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Finance Commission (Miscellaneous Provisions) Act—determining member qualifications and procedures—was enacted by Parliament in 1951."
   },
   {
     "id": "wbaas-2017-prelims-q174",
@@ -3213,7 +3336,7 @@
       "C": "actually there is no such scheme in the Constitution of India.",
       "D": "a clear tendency towards centralisation."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3221,7 +3344,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Major elastic revenue sources (income tax, customs, corporate tax) are assigned to the Union while expenditure responsibilities fall heavily on States, showing a clear tendency towards centralisation."
   },
   {
     "id": "wbaas-2017-prelims-q175",
@@ -3239,7 +3363,7 @@
       "C": "Power in respect of the employees of Legislature.",
       "D": "Power in respect of the expenditure on the Disaster Management."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3247,7 +3371,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The 73rd Constitutional Amendment Act, 1992 added Article 243I (and amended Art. 280(3)(bb)) vesting the Finance Commission with recommending measures to augment State funds for Panchayats."
   },
   {
     "id": "wbaas-2017-prelims-q178",
@@ -3265,7 +3390,7 @@
       "C": "The Finance Minister of India",
       "D": "The Speaker of the House of the People"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3273,7 +3398,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 110(4), the Speaker of the House of the People (Lok Sabha) endorses/signs the certificate declaring a Bill to be a Money Bill."
   },
   {
     "id": "wbaas-2017-prelims-q179",
@@ -3291,7 +3417,7 @@
       "C": "a prescription of Indian Finance Act, 1961.",
       "D": "subject to approval of the leader of the opposition."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3299,7 +3425,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 110(1)(a), the imposition, abolition, remission, alteration, or regulation of any tax is a valid ground for a Money Bill—hence a correct statement."
   },
   {
     "id": "wbaas-2017-prelims-q180",
@@ -3317,7 +3444,7 @@
       "C": "either House",
       "D": "Rajya Sabha with prior approval from Lok Sabha"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3325,7 +3452,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 109(1), a Money Bill can be introduced/initiated ONLY in the Lok Sabha."
   },
   {
     "id": "wbaas-2017-prelims-q181",
@@ -3343,7 +3471,7 @@
       "C": "may be stopped.",
       "D": "subject to special legislation."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3351,7 +3479,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 360(4)(b), during a Financial Emergency, the President may direct the reduction of salaries and allowances of all or any class of Union servants, including Supreme Court and High Court Judges."
   },
   {
     "id": "wbaas-2017-prelims-q182",
@@ -3369,7 +3498,7 @@
       "C": "The Finance Minister of India.",
       "D": "The Finance Minister of India with consent from State Legislatures."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3377,7 +3506,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 360(1), a Financial Emergency can be proclaimed by the President of India."
   },
   {
     "id": "wbaas-2017-prelims-q183",
@@ -3395,7 +3525,7 @@
       "C": "The Reserve Bank of India",
       "D": "The Parliament with approval of the states."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3403,7 +3533,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 267(1), Parliament may by law establish the Contingency Fund of India (enacted in 1950)."
   },
   {
     "id": "wbaas-2017-prelims-q186",
@@ -3421,7 +3552,7 @@
       "C": "Council of State",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3429,7 +3560,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "An Appropriation Bill (Article 114) is a Money Bill and can be introduced only in the House of the People (Lok Sabha)."
   },
   {
     "id": "wbaas-2017-prelims-q187",
@@ -3447,7 +3579,7 @@
       "C": "determined by the President of India.",
       "D": "similar to that of a Supreme Court Judge."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3455,7 +3587,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 280(2), Parliament may by law determine the qualifications required for appointment as members of the Finance Commission."
   },
   {
     "id": "wbaas-2017-prelims-q188",
@@ -3473,7 +3606,7 @@
       "C": "The Comptroller and Auditor General of India.",
       "D": "The Finance Minister."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3481,7 +3614,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The House of the People (Lok Sabha) holds the dominant and decisive role in passing Money Bills."
   },
   {
     "id": "wbaas-2017-prelims-q189",
@@ -3499,7 +3633,7 @@
       "C": "The Parliament of India.",
       "D": "The Comptroller and Auditor General of India."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3507,7 +3641,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 280(3)(b), the Finance Commission recommends the principles governing grants-in-aid of State revenues out of the Consolidated Fund of India."
   },
   {
     "id": "wbaas-2017-prelims-q192",
@@ -3525,7 +3660,7 @@
       "C": "The President of India",
       "D": "The Prime Minister of India"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3533,7 +3668,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 112(1), the President of India causes the Annual Financial Statement (Budget) to be laid before both Houses of Parliament."
   },
   {
     "id": "wbaas-2017-prelims-q194",
@@ -3551,7 +3687,7 @@
       "C": "a power enjoyed subject to approval of States.",
       "D": "a power enjoyed subject to approval of the Reserve Bank of India."
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3559,7 +3695,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 292, the Union executive's power to borrow upon the security of the Consolidated Fund of India is subject to such limits, if any, as may be fixed by Parliament by law (hence a limited/regulable power)."
   },
   {
     "id": "wbaas-2017-prelims-q195",
@@ -3577,7 +3714,7 @@
       "C": "the Prime Minister of India",
       "D": "the Governor of Reserve Bank of India"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3585,7 +3722,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 151(1), the CAG submits audit reports relating to the accounts of the Union to the President of India."
   },
   {
     "id": "wbaas-2017-prelims-q196",
@@ -3603,7 +3741,7 @@
       "C": "Uttar Pradesh & Kashmir",
       "D": "Kerala & Tamil Nadu"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3611,7 +3749,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The 7th Constitutional Amendment Act, 1956 inserted Article 290A providing annual payments for maintaining Hindu temples and shrines from the Consolidated Funds of Kerala and Tamil Nadu (Madras)."
   },
   {
     "id": "wbaas-2017-prelims-q197",
@@ -3629,7 +3768,7 @@
       "C": "122nd Amendment of the Constitution of India.",
       "D": "124th Amendment of the Constitution of India."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3637,7 +3776,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "GST was introduced in Parliament as the 122nd Constitutional Amendment Bill, 2014 (subsequently enacted as the 101st Constitutional Amendment Act, 2016)."
   },
   {
     "id": "wbaas-2017-prelims-q200",
@@ -3655,7 +3795,7 @@
       "C": "the Finance Minister of India.",
       "D": "the Governor of the Reserve Bank of India."
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3663,7 +3803,8 @@
       "2017",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 110(3), the decision of the Speaker of the Lok Sabha on whether a Bill is a Money Bill is final."
   },
   {
     "id": "wbaas-2015-prelims-q029",
@@ -3681,7 +3822,7 @@
       "C": "Vice-President",
       "D": "Cabinet Secretary"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3689,7 +3830,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Prime Minister of India presides over the meetings of the National Development Council (NDC) as its ex-officio Chairman."
   },
   {
     "id": "wbaas-2015-prelims-q032",
@@ -3707,7 +3849,7 @@
       "C": "Finance Minister",
       "D": "Finance Secretary"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3715,7 +3857,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 280(1), the Chairman and members of the Finance Commission are appointed by the President of India."
   },
   {
     "id": "wbaas-2015-prelims-q042",
@@ -3733,7 +3876,7 @@
       "C": "Assurance Committee",
       "D": "Public Accounts Committee"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3741,7 +3884,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Public Accounts Committee (PAC) of Parliament examines the annual audit reports of the Comptroller and Auditor General of India."
   },
   {
     "id": "wbaas-2015-prelims-q044",
@@ -3759,7 +3903,7 @@
       "C": "medium and small scale industries",
       "D": "irrigation projects"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3767,7 +3911,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under the State Financial Corporations Act, 1951, SFCs provide medium- and long-term financial assistance mainly to medium and small-scale industries."
   },
   {
     "id": "wbaas-2015-prelims-q051",
@@ -3785,7 +3930,7 @@
       "C": "Determining the principles governing grants-in-aid to States",
       "D": "Exercising control over Government expenditure"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3793,7 +3938,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 280(3)(b), a core constitutional function of the Finance Commission is determining the principles governing grants-in-aid to States out of the Consolidated Fund of India."
   },
   {
     "id": "wbaas-2015-prelims-q059",
@@ -3811,7 +3957,7 @@
       "C": "Article 256",
       "D": "Article 378"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3819,7 +3965,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Article 280 of the Indian Constitution provides for the constitution of the Finance Commission."
   },
   {
     "id": "wbaas-2015-prelims-q064",
@@ -3837,7 +3984,7 @@
       "C": "Household sector savings",
       "D": "Government revenue surpluses"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3845,7 +3992,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Household sector is consistently the largest contributor to gross domestic savings in India."
   },
   {
     "id": "wbaas-2015-prelims-q066",
@@ -3863,7 +4011,7 @@
       "C": "Cabinet Secretariat",
       "D": "Union Cabinet"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3871,7 +4019,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The National Development Council (NDC) was the apex body responsible for reviewing the working and progress of the Five Year Plans."
   },
   {
     "id": "wbaas-2015-prelims-q068",
@@ -3889,7 +4038,7 @@
       "C": "National Income Committee",
       "D": "Planning Commission"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3897,7 +4046,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "In India, official National Income estimates have historically been compiled and published by the Central Statistical Organisation (CSO, now merged into NSO)."
   },
   {
     "id": "wbaas-2015-prelims-q071",
@@ -3915,7 +4065,7 @@
       "C": "1951",
       "D": "1961"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3923,7 +4073,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The First Finance Commission of India came into existence in November 1951."
   },
   {
     "id": "wbaas-2015-prelims-q074",
@@ -3941,7 +4092,7 @@
       "C": "Stock Exchange Business of India",
       "D": "Small Entrepreneurship Board of India"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3949,7 +4100,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "SEBI stands for Securities and Exchange Board of India (closest match among options: 'Security Exchange Board of India')."
   },
   {
     "id": "wbaas-2015-prelims-q077",
@@ -3967,7 +4119,7 @@
       "C": "It was set up in Jan 2015",
       "D": "It is based on the principle of cooperative federalism"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3975,7 +4127,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "NITI Aayog does NOT have a separate full-time Chairman; the Prime Minister of India serves as its ex-officio Chairperson."
   },
   {
     "id": "wbaas-2015-prelims-q079",
@@ -3993,7 +4146,7 @@
       "C": "Y. V. Reddy",
       "D": "K. C. Pant"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4001,7 +4154,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "K. C. Neogy was the Chairman of the First Finance Commission of India appointed in 1951."
   },
   {
     "id": "wbaas-2015-prelims-q080",
@@ -4019,7 +4173,7 @@
       "C": "$M_3$",
       "D": "$M_0$"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4027,7 +4181,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The RBI defines $M_3$ ($M_1 + \\text{net time deposits with commercial banks}$) as 'Broad Money'."
   },
   {
     "id": "wbaas-2015-prelims-q087",
@@ -4045,7 +4200,7 @@
       "C": "Article 266",
       "D": "Article 248"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4053,7 +4208,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Article 148 of the Constitution of India provides for the office of the Comptroller and Auditor General of India (CAG)."
   },
   {
     "id": "wbaas-2015-prelims-q091",
@@ -4071,7 +4227,7 @@
       "C": "Service sector",
       "D": "Public sector"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4079,7 +4235,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Agriculture (and allied sectors) has traditionally been regarded as the primary foundation/backbone of the Indian economy, supporting the majority of the workforce."
   },
   {
     "id": "wbaas-2015-prelims-q102",
@@ -4097,7 +4254,7 @@
       "C": "Prime Minister",
       "D": "Minister of Parliamentary Affairs"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4105,7 +4262,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 110(3) of the Constitution, the Speaker of the Lok Sabha has the final authority to decide whether a Bill is a Money Bill or not."
   },
   {
     "id": "wbaas-2015-prelims-q106",
@@ -4123,7 +4281,7 @@
       "C": "Finance Minister",
       "D": "Finance Secretary"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4131,7 +4289,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 280(1), the President of India appoints the Chairman and members of the Finance Commission."
   },
   {
     "id": "wbaas-2015-prelims-q107",
@@ -4149,7 +4308,7 @@
       "C": "1948",
       "D": "1949"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4157,7 +4316,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "India's First Five-Year Plan (1951–1956), based on the Harrod–Domar model, was launched in 1951."
   },
   {
     "id": "wbaas-2015-prelims-q113",
@@ -4175,7 +4335,7 @@
       "C": "Union and State Governments",
       "D": "Neither Union nor State Governments"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4183,7 +4343,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 149 and the C&AG's (DPC) Act, 1971, the CAG acts as the supreme auditor for both the Union and State Governments (and compiles State accounts)."
   },
   {
     "id": "wbaas-2015-prelims-q119",
@@ -4201,7 +4362,7 @@
       "C": "Debt and tax share",
       "D": "Subsidy and tax share"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4209,7 +4370,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 280(3), the Finance Commission recommends the sharing of central tax proceeds and grants-in-aid (subsidies/grants) from the Centre to the States."
   },
   {
     "id": "wbaas-2015-prelims-q123",
@@ -4227,7 +4389,7 @@
       "C": "Gross National Product",
       "D": "Per Capita Real Income"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4235,7 +4397,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Per Capita Real Income (real national income divided by population) is widely regarded by economists as the most suitable measure of true economic growth and living standards."
   },
   {
     "id": "wbaas-2015-prelims-q126",
@@ -4253,7 +4416,7 @@
       "C": "1961-62",
       "D": "1966-67"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4261,7 +4424,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The First Five-Year Plan commenced in the financial year 1951–52 (1 April 1951)."
   },
   {
     "id": "wbaas-2015-prelims-q129",
@@ -4279,7 +4443,7 @@
       "C": "SBI",
       "D": "Rural Banks"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4287,7 +4451,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Land Development Banks (now State Cooperative Agriculture and Rural Development Banks) specialize in providing long-term credit to farmers."
   },
   {
     "id": "wbaas-2015-prelims-q131",
@@ -4305,7 +4470,7 @@
       "C": "Fourth",
       "D": "Fifth"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4313,7 +4478,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Fourth Five-Year Plan (1969–74) explicitly emphasized stabilizing population growth as a central objective of economic planning."
   },
   {
     "id": "wbaas-2015-prelims-q134",
@@ -4331,7 +4497,7 @@
       "C": "Punjab National Bank",
       "D": "Indian Overseas Bank"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4339,7 +4505,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "State Bank of India (SBI) is the largest public sector commercial bank in India."
   },
   {
     "id": "wbaas-2015-prelims-q137",
@@ -4357,7 +4524,7 @@
       "C": "Taxes on newsprint",
       "D": "Passenger and goods tax"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4365,7 +4532,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 268 of the Constitution, stamp duties on bills of exchange, cheques, promissory notes, etc., are levied by the Union but collected and appropriated by the States."
   },
   {
     "id": "wbaas-2015-prelims-q139",
@@ -4383,7 +4551,7 @@
       "C": "1951",
       "D": "1955"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4391,7 +4559,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Reserve Bank of India (RBI) was established on 1st April, 1935 under the RBI Act, 1934."
   },
   {
     "id": "wbaas-2015-prelims-q145",
@@ -4409,7 +4578,7 @@
       "C": "Union Government",
       "D": "NABARD"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4417,7 +4586,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "NABARD (National Bank for Agriculture and Rural Development) is the apex institution supervising and regulating rural and agricultural farm credit in India."
   },
   {
     "id": "wbaas-2015-prelims-q157",
@@ -4435,7 +4605,7 @@
       "C": "Developed commercial bill market",
       "D": "Highly volatile call money market"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4443,7 +4613,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "An underdeveloped commercial bill market has historically been a structural weakness of the Indian money market—so 'Developed commercial bill market' is NOT a feature."
   },
   {
     "id": "wbaas-2015-prelims-q158",
@@ -4461,7 +4632,7 @@
       "C": "President of India",
       "D": "Chairman of Rajya Sabha"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4469,7 +4640,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Chairman of the Public Accounts Committee (PAC) is appointed by the Speaker of the Lok Sabha (by convention, from the Opposition since 1967)."
   },
   {
     "id": "wbaas-2015-prelims-q163",
@@ -4487,7 +4659,7 @@
       "C": "Free Export Management Act",
       "D": "Foreign Earnings Management Act"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4495,7 +4667,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "FEMA stands for Foreign Exchange Management Act (enacted in 1999 to replace FERA)."
   },
   {
     "id": "wbaas-2015-prelims-q164",
@@ -4513,7 +4686,7 @@
       "C": "0.05%",
       "D": "0.50%"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4521,7 +4694,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "On November 6, 2015, the Central Government notified the Swachh Bharat Cess at the rate of 0.50% on all taxable services (effective 15 Nov 2015)."
   },
   {
     "id": "wbaas-2015-prelims-q169",
@@ -4539,7 +4713,7 @@
       "C": "Service Tax",
       "D": "Custom Duties"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4547,7 +4721,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Among the listed options, Income/Corporation Tax (direct taxes on income) is the largest revenue source for the Government of India."
   },
   {
     "id": "wbaas-2015-prelims-q182",
@@ -4565,7 +4740,7 @@
       "C": "Chief Justice of India",
       "D": "Finance Minister of India"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4573,7 +4748,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 148(1), the President of India appoints (nominates/warrants) the Comptroller and Auditor General of India."
   },
   {
     "id": "wbaas-2011-prelims-q030",
@@ -4591,7 +4767,7 @@
       "C": "5.35%",
       "D": "3.58%"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4599,7 +4775,8 @@
       "2011",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "India achieved an average annual GDP growth rate of ~7.93% (7.6–7.9%) during the Tenth Five-Year Plan (2002–2007)."
   },
   {
     "id": "wbaas-2011-prelims-q033",
@@ -4617,7 +4794,7 @@
       "C": "Modernization",
       "D": "Population control"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4625,7 +4802,8 @@
       "2011",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Economic growth, self-reliance, modernization, and social justice are the four classic objectives of Indian Planning—not 'Population control'."
   },
   {
     "id": "wbaas-2011-prelims-q039",
@@ -4643,7 +4821,7 @@
       "C": "40 per cent",
       "D": "30 per cent"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4651,7 +4829,8 @@
       "2011",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "MGNREGS mandates that at least one-third (33 per cent) of the beneficiaries who have registered and requested work must be women."
   },
   {
     "id": "wbaas-2011-prelims-q045",
@@ -4669,7 +4848,7 @@
       "C": "Private savings",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4677,7 +4856,8 @@
       "2011",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Domestic budgetary resources for plan financing include surplus from current revenues, contribution of public enterprises, and mobilization of private savings—All of the above."
   },
   {
     "id": "wbaas-2011-prelims-q048",
@@ -4695,7 +4875,7 @@
       "C": "Investment incentives",
       "D": "Export incentives"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4703,7 +4883,8 @@
       "2011",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Special Economic Zones (SEZs) receive special tax benefits (such as income tax exemptions under Section 10AA and duty-free imports/exports) to boost competitiveness."
   },
   {
     "id": "wbaas-2011-prelims-q052",
@@ -4721,7 +4902,7 @@
       "C": "the Speaker",
       "D": "none of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4729,7 +4910,8 @@
       "2011",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Deputy Chairman of the erstwhile Planning Commission enjoyed the rank and status of a Union Cabinet Minister."
   },
   {
     "id": "wbaas-2011-prelims-q053",
@@ -4747,7 +4929,7 @@
       "C": "Electronic software industries",
       "D": "Engineering industries"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4755,7 +4937,8 @@
       "2011",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Eleventh Five-Year Plan's emphasis on inclusive growth and employment generation placed major focus on Micro, Small and Medium Enterprises (Micro and Small industries)."
   },
   {
     "id": "wbaas-2011-prelims-q060",
@@ -4773,7 +4956,7 @@
       "C": "1922",
       "D": "1923"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4781,7 +4964,8 @@
       "2011",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Following the Acworth Committee Report (1920–21), the separation of the Railway Budget from the General Budget was decided in 1921 (implemented from 1924)."
   },
   {
     "id": "wbaas-2011-prelims-q061",
@@ -4799,7 +4983,7 @@
       "C": "7.7%",
       "D": "8.5%"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4807,7 +4991,8 @@
       "2011",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The industrial sector achieved an average growth rate of ~9.2% during the Tenth Five-Year Plan (2002–07)."
   },
   {
     "id": "wbaas-2011-prelims-q065",
@@ -4825,7 +5010,7 @@
       "C": "Kirit Parikh Committee",
       "D": "Arjun Sengupta Committee"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4833,7 +5018,8 @@
       "2011",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Kirit Parikh Committee (2010) recommended market-determined pricing (total decontrol) of petrol and diesel and phasing out fuel subsidies."
   },
   {
     "id": "wbaas-2011-prelims-q067",
@@ -4851,7 +5037,7 @@
       "C": "4.83%",
       "D": "1.12%"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4859,7 +5045,8 @@
       "2011",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Eleventh Five-Year Plan (2007–12) projected bringing down the unemployment rate (on current daily status) to 4.83% by the end of the plan."
   },
   {
     "id": "wbaas-2011-prelims-q072",
@@ -4877,7 +5064,7 @@
       "C": "Article 365",
       "D": "Article 335"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4885,7 +5072,8 @@
       "2011",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Article 335 of the Constitution deals with the claims of Scheduled Castes and Scheduled Tribes to services and posts."
   },
   {
     "id": "wbaas-2011-prelims-q080",
@@ -4903,7 +5091,7 @@
       "C": "Gujarat",
       "D": "Goa"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4911,7 +5099,8 @@
       "2011",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Tamil Nadu implemented Value Added Tax (VAT) with effect from January 1, 2007."
   },
   {
     "id": "wbaas-2011-prelims-q081",
@@ -4929,7 +5118,7 @@
       "C": "Industries (Development and Regulation) Act, 1951",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4937,7 +5126,8 @@
       "2011",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Board for Industrial and Financial Reconstruction (BIFR) was established in 1987 under the Sick Industrial Companies (Special Provisions) Act, 1985 (SICA)."
   },
   {
     "id": "wbaas-2011-prelims-q086",
@@ -4955,7 +5145,7 @@
       "C": "Rangarajan Committee",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4963,7 +5153,8 @@
       "2011",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Narasimham Committee (1991 and 1998) was appointed by the Government of India to recommend comprehensive banking sector reforms."
   },
   {
     "id": "wbaas-2011-prelims-q088",
@@ -4981,7 +5172,7 @@
       "C": "Narasimham Committee",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4989,7 +5180,8 @@
       "2011",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "NABARD was established on 12 July 1982 on the recommendation of the B. Sivaraman Committee (CRAFICARD)."
   },
   {
     "id": "wbaas-2011-prelims-q092",
@@ -5007,7 +5199,7 @@
       "C": "68.6%",
       "D": "71.5%"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5015,7 +5207,8 @@
       "2011",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Manufactured goods accounted for ~68.6% of India's total merchandise export basket in the Economic Survey data of that period."
   },
   {
     "id": "wbaas-2011-prelims-q097",
@@ -5033,7 +5226,7 @@
       "C": "On first stage of production",
       "D": "On all stages between production and final sale"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5041,7 +5234,8 @@
       "2011",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Value Added Tax (VAT) is a multi-stage tax imposed on the value added at all stages between production and final retail sale."
   },
   {
     "id": "wbaas-2011-prelims-q098",
@@ -5059,7 +5253,7 @@
       "C": "Simon Kuznets",
       "D": "Amartya Sen"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5067,7 +5261,8 @@
       "2011",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Economist Colin Clark (alongside Allan Fisher) pioneered the three-sector model dividing an economy into primary (agriculture), secondary (manufacturing), and tertiary (services) sectors."
   },
   {
     "id": "wbaas-2011-prelims-q107",
@@ -5085,7 +5280,7 @@
       "C": "Rural consumption",
       "D": "National Income"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5093,7 +5288,8 @@
       "2011",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Among the given choices, National Income (especially real per capita national income) is the standard macroeconomic indicator of economic growth/development."
   },
   {
     "id": "wbaas-2011-prelims-q112",
@@ -5111,7 +5307,7 @@
       "C": "A fully competitive environment in the market",
       "D": "Availability of sufficient capital"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5119,7 +5315,8 @@
       "2011",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "In classical development economics for a capital-scarce developing economy like India, availability of sufficient capital (capital formation) is considered the most critical factor for industrial development."
   },
   {
     "id": "wbaas-2011-prelims-q114",
@@ -5137,7 +5334,7 @@
       "C": "Industrial Sector",
       "D": "Trade Sector"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5145,7 +5342,8 @@
       "2011",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Service Sector (Tertiary sector) contributes the largest share (over 55%) to India's National Income (GDP)."
   },
   {
     "id": "wbaas-2011-prelims-q123",
@@ -5163,7 +5361,7 @@
       "C": "2002",
       "D": "2003"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5171,7 +5369,8 @@
       "2011",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Euro banknotes and coins entered physical circulation as the official currency of the Eurozone countries on 1 January 2002."
   },
   {
     "id": "wbaas-2011-prelims-q126",
@@ -5189,7 +5388,7 @@
       "C": "an agent of the share-holders",
       "D": "an agent of the Directors"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5197,7 +5396,8 @@
       "2011",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Appointed by the shareholders at the AGM, a company auditor acts as an independent fiduciary agent of the shareholders."
   },
   {
     "id": "wbaas-2011-prelims-q128",
@@ -5215,7 +5415,7 @@
       "C": "Schumpeter",
       "D": "Peter F. Drucker"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5223,7 +5423,8 @@
       "2011",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "British economist John Maynard Keynes propounded the Liquidity Preference Theory of interest in *The General Theory* (1936)."
   },
   {
     "id": "wbaas-2011-prelims-q137",
@@ -5241,7 +5442,7 @@
       "C": "Lord Denning",
       "D": "Holmes"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5249,7 +5450,8 @@
       "2011",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Lord Justice Lopes delivered the famous dictum in *Re Kingston Cotton Mill Co. Ltd. (1896)* that an auditor is 'a watchdog, but not a bloodhound'."
   },
   {
     "id": "wbaas-2011-prelims-q138",
@@ -5267,7 +5469,7 @@
       "C": "Mr. Justice Ranganath Misra Commission",
       "D": "Minority Welfare Commission"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5275,7 +5477,8 @@
       "2011",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The National Commission for Religious and Linguistic Minorities, headed by Justice Ranganath Misra, recommended job and education reservations for minorities."
   },
   {
     "id": "wbaas-2011-prelims-q143",
@@ -5293,7 +5496,7 @@
       "C": "1949",
       "D": "1950"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5301,7 +5504,8 @@
       "2011",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Institute of Chartered Accountants of India (ICAI) was established on 1 July 1949 under the Chartered Accountants Act, 1949."
   },
   {
     "id": "wbaas-2011-prelims-q146",
@@ -5319,7 +5523,7 @@
       "C": "To provide employment in urban areas of India",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5327,7 +5531,8 @@
       "2011",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "MGNREGS guarantees 100 days of wage employment in a financial year to every rural household whose adult members volunteer to do unskilled manual work."
   },
   {
     "id": "wbaas-2011-prelims-q151",
@@ -5345,7 +5550,7 @@
       "C": "Form and content of audit report",
       "D": "Form and content of audit certificate"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5353,7 +5558,8 @@
       "2011",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Auditing and Assurance Standard 28 (AAS 28, now SA 700) deals with 'The Auditor's Report on Financial Statements' (form and content of audit report)."
   },
   {
     "id": "wbaas-2011-prelims-q170",
@@ -5371,7 +5577,7 @@
       "C": "Article 23",
       "D": "Both A and B"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5379,7 +5585,8 @@
       "2011",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Article 15(4) empowers the State to make special provisions (including seat reservations in educational institutions) for SCs, STs, and socially/educationally backward classes."
   },
   {
     "id": "wbaas-2011-prelims-q172",
@@ -5397,7 +5604,7 @@
       "C": "Finance Minister",
       "D": "Finance Commission"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5405,6 +5612,7 @@
       "2011",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 280 of the Constitution, the Finance Commission is the constitutional authority that recommends the vertical and horizontal sharing of central taxes."
   }
 ]

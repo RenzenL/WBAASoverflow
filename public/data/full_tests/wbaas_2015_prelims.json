@@ -15,7 +15,7 @@
       "C": "sonnet",
       "D": "paradigm"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -23,7 +23,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Threnody' is a song or poem of lamentation for the dead, nearest in meaning to 'elegy'."
   },
   {
     "id": "wbaas-2015-prelims-q002",
@@ -41,7 +42,7 @@
       "C": "strange",
       "D": "stolid"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -49,7 +50,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Bovine' describes a slow, calm, unexcitable temperament—nearest in meaning to 'stolid'."
   },
   {
     "id": "wbaas-2015-prelims-q003",
@@ -67,7 +69,7 @@
       "C": "awe inspiring",
       "D": "awry"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -75,7 +77,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Gauche' means lacking social grace or tact, i.e., 'awkward'."
   },
   {
     "id": "wbaas-2015-prelims-q004",
@@ -93,7 +96,7 @@
       "C": "surgical removal of breast",
       "D": "surgical removal of kidney"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -101,7 +104,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Mastectomy' is the medical term for the surgical removal of a breast."
   },
   {
     "id": "wbaas-2015-prelims-q005",
@@ -119,7 +123,7 @@
       "C": "enlightened",
       "D": "enriched"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -127,7 +131,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Savage' means fierce, uncivilised, or primitive; its direct antonym is 'civilised'."
   },
   {
     "id": "wbaas-2015-prelims-q006",
@@ -145,7 +150,7 @@
       "C": "turbulent",
       "D": "tremulous"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -153,7 +158,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Garrulous' means excessively talkative; its exact antonym is 'taciturn' (reserved/uncommunicative)."
   },
   {
     "id": "wbaas-2015-prelims-q007",
@@ -171,7 +177,7 @@
       "C": "indifference",
       "D": "repulsion"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -179,7 +185,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Contempt' means deep disrespect or scorn; its opposite among the choices is 'reverence' (deep respect)."
   },
   {
     "id": "wbaas-2015-prelims-q008",
@@ -197,7 +204,7 @@
       "C": "Xenophobia",
       "D": "Androphobia"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -205,7 +212,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Cynophobia' is an irrational or morbid fear of dogs (from Greek *kyon*, dog)."
   },
   {
     "id": "wbaas-2015-prelims-q009",
@@ -223,7 +231,7 @@
       "C": "Kleptomaniac",
       "D": "Sceptic"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -231,7 +239,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "A 'Kleptomaniac' is a person with a recurrent, irresistible compulsion to steal."
   },
   {
     "id": "wbaas-2015-prelims-q010",
@@ -249,7 +258,7 @@
       "C": "Entomology",
       "D": "Etymology"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -257,7 +266,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Etymology' is the study of the origin, history, and evolution of words."
   },
   {
     "id": "wbaas-2015-prelims-q011",
@@ -275,7 +285,7 @@
       "C": "mutable to",
       "D": "addicted to"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -283,7 +293,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Prone to' means likely to suffer from or exposed to, i.e., 'vulnerable to'."
   },
   {
     "id": "wbaas-2015-prelims-q012",
@@ -301,7 +312,7 @@
       "C": "pusillanimous",
       "D": "obtuse"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -309,7 +320,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Niggardly' means stingy, ungenerous, or 'miserly'."
   },
   {
     "id": "wbaas-2015-prelims-q013",
@@ -327,7 +339,7 @@
       "C": "collate",
       "D": "coagulate"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -335,7 +347,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Collaborate' means to work jointly together on an activity or cause ('collaborate to deal with terrorism')."
   },
   {
     "id": "wbaas-2015-prelims-q014",
@@ -353,7 +366,7 @@
       "C": "assent",
       "D": "ascent"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -361,7 +374,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Ascent' means a rise or climb to a higher position ('His ascent to the top was phenomenal')."
   },
   {
     "id": "wbaas-2015-prelims-q015",
@@ -379,7 +393,7 @@
       "C": "aesthetic",
       "D": "agnostic"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -387,7 +401,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "An 'ascetic' is a person who practices strict self-discipline and abstains from worldly indulgences."
   },
   {
     "id": "wbaas-2015-prelims-q016",
@@ -405,7 +420,7 @@
       "C": "Nocturn",
       "D": "Nocuous"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -413,7 +428,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Nocturnal' (active at night, from Latin *nox/noct-*) is the adjectival form corresponding to 'Night'."
   },
   {
     "id": "wbaas-2015-prelims-q017",
@@ -431,7 +447,7 @@
       "C": "Precocial",
       "D": "Precognition"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -439,7 +455,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Precocious' (having developed abilities earlier than usual) is the adjectival form of the noun 'Precocity'."
   },
   {
     "id": "wbaas-2015-prelims-q018",
@@ -457,7 +474,7 @@
       "C": "Predator",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -465,7 +482,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "'Predate' (to prey upon) shares its lexical root with 'Predation', 'Predative', and 'Predator' (All of the above)."
   },
   {
     "id": "wbaas-2015-prelims-q019",
@@ -483,7 +501,7 @@
       "C": "Teem",
       "D": "Temporary"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -491,7 +509,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The adjectival form of the noun 'temerity' (excessive boldness/rashness) is 'Temerarious'."
   },
   {
     "id": "wbaas-2015-prelims-q020",
@@ -509,7 +528,7 @@
       "C": "Injection",
       "D": "Injury"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -517,7 +536,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The standard noun form of the verb 'inject' is 'Injection'."
   },
   {
     "id": "wbaas-2015-prelims-q021",
@@ -535,7 +555,7 @@
       "C": "to",
       "D": "of"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -543,7 +563,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The compound preposition is 'according to': 'He acted according to my instructions.'"
   },
   {
     "id": "wbaas-2015-prelims-q022",
@@ -561,7 +582,7 @@
       "C": "of",
       "D": "in"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -569,7 +590,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The fixed idiomatic phrase is 'with a view to': 'With a view to an amicable settlement...'"
   },
   {
     "id": "wbaas-2015-prelims-q023",
@@ -587,7 +609,7 @@
       "C": "behind",
       "D": "to"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -595,7 +617,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The fixed prepositional phrase is 'by reason of' (because of): 'By reason of his perverse attitude...'"
   },
   {
     "id": "wbaas-2015-prelims-q024",
@@ -613,7 +636,7 @@
       "C": "are destructive",
       "D": "are appeasing"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -621,7 +644,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The idiom 'bear the palm' means to win the prize, triumph, or 'are pre-eminent'."
   },
   {
     "id": "wbaas-2015-prelims-q025",
@@ -639,7 +663,7 @@
       "C": "scornful",
       "D": "merciful"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -647,7 +671,8 @@
       "2015",
       "prelims",
       "english_composition"
-    ]
+    ],
+    "explanation": "The biblical idiom 'gall and wormwood' means something extremely bitter, distasteful, or 'hateful'."
   },
   {
     "id": "wbaas-2015-prelims-q026",
@@ -665,7 +690,7 @@
       "C": "Kunwar Singh",
       "D": "Bakht Khan"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -673,7 +698,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "In Delhi, the Revolt of 1857 was nominally led by the Mughal Emperor Bahadur Shah Zafar (with General Bakht Khan commanding the forces)."
   },
   {
     "id": "wbaas-2015-prelims-q027",
@@ -691,7 +717,7 @@
       "C": "dead river",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -699,7 +725,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The lower course of the Hooghly River experiences regular marine tides from the Bay of Bengal and is a tidal river."
   },
   {
     "id": "wbaas-2015-prelims-q028",
@@ -717,7 +744,7 @@
       "C": "Atal Bihari Vajpayee",
       "D": "Manmohan Singh"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -725,7 +752,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "India's 'Look East Policy' was initiated in 1991–92 during the premiership of P. V. Narasimha Rao."
   },
   {
     "id": "wbaas-2015-prelims-q029",
@@ -743,7 +771,7 @@
       "C": "Vice-President",
       "D": "Cabinet Secretary"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -751,7 +779,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Prime Minister of India presides over the meetings of the National Development Council (NDC) as its ex-officio Chairman."
   },
   {
     "id": "wbaas-2015-prelims-q030",
@@ -769,7 +798,7 @@
       "C": "India and Bangladesh",
       "D": "India and Myanmar"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -777,7 +806,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The historic India–Bangladesh Land Boundary Agreement (ratified via the 100th Constitutional Amendment) was signed/exchanged in June 2015."
   },
   {
     "id": "wbaas-2015-prelims-q031",
@@ -795,7 +825,7 @@
       "C": "Nagpur Session",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -803,7 +833,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Gaya Session of the Indian National Congress (1922), presided over by C. R. Das, welcomed the formation of the All India Trade Union Congress (AITUC)."
   },
   {
     "id": "wbaas-2015-prelims-q032",
@@ -821,7 +852,7 @@
       "C": "Finance Minister",
       "D": "Finance Secretary"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -829,7 +860,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 280(1), the Chairman and members of the Finance Commission are appointed by the President of India."
   },
   {
     "id": "wbaas-2015-prelims-q033",
@@ -847,7 +879,7 @@
       "C": "the birds foot delta",
       "D": "the estuary"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -855,7 +887,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The mangrove swamps of West Bengal (the Sundarbans) are located in the active delta of the Ganga–Brahmaputra river system."
   },
   {
     "id": "wbaas-2015-prelims-q034",
@@ -873,7 +906,7 @@
       "C": "France",
       "D": "Germany"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -881,7 +914,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The U.S.A. announced rules allowing eligible H-4 dependent spouses of H-1B visa holders to apply for work authorization (EAD)."
   },
   {
     "id": "wbaas-2015-prelims-q035",
@@ -899,7 +933,7 @@
       "C": "should be treated in the Trading A/c",
       "D": "should be treated in the balance sheet"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -907,7 +941,8 @@
       "2015",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under AS-29, a contingent asset should NOT be recognized in financial statements since this may result in the recognition of income that may never be realized."
   },
   {
     "id": "wbaas-2015-prelims-q036",
@@ -925,7 +960,7 @@
       "C": "treat it partially",
       "D": "provide for that loss when it actually occurs"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -933,7 +968,8 @@
       "2015",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under the prudence/conservatism principle and AS-29, if a present obligation/contingency is probable to result in a loss, a provision should be made in the financial statements."
   },
   {
     "id": "wbaas-2015-prelims-q037",
@@ -951,7 +987,7 @@
       "C": "loss",
       "D": "profit"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -959,7 +995,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Contribution Margin = Total Revenue (Sales) $-$ Total Variable Costs."
   },
   {
     "id": "wbaas-2015-prelims-q038",
@@ -977,7 +1014,7 @@
       "C": "Russia",
       "D": "USA"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -985,7 +1022,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Directive Principles of State Policy (Part IV) in the Indian Constitution were borrowed from the Constitution of Ireland."
   },
   {
     "id": "wbaas-2015-prelims-q039",
@@ -1003,7 +1041,7 @@
       "C": "Haryana",
       "D": "Uttar Pradesh"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1011,7 +1049,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Haryana State Assembly passed the Haryana Panchayati Raj (Amendment) Bill, 2015 fixing matriculation (Class 10) as a minimum qualification for PRI elections."
   },
   {
     "id": "wbaas-2015-prelims-q040",
@@ -1029,7 +1068,7 @@
       "C": "1909",
       "D": "1914"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1037,7 +1076,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Following the Partition of Bengal (1905) and the 1906 Calcutta Congress Session, Extremist ideology came to dominate the nationalist movement."
   },
   {
     "id": "wbaas-2015-prelims-q041",
@@ -1055,7 +1095,7 @@
       "C": "Chemical production",
       "D": "All of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1063,7 +1103,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Hooghly Industrial Region in West Bengal is historically renowned for jute mills, paper mills, and chemical/engineering industries—All of the above."
   },
   {
     "id": "wbaas-2015-prelims-q042",
@@ -1081,7 +1122,7 @@
       "C": "Assurance Committee",
       "D": "Public Accounts Committee"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1089,7 +1130,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Public Accounts Committee (PAC) of Parliament examines the annual audit reports of the Comptroller and Auditor General of India."
   },
   {
     "id": "wbaas-2015-prelims-q043",
@@ -1107,7 +1149,7 @@
       "C": "China",
       "D": "Nepal"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1115,7 +1157,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Pakistan was formally conferred Associate Membership status by CERN (European Organisation for Nuclear Research) in July 2015 (India became an Associate Member later in 2016–17)."
   },
   {
     "id": "wbaas-2015-prelims-q044",
@@ -1133,7 +1176,7 @@
       "C": "medium and small scale industries",
       "D": "irrigation projects"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1141,7 +1184,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under the State Financial Corporations Act, 1951, SFCs provide medium- and long-term financial assistance mainly to medium and small-scale industries."
   },
   {
     "id": "wbaas-2015-prelims-q045",
@@ -1159,7 +1203,7 @@
       "C": "Annie Besant",
       "D": "Sarojini Naidu"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1167,7 +1211,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Annie Besant became the first woman President of the Indian National Congress at the 1917 Calcutta Session (Sarojini Naidu was the first *Indian* woman President in 1925)."
   },
   {
     "id": "wbaas-2015-prelims-q046",
@@ -1185,7 +1230,7 @@
       "C": "Maharashtra",
       "D": "Gujarat"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1193,7 +1238,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "India's first railway line built under the Public-Private Partnership (PPP) model was constructed in Gujarat (connecting ports like Pipavav/Kutch)."
   },
   {
     "id": "wbaas-2015-prelims-q047",
@@ -1211,7 +1257,7 @@
       "C": "High Court",
       "D": "Election Commission"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1219,7 +1265,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Under Article 71(1), all doubts and disputes arising out of the election of the President or Vice-President are inquired into and decided by the Supreme Court."
   },
   {
     "id": "wbaas-2015-prelims-q048",
@@ -1237,7 +1284,7 @@
       "C": "Bengal-Assam region",
       "D": "UP-Bihar region"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1245,7 +1292,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Early locomotive manufacturing in India (such as Chittaranjan Locomotive Works and Jamalpur) was concentrated in the Bengal–Bihar industrial belt."
   },
   {
     "id": "wbaas-2015-prelims-q049",
@@ -1263,7 +1311,7 @@
       "C": "rural health",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1271,7 +1319,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Deen Dayal Upadhyaya Gram Jyoti Yojana (DDUGJY) was launched for rural electrification and agricultural feeder separation—hence 'None of the above'."
   },
   {
     "id": "wbaas-2015-prelims-q050",
@@ -1289,7 +1338,7 @@
       "C": "Newton",
       "D": "Priestley"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1297,7 +1346,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The mercury-in-glass thermometer was invented by physicist Daniel Gabriel Fahrenheit in 1714."
   },
   {
     "id": "wbaas-2015-prelims-q051",
@@ -1315,7 +1365,7 @@
       "C": "Determining the principles governing grants-in-aid to States",
       "D": "Exercising control over Government expenditure"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1323,7 +1373,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 280(3)(b), a core constitutional function of the Finance Commission is determining the principles governing grants-in-aid to States out of the Consolidated Fund of India."
   },
   {
     "id": "wbaas-2015-prelims-q052",
@@ -1341,7 +1392,7 @@
       "C": "2000",
       "D": "2011"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1349,7 +1400,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Mahila Samridhi Yojana (MSY) was launched on October 2, 1993 to promote thrift and savings among rural women."
   },
   {
     "id": "wbaas-2015-prelims-q053",
@@ -1367,7 +1419,7 @@
       "C": "Lead",
       "D": "Tungsten"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1375,7 +1427,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The filament of an incandescent electric bulb is made of Tungsten due to its exceptionally high melting point (~3,422 °C)."
   },
   {
     "id": "wbaas-2015-prelims-q054",
@@ -1393,7 +1446,7 @@
       "C": "Jharkhand",
       "D": "Chhattisgarh"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1401,7 +1454,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "On October 22, 2015, PM Narendra Modi laid the foundation stone for Amaravati, the new capital city of Andhra Pradesh."
   },
   {
     "id": "wbaas-2015-prelims-q055",
@@ -1419,7 +1473,7 @@
       "C": "Puna",
       "D": "Nagpur"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1427,7 +1481,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Congress Working Committee first accepted the idea of the Quit India Movement in its Wardha Resolution on 14 July 1942."
   },
   {
     "id": "wbaas-2015-prelims-q056",
@@ -1445,7 +1500,7 @@
       "C": "synthetic fibre",
       "D": "warm fibre"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1453,7 +1508,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Jute is popularly known as the 'golden fibre' due to its golden-brown colour and high cash value."
   },
   {
     "id": "wbaas-2015-prelims-q057",
@@ -1471,7 +1527,7 @@
       "C": "194",
       "D": "195"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1479,7 +1535,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "There are 193 sovereign member states recognized by the United Nations."
   },
   {
     "id": "wbaas-2015-prelims-q058",
@@ -1497,7 +1554,7 @@
       "C": "Rosanne Cash - The River and the Thread",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1505,7 +1562,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "At the 57th Annual Grammy Awards (2015), Best Folk Album was won by Old Crow Medicine Show for *Remedy*."
   },
   {
     "id": "wbaas-2015-prelims-q059",
@@ -1523,7 +1581,7 @@
       "C": "Article 256",
       "D": "Article 378"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1531,7 +1589,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Article 280 of the Indian Constitution provides for the constitution of the Finance Commission."
   },
   {
     "id": "wbaas-2015-prelims-q060",
@@ -1549,7 +1608,7 @@
       "C": "For six months",
       "D": "For three months"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1557,7 +1616,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Under Article 75(5), a minister who is not a member of either House of Parliament can remain in office for a maximum period of six consecutive months."
   },
   {
     "id": "wbaas-2015-prelims-q061",
@@ -1575,7 +1635,7 @@
       "C": "Calcium phosphate",
       "D": "Calcium sulphate"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1583,7 +1643,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Calcium phosphate (specifically hydroxyapatite) is the primary mineral component of animal bones and teeth."
   },
   {
     "id": "wbaas-2015-prelims-q062",
@@ -1601,7 +1662,7 @@
       "C": "Malala Yousafzai",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1609,7 +1670,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Nobel Peace Prize for 2015 was awarded to the Tunisian National Dialogue Quartet for its decisive contribution to building a pluralistic democracy in Tunisia."
   },
   {
     "id": "wbaas-2015-prelims-q063",
@@ -1627,7 +1689,7 @@
       "C": "seven Provinces",
       "D": "eleven Provinces"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1635,7 +1697,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "In the 1937 provincial elections under the GoI Act 1935, Congress won a decisive victory, initially forming ministries in seven out of eleven provinces."
   },
   {
     "id": "wbaas-2015-prelims-q064",
@@ -1653,7 +1716,7 @@
       "C": "Household sector savings",
       "D": "Government revenue surpluses"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1661,7 +1724,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Household sector is consistently the largest contributor to gross domestic savings in India."
   },
   {
     "id": "wbaas-2015-prelims-q065",
@@ -1679,7 +1743,7 @@
       "C": "Hepatic Portal vein",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1687,7 +1751,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Nutrient-rich venous blood from the alimentary canal (stomach and intestines) is carried directly to the liver via the Hepatic Portal Vein."
   },
   {
     "id": "wbaas-2015-prelims-q066",
@@ -1705,7 +1770,7 @@
       "C": "Cabinet Secretariat",
       "D": "Union Cabinet"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1713,7 +1778,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The National Development Council (NDC) was the apex body responsible for reviewing the working and progress of the Five Year Plans."
   },
   {
     "id": "wbaas-2015-prelims-q067",
@@ -1731,7 +1797,7 @@
       "C": "Both (A) and (B)",
       "D": "Neither (A) nor (B)"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1739,7 +1805,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Bombay Presidency Association was founded in 1885 by Pherozeshah Mehta, K. T. Telang, and Badruddin Tyabji in reaction to Lord Lytton's reactionary policies and the Ilbert Bill controversy."
   },
   {
     "id": "wbaas-2015-prelims-q068",
@@ -1757,7 +1824,7 @@
       "C": "National Income Committee",
       "D": "Planning Commission"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1765,7 +1832,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "In India, official National Income estimates have historically been compiled and published by the Central Statistical Organisation (CSO, now merged into NSO)."
   },
   {
     "id": "wbaas-2015-prelims-q069",
@@ -1783,7 +1851,7 @@
       "C": "Magnetic tape",
       "D": "a light pen"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1791,7 +1859,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Machine-readable codes consisting of parallel bars and spaces of varying widths are known as Bar codes."
   },
   {
     "id": "wbaas-2015-prelims-q070",
@@ -1809,7 +1878,7 @@
       "C": "Gujarat",
       "D": "Odisha"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1817,7 +1886,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Government of Odisha launched the 'School on Wheels' mobile education initiative for tribal and underprivileged children."
   },
   {
     "id": "wbaas-2015-prelims-q071",
@@ -1835,7 +1905,7 @@
       "C": "1951",
       "D": "1961"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1843,7 +1913,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The First Finance Commission of India came into existence in November 1951."
   },
   {
     "id": "wbaas-2015-prelims-q072",
@@ -1861,7 +1932,7 @@
       "C": "Planning Commission",
       "D": "Audit and Accounts Department"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1869,7 +1940,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Comptroller and Auditor General (CAG) of India compiles/prepares the 'Combined Finance and Revenue Accounts' of the Union and State Governments."
   },
   {
     "id": "wbaas-2015-prelims-q073",
@@ -1887,7 +1959,7 @@
       "C": "Input device",
       "D": "Output device"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1895,7 +1967,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Memory Unit (registers/cache/internal memory), along with the ALU and Control Unit, is a core functional component of the Central Processing Unit (CPU)."
   },
   {
     "id": "wbaas-2015-prelims-q074",
@@ -1913,7 +1986,7 @@
       "C": "Stock Exchange Business of India",
       "D": "Small Entrepreneurship Board of India"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1921,7 +1994,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "SEBI stands for Securities and Exchange Board of India (closest match among options: 'Security Exchange Board of India')."
   },
   {
     "id": "wbaas-2015-prelims-q075",
@@ -1939,7 +2013,7 @@
       "C": "Dadabhai Naoroji",
       "D": "W. Digby"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1947,7 +2021,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Note: This famous remark ('The Congress is in reality a civil war without arms') was actually made by Sir Syed Ahmad Khan, whose name was omitted in the paper's printed choices (W. Digby is the closest contemporary British commentator listed)."
   },
   {
     "id": "wbaas-2015-prelims-q076",
@@ -1965,7 +2040,7 @@
       "C": "Auditors",
       "D": "Directors"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1973,7 +2048,8 @@
       "2015",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "When several assets are purchased together for a lump-sum consolidated price, the consideration is apportioned among individual assets based on a fair valuation determined by competent valuers."
   },
   {
     "id": "wbaas-2015-prelims-q077",
@@ -1991,7 +2067,7 @@
       "C": "It was set up in Jan 2015",
       "D": "It is based on the principle of cooperative federalism"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -1999,7 +2075,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "NITI Aayog does NOT have a separate full-time Chairman; the Prime Minister of India serves as its ex-officio Chairperson."
   },
   {
     "id": "wbaas-2015-prelims-q078",
@@ -2017,7 +2094,7 @@
       "C": "$20\\frac{5}{18}$",
       "D": "$20\\frac{1}{9}$"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2025,7 +2102,8 @@
       "2015",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "$5\\frac{2}{3} \\times 3\\frac{1}{6} + 2\\frac{1}{3} = \\frac{17}{3} \\times \\frac{19}{6} + \\frac{7}{3} = \\frac{323}{18} + \\frac{42}{18} = \\frac{365}{18} = 20\\frac{5}{18}$."
   },
   {
     "id": "wbaas-2015-prelims-q079",
@@ -2043,7 +2121,7 @@
       "C": "Y. V. Reddy",
       "D": "K. C. Pant"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2051,7 +2129,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "K. C. Neogy was the Chairman of the First Finance Commission of India appointed in 1951."
   },
   {
     "id": "wbaas-2015-prelims-q080",
@@ -2069,7 +2148,7 @@
       "C": "$M_3$",
       "D": "$M_0$"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2077,7 +2156,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The RBI defines $M_3$ ($M_1 + \\text{net time deposits with commercial banks}$) as 'Broad Money'."
   },
   {
     "id": "wbaas-2015-prelims-q081",
@@ -2095,7 +2175,7 @@
       "C": "Preliminary expenses",
       "D": "Promotion expenses"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2103,7 +2183,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Expenses incurred by promoters prior to the incorporation of a company (registration fees, legal charges, stamp duty) are called Preliminary expenses."
   },
   {
     "id": "wbaas-2015-prelims-q082",
@@ -2121,7 +2202,7 @@
       "C": "Afghanistan",
       "D": "Brunei"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2129,7 +2210,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "India signed an agreement for visa-free travel for diplomatic and official passport holders with Brunei in February 2016 (and also maintains bilateral diplomatic visa arrangements with Bangladesh)."
   },
   {
     "id": "wbaas-2015-prelims-q083",
@@ -2147,7 +2229,7 @@
       "C": "14 hours",
       "D": "16 hours"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2155,7 +2237,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "At the equator, the circle of illumination always bisects the equator equally, resulting in a constant 12-hour duration of day and night year-round."
   },
   {
     "id": "wbaas-2015-prelims-q084",
@@ -2173,7 +2256,7 @@
       "C": "Bombay",
       "D": "Bihar"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2181,7 +2264,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Under the Cabinet Mission Plan (1946), Bengal and Assam formed Group C; Group A consisted of Madras, Bombay, UP, Bihar, Central Provinces, and Orissa."
   },
   {
     "id": "wbaas-2015-prelims-q085",
@@ -2199,7 +2283,7 @@
       "C": "Legislative Assembly of State and Union Territories",
       "D": "Directly elected by the citizens of India"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2207,7 +2291,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Under Article 80(4), members of the Rajya Sabha are elected by the elected members of the Legislative Assemblies of States and Union Territories."
   },
   {
     "id": "wbaas-2015-prelims-q086",
@@ -2225,7 +2310,7 @@
       "C": "2",
       "D": "1"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2233,7 +2318,8 @@
       "2015",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Accounting Standard 10 (AS-10) deals with Accounting for Fixed Assets (Property, Plant and Equipment)."
   },
   {
     "id": "wbaas-2015-prelims-q087",
@@ -2251,7 +2337,7 @@
       "C": "Article 266",
       "D": "Article 248"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2259,7 +2345,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Article 148 of the Constitution of India provides for the office of the Comptroller and Auditor General of India (CAG)."
   },
   {
     "id": "wbaas-2015-prelims-q088",
@@ -2277,7 +2364,7 @@
       "C": "Ionosphere",
       "D": "Stratosphere"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2285,7 +2372,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The visible luminous yellow surface of the Sun from which light is radiated is called the Photosphere."
   },
   {
     "id": "wbaas-2015-prelims-q089",
@@ -2303,7 +2391,7 @@
       "C": "Salman Khan",
       "D": "Siddharth Malhotra"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2311,7 +2399,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Bollywood actor Siddharth Malhotra was appointed as Tourism New Zealand's brand ambassador for India in October 2015."
   },
   {
     "id": "wbaas-2015-prelims-q090",
@@ -2329,7 +2418,7 @@
       "C": "seventh",
       "D": "tenth"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2337,7 +2426,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Area-wise, India (3.287 million sq. km) is the seventh largest country in the world."
   },
   {
     "id": "wbaas-2015-prelims-q091",
@@ -2355,7 +2445,7 @@
       "C": "Service sector",
       "D": "Public sector"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2363,7 +2453,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Agriculture (and allied sectors) has traditionally been regarded as the primary foundation/backbone of the Indian economy, supporting the majority of the workforce."
   },
   {
     "id": "wbaas-2015-prelims-q092",
@@ -2381,7 +2472,7 @@
       "C": "royalty",
       "D": "sales tax"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2389,7 +2480,8 @@
       "2015",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under AS-9 (Revenue Recognition), indirect taxes such as sales tax/VAT collected on behalf of the government are excluded from the definition of revenue."
   },
   {
     "id": "wbaas-2015-prelims-q093",
@@ -2407,7 +2499,7 @@
       "C": "9999",
       "D": "9989"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2415,7 +2507,8 @@
       "2015",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Dividing $9999$ by $7$ gives a remainder of $3$ ($9999 = 7 \\times 1428 + 3$), so the greatest 4-digit number divisible by $7$ is $9999 - 3 = 9996$."
   },
   {
     "id": "wbaas-2015-prelims-q094",
@@ -2433,7 +2526,7 @@
       "C": "prevention of AIDS in North-Eastern states.",
       "D": "promoting entrepreneurship among women."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2441,7 +2534,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "'Project Sunrise' was launched by the Union Health Ministry in February 2016 for the prevention and control of HIV/AIDS in the North-Eastern states."
   },
   {
     "id": "wbaas-2015-prelims-q095",
@@ -2459,7 +2553,7 @@
       "C": "Uttar Pradesh",
       "D": "Maharashtra"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2467,7 +2561,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "By geographical area, Rajasthan (342,239 sq. km) is the largest State in India."
   },
   {
     "id": "wbaas-2015-prelims-q096",
@@ -2485,7 +2580,7 @@
       "C": "Estimates Committee",
       "D": "Committee on Public Undertakings"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2493,7 +2588,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Estimates Committee, comprising 30 members exclusively from the Lok Sabha, is the largest parliamentary committee in India."
   },
   {
     "id": "wbaas-2015-prelims-q097",
@@ -2511,7 +2607,7 @@
       "C": "advice of the Vice President",
       "D": "advice of the Prime Minister"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2519,7 +2615,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Under Article 85(2)(b), the President may dissolve the Lok Sabha on the advice of the Prime Minister (heading the Council of Ministers)."
   },
   {
     "id": "wbaas-2015-prelims-q098",
@@ -2537,7 +2634,7 @@
       "C": "Valleys",
       "D": "Tunnels"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2545,7 +2642,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Gorges, canyons, and river valleys are classic fluvial landforms eroded by running water, whereas tunnels are not formed by surface running water."
   },
   {
     "id": "wbaas-2015-prelims-q099",
@@ -2563,7 +2661,7 @@
       "C": "Everest",
       "D": "Kamet"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2571,7 +2669,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "'Sagarmatha' (Nepali) and 'Chomolungma' (Tibetan) are the local names of Mount Everest."
   },
   {
     "id": "wbaas-2015-prelims-q100",
@@ -2589,7 +2688,7 @@
       "C": "Expense",
       "D": "Creditors"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2597,7 +2696,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Under AS-29, a Provision is a liability of uncertain timing or amount that can be measured only by using a substantial degree of estimation."
   },
   {
     "id": "wbaas-2015-prelims-q101",
@@ -2615,7 +2715,7 @@
       "C": "income from other sources",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2623,7 +2723,8 @@
       "2015",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under Section 32(2) of the Income Tax Act, 1961, unabsorbed depreciation can be set off against income under any head of income (other than Salaries) in the current or subsequent assessment years."
   },
   {
     "id": "wbaas-2015-prelims-q102",
@@ -2641,7 +2742,7 @@
       "C": "Prime Minister",
       "D": "Minister of Parliamentary Affairs"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2649,7 +2750,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 110(3) of the Constitution, the Speaker of the Lok Sabha has the final authority to decide whether a Bill is a Money Bill or not."
   },
   {
     "id": "wbaas-2015-prelims-q103",
@@ -2667,7 +2769,7 @@
       "C": "Tim Berners Lee",
       "D": "Vinod Dham"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2675,7 +2777,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "British computer scientist Sir Tim Berners-Lee invented the World Wide Web (WWW) at CERN in 1989."
   },
   {
     "id": "wbaas-2015-prelims-q104",
@@ -2693,7 +2796,7 @@
       "C": "Establishment of Calcutta Medical College",
       "D": "Annexation of Sind to the British Empire"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2701,7 +2804,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Annexation of Sind took place in 1843 during the Governor-Generalship of Lord Ellenborough (Bentinck served from 1828 to 1835)."
   },
   {
     "id": "wbaas-2015-prelims-q105",
@@ -2719,7 +2823,7 @@
       "C": "Sandy plains",
       "D": "Semi arid plains"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2727,7 +2831,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The 'Bagars' of Rajasthan refer to the semi-arid, steppelike grassland plains located to the west of the Aravalli Range."
   },
   {
     "id": "wbaas-2015-prelims-q106",
@@ -2745,7 +2850,7 @@
       "C": "Finance Minister",
       "D": "Finance Secretary"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2753,7 +2858,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 280(1), the President of India appoints the Chairman and members of the Finance Commission."
   },
   {
     "id": "wbaas-2015-prelims-q107",
@@ -2771,7 +2877,7 @@
       "C": "1948",
       "D": "1949"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2779,7 +2885,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "India's First Five-Year Plan (1951–1956), based on the Harrod–Domar model, was launched in 1951."
   },
   {
     "id": "wbaas-2015-prelims-q108",
@@ -2797,7 +2904,7 @@
       "C": "Ali Adil Shah",
       "D": "Ibrahim Adil Shah II"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2805,7 +2912,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Charminar in Hyderabad was built in 1591 by Sultan Muhammad Quli Qutb Shah."
   },
   {
     "id": "wbaas-2015-prelims-q109",
@@ -2823,7 +2931,7 @@
       "C": "Gauri Shankar",
       "D": "Gauribari"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2831,7 +2939,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Bhagirathi (headstream of the Ganga) originates from the Gangotri glacier at Gaumukh in Uttarakhand."
   },
   {
     "id": "wbaas-2015-prelims-q110",
@@ -2849,7 +2958,7 @@
       "C": "Jodhpur",
       "D": "Jhansi"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2857,7 +2966,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Jhansi was annexed by Lord Dalhousie under the Doctrine of Lapse in 1853, whereas Hyderabad, Mysore, and Jodhpur entered into Subsidiary Alliances."
   },
   {
     "id": "wbaas-2015-prelims-q111",
@@ -2875,7 +2985,7 @@
       "C": "Right to constitutional remedies",
       "D": "Cultural and educational right"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2883,7 +2993,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Right to Property was deleted from the list of Fundamental Rights by the 44th Constitutional Amendment Act, 1978 and is now a legal right under Article 300A."
   },
   {
     "id": "wbaas-2015-prelims-q112",
@@ -2901,7 +3012,7 @@
       "C": "20",
       "D": "None of the above"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2909,7 +3020,8 @@
       "2015",
       "prelims",
       "business_mathematics_statistics"
-    ]
+    ],
+    "explanation": "Substituting the operators: $16 \\div 4 - 5 \\times 8 + 2 = 4 - 40 + 2 = -34$, which is none of the listed numbers—hence 'None of the above'."
   },
   {
     "id": "wbaas-2015-prelims-q113",
@@ -2927,7 +3039,7 @@
       "C": "Union and State Governments",
       "D": "Neither Union nor State Governments"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2935,7 +3047,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 149 and the C&AG's (DPC) Act, 1971, the CAG acts as the supreme auditor for both the Union and State Governments (and compiles State accounts)."
   },
   {
     "id": "wbaas-2015-prelims-q114",
@@ -2953,7 +3066,7 @@
       "C": "contingent liability",
       "D": "expense"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2961,7 +3074,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Under AS-29, a Contingent Liability is a possible obligation that arises from past events whose existence will be confirmed only by uncertain future events."
   },
   {
     "id": "wbaas-2015-prelims-q115",
@@ -2979,7 +3093,7 @@
       "C": "Warren Hastings",
       "D": "None of them"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -2987,7 +3101,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The 'Sunset Law' was introduced by Lord Cornwallis in 1793 as part of the Permanent Settlement in Bengal."
   },
   {
     "id": "wbaas-2015-prelims-q116",
@@ -3005,7 +3120,7 @@
       "C": "Amarnath",
       "D": "Amarkantak"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3013,7 +3128,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Both the Narmada and the Son (Sone) rivers originate near the Amarkantak plateau in Madhya Pradesh."
   },
   {
     "id": "wbaas-2015-prelims-q117",
@@ -3031,7 +3147,7 @@
       "C": "persons who are registered in the electoral rolls relating to a village.",
       "D": "the village Sarpanch and the persons nominated by him or her."
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3039,7 +3155,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Under Article 243(b) of the Constitution, a Gram Sabha consists of all persons registered in the electoral rolls relating to a village within the Panchayat area."
   },
   {
     "id": "wbaas-2015-prelims-q118",
@@ -3057,7 +3174,7 @@
       "C": "National Youth Day",
       "D": "World Religion Day"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3065,7 +3182,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Swami Vivekananda's birthday (12th January) is celebrated every year in India as National Youth Day."
   },
   {
     "id": "wbaas-2015-prelims-q119",
@@ -3083,7 +3201,7 @@
       "C": "Debt and tax share",
       "D": "Subsidy and tax share"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3091,7 +3209,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 280(3), the Finance Commission recommends the sharing of central tax proceeds and grants-in-aid (subsidies/grants) from the Centre to the States."
   },
   {
     "id": "wbaas-2015-prelims-q120",
@@ -3109,7 +3228,7 @@
       "C": "margin of safety",
       "D": "PVR"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3117,7 +3236,8 @@
       "2015",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Since $\\text{Sales} - \\text{Variable Cost} = \\text{Contribution}$, subtracting Fixed Cost from Contribution yields Operating Profit (EBIT)."
   },
   {
     "id": "wbaas-2015-prelims-q121",
@@ -3135,7 +3255,7 @@
       "C": "Himadri",
       "D": "Hindu Kush"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3143,7 +3263,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The outermost (southernmost) foothill range of the Himalayas is known as the Siwaliks (Outer Himalayas)."
   },
   {
     "id": "wbaas-2015-prelims-q122",
@@ -3161,7 +3282,7 @@
       "C": "Kerala",
       "D": "Tamil Nadu"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3169,7 +3290,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The hill station of Coonoor is located in the Nilgiri district of Tamil Nadu."
   },
   {
     "id": "wbaas-2015-prelims-q123",
@@ -3187,7 +3309,7 @@
       "C": "Gross National Product",
       "D": "Per Capita Real Income"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3195,7 +3317,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Per Capita Real Income (real national income divided by population) is widely regarded by economists as the most suitable measure of true economic growth and living standards."
   },
   {
     "id": "wbaas-2015-prelims-q124",
@@ -3213,7 +3336,7 @@
       "C": "1865",
       "D": "1870"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3221,7 +3344,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Calcutta High Court—the oldest High Court in India—was established on 1st July, 1862 under the Indian High Courts Act, 1861."
   },
   {
     "id": "wbaas-2015-prelims-q125",
@@ -3239,7 +3363,7 @@
       "C": "loss",
       "D": "break even point"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3247,7 +3371,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Break-Even Point (BEP) is the level of sales/activity where total revenue equals total cost (fixed + variable), resulting in neither profit nor loss."
   },
   {
     "id": "wbaas-2015-prelims-q126",
@@ -3265,7 +3390,7 @@
       "C": "1961-62",
       "D": "1966-67"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3273,7 +3398,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The First Five-Year Plan commenced in the financial year 1951–52 (1 April 1951)."
   },
   {
     "id": "wbaas-2015-prelims-q127",
@@ -3291,7 +3417,7 @@
       "C": "Factoring",
       "D": "Recourse"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3299,7 +3425,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Factoring is a financial arrangement in which a firm sells or assigns its accounts receivable to a financial institution (factor) for immediate cash advances."
   },
   {
     "id": "wbaas-2015-prelims-q128",
@@ -3317,7 +3444,7 @@
       "C": "Khadars",
       "D": "Regurs"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3325,7 +3452,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The porous belt of coalesced alluvial fans deposited by rivers at the foothills of the Siwaliks is known as the Bhabar."
   },
   {
     "id": "wbaas-2015-prelims-q129",
@@ -3343,7 +3471,7 @@
       "C": "SBI",
       "D": "Rural Banks"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3351,7 +3479,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Land Development Banks (now State Cooperative Agriculture and Rural Development Banks) specialize in providing long-term credit to farmers."
   },
   {
     "id": "wbaas-2015-prelims-q130",
@@ -3369,7 +3498,7 @@
       "C": "Bal Gangadhar Tilak",
       "D": "Jotirao Phule"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3377,7 +3506,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Mahatma Gandhi famously declared that if untouchability were proved to be an essential part of Hinduism, he would declare himself an open rebel against Hinduism itself."
   },
   {
     "id": "wbaas-2015-prelims-q131",
@@ -3395,7 +3525,7 @@
       "C": "Fourth",
       "D": "Fifth"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3403,7 +3533,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Fourth Five-Year Plan (1969–74) explicitly emphasized stabilizing population growth as a central objective of economic planning."
   },
   {
     "id": "wbaas-2015-prelims-q132",
@@ -3421,7 +3552,7 @@
       "C": "Haridwar",
       "D": "Faizabad"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3429,7 +3560,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Upper Ganga Canal takes off from the Ganga River at Haridwar (Bhimgoda Barrage) in Uttarakhand."
   },
   {
     "id": "wbaas-2015-prelims-q133",
@@ -3447,7 +3579,7 @@
       "C": "soon after lunch break",
       "D": "shortly before the house adjourns for the day"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3455,7 +3587,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "In parliamentary practice, legislative business such as the introduction of Bills is typically taken up soon after the lunch break (post-Question Hour and Zero Hour)."
   },
   {
     "id": "wbaas-2015-prelims-q134",
@@ -3473,7 +3606,7 @@
       "C": "Punjab National Bank",
       "D": "Indian Overseas Bank"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3481,7 +3614,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "State Bank of India (SBI) is the largest public sector commercial bank in India."
   },
   {
     "id": "wbaas-2015-prelims-q135",
@@ -3499,7 +3633,7 @@
       "C": "Lord Chelmsford",
       "D": "None of them"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3507,7 +3641,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Lord Chelmsford was the Viceroy of India (1916–1921) when the Jallianwala Bagh Massacre occurred on 13 April 1919."
   },
   {
     "id": "wbaas-2015-prelims-q136",
@@ -3525,7 +3660,7 @@
       "C": "partial",
       "D": "zero"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3533,7 +3668,8 @@
       "2015",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "At the Break-Even Point, Total Revenue equals Total Cost, so both Profit and Loss are zero."
   },
   {
     "id": "wbaas-2015-prelims-q137",
@@ -3551,7 +3687,7 @@
       "C": "Taxes on newsprint",
       "D": "Passenger and goods tax"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3559,7 +3695,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 268 of the Constitution, stamp duties on bills of exchange, cheques, promissory notes, etc., are levied by the Union but collected and appropriated by the States."
   },
   {
     "id": "wbaas-2015-prelims-q138",
@@ -3577,7 +3714,7 @@
       "C": "winter dry",
       "D": "short dry season"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3585,7 +3722,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "In Köppen's climate classification, the lowercase letter 'f' (from German *feucht*, moist) denotes a humid climate with no dry season."
   },
   {
     "id": "wbaas-2015-prelims-q139",
@@ -3603,7 +3741,7 @@
       "C": "1951",
       "D": "1955"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3611,7 +3749,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Reserve Bank of India (RBI) was established on 1st April, 1935 under the RBI Act, 1934."
   },
   {
     "id": "wbaas-2015-prelims-q140",
@@ -3629,7 +3768,7 @@
       "C": "grant of greater autonomy for Jammu and Kashmir.",
       "D": "relates to carrying forward backlog vacancies of Scheduled Castes and Scheduled Tribes."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3637,7 +3776,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The 81st Constitutional Amendment Act, 2000 inserted Article 16(4B) allowing unfilled backlog vacancies reserved for SCs/STs to be carried forward without breaching the 50% ceiling."
   },
   {
     "id": "wbaas-2015-prelims-q141",
@@ -3655,7 +3795,7 @@
       "C": "Andhra Pradesh",
       "D": "Maharashtra"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3663,7 +3803,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Gond tribe is concentrated in central India (Madhya Pradesh, Chhattisgarh, Maharashtra, Andhra Pradesh/Telangana, Odisha) and is not native to Arunachal Pradesh."
   },
   {
     "id": "wbaas-2015-prelims-q142",
@@ -3681,7 +3822,7 @@
       "C": "profit remains constant",
       "D": "total contribution remains constant"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3689,7 +3830,8 @@
       "2015",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "In a linear total cost function $TC = FC + v \\cdot Q$, total fixed costs ($FC$) remain constant across the relevant range of output."
   },
   {
     "id": "wbaas-2015-prelims-q143",
@@ -3707,7 +3849,7 @@
       "C": "1936",
       "D": "1938"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3715,7 +3857,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Congress Socialist Party (CSP) was founded in 1934 within the Indian National Congress by Jayaprakash Narayan, Acharya Narendra Deva, and Minoo Masani."
   },
   {
     "id": "wbaas-2015-prelims-q144",
@@ -3733,7 +3876,7 @@
       "C": "24th November",
       "D": "24th December"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3741,7 +3884,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "National Consumer Rights Day is observed in India every year on 24th December (marking the enactment of the Consumer Protection Act, 1986)."
   },
   {
     "id": "wbaas-2015-prelims-q145",
@@ -3759,7 +3903,7 @@
       "C": "Union Government",
       "D": "NABARD"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3767,7 +3911,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "NABARD (National Bank for Agriculture and Rural Development) is the apex institution supervising and regulating rural and agricultural farm credit in India."
   },
   {
     "id": "wbaas-2015-prelims-q146",
@@ -3785,7 +3930,7 @@
       "C": "Supreme Court",
       "D": "Bureaucracy"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3793,7 +3938,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "In India's federal polity, constitutional supremacy prevails—the Constitution is the supreme law of the land."
   },
   {
     "id": "wbaas-2015-prelims-q147",
@@ -3811,7 +3957,7 @@
       "C": "Maize",
       "D": "Sugarcane"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3819,7 +3965,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Uttar Pradesh and Maharashtra are the two leading sugarcane-producing states in India."
   },
   {
     "id": "wbaas-2015-prelims-q148",
@@ -3837,7 +3984,7 @@
       "C": "Butane",
       "D": "Acetylene"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3845,7 +3992,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Methane ($\\text{CH}_4$, typically 50–75%) is the main combustible constituent of biogas."
   },
   {
     "id": "wbaas-2015-prelims-q149",
@@ -3863,7 +4011,7 @@
       "C": "Surendranath Banerjee",
       "D": "Ashwini Kumar Dutta"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3871,7 +4019,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Surendranath Banerjee famously declared 'We shall unsettle the settled fact' in protest against Lord Curzon's 1905 Partition of Bengal."
   },
   {
     "id": "wbaas-2015-prelims-q150",
@@ -3889,7 +4038,7 @@
       "C": "Profit",
       "D": "Contribution"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3897,7 +4046,8 @@
       "2015",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Margin of Safety is the excess of actual or budgeted sales over Break-Even Sales."
   },
   {
     "id": "wbaas-2015-prelims-q151",
@@ -3915,7 +4065,7 @@
       "C": "One who is elected by the Members of Rajya Sabha",
       "D": "The leader of the party having the highest number of members in Rajya Sabha"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3923,7 +4073,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Under Article 89(2) of the Constitution, the Deputy Chairman of the Rajya Sabha is elected by the members of the Rajya Sabha from amongst themselves."
   },
   {
     "id": "wbaas-2015-prelims-q152",
@@ -3941,7 +4092,7 @@
       "C": "Geneva",
       "D": "The Hague"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3949,7 +4100,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The headquarters of the World Trade Organization (WTO) is located in Geneva, Switzerland."
   },
   {
     "id": "wbaas-2015-prelims-q153",
@@ -3967,7 +4119,7 @@
       "C": "Appreciation",
       "D": "Carry forward"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -3975,7 +4127,8 @@
       "2015",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "The systematic allocation/writing off of the depreciable cost of an intangible asset over its useful life is called Amortization."
   },
   {
     "id": "wbaas-2015-prelims-q154",
@@ -3993,7 +4146,7 @@
       "C": "coastal regions",
       "D": "drier regions"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4001,7 +4154,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Oilseeds (groundnut, mustard, sesame, castor) are predominantly grown in drier, rainfed regions of India."
   },
   {
     "id": "wbaas-2015-prelims-q155",
@@ -4019,7 +4173,7 @@
       "C": "Sibnath Shastri",
       "D": "Dwarkanath Ganguly"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4027,7 +4181,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Keshab Chandra Sen (along with Narendranath Sen and Manmohan Ghose) prominently edited the nationalist English newspaper *Indian Mirror* in Calcutta."
   },
   {
     "id": "wbaas-2015-prelims-q156",
@@ -4045,7 +4200,7 @@
       "C": "Coke",
       "D": "Carbon black"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4053,7 +4208,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Graphite (an allotrope of carbon mixed with clay) is used as the 'lead' core in pencils."
   },
   {
     "id": "wbaas-2015-prelims-q157",
@@ -4071,7 +4227,7 @@
       "C": "Developed commercial bill market",
       "D": "Highly volatile call money market"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4079,7 +4235,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "An underdeveloped commercial bill market has historically been a structural weakness of the Indian money market—so 'Developed commercial bill market' is NOT a feature."
   },
   {
     "id": "wbaas-2015-prelims-q158",
@@ -4097,7 +4254,7 @@
       "C": "President of India",
       "D": "Chairman of Rajya Sabha"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4105,7 +4262,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "The Chairman of the Public Accounts Committee (PAC) is appointed by the Speaker of the Lok Sabha (by convention, from the Opposition since 1967)."
   },
   {
     "id": "wbaas-2015-prelims-q159",
@@ -4123,7 +4281,7 @@
       "C": "Bihar",
       "D": "West Bengal"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4131,7 +4289,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "In pre-2000 geographical classifications (undivided Bihar/Jharkhand), Bihar/Jharkhand holds the largest coal reserves in India (among the listed options, Bihar represents this belt)."
   },
   {
     "id": "wbaas-2015-prelims-q160",
@@ -4149,7 +4308,7 @@
       "C": "Varanasi",
       "D": "Srinagar"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4157,7 +4316,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Ahmedabad was nominated by the Government of India in 2016 for UNESCO's World Heritage City status (and inscribed in July 2017 as India's first World Heritage City)."
   },
   {
     "id": "wbaas-2015-prelims-q161",
@@ -4175,7 +4335,7 @@
       "C": "Dwijendra Lal Ray",
       "D": "None of them"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4183,7 +4343,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Renowned Bengali poet and playwright Dwijendra Lal Ray founded and edited the acclaimed Bengali literary monthly *Bharatbarsha* in 1913."
   },
   {
     "id": "wbaas-2015-prelims-q162",
@@ -4201,7 +4362,7 @@
       "C": "contribution",
       "D": "indifference point"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4209,7 +4370,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Indifference Point (cost-indifference point) is the level of output/sales at which two alternative cost structures or courses of action yield identical total cost or profit."
   },
   {
     "id": "wbaas-2015-prelims-q163",
@@ -4227,7 +4389,7 @@
       "C": "Free Export Management Act",
       "D": "Foreign Earnings Management Act"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4235,7 +4397,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "FEMA stands for Foreign Exchange Management Act (enacted in 1999 to replace FERA)."
   },
   {
     "id": "wbaas-2015-prelims-q164",
@@ -4253,7 +4416,7 @@
       "C": "0.05%",
       "D": "0.50%"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4261,7 +4424,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "On November 6, 2015, the Central Government notified the Swachh Bharat Cess at the rate of 0.50% on all taxable services (effective 15 Nov 2015)."
   },
   {
     "id": "wbaas-2015-prelims-q165",
@@ -4279,7 +4443,7 @@
       "C": "Sulphur",
       "D": "Mica"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4287,7 +4451,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Magnetite, Haematite, Limonite, and Siderite are the principal ores of Iron."
   },
   {
     "id": "wbaas-2015-prelims-q166",
@@ -4305,7 +4470,7 @@
       "C": "Bihar",
       "D": "Punjab"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4313,7 +4478,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Kuka Movement (Namdhari Movement) broke out in Punjab in the mid-19th century under Bhagat Jawahar Mal and Baba Ram Singh."
   },
   {
     "id": "wbaas-2015-prelims-q167",
@@ -4331,7 +4497,7 @@
       "C": "margin of safety",
       "D": "degree of operating leverage"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4339,7 +4505,8 @@
       "2015",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Degree of Operating Leverage ($\\text{DOL}$) $= \\frac{\\text{Contribution Margin}}{\\text{Operating Profit (EBIT)}}$."
   },
   {
     "id": "wbaas-2015-prelims-q168",
@@ -4357,7 +4524,7 @@
       "C": "10",
       "D": "12"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4365,7 +4532,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The Trans-Pacific Partnership (TPP) Agreement was signed on 4 February 2016 by 12 Pacific Rim countries."
   },
   {
     "id": "wbaas-2015-prelims-q169",
@@ -4383,7 +4551,7 @@
       "C": "Service Tax",
       "D": "Custom Duties"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4391,7 +4559,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Among the listed options, Income/Corporation Tax (direct taxes on income) is the largest revenue source for the Government of India."
   },
   {
     "id": "wbaas-2015-prelims-q170",
@@ -4409,7 +4578,7 @@
       "C": "Sulphur",
       "D": "Mica"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4417,7 +4586,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Anthracite, Bituminous, Lignite, and Peat are the four ranks/types of Coal based on carbon content."
   },
   {
     "id": "wbaas-2015-prelims-q171",
@@ -4435,7 +4605,7 @@
       "C": "Supreme Court",
       "D": "President"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4443,7 +4613,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Under the proviso to Article 3 of the Constitution, no Bill for forming new states or altering state boundaries can be introduced in Parliament except on the recommendation of the President."
   },
   {
     "id": "wbaas-2015-prelims-q172",
@@ -4461,7 +4632,7 @@
       "C": "Ashok Kr. Roopanwal",
       "D": "Sengupta"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4469,7 +4640,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Justice Ashok Kumar Roopanwal (former Allahabad HC judge) headed the one-man judicial commission appointed in January 2016 to inquire into the Rohit Vemula case."
   },
   {
     "id": "wbaas-2015-prelims-q173",
@@ -4487,7 +4659,7 @@
       "C": "1878",
       "D": "1880"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4495,7 +4667,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Sir Syed Ahmad Khan established the Muhammadan Anglo-Oriental (MAO) College at Aligarh in 1875."
   },
   {
     "id": "wbaas-2015-prelims-q174",
@@ -4513,7 +4686,7 @@
       "C": "Members of Lok Sabha",
       "D": "Members of State Assembly"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4521,7 +4694,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Under Article 55(3), the President of India is elected by proportional representation by means of the single transferable vote."
   },
   {
     "id": "wbaas-2015-prelims-q175",
@@ -4539,7 +4713,7 @@
       "C": "Revenue",
       "D": "Cost of capital"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4547,7 +4721,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The return foregone on the next best alternative investment of equivalent risk is the Opportunity Cost (specifically the opportunity cost of capital)."
   },
   {
     "id": "wbaas-2015-prelims-q176",
@@ -4565,7 +4740,7 @@
       "C": "Kerala",
       "D": "West Bengal"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4573,7 +4748,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "According to Sample Registration System (SRS) data for that period, West Bengal recorded a lower crude death rate (~6.2 per 1,000) than Kerala (~6.9), Andhra Pradesh, and Madhya Pradesh due to a younger population age structure."
   },
   {
     "id": "wbaas-2015-prelims-q177",
@@ -4591,7 +4767,7 @@
       "C": "Jawaharlal Nehru",
       "D": "Sardar Vallabhbhai Patel"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4599,7 +4775,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Jawaharlal Nehru founded the newspaper *National Herald* in Lucknow in 1938."
   },
   {
     "id": "wbaas-2015-prelims-q178",
@@ -4617,7 +4794,7 @@
       "C": "Kaveri and Krishna",
       "D": "Narmada and Mahanadi"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4625,7 +4802,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "In September 2015, the Andhra Pradesh Government formally interlinked the Godavari and Krishna rivers through the Pattiseema Lift Irrigation Project."
   },
   {
     "id": "wbaas-2015-prelims-q179",
@@ -4643,7 +4821,7 @@
       "C": "Sulphur",
       "D": "Mica"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4651,7 +4829,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "India has historically accounted for roughly 60% of the world's sheet Mica production."
   },
   {
     "id": "wbaas-2015-prelims-q180",
@@ -4669,7 +4848,7 @@
       "C": "Member of Lok Sabha",
       "D": "Member of Rajya Sabha"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4677,7 +4856,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Under Article 108(1), the President of India has the authority to summon a joint sitting of both Houses of Parliament to resolve a deadlock over an ordinary bill."
   },
   {
     "id": "wbaas-2015-prelims-q181",
@@ -4695,7 +4875,7 @@
       "C": "Cost of retained earnings",
       "D": "Floatation cost"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4703,7 +4883,8 @@
       "2015",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Issuing new equity shares incurs underwriting/issuance expenses, so Cost of External Equity = Cost of Retained Earnings + Floatation Cost."
   },
   {
     "id": "wbaas-2015-prelims-q182",
@@ -4721,7 +4902,7 @@
       "C": "Chief Justice of India",
       "D": "Finance Minister of India"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4729,7 +4910,8 @@
       "2015",
       "prelims",
       "auditing_public_finance"
-    ]
+    ],
+    "explanation": "Under Article 148(1), the President of India appoints (nominates/warrants) the Comptroller and Auditor General of India."
   },
   {
     "id": "wbaas-2015-prelims-q183",
@@ -4747,7 +4929,7 @@
       "C": "North Korea",
       "D": "Israel"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4755,7 +4937,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "In February 2016, North Korea launched a long-range rocket (Kwangmyongsong-4) defying UN Security Council resolutions and international warnings."
   },
   {
     "id": "wbaas-2015-prelims-q184",
@@ -4773,7 +4956,7 @@
       "C": "Gypsum",
       "D": "Alumina"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4781,7 +4964,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Rajasthan is by far the largest producer of Gypsum in India, accounting for over 80–90% of national output."
   },
   {
     "id": "wbaas-2015-prelims-q185",
@@ -4799,7 +4983,7 @@
       "C": "Dr. Atmaram Pandurang",
       "D": "Gopal Hari Deshmukh"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4807,7 +4991,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "'Paramahansa Mandali' was founded in Bombay (Maharashtra) in 1849 by Dadoba Pandurang and Dr. Atmaram Pandurang to fight caste discrimination and idolatry."
   },
   {
     "id": "wbaas-2015-prelims-q186",
@@ -4825,7 +5010,7 @@
       "C": "Rajya Sabha",
       "D": "Speaker of Lok Sabha"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4833,7 +5018,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Under Article 75(3), the Prime Minister and the Council of Ministers are collectively responsible to the Lok Sabha."
   },
   {
     "id": "wbaas-2015-prelims-q187",
@@ -4851,7 +5037,7 @@
       "C": "Arunachal Pradesh",
       "D": "Nagaland"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4859,7 +5045,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "President's Rule (under Article 356) was imposed in Arunachal Pradesh on 26 January 2016 following a constitutional crisis in the state."
   },
   {
     "id": "wbaas-2015-prelims-q188",
@@ -4877,7 +5064,7 @@
       "C": "greater than cost of debt",
       "D": "equal to cost of retained earnings"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4885,7 +5072,8 @@
       "2015",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Under David Durand's Net Income (NI) Approach to capital structure, the cost of equity ($k_e$) is assumed constant and strictly greater than the cost of debt ($k_d$)."
   },
   {
     "id": "wbaas-2015-prelims-q189",
@@ -4903,7 +5091,7 @@
       "C": "New alluvial soil",
       "D": "Sub montane soil"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4911,7 +5099,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The 'Rarh' plain of western West Bengal (lying between the Chota Nagpur Plateau and the Bhagirathi–Hooghly) is characterized by lateritic Red soil."
   },
   {
     "id": "wbaas-2015-prelims-q190",
@@ -4929,7 +5118,7 @@
       "C": "Zakir Hussain",
       "D": "Vallabhbhai Patel"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4937,7 +5126,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "In October 1937, the Wardha Educational Conference appointed a committee headed by Dr. Zakir Hussain to formulate the detailed syllabus for Nai Talim (Basic Education)."
   },
   {
     "id": "wbaas-2015-prelims-q191",
@@ -4955,7 +5145,7 @@
       "C": "87th",
       "D": "95th"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4963,7 +5153,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "In Transparency International's Corruption Perceptions Index (CPI) 2015 (released in January 2016), India was ranked 76th out of 168 countries."
   },
   {
     "id": "wbaas-2015-prelims-q192",
@@ -4981,7 +5172,7 @@
       "C": "Expense",
       "D": "Overhead"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -4989,7 +5180,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Depreciation that cannot be absorbed in the current year due to insufficiency of profits is called Unabsorbed Depreciation."
   },
   {
     "id": "wbaas-2015-prelims-q193",
@@ -5007,7 +5199,7 @@
       "C": "A money bill can be introduced only on prior recommendations of the President.",
       "D": "Rajya Sabha can reject the money bill."
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5015,7 +5207,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Under Article 109, the Rajya Sabha CANNOT reject or amend a Money Bill (it can only detain it for up to 14 days and make recommendations). Hence (D) is not true."
   },
   {
     "id": "wbaas-2015-prelims-q194",
@@ -5033,7 +5226,7 @@
       "C": "New alluvial soil",
       "D": "Sub montane soil"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5041,7 +5234,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "The 'Barendra Bhumi' (Barind tract) of North Bengal consists of Pleistocene Old Alluvial soil (Bhangar)."
   },
   {
     "id": "wbaas-2015-prelims-q195",
@@ -5059,7 +5253,7 @@
       "C": "Housing Loans",
       "D": "Women Empowerment"
     },
-    "correct_option": null,
+    "correct_option": "B",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5067,7 +5261,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "'Vidya Lakshmi' is a web-based portal launched by the Government of India as a single-window platform for students seeking Educational Loans and scholarships."
   },
   {
     "id": "wbaas-2015-prelims-q196",
@@ -5085,7 +5280,7 @@
       "C": "Bal Gangadhar Tilak",
       "D": "Bankim Chandra Chatterjee"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5093,7 +5288,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Bankim Chandra Chatterjee expressed the famous nationalist thought 'Patriotism is Religion and Religion is love for India' (associated with *Anandamath* / *Dharmatattva*)."
   },
   {
     "id": "wbaas-2015-prelims-q197",
@@ -5111,7 +5307,7 @@
       "C": "Materiality",
       "D": "Cost concept"
     },
-    "correct_option": null,
+    "correct_option": "D",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5119,7 +5315,8 @@
       "2015",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "Cost Concept (Historical Cost) is a fundamental accounting *concept/principle*, whereas Conservatism, Consistency, and Materiality are accounting *conventions*."
   },
   {
     "id": "wbaas-2015-prelims-q198",
@@ -5137,7 +5334,7 @@
       "C": "Profit & Loss Appropriation Account",
       "D": "Trading Account"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5145,7 +5342,8 @@
       "2015",
       "prelims",
       "accounting_financial_management"
-    ]
+    ],
+    "explanation": "An unexplained difference in the Trial Balance is temporarily placed in a Suspense Account until the underlying errors are located and rectified."
   },
   {
     "id": "wbaas-2015-prelims-q199",
@@ -5163,7 +5361,7 @@
       "C": "Andy Marino",
       "D": "David Irving"
     },
-    "correct_option": null,
+    "correct_option": "C",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5171,7 +5369,8 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "British author Andy Marino wrote the biography *Narendra Modi: A Political Biography* (published in 2014)."
   },
   {
     "id": "wbaas-2015-prelims-q200",
@@ -5189,7 +5388,7 @@
       "C": "Pakistan",
       "D": "France"
     },
-    "correct_option": null,
+    "correct_option": "A",
     "marks": 1,
     "negative_marks": 0.333,
     "has_diagram": false,
@@ -5197,6 +5396,7 @@
       "2015",
       "prelims",
       "general_studies_current_affairs"
-    ]
+    ],
+    "explanation": "Bangladesh was the first country to receive UN Clean Development Mechanism (CDM) / climate funding for scaling up rural 'solar home systems'."
   }
 ]
