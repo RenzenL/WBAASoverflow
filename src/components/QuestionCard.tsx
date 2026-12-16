@@ -11,28 +11,33 @@ import {
   MessageSquareText,
   RotateCcw,
   Save,
+  Tag,
   XCircle,
 } from 'lucide-react';
 import { OPTION_KEYS, type OptionKey, type Question } from '../types/exam';
 import { useExamData } from '../context/ExamDataContext';
 import { MathText } from './MathText';
 import { DiagramSlot } from './DiagramSlot';
+import { TagEditorPanel } from './TagEditorPanel';
 
 interface QuestionCardProps {
   question: Question;
   onSelectSubject?: (subject: string) => void;
   onSelectTopic?: (subject: string, topic: string) => void;
+  onSelectTag?: (tag: string) => void;
 }
 
 export const QuestionCard: React.FC<QuestionCardProps> = ({
   question,
   onSelectSubject,
   onSelectTopic,
+  onSelectTag,
 }) => {
   const {
     practiceAttempts,
     bookmarks,
     notes,
+    customTags,
     recordPracticeAttempt,
     clearPracticeAttempt,
     toggleBookmark,
@@ -43,9 +48,11 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
   const attempt = practiceAttempts[question.id];
   const isBookmarked = Boolean(bookmarks[question.id]);
   const savedNote = notes[question.id] ?? '';
+  const hasCustomTagEdit = Boolean(customTags[question.id]);
 
   const [revealed, setRevealed] = useState(false);
   const [showKeyEditor, setShowKeyEditor] = useState(false);
+  const [showTagEditor, setShowTagEditor] = useState(false);
   const [showNotes, setShowNotes] = useState(false);
 
   const [draftNote, setDraftNote] = useState(savedNote);
@@ -364,6 +371,35 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
             </div>
           </div>
         )}
+        {/* Question tags strip */}
+        {question.tags && question.tags.length > 0 && (
+          <div className="mt-3 flex flex-wrap items-center gap-1.5">
+            {question.tags.map((t) => (
+              <button
+                key={t}
+                type="button"
+                onClick={() => onSelectTag?.(t)}
+                className="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-mono bg-slate-100 dark:bg-slate-800/80 text-slate-600 dark:text-slate-400 hover:bg-teal-50 hover:text-teal-700 dark:hover:bg-teal-950/60 dark:hover:text-teal-300 transition-colors cursor-pointer"
+                title={`Filter by #${t}`}
+              >
+                #{t}
+              </button>
+            ))}
+            {hasCustomTagEdit && (
+              <span className="inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-semibold bg-teal-50 dark:bg-teal-950/50 text-teal-700 dark:text-teal-300 border border-teal-200 dark:border-teal-800">
+                Reclassified
+              </span>
+            )}
+          </div>
+        )}
+
+        {/* Inline Category & Tag Editor */}
+        {showTagEditor && (
+          <TagEditorPanel
+            question={question}
+            onClose={() => setShowTagEditor(false)}
+          />
+        )}
       </div>
 
       {/* Footer action bar */}
@@ -399,6 +435,19 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
               Edit Key
             </button>
           )}
+
+          <button
+            type="button"
+            onClick={() => setShowTagEditor((v) => !v)}
+            className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-md text-xs font-medium transition-colors cursor-pointer ${
+              showTagEditor || hasCustomTagEdit
+                ? 'text-teal-700 dark:text-teal-300 bg-teal-50 dark:bg-teal-950/50 hover:bg-teal-100/70'
+                : 'text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 hover:bg-slate-200/60 dark:hover:bg-slate-800'
+            }`}
+          >
+            <Tag className="w-3.5 h-3.5" />
+            {showTagEditor ? 'Close Tag Editor' : 'Edit Tags'}
+          </button>
         </div>
 
         <button

@@ -20,7 +20,7 @@ type StatusFilter = 'all' | 'solved' | 'unsolved' | 'bookmarked' | 'keyed' | 'un
 
 export const PracticePage: React.FC = () => {
   const [searchParams, setSearchParams] = useSearchParams();
-  const { manifest, questions, practiceAttempts, bookmarks, notes } = useExamData();
+  const { manifest, questions, practiceAttempts, bookmarks, notes, allTags } = useExamData();
 
   const [selectedSubject, setSelectedSubject] = useState<string>(
     searchParams.get('subject') ?? ''
@@ -28,6 +28,7 @@ export const PracticePage: React.FC = () => {
   const [selectedTopic, setSelectedTopic] = useState<string>(
     searchParams.get('topic') ?? ''
   );
+  const [selectedTag, setSelectedTag] = useState<string>(searchParams.get('tag') ?? '');
   const [yearFilter, setYearFilter] = useState<string>(searchParams.get('year') ?? 'all');
   const [statusFilter, setStatusFilter] = useState<StatusFilter>('all');
   const [diagramOnly, setDiagramOnly] = useState(false);
@@ -55,9 +56,11 @@ export const PracticePage: React.FC = () => {
     const subj = searchParams.get('subject') ?? '';
     const top = searchParams.get('topic') ?? '';
     const yr = searchParams.get('year') ?? 'all';
+    const tg = searchParams.get('tag') ?? '';
     setSelectedSubject(subj);
     setSelectedTopic(top);
     setYearFilter(yr);
+    setSelectedTag(tg);
     setPage(1);
     if (subj) {
       setExpandedSubjects((prev) => ({ ...prev, [subj]: true }));
@@ -86,9 +89,19 @@ export const PracticePage: React.FC = () => {
     setSearchParams(next, { replace: true });
   };
 
+  const updateTag = (tag: string) => {
+    setSelectedTag(tag);
+    setPage(1);
+    const next = new URLSearchParams(searchParams);
+    if (tag) next.set('tag', tag);
+    else next.delete('tag');
+    setSearchParams(next, { replace: true });
+  };
+
   const resetAllFilters = () => {
     setSelectedSubject('');
     setSelectedTopic('');
+    setSelectedTag('');
     setYearFilter('all');
     setStatusFilter('all');
     setDiagramOnly(false);
@@ -117,6 +130,7 @@ export const PracticePage: React.FC = () => {
     return questions.filter((q) => {
       if (selectedSubject && q.subject !== selectedSubject) return false;
       if (selectedTopic && q.topic !== selectedTopic) return false;
+      if (selectedTag && !(q.tags ?? []).includes(selectedTag)) return false;
       if (yearFilter !== 'all' && String(q.year) !== yearFilter) return false;
       if (diagramOnly && !q.has_diagram) return false;
 
@@ -137,6 +151,7 @@ export const PracticePage: React.FC = () => {
           q.options.D,
           q.subject,
           q.topic,
+          (q.tags ?? []).join(' '),
           notes[q.id] ?? '',
           q.explanation ?? '',
         ]
@@ -151,6 +166,7 @@ export const PracticePage: React.FC = () => {
     questions,
     selectedSubject,
     selectedTopic,
+    selectedTag,
     yearFilter,
     diagramOnly,
     statusFilter,
@@ -177,6 +193,7 @@ export const PracticePage: React.FC = () => {
   const hasActiveFilters = Boolean(
     selectedSubject ||
       selectedTopic ||
+      selectedTag ||
       yearFilter !== 'all' ||
       statusFilter !== 'all' ||
       diagramOnly ||
@@ -422,6 +439,20 @@ export const PracticePage: React.FC = () => {
                 <option value="unkeyed">Key: Pending</option>
               </select>
 
+              <select
+                value={selectedTag}
+                onChange={(e) => updateTag(e.target.value)}
+                aria-label="Filter by tag"
+                className="px-2.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs font-medium text-slate-700 dark:text-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo-500 cursor-pointer max-w-[190px]"
+              >
+                <option value="">Tag: All</option>
+                {allTags.map((t) => (
+                  <option key={t} value={t}>
+                    #{t}
+                  </option>
+                ))}
+              </select>
+
               <button
                 type="button"
                 onClick={() => {
@@ -475,6 +506,19 @@ export const PracticePage: React.FC = () => {
                     </span>
                   </>
                 )}
+                {selectedTag && (
+                  <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-teal-50 dark:bg-teal-950/60 text-teal-700 dark:text-teal-300 font-mono font-medium">
+                    #{selectedTag}
+                    <button
+                      type="button"
+                      onClick={() => updateTag('')}
+                      className="hover:text-rose-500 cursor-pointer"
+                      aria-label="Clear tag filter"
+                    >
+                      <X className="w-3 h-3" />
+                    </button>
+                  </span>
+                )}
               </div>
 
               {filteredQuestions.length > 0 && (
@@ -513,6 +557,7 @@ export const PracticePage: React.FC = () => {
                   question={q}
                   onSelectSubject={(subj) => updateSelection(subj, '')}
                   onSelectTopic={(subj, top) => updateSelection(subj, top)}
+                  onSelectTag={(tag) => updateTag(tag)}
                 />
               ))}
             </div>

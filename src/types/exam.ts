@@ -54,6 +54,13 @@ export interface CustomAnswerKey {
   updatedAt: string;
 }
 
+export interface CustomTagOverride {
+  subject: string;
+  topic: string;
+  tags: string[];
+  updatedAt: string;
+}
+
 export interface PracticeAttempt {
   selectedOption: OptionKey;
   attemptedAt: string;

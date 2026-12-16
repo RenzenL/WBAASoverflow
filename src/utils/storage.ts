@@ -1,6 +1,7 @@
 import type {
   ActiveMockSession,
   CustomAnswerKey,
+  CustomTagOverride,
   MockTestResult,
   PracticeAttempt,
 } from '../types/exam';
@@ -10,6 +11,7 @@ export const STORAGE_KEYS = {
   BOOKMARKS: 'wbaas_bookmarks_v1',
   NOTES: 'wbaas_notes_v1',
   CUSTOM_KEYS: 'wbaas_custom_keys_v1',
+  CUSTOM_TAGS: 'wbaas_custom_tags_v1',
   MOCK_RESULTS: 'wbaas_mock_results_v1',
   ACTIVE_MOCKS: 'wbaas_active_mocks_v1',
   THEME: 'wbaas_theme_v1',
@@ -37,5 +39,6 @@ export type PracticeAttemptMap = Record<string, PracticeAttempt>;
 export type BookmarkMap = Record<string, boolean>;
 export type NoteMap = Record<string, string>;
 export type CustomKeyMap = Record<string, CustomAnswerKey>;
+export type CustomTagMap = Record<string, CustomTagOverride>;
 export type ActiveMockMap = Record<string, ActiveMockSession>;
 export type MockResultList = MockTestResult[];

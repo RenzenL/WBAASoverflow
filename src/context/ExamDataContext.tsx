@@ -2,10 +2,12 @@ import React, { createContext, useCallback, useContext, useEffect, useMemo, useS
 import type {
   ActiveMockSession,
   CustomAnswerKey,
+  CustomTagOverride,
   Manifest,
   MockTestResult,
   OptionKey,
   Question,
+  SubjectMeta,
 } from '../types/exam';
 import {
   readStorage,
@@ -14,6 +16,7 @@ import {
   type ActiveMockMap,
   type BookmarkMap,
   type CustomKeyMap,
+  type CustomTagMap,
   type MockResultList,
   type NoteMap,
   type PracticeAttemptMap,
@@ -31,13 +34,16 @@ interface ExamDataContextValue {
   bookmarks: BookmarkMap;
   notes: NoteMap;
   customKeys: CustomKeyMap;
+  customTags: CustomTagMap;
   activeMocks: ActiveMockMap;
   mockResults: MockResultList;
 
-  // Derived counters
+  // Derived counters & vocabularies
   keyedCount: number;
   solvedCount: number;
   bookmarkedCount: number;
+  customTagCount: number;
+  allTags: string[];
 
   // Mutations
   recordPracticeAttempt: (questionId: string, option: OptionKey) => void;
@@ -48,6 +54,9 @@ interface ExamDataContextValue {
   bulkSetAnswerKeys: (entries: Array<{ questionId: string; correctOption: OptionKey | null; explanation?: string }>) => void;
   importAnswerKeysFromJson: (raw: unknown) => { imported: number; error?: string };
   clearAllCustomKeys: () => void;
+  setQuestionTags: (questionId: string, subject: string, topic: string, tags: string[]) => void;
+  resetQuestionTags: (questionId: string) => void;
+  clearAllCustomTags: () => void;
 
   // Mock test persistence
   saveActiveMock: (session: ActiveMockSession) => void;
@@ -78,6 +87,9 @@ export function ExamDataProvider({ children }: { children: React.ReactNode }) {
   );
   const [customKeys, setCustomKeys] = useState<CustomKeyMap>(() =>
     readStorage<CustomKeyMap>(STORAGE_KEYS.CUSTOM_KEYS, {})
+  );
+  const [customTags, setCustomTags] = useState<CustomTagMap>(() =>
+    readStorage<CustomTagMap>(STORAGE_KEYS.CUSTOM_TAGS, {})
   );
   const [activeMocks, setActiveMocks] = useState<ActiveMockMap>(() =>
     readStorage<ActiveMockMap>(STORAGE_KEYS.ACTIVE_MOCKS, {})
@@ -128,29 +140,93 @@ export function ExamDataProvider({ children }: { children: React.ReactNode }) {
     };
   }, []);
 
-  // Merge custom answer keys on top of base dataset without hiding official keys/explanations
+  // Merge custom answer keys and tag/classification overrides on top of base dataset
   const applyCustomKeys = useCallback(
     (list: Question[]): Question[] =>
       list.map((q) => {
-        const override = customKeys[q.id];
-        if (!override) return q;
-        const customExp =
-          typeof override.explanation === 'string' && override.explanation.trim().length > 0
-            ? override.explanation
-            : undefined;
-        return {
-          ...q,
-          correct_option: override.correct_option ?? q.correct_option,
-          explanation: customExp ?? q.explanation,
-        };
+        const keyOverride = customKeys[q.id];
+        const tagOverride = customTags[q.id];
+        if (!keyOverride && !tagOverride) return q;
+
+        let next = q;
+        if (keyOverride) {
+          const customExp =
+            typeof keyOverride.explanation === 'string' && keyOverride.explanation.trim().length > 0
+              ? keyOverride.explanation
+              : undefined;
+          next = {
+            ...next,
+            correct_option: keyOverride.correct_option ?? next.correct_option,
+            explanation: customExp ?? next.explanation,
+          };
+        }
+        if (tagOverride) {
+          next = {
+            ...next,
+            subject: tagOverride.subject.trim() || next.subject,
+            topic: tagOverride.topic.trim() || next.topic,
+            tags: tagOverride.tags,
+          };
+        }
+        return next;
       }),
-    [customKeys]
+    [customKeys, customTags]
   );
 
   const questions = useMemo(
     () => applyCustomKeys(baseQuestions),
     [baseQuestions, applyCustomKeys]
   );
+
+  // Dynamically recompute manifest.subjects from merged questions so reclassifications update all counts live
+  const liveManifest = useMemo<Manifest | null>(() => {
+    if (!manifest) return null;
+    if (questions.length === 0) return manifest;
+
+    const subjectBuckets = new Map<
+      string,
+      { total: number; keyed: number; topics: Map<string, number> }
+    >();
+
+    for (const q of questions) {
+      let bucket = subjectBuckets.get(q.subject);
+      if (!bucket) {
+        bucket = { total: 0, keyed: 0, topics: new Map() };
+        subjectBuckets.set(q.subject, bucket);
+      }
+      bucket.total += 1;
+      if (q.correct_option !== null) bucket.keyed += 1;
+      bucket.topics.set(q.topic, (bucket.topics.get(q.topic) ?? 0) + 1);
+    }
+
+    const subjects: Record<string, SubjectMeta> = {};
+    const sortedEntries = Array.from(subjectBuckets.entries()).sort(
+      (a, b) => b[1].total - a[1].total || a[0].localeCompare(b[0])
+    );
+
+    for (const [subjName, bucket] of sortedEntries) {
+      const existingMeta = manifest.subjects[subjName];
+      const sortedTopics = Object.fromEntries(
+        Array.from(bucket.topics.entries()).sort(
+          (a, b) => b[1] - a[1] || a[0].localeCompare(b[0])
+        )
+      );
+      subjects[subjName] = {
+        total: bucket.total,
+        keyed_questions: bucket.keyed,
+        file:
+          existingMeta?.file ??
+          `topic_wise/${subjName.toLowerCase().replace(/[^a-z0-9]+/g, '_')}.json`,
+        topics: sortedTopics,
+      };
+    }
+
+    return {
+      ...manifest,
+      total_questions: questions.length,
+      subjects,
+    };
+  }, [manifest, questions]);
 
   const keyedCount = useMemo(
     () => questions.filter((q) => q.correct_option !== null).length,
@@ -166,6 +242,24 @@ export function ExamDataProvider({ children }: { children: React.ReactNode }) {
     () => Object.values(bookmarks).filter(Boolean).length,
     [bookmarks]
   );
+
+  const customTagCount = useMemo(
+    () => Object.keys(customTags).length,
+    [customTags]
+  );
+
+  const allTags = useMemo(() => {
+    const counts = new Map<string, number>();
+    for (const q of questions) {
+      for (const t of q.tags ?? []) {
+        const clean = t.trim();
+        if (clean) counts.set(clean, (counts.get(clean) ?? 0) + 1);
+      }
+    }
+    return Array.from(counts.entries())
+      .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+      .map(([tag]) => tag);
+  }, [questions]);
 
   const recordPracticeAttempt = useCallback((questionId: string, option: OptionKey) => {
     setPracticeAttempts((prev) => {
@@ -265,6 +359,8 @@ export function ExamDataProvider({ children }: { children: React.ReactNode }) {
       const validOptions = new Set(['A', 'B', 'C', 'D']);
       const now = new Date().toISOString();
       const updates: CustomKeyMap = {};
+      const tagUpdates: CustomTagMap = {};
+      const baseById = new Map(baseQuestions.map((q) => [q.id, q]));
 
       if (Array.isArray(raw)) {
         for (const item of raw) {
@@ -278,6 +374,24 @@ export function ExamDataProvider({ children }: { children: React.ReactNode }) {
               updates[q.id!] = {
                 correct_option: opt,
                 explanation: typeof q.explanation === 'string' ? q.explanation : undefined,
+                updatedAt: now,
+              };
+            }
+            const base = baseById.get(q.id!);
+            const importedTags = Array.isArray(q.tags)
+              ? q.tags.filter((t): t is string => typeof t === 'string' && t.trim().length > 0)
+              : null;
+            const subjChanged = typeof q.subject === 'string' && base && q.subject !== base.subject;
+            const topicChanged = typeof q.topic === 'string' && base && q.topic !== base.topic;
+            const tagsChanged =
+              importedTags !== null &&
+              base &&
+              JSON.stringify(importedTags) !== JSON.stringify(base.tags);
+            if (subjChanged || topicChanged || tagsChanged) {
+              tagUpdates[q.id!] = {
+                subject: typeof q.subject === 'string' ? q.subject.trim() : base!.subject,
+                topic: typeof q.topic === 'string' ? q.topic.trim() : base!.topic,
+                tags: importedTags ?? base!.tags,
                 updatedAt: now,
               };
             }
@@ -308,25 +422,70 @@ export function ExamDataProvider({ children }: { children: React.ReactNode }) {
         return { imported: 0, error: 'Unsupported JSON format. Upload an array of questions or a { questionId: "A" } map.' };
       }
 
-      const count = Object.keys(updates).length;
-      if (count === 0) {
-        return { imported: 0, error: 'No non-null answer keys or explanations found in the uploaded JSON.' };
+      const keyCount = Object.keys(updates).length;
+      const tagCount = Object.keys(tagUpdates).length;
+      if (keyCount === 0 && tagCount === 0) {
+        return { imported: 0, error: 'No answer keys, explanations, or tag changes found in the uploaded JSON.' };
       }
 
-      setCustomKeys((prev) => {
-        const next = { ...prev, ...updates };
-        writeStorage(STORAGE_KEYS.CUSTOM_KEYS, next);
-        return next;
-      });
+      if (keyCount > 0) {
+        setCustomKeys((prev) => {
+          const next = { ...prev, ...updates };
+          writeStorage(STORAGE_KEYS.CUSTOM_KEYS, next);
+          return next;
+        });
+      }
+      if (tagCount > 0) {
+        setCustomTags((prev) => {
+          const next = { ...prev, ...tagUpdates };
+          writeStorage(STORAGE_KEYS.CUSTOM_TAGS, next);
+          return next;
+        });
+      }
 
-      return { imported: count };
+      return { imported: Math.max(keyCount, tagCount) };
     },
-    []
+    [baseQuestions]
   );
 
   const clearAllCustomKeys = useCallback(() => {
     setCustomKeys({});
     writeStorage(STORAGE_KEYS.CUSTOM_KEYS, {});
+  }, []);
+
+  const setQuestionTags = useCallback(
+    (questionId: string, subject: string, topic: string, tags: string[]) => {
+      const cleanedTags = Array.from(
+        new Set(tags.map((t) => t.trim()).filter((t) => t.length > 0))
+      );
+      const entry: CustomTagOverride = {
+        subject: subject.trim(),
+        topic: topic.trim(),
+        tags: cleanedTags,
+        updatedAt: new Date().toISOString(),
+      };
+      setCustomTags((prev) => {
+        const next: CustomTagMap = { ...prev, [questionId]: entry };
+        writeStorage(STORAGE_KEYS.CUSTOM_TAGS, next);
+        return next;
+      });
+    },
+    []
+  );
+
+  const resetQuestionTags = useCallback((questionId: string) => {
+    setCustomTags((prev) => {
+      if (!(questionId in prev)) return prev;
+      const next = { ...prev };
+      delete next[questionId];
+      writeStorage(STORAGE_KEYS.CUSTOM_TAGS, next);
+      return next;
+    });
+  }, []);
+
+  const clearAllCustomTags = useCallback(() => {
+    setCustomTags({});
+    writeStorage(STORAGE_KEYS.CUSTOM_TAGS, {});
   }, []);
 
   const saveActiveMock = useCallback((session: ActiveMockSession) => {
@@ -385,7 +544,7 @@ export function ExamDataProvider({ children }: { children: React.ReactNode }) {
   );
 
   const value: ExamDataContextValue = {
-    manifest,
+    manifest: liveManifest,
     questions,
     baseQuestions,
     loading,
@@ -394,11 +553,14 @@ export function ExamDataProvider({ children }: { children: React.ReactNode }) {
     bookmarks,
     notes,
     customKeys,
+    customTags,
     activeMocks,
     mockResults,
     keyedCount,
     solvedCount,
     bookmarkedCount,
+    customTagCount,
+    allTags,
     recordPracticeAttempt,
     clearPracticeAttempt,
     toggleBookmark,
@@ -407,6 +569,9 @@ export function ExamDataProvider({ children }: { children: React.ReactNode }) {
     bulkSetAnswerKeys,
     importAnswerKeysFromJson,
     clearAllCustomKeys,
+    setQuestionTags,
+    resetQuestionTags,
+    clearAllCustomTags,
     saveActiveMock,
     clearActiveMock,
     addMockResult,
